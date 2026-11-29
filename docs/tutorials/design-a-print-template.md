@@ -142,7 +142,7 @@ To assign later, open the card's menu on **Template Projects** and choose **Assi
 - **Keep a green-box master file.** Save your design with the green boxes as the master. For the next event you change the names and date, export, and **Remove BG** clears the boxes again in one click.
 - **Check slot order before saving.** Slot 1 gets the first photo. If your layout reads in a different order than row by row, rearrange or redraw the slots.
 - **2 inch cut and Triple strip:** set **Print format** on the booth's [Pricing](../dashboard/booth-pricing.md) tab, so the booth shows customers the right number of prints.
-- **Categories** on templates become buttons on the booth's Templates screen, handy when a booth offers many designs. See [Folders and Categories](../dashboard/pix-design/folders-and-collections.md).
+- **Categories** on templates become buttons on the booth's Templates screen, handy when a booth offers many designs. See [Template Categories](../dashboard/pix-design/folders-and-collections.md).
 - **On Pix Starter:** **Upgrade to Create** and **Save** open the "Pix Pro keeps your work" window with **Not now**, **Start free trial** and **Buy Pix Pro**.
 
 ## Troubleshooting
@@ -161,7 +161,7 @@ To assign later, open the card's menu on **Template Projects** and choose **Assi
 ## Related
 
 - [Template Editor reference](../dashboard/pix-design/creating-templates.md)
-- [Folders and Categories](../dashboard/pix-design/folders-and-collections.md)
+- [Template Categories](../dashboard/pix-design/folders-and-collections.md)
 - [Assigning Templates to Booths](../dashboard/pix-design/assigning-templates.md)
 - [Customise the Booth Screens](./customise-kiosk-screens.md)
 - [Set Up a Booth From Scratch](./set-up-a-booth.md)

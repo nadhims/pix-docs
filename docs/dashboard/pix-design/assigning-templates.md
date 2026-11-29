@@ -90,6 +90,6 @@ Pix Starter accounts come with two ready-made 4x6" templates, Classic Black and 
 ## Related
 
 - [Template Editor](./creating-templates.md)
-- [Folders and Categories](./folders-and-collections.md)
+- [Template Categories](./folders-and-collections.md)
 - [Booth Management](../booth-management.md)
 - [Events](../events.md)

@@ -63,7 +63,7 @@ The Korean-style studio: four to eight booths side by side in one unit, each wit
 2. Price each booth on its own **Pricing** tab, so a themed booth can cost more than the plain one, and put a **Print format** on each that matches its printer's paper.
 3. For cash at the counter, generate a batch of **voucher codes** with a **Value per Code** equal to the session price. The attendant sells codes; customers type them on any booth. That keeps cash sales in **Transactions** like every other sale. See [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md), Setup D.
 4. Consider **Studio Mode** for the timed, pick-your-favourites session that studios sell, with prices per time package. See [Studio Mode](./studio-mode.md).
-5. Keep templates in folders per booth or season, assign them from **Pix Design**, and compare booths on the **Transactions** booth filter and the **Health** page.
+5. Keep templates organized in categories per theme or season, assign them from **Pix Design**, and compare booths on the **Transactions** booth filter and the **Health** page.
 
 **What to watch**
 

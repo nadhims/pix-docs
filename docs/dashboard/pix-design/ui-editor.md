@@ -167,7 +167,7 @@ On a Pix Starter computer the Payment screen is forced off. Turning **Payment on
 
 ![UI Editor on the Templates screen](/img/docs/pix-design-ui-editor-templates.webp)
 
-The template picker. The **Template Cards** block is a grid you shape with a card scale, rows and columns, a scroll direction, and an optional scrollbar with its own width, padding and colours; dragging a corner of the block scales the cards. Category buttons above the grid come from your templates' categories (see [Folders and Categories](./folders-and-collections.md)), and each card shows the thumbnail rendered by the template editor. An **Arrow** block is a round button that picks the previous or next layout; set its **Direction** to **Previous** or **Next**. A page timer can send an undecided customer back to Start.
+The template picker. The **Template Cards** block is a grid you shape with a card scale, rows and columns, a scroll direction, and an optional scrollbar with its own width, padding and colours; dragging a corner of the block scales the cards. Category buttons above the grid come from your templates' categories (see [Template Categories](./folders-and-collections.md)), and each card shows the thumbnail rendered by the template editor. An **Arrow** block is a round button that picks the previous or next layout; set its **Direction** to **Previous** or **Next**. A page timer can send an undecided customer back to Start.
 
 ### Capture
 

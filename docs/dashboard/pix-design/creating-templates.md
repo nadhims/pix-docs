@@ -20,7 +20,7 @@ A print template is the layout a customer's photos land in: the 4x6" print, the 
 
 ![Template Projects list with folders, filters, the two ready-made templates with booth counts, Manage Template and, on Pix Starter, Upgrade to Create](/img/docs/pix-design-templates.webp)
 
-- The folder column on the left starts with **All Projects**; **New Folder** adds your own. See [Folders and Categories](./folders-and-collections.md).
+- The category column on the left starts with **All Projects**; **New Category** adds your own. Categories also appear as guest selection buttons on the booth. See [Template Categories](./folders-and-collections.md).
 - The **Category**, **Paper Size**, **Media Type** and **Booth** filters and the search box narrow the grid. **Booth** shows only the templates assigned to one booth, and adds a **Manage templates** button for that booth; see [Assigning Templates](./assigning-templates.md).
 - Each card carries a booth count badge, such as "20 booths", so you can see where a design is in use. The card menu offers **Rename**, **Assign to booths** and **Delete**.
 - **Delete** asks you to type DELETE. If booths still use the template, a second step lists them ("In use on ...") and offers **Unassign & delete**, which removes it from those booths and deletes it in one go.
@@ -128,7 +128,7 @@ On the first **Save** the editor asks you to **Name Your Template** and offers *
 - **Slot order is capture order.** Slot 1 gets the first photo. Check the numbering under **Photo Slots** before you save.
 - **Prints per sheet is a pricing setting.** With 2 inch cut or Triple strip media, set **Print format** on the booth's [Pricing](../booth-pricing.md) tab so the booth shows the customer the right number of prints. It changes what is shown, not what is printed.
 - **Many PNGs at once?** **Settings > Data > Import Templates** takes a ZIP of up to 50 PNGs at one print size.
-- **Categories** on templates become buttons on the booth's Templates screen. See [Folders and Categories](./folders-and-collections.md).
+- **Categories** on templates become buttons on the booth's Templates screen. See [Template Categories](./folders-and-collections.md).
 
 :::tip
 The booth shows each template card using the thumbnail rendered by this editor, so what you see in **Preview** is what customers pick from.
@@ -137,6 +137,6 @@ The booth shows each template card using the thumbnail rendered by this editor, 
 ## Related
 
 - [Assigning Templates](./assigning-templates.md)
-- [Folders and Categories](./folders-and-collections.md)
+- [Template Categories](./folders-and-collections.md)
 - [Booth Pricing](../booth-pricing.md)
 - [Design a print template](../../tutorials/design-a-print-template.md)
