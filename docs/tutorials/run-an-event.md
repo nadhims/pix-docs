@@ -89,7 +89,7 @@ In the dashboard, the computer's row now shows **Event Pass** with a countdown.
 
 1. Under **Booth mode**, the event's modes are cards. **Edit modes** turns modes on or off; every computer on the event offers them, and each booth picks up a change on its next Start screen.
 2. On the **Appearance** tab, click **Edit appearance** to design the start screen: background, text, logo, colours, the countdown and the session timer. **Save**, then **Try it full screen** to try it as a guest. See [Design an Event Start Screen](./event-start-screen.md).
-3. The **Output** tab lists what guests get. **Change** opens the four options with a picture and a line each; tick the ones you want and **Save**. With **Prints** ticked, the same window sets **Auto print**, **Max prints per session** and **Show a Print button on Share**. Every computer on the event follows it.
+3. The **Output** tab lists what guests get. **Change** opens the four options with a picture and a line each; tick the ones you want and **Save**. With **Prints** ticked, the same window sets **Auto print**, **Max prints per session**, **Show a Print button on Share** and **Price per extra print** (leave empty to stop at the limit; guests who want more pay by QR, card or cash). Every computer on the event follows it.
 4. On an event created before the start screen, the Setup tab shows **Booth mode**, **Output** and **Appearance** boxes instead, each with **Change**: one booth mode for the whole event, and a screen design made for it.
 
    ![Booth mode picker with Photo and Video groups](/img/docs/event-booth-mode-picker.webp)

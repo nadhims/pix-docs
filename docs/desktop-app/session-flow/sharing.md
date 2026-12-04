@@ -15,6 +15,7 @@ After the filter step the booth composes the final image, sends it to the printe
 - **A QR code.** Scanning it opens the customer's own share page with everything the booth is set to make: the composite, the **singles**, the animated **GIF** and the **live photo** clip, plus the customer's **Note** after a Decor session with a note template. **Download All** saves every file, the note included. Which outputs are made is set under **Booths > booth > Settings > Output Settings**.
 - **An email.** On Pix Pro the guest can tap **Email** next to **Scan QR** to send the photos to their inbox. See [Email My Photos](./email-my-photos.md).
 - **Extra prints.** If an **Extra print price** is set under Booth Pricing, a button lets the customer buy more copies on the spot, paid the same way as the session.
+- **Extra prints at an event.** On the event Share screen, once a guest has used the prints included by **Max prints per session**, the Print button says **More prints** (Indonesian "Cetak lagi") instead of "No prints left". It opens **Extra prints**: 1 to 8 copies, the total, then QR (payment gateway) or Card / Cash (a payment device on that computer), and the copies print. The event Gallery sells them too. The price is **Price per extra print** on the event page. See [Extra prints](../../dashboard/event-start-screen.md#extra-prints).
 
 ## What the Screen Shows
 
