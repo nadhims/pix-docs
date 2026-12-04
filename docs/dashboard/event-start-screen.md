@@ -97,6 +97,18 @@ Booths need Pixture Photobooth 1.2.24 or newer for these switches; an older boot
 
 **Auto print**, **Max prints per session** (counted in sheets) and **Show a Print button on Share** are not part of the start screen design. Set them on the event page, in the **Output** window when **Prints** is ticked, or on the **Printing** line under Start screen when the event page has no Output window. **Show a Print button on Share** is on by default: "Guests can print again up to the limit. Turn off to only auto print."
 
+**Price per extra print** (in the same Output window and Printing line) lets guests buy more prints after their free ones. Leave it empty to stop at the limit. See [Extra prints](#extra-prints).
+
+### Extra prints {#extra-prints}
+
+With a **Price per extra print** set, a guest who has used the prints included by **Max prints per session** sees **More prints** on the Share screen instead of "No prints left". It opens **Extra prints**: pick 1 to 8 copies, see the total, pay, and the copies print. Guests pay by QR (needs a payment gateway) or by Card or Cash (a card reader, coin or bill acceptor set up on that computer). The event Gallery sells extra prints too, for the session the guest reopened. It works with **Pay Per Session** on or off.
+
+- The computer needs Pix Pro or an Event Pass. A Pix Starter computer keeps "No prints left".
+- Booths on an older Pixture Photobooth keep "No prints left". Update the app to sell extra prints.
+- Events that do not use the event start screen keep their current behaviour.
+- A card reader that always charges one fixed price cannot charge a total that changes with the copies. See [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md).
+- Sales show in Transactions as **Extra print** and count in the event's revenue.
+
 ## Payment and Staff
 
 When the event takes payment, guests pay after tapping a mode, and turning payment on needs a session price. Each mode can have its own price; see [Editing and Deleting](./events.md#editing-and-deleting). Staff can start a free staff session with the booth PIN. It shows as **Staff** on Transactions, is counted in the event's "staff sessions" chip, and is never counted as revenue.

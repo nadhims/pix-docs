@@ -89,7 +89,7 @@ Di dashboard, baris komputer itu sekarang nampilin **Event Pass** dengan hitung 
 
 1. Di **Booth mode**, mode event tampil sebagai kartu. **Edit modes** nyalain atau matiin mode; semua komputer di event menawarkannya, dan tiap booth ngambil perubahan di layar Start berikutnya.
 2. Di tab **Appearance**, klik **Edit appearance** untuk mendesain layar pembuka: background, teks, logo, warna, hitung mundur dan timer sesi. **Save**, lalu **Try it full screen** untuk nyobain sebagai tamu. Lihat [Desain Layar Pembuka Event](./event-start-screen.md).
-3. Tab **Output** nampilin apa yang tamu dapat. **Change** membuka empat pilihan dengan gambar dan penjelasan singkat; centang yang kamu mau dan **Save**. Kalau **Prints** dicentang, jendela yang sama mengatur **Auto print**, **Max prints per session** dan **Show a Print button on Share**. Semua komputer di event ngikutin.
+3. Tab **Output** nampilin apa yang tamu dapat. **Change** membuka empat pilihan dengan gambar dan penjelasan singkat; centang yang kamu mau dan **Save**. Kalau **Prints** dicentang, jendela yang sama mengatur **Auto print**, **Max prints per session**, **Show a Print button on Share** dan **Price per extra print** (kosongkan kalau tamu cukup sampai batas; tamu yang mau cetak lagi bayar lewat QR, kartu atau tunai). Semua komputer di event ngikutin.
 4. Di event yang dibuat sebelum ada layar pembuka, tab Setup nampilin kotak **Booth mode**, **Output** dan **Appearance**, masing-masing dengan **Change**: satu booth mode untuk seluruh event, dan desain layar yang dibuat untuknya.
 
    ![Pemilih booth mode dengan grup Photo dan Video](/img/docs/event-booth-mode-picker.webp)
