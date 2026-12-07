@@ -80,10 +80,10 @@ Each central cashier sale gives an 8-character code (shown as four characters, a
 ## Step 5: Pair One Computer per Booth
 
 1. In **Photo Booths**, open a booth's arrow and pick **Pairing code** (or **Configure**, then the **Computer** tab).
-2. Click **Generate code** and type the code in the Pixture Photobooth app on that booth's computer.
+2. Click **Pair a computer** and type the code in the Pixture Photobooth app on that booth's computer.
 3. Repeat for every booth. Each row's status changes from **Not paired** once its computer is in.
 
-![A booth Computer tab with the Computer tab and Generate code marked](/img/docs/steps/guides-multi-booth-setup--booth-device-tab-unpaired.webp)
+![A booth Computer tab with no computer yet and the Pair a computer button](/img/docs/booth-computer-card-unpaired.webp)
 
 On each computer, check the plan in the operator menu: it should say Pix Pro or an Event Pass. A computer beyond what your plan covers is blocked: add computers under **Computers > Add computer**, or use an Event Pass on it. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).
 

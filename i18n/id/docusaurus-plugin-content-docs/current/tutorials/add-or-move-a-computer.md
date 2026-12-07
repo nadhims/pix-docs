@@ -12,7 +12,7 @@ Di tutorial ini kamu nambah komputer ke langganan biar PC booth kedua jalan deng
 ## Kapan Dipakai {#when-to-use-it}
 
 - **Booth self-service kedua.** Bulan depan kamu buka kiosk baru di mall. Tambah satu komputer ke Pix Pro sebelum pairing PC baru, biar dari hari pertama sudah jalan tanpa watermark.
-- **PC booth rusak atau diganti.** Laptop lama mati, atau kamu upgrade ke yang lebih kencang. Deactivate komputer lama, dan komputer baru ngambil Pix Pro-nya. Gak perlu beli apa-apa.
+- **PC booth rusak atau diganti.** Laptop lama mati, atau kamu upgrade ke yang lebih kencang. Unlink komputer lama, dan komputer baru ngambil Pix Pro-nya. Gak perlu beli apa-apa.
 - **Weekend ramai untuk sewa event.** Biasanya kamu jalanin dua booth, tapi Sabtu ini ada empat nikahan. Beli dua Event Pass untuk komputer tambahan, bukan dua bulan Pix Pro lagi.
 - **Studio dengan banyak booth.** Sepuluh komputer atau lebih: beli sekaligus dalam satu checkout, harga per komputernya turun sesuai jumlah.
 
@@ -26,9 +26,9 @@ Gak perlu kalau booth cuma pindah venue dengan komputer yang sama: Pix Pro-nya i
 
 ### Cara kerja komputer {#how-computers-work}
 
-Satu Pix Pro di langganan kamu menanggung satu komputer. Halaman **Computers** menghitungnya: **Computers** "2 of 3" artinya ada tiga tempat, dua sudah terpakai. Komputer yang dapat tempat jalan dengan Pix Pro. Di akun Pix Pro, komputer yang gak kebagian tempat jadi **Blocked**: tetap ter-pairing dan setelannya aman, tapi gak bisa mulai sesi foto sampai kamu deactivate komputer lain atau nambah komputer. Komputer event yang gak punya Pix Pro dan gak punya Event Pass bertuliskan **Needs a pass**. Pix Starter gak punya langganan: satu komputer di-pairing dan semuanya pakai watermark.
+Satu Pix Pro di langganan kamu menanggung satu komputer. Halaman **Computers** menghitungnya: **Computers** "2 of 3" artinya ada tiga tempat, dua sudah terpakai. Komputer yang dapat tempat jalan dengan Pix Pro. Di akun Pix Pro, komputer yang gak kebagian tempat jadi **Blocked**: tetap ter-pairing dan setelannya aman, tapi gak bisa mulai sesi foto sampai kamu unlink komputer lain atau nambah komputer. Komputer event yang gak punya Pix Pro dan gak punya Event Pass bertuliskan **Needs a pass**. Pix Starter gak punya langganan: satu komputer di-pairing dan semuanya pakai watermark.
 
-Tempat yang kosong nempel sendiri. Komputer berikutnya yang terhubung langsung ngambil tempat itu, jadi kamu gak pernah milih komputer secara manual. Kamu cuma perlu **Deactivate** komputer yang mau dikosongkan.
+Tempat yang kosong nempel sendiri. Komputer berikutnya yang terhubung langsung ngambil tempat itu, jadi kamu gak pernah milih komputer secara manual. Kamu cuma perlu **Unlink** komputer yang mau dikosongkan.
 
 ## Langkah 1: Tambah komputer ke langganan {#step-1-add-a-computer-to-your-subscription}
 
@@ -53,11 +53,11 @@ Dari Indonesia, checkout yang sama nampilin harga rupiah, prabayar: **Monthly** 
 
 ## Langkah 2: Pairing komputer baru {#step-2-pair-the-new-computer}
 
-1. Buka **Booths**, klik **Configure** di booth baru, buka tab **Computer** dan klik **Generate code**.
+1. Buka **Booths**, klik **Configure** di booth baru, buka tab **Computer** dan klik **Pair a computer**.
 2. Masukkan kode 6 digit di aplikasi Pixture Photobooth di komputer baru dalam 10 menit.
 3. Komputer ngambil tempat kosong saat check-in pertama dan muncul di tabel halaman **Computers** dengan **Pix Pro** di kolom **Plan**.
 
-![Tab Computer booth sebelum pairing, dengan Generate code di Pairing & access](/img/docs/steps/tutorials-add-or-move-a-computer--booth-device-tab-unpaired.webp)
+![Tab Computer booth sebelum pairing: No computer yet dan Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
 Beli dulu, baru pairing: kalau semua tempat sudah terpakai dan gak ada Event Pass yang belum dipakai, kode pairing ditolak dengan "All N computers are in use".
 
@@ -65,17 +65,17 @@ Beli dulu, baru pairing: kalau semua tempat sudah terpakai dan gak ada Event Pas
 
 Kamu mau pensiunin PC booth lama dan mindahin Pix Pro-nya ke pengganti. Gak ada yang dibeli; tempatnya yang pindah.
 
-1. Di **Computers**, cari komputer lama di tabel, buka menu **Manage** dan klik **Deactivate**.
-2. Di **Deactivate this computer**, baca catatannya: satu tempat di langganan kamu jadi kosong. Klik **Deactivate**, atau **Keep Pix Pro** kalau batal.
+1. Di **Computers**, cari komputer lama di tabel, buka menu **Manage** dan klik **Unlink**.
+2. Popup-nya bilang "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." Klik **Unlink**, atau **Cancel** kalau batal.
 
-![Popup Deactivate this computer dengan Keep Pix Pro dan Deactivate](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-deactivate-modal.webp)
+![Popup Unlink dengan Cancel dan Unlink](/img/docs/computer-unlink-dialog.webp)
 
 3. Pairing komputer baru (Langkah 2). Kalau sudah ter-pairing dan Blocked, biarkan saja aplikasi Pixture Photobooth jalan: komputer berikutnya yang check-in ngambil tempat itu.
 
-Dua tindakan lain juga ngosongin tempat: logout booth (menu operator > **Logout**) dan **Unlink** di tab **Computer** booth. Keduanya mengembalikan Pix Pro, atau free trial, ke akun kamu, dan komputer berikutnya yang check-in ngambil tempat itu. Event Pass yang sedang jalan punya aturannya sendiri; lihat Langkah 5.
+**Unlink** di tab **Computer** booth hasilnya sama, begitu juga logout booth (menu operator > **Logout**). Keduanya mengembalikan Pix Pro, atau free trial, ke akun kamu, dan komputer berikutnya yang check-in ngambil tempat itu. Mau ganti komputer di satu booth sekaligus? Pakai **⋯** > **Pair a different computer** di tab **Computer**-nya. Event Pass yang sedang jalan punya aturannya sendiri; lihat Langkah 5.
 
 :::caution Tempatnya jatuh ke yang check-in duluan
-Kalau ada beberapa komputer Blocked yang online, komputer pertama yang terhubung setelah kamu deactivate yang dapat tempat kosong itu. Deactivate saat cuma komputer yang kamu mau yang lagi jalanin aplikasi Pixture Photobooth.
+Kalau ada beberapa komputer Blocked yang online, komputer pertama yang terhubung setelah kamu unlink yang dapat tempat kosong itu. Unlink saat cuma komputer yang kamu mau yang lagi jalanin aplikasi Pixture Photobooth.
 :::
 
 ## Langkah 4: Beli Event Pass untuk hari event {#step-4-buy-event-passes-for-event-days}
@@ -101,7 +101,7 @@ Di komputer yang gak lagi dipakai untuk event, buka menu operator (tap sudut kan
 Aturan yang cuma berlaku untuk Event Pass:
 
 - Event Pass dipakai di booth, gak pernah dari dashboard.
-- Event Pass yang sedang jalan gak pernah hilang. Kalau komputernya di-unlink, di-deactivate, dihapus atau logout, Event Pass-nya disimpan dengan jam habis yang sama, dan komputer event berikutnya yang memulai booth-nya melanjutkannya. Komputer dalam mode Kiosk gak bisa ngambil, dan 24 jamnya tetap jalan selama menunggu.
+- Event Pass yang sedang jalan gak pernah hilang. Kalau komputernya di-unlink, dihapus atau logout, Event Pass-nya disimpan dengan jam habis yang sama, dan komputer event berikutnya yang memulai booth-nya melanjutkannya. Komputer dalam mode Kiosk gak bisa ngambil, dan 24 jamnya tetap jalan selama menunggu.
 - Komputer yang di-pairing saat kamu punya Event Pass yang belum dipakai tetap Blocked (komputer event bertuliskan **Needs a pass**) sampai ada yang dipakai di situ. Pixture gak pernah memulai Event Pass pertama di komputer yang baru di-pairing untuk kamu, soalnya itu bakal memulai 24 jam tanpa tanya.
 - Komputer event yang sudah pernah pakai pass beda ceritanya: kalau pass-nya habis di tengah event, sesi berikutnya yang dimulai langsung masang Pix Pro yang nganggur atau memulai Event Pass cadangan, tanpa konfirmasi. Lihat [Jalankan Event](./run-an-event.md).
 
@@ -129,10 +129,10 @@ Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers y
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Pairing nampilin "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Deactivate satu komputer, tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
-| Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Deactivate komputer lain atau tambah komputer; atau **Use an Event Pass on this computer** |
-| Deactivate sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Computers** |
-| Event Pass hilang setelah Deactivate | Event Pass yang sedang jalan disimpan, nunggu komputer event berikutnya | Mulai booth di komputer event: Event Pass-nya lanjut dengan jam habis yang sama. Komputer mode Kiosk gak bisa ngambil |
+| Pairing nampilin "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Unlink satu komputer, tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
+| Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Unlink komputer lain atau tambah komputer; atau **Use an Event Pass on this computer** |
+| Unlink sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Computers** |
+| Event Pass hilang setelah Unlink | Event Pass yang sedang jalan disimpan, nunggu komputer event berikutnya | Mulai booth di komputer event: Event Pass-nya lanjut dengan jam habis yang sama. Komputer mode Kiosk gak bisa ngambil |
 | **Plan** bertuliskan **Pix Pro, payment failed** | Tagihan perpanjangan gagal | Ganti kartu di **Settings > Pixture billing** dalam 3 hari |
 | Badge booth bertuliskan "Pix Pro ended, reconnect to check" | Komputernya offline saat masa langganannya habis | Sambungkan lagi; booth bakal ngecek ulang |
 
