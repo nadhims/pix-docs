@@ -17,7 +17,7 @@ This page is the first stop when a booth misbehaves. Find the symptom in the tab
 | Camera model does not work (Sony A6400, Nikon D-series, other brands) | [Camera: model does not work](../troubleshooting/camera.md#my-camera-model-does-not-work) |
 | "Capture command failed", "the camera didn't respond" | [Camera: capture fails](../troubleshooting/camera.md#capture-fails-although-live-view-works) |
 | "Camera Not Responding", "Booth Temporarily Unavailable", "Camera Cooling Down", "Camera is warming up" | [Camera Problems](../troubleshooting/camera.md) |
-| Generate code greyed out, "Pix Starter runs on one computer", "All N computers are in use" | [Pairing: no code](../troubleshooting/pairing-and-licence.md#i-cannot-get-a-pairing-code) |
+| No pairing code, "Pix Starter runs on one computer", "All N computers are in use" | [Pairing: no code](../troubleshooting/pairing-and-licence.md#i-cannot-get-a-pairing-code) |
 | "Invalid pairing code", code expired or already used | [Pairing: code refused](../troubleshooting/pairing-and-licence.md#the-booth-says-the-code-is-invalid-used-or-expired) |
 | Old computer still on the booth after Logout | [Pairing: old computer](../troubleshooting/pairing-and-licence.md#the-old-computer-is-still-on-the-booth-after-logout) |
 | Event Pass bought but still **Watermarked**, "Device limit reached", Pix Pro ended | [Pairing and Pix Pro Problems](../troubleshooting/pairing-and-licence.md) |
