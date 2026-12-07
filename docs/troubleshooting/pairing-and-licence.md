@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Pairing and Pix Pro Problems
-description: "Fixes for pairing and licence problems: Generate code greyed out or refused, \"Invalid pairing code\", an expired or used code, the old computer still on the booth after Logout, an Event Pass bought but the booth still watermarked, \"Device limit reached\", a popup saying Pix Pro or the pass ended, \"Pix Pro ended, reconnect to check\", and a Google or Apple account that has no password on the booth."
+description: "Fixes for pairing and licence problems: Pair a computer refused, \"Invalid pairing code\", an expired or used code, the old computer still on the booth after Logout, an Event Pass bought but the booth still watermarked, \"Device limit reached\", a popup saying Pix Pro or the pass ended, \"Pix Pro ended, reconnect to check\", and a Google or Apple account that has no password on the booth."
 tags: [troubleshooting, pairing, pix-pro, event-pass]
 ---
 
@@ -11,18 +11,18 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 ### I cannot get a pairing code
 
-**On screen:** In the dashboard, **Generate code** is greyed out with "Unlink the current computer before pairing a new one." Or the **Pair a computer** popup says "Pix Starter runs on one computer" ("Add Pix Pro to pair a second computer."), "All N computers are in use" ("Deactivate one to free it up, or add another computer to your subscription.") or, on an event, "Get Pix Pro or an Event Pass first".
+**On screen:** The **Pair a computer** popup says "Pix Starter runs on one computer" ("Add Pix Pro to pair a second computer."), "All N computers are in use" ("Unlink one, or add another computer to your subscription.") or, on an event, "Get Pix Pro or an Event Pass first".
 
-**Also described as:** "code isn't generating", "generate code tidak mau diklik", "kode pairing belum muncul", "where is the pairing code".
+**Also described as:** "code isn't generating", "generate code tidak mau diklik", "generate code greyed out", "kode pairing belum muncul", "where is the pairing code".
 
 **Check first:** **Booths > booth > Configure > Computer**. Is a computer already listed there? Then check the plan: Pix Starter, Pix Pro, or Event Passes.
 
 **Fix:**
-1. **Where the code is:** **Booths**, pick the booth, **Configure**, the **Computer** tab, **Generate code**. The 6-digit code goes into the pairing screen on the booth computer.
-2. **Greyed out:** the booth already has a computer. One booth holds one computer. Click **Unlink** on the same tab, then **Generate code**. Replacing a booth's computer this way always works, even on Pix Starter.
-3. **"Pix Starter runs on one computer":** another booth already has your one Pix Starter computer. Unlink it from that booth, or add Pix Pro or an Event Pass on the **Computers** page.
-4. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Computers**, **Deactivate** one you no longer use, or **Add computer**.
-5. **On an event, "Get Pix Pro or an Event Pass first":** each event computer needs an Event Pass or Pix Pro. Buy one, then pair from the event's **+ Pair a computer**. See [Events](../dashboard/events.md).
+1. **Where the code is:** **Booths**, pick the booth, **Configure**, the **Computer** tab, **Pair a computer**. The 6-digit code goes into the pairing screen on the booth computer.
+2. **The booth already has a computer:** one booth holds one computer. On the same tab, click **⋯** > **Pair a different computer**; the old computer is unlinked when the new one enters the code. Replacing a booth's computer this way always works, even on Pix Starter.
+3. **"Pix Starter runs on one computer":** another booth already has your one Pix Starter computer. Unlink it from that booth, or add Pix Pro or an Event Pass on the **Computers** page. A second booth on Pix Starter does not offer the free trial.
+4. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Computers**, open **Manage** on one you no longer use and click **Unlink**, or add a computer to your subscription.
+5. **On an event, "Get Pix Pro or an Event Pass first":** each event computer needs an Event Pass or Pix Pro. Buy one, then pair from the event's **+ Pair a computer**. Is your free trial running on a booth computer? For an event that runs today, the popup gives a code and names that computer ("Enter it on Studio PC. Its free trial runs this event."): enter it there. See [Events](../dashboard/events.md).
 
 **Still stuck:** Send support the booth name and a screenshot of the Computer tab or the popup.
 
@@ -35,7 +35,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** The countdown in the **Pair a computer** popup. A code lasts 10 minutes and works once.
 
 **Fix:**
-1. Make sure you typed the newest code. **New code** and every new **Generate code** cancel the previous one.
+1. Make sure you typed the newest code. **New code** cancels the previous one. Reopening **Pair a computer** shows the same code until it expires.
 2. Expired or used: click **New code** in the popup and type it within 10 minutes.
 3. Type the code on the booth computer, in Pixture Photobooth's **Pairing Code** tab, not on the computer you use for the dashboard.
 
@@ -48,12 +48,12 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** How you signed up. An account made with Google or Apple has no password, so the email and password sign-in on the booth cannot work.
 
 **Fix:**
-1. Pair with a code instead: generate one on the booth's **Computer** tab and type it in Pixture Photobooth's **Pairing Code** tab.
+1. Pair with a code instead: click **Pair a computer** on the booth's **Computer** tab and type the code in Pixture Photobooth's **Pairing Code** tab.
 2. Or set a password: use **Forgot password** on pixture.io, then sign in on the booth with your email and the new password.
 
 ### The old computer is still on the booth after Logout
 
-**On screen:** The booth's **Computer** tab still lists the old computer, and **Generate code** stays greyed out.
+**On screen:** The booth's **Computer** tab still lists the old computer instead of **Pair a computer**.
 
 **Also described as:** "sudah logout di komputer lama tapi kodenya belum muncul", "logout didn't unlink".
 
@@ -61,7 +61,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Fix:**
 1. Logout on the booth unlinks the computer only when the booth reaches Pixture at that moment. A computer that was offline, switched off or reset never told the dashboard.
-2. Click **Unlink** on the Computer tab, then **Generate code** for the new computer.
+2. Click **Unlink** on the Computer tab, then **Pair a computer** for the new computer. Or use **⋯** > **Pair a different computer** straight away.
 3. Before you reset, reinstall or hand over a computer, check the menu footer reads **Uploads: up to date**. See [Photos are missing after the computer was reset](./uploads-and-sharing.md).
 
 **Still stuck:** Send support the booth name and the old computer's name.
@@ -91,7 +91,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** The **Computers** page: how many places your Pix Pro subscription has and which computers hold them.
 
 **Fix:**
-1. **Deactivate** a computer you no longer use on **Computers**, or **Add computer** to buy another place.
+1. **Unlink** a computer you no longer use on **Computers** (its **Manage** menu), or add a computer to your subscription.
 2. The blocked computer picks up Pix Pro on its next check-in, within a few minutes.
 3. For one day, an Event Pass also unblocks it: **Use an Event Pass on this computer** in the operator menu.
 
@@ -108,6 +108,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Fix:**
 1. Tap **Manage devices** and scan the QR code to open the Computers page on your phone.
 2. Start another Event Pass with **Use an Event Pass on this computer**, or renew Pix Pro. A session already running finishes clean.
+3. From booth 1.2.60, a Kiosk computer whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
 
 **Still stuck:** Send support the booth name and the time the popup appeared.
 
