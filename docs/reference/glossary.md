@@ -27,7 +27,7 @@ The screen in Studio mode where the customer places the shots from their pool in
 
 ### Blocked
 
-A computer on a Pix Pro account that has no place on the subscription and no Event Pass. It stays paired but cannot start a session until you deactivate another computer on the Computers page, use an Event Pass on it or add a computer.
+A computer on a Pix Pro account that has no place on the subscription and no Event Pass. It stays paired but cannot start a session until you unlink another computer on the Computers page, use an Event Pass on it or add a computer.
 
 ### Bonus Session
 
@@ -63,7 +63,7 @@ A computer running the Pixture Photobooth app, paired to a booth. Pix Pro is bou
 
 ### Computers page
 
-The dashboard page where you see your active computers, add computers, buy Event Passes, deactivate a computer and manage AI credits. It used to be called Devices, and before that Licenses.
+The dashboard page where you see every computer on your account, add computers, buy Event Passes, unlink a computer and manage AI credits. It used to be called Devices, and before that Licenses.
 
 ### Customer
 
@@ -75,7 +75,7 @@ Pixture's web app at pixture.io, where you set up booths, design with Pix Design
 
 ### Deactivate
 
-An action in a computer's **Manage** menu on the Computers page. It frees that computer's place on your subscription for the next computer that checks in and returns a free trial to your account. A running Event Pass on it keeps running and moves on to the next event computer that starts its booth.
+The old name of **Unlink** on the Computers page. See **Unlink**.
 
 ### Device
 
@@ -167,7 +167,7 @@ What a customer buys at the Payment screen: **Single**, **Double** or **Group** 
 
 ### Pairing code
 
-A 6-digit code generated on a booth's **Computer** tab in the dashboard and typed into the Pixture Photobooth app, which connects that computer to that booth. It lasts 10 minutes.
+A 6-digit code from **Pair a computer** on a booth's **Computer** tab (or an event page) and typed into the Pixture Photobooth app, which connects that computer to that booth or event. It lasts 10 minutes.
 
 ### Partner
 
@@ -259,7 +259,7 @@ A free bundle from Pixture (print templates, a GIF overlay and a matching booth 
 
 ### Trial
 
-3 days of Pix Pro on one computer, once per account, no card. Returns to your pool if you deactivate the computer, and ends for good 3 days after you claimed it.
+3 days of Pix Pro on one computer, once per account, no card. Returns to your pool if you unlink the computer, and ends for good 3 days after you claimed it. You get one "Your free trial ends soon" email about a day before.
 
 ### UI Editor
 
@@ -268,6 +268,10 @@ The part of Pix Design where you build a **UI project**, every booth screen from
 ### UI project
 
 The screen design: every screen a customer touches, from the Start screen to Sharing, with its buttons, backgrounds and session settings. Made in **Pix Design > UI Editor**; each booth runs one.
+
+### Unlink
+
+Takes a computer off its booth or event, on the booth page, the Booths list, the event page or the Computers page. The computer signs out at its next idle moment, and Pix Pro or the free trial goes back to your account for the next computer you pair. A running Event Pass keeps running and moves on to the next event computer that starts its booth. **Remove** is the other action: it forgets the computer for good.
 
 ### Unpaired mode
 

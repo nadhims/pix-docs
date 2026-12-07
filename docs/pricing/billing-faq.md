@@ -18,25 +18,25 @@ A spare subscription attaches itself to the next computer that checks in without
 
 ## How do I move Pix Pro to another computer?
 
-1. On **Computers**, find the computer in the table, open its **Manage** menu and tap **Deactivate**.
-2. Confirm with **Deactivate** (or keep it with **Keep Pix Pro**).
+1. On **Computers**, find the computer in the table, open its **Manage** menu and tap **Unlink**. (Or tap **Unlink** on its booth page.)
+2. Confirm with **Unlink** (or keep it with **Cancel**). The computer signs out at its next idle moment.
 3. Pair the new computer, or let a computer that is already paired check in. The next computer without Pix Pro takes the free place, usually within a few seconds when it is online.
 
 The free trial moves the same way. An Event Pass works differently: see the next question.
 
-## What does Deactivate do to an Event Pass?
+## What does Unlink do to an Event Pass?
 
-The Event Pass keeps running. It is set aside with the same end time, and the next event computer that starts its booth continues it. The same happens when you unlink or remove the computer, or it signs out. A computer in Kiosk mode cannot pick it up, and the 24 hours keep counting while it waits.
+The Event Pass keeps running. It is set aside with the same end time, and the next event computer that starts its booth continues it. The same happens when you remove the computer, or it signs out. A computer in Kiosk mode cannot pick it up, and the 24 hours keep counting while it waits.
 
 ## What happens when Pix Pro ends on a computer?
 
-You are warned first. An Event Pass shows a notice on the booth idle screen 60 and 15 minutes before it ends. A subscription that will not renew warns 7 days and 1 day ahead by email and with a banner in the dashboard.
+You are warned first. An Event Pass or the free trial shows a notice on the booth idle screen 60 and 15 minutes before it ends, and the free trial also sends one email, "Your free trial ends soon", about a day before. A subscription that will not renew warns 7 days and 1 day ahead by email and with a banner in the dashboard.
 
 When it ends, the booth shows a popup naming what ended (for example "Your Event Pass has ended", or the free trial, or Pix Pro on this computer), with a **Manage devices** button that shows a QR code to your Computers page. Customers see "Please call the operator."
 
 What the computer does next depends on your account:
 
-- If another computer still has Pix Pro, this one is **Blocked**: it stays paired but cannot start a session until you deactivate another computer, use an Event Pass on it or add a computer.
+- If another computer still has Pix Pro, this one is **Blocked**: it stays paired but cannot start a session until you unlink another computer, use an Event Pass on it or add a computer.
 - If it was the last Pix Pro in the account, the account drops back to Pix Starter and the computer runs **Watermarked**.
 
 Nothing is deleted. Templates, screen designs, photos and transactions stay.
@@ -78,15 +78,15 @@ US dollars internationally, rupiah in Indonesia. The currency follows your locat
 
 ## How does the free trial work?
 
-Once per account: 3 days of Pix Pro on one computer, no card. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu. Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you deactivate the computer, the trial returns to your pool and the next computer that checks in takes it. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
+Once per account: 3 days of Pix Pro on one computer, no card. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (on an event computer, **Start free 3-day trial** at **Start Booth**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
 
 ## Can I pair a second computer on Pix Starter?
 
-No. Pix Starter runs one computer, and a second computer is refused at the pairing code. Replacing the computer on a booth that already has one works. Add Pix Pro, use an Event Pass or start the free trial to run more than one computer.
+No. Pix Starter runs one computer, and a second computer is refused at the pairing code. Replacing the computer on a booth that already has one works. Add Pix Pro or use an Event Pass to run more than one computer; a second booth on Pix Starter does not offer the free trial.
 
 ## The booth says "Device limit reached". What now?
 
-Every computer on your subscription is already active. On **Computers**, deactivate a computer you are not using, or tap **Add computer**. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu and tap **Use an Event Pass on this computer**.
+Every computer on your subscription is already active. On **Computers**, unlink a computer you are not using, or add a computer to your subscription. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu and tap **Use an Event Pass on this computer**.
 
 ## Can I buy Event Passes ahead of an event?
 
