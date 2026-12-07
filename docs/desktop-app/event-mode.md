@@ -145,4 +145,4 @@ On an Event computer guests pay as the event says. With **Pay Per Session** on, 
 - [Pix Pro on the Booth](./licence-on-the-booth.md)
 - [Operator Menu](./admin-panel.md)
 - [Event Video Modes](./event-video-modes.md)
-- [Device Management](../dashboard/device-management.md)
+- [Computers and Pairing](../dashboard/device-management.md)
