@@ -23,13 +23,13 @@ Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) whe
 
 ## Choose Your Print and How Many
 
-When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. On app 1.2.60 and later with the Light or Dark designs, the order is **Pay with**, then **Choose your print**, then **How many?**, then the payment. Booths on older apps, and Classic designs, keep the older order described below.
+When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. On app 1.2.60 and later with the Light or Dark designs and the phone app's built-in booth screens, the order is Start, **Pay with**, **Choose your print**, **How many?**, payment, then Templates. Booths on older apps, and Classic designs, keep the older order described below.
 
 <!-- SHOT-NEEDED: Choose your print with two print type cards and Next -->
 
 - **Choose your print** shows one card per print type with its price. It is skipped when the booth sells only one type.
 - **How many?** shows the packages (Single, Double, Group), a copies stepper with the extra copy price and a Save badge, and the **Total**. It is skipped when there is nothing to choose: one type, no packages and no copy price.
-- **Pay with** comes first and has the payment tiles plus **Have a code?** (see [Codes on Pay with](#codes-on-pay-with)). The guest pays the rest with the method picked there: QR, Card or Cash. On older booths, **Pay with** comes last and shows the chosen total on the QR tile, so the guest pays the number they saw.
+- **Pay with** comes first and has the payment tiles plus **Have a code?** (see [Codes on Pay with](#codes-on-pay-with)). The guest pays with the method picked there (QR, Card or Cash). With a code, that is the rest after the discount. On older booths, **Pay with** comes last and shows the chosen total on the QR tile, so the guest pays the number they saw.
 - Prices show in your account's currency, in that currency's usual format, for example Rp 35.000 or $35.00.
 - **Templates** then shows only frames of the chosen print type.
 - A promo is applied to the total as in [Booth Pricing](../../dashboard/booth-pricing.md#promos-vouchers-and-tickets-with-print-types).
@@ -45,14 +45,14 @@ When the booth has **Print types** priced (see [Print Types](../../dashboard/boo
 
 ### Codes on Pay with
 
-On app 1.2.60 and later with the Light or Dark designs, the guest types a code on **Pay with**, before choosing a print.
+On app 1.2.60 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types a code on **Pay with**, before choosing a print.
 
 - The code is checked there but only used when the guest pays. If the guest walks away, the code is not used up.
 - A **free voucher** is one Single of any print type the guest picks. **How many?** is skipped and there is nothing to pay.
 - A **discount code** shows "CODE applied, -10%" and every price after it shows the list price crossed out. A percent voucher comes off the guest's whole total, package and copies too. An amount voucher takes that amount off the total. One discount per session.
 - If a live automatic promo gives a better price, that price wins, the code is not used, and **Pay with** says "CODE: a better price applies".
 - The rest is paid with the method picked on **Pay with**.
-- Offline voucher codes and the offline static QR work as before.
+- When the booth is offline, a code typed on **Pay with** is checked on the booth itself, as before. The offline static QR works as before.
 
 ## Steps
 
