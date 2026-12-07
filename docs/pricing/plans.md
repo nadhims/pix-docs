@@ -30,8 +30,8 @@ You do not even need an account to try the booth: install the Pixture Photobooth
 - Buy any time, in any quantity, at a flat price. Unused Event Passes wait in your account; the **Event Passes** card on the Computers page shows "N unused".
 - Use one at the booth: on an event, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?". Any other time, open the operator menu and tap **Use an Event Pass on this computer**. A computer paired while you hold unused Event Passes stays blocked until you use one on it.
 - While it runs, the booth shows a badge "Event Pass until HH:mm".
-- If its computer is unlinked, deactivated, removed or signs out, a running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Its 24 hours keep counting while it waits.
-- Once started, an Event Pass cannot be paused, saved for later or put back to unused. Deactivate, Unlink and signing out only move it; they never stop its clock. Started one by accident? Contact us.
+- If its computer is unlinked, removed or signs out, a running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Its 24 hours keep counting while it waits.
+- Once started, an Event Pass cannot be paused, saved for later or put back to unused. Unlink, Remove and signing out only move it; they never stop its clock. Started one by accident? Contact us.
 - Event Passes never renew.
 
 :::tip When an Event Pass fits
@@ -61,10 +61,12 @@ Running a large fleet? The **Enterprise** tab on [pixture.io/pricing](https://pi
 
 Every account can start one free trial: 3 days of Pix Pro on one computer, no card needed. It starts when the booth computer connects.
 
-1. In the dashboard, tap **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, or open the trial popup from the bell menu. On the booth, the operator menu offers the same.
+1. In the dashboard, tap **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, or open the trial popup from the bell menu. On the booth, the operator menu offers the same, and on an event computer **Start Booth** offers **Start free 3-day trial** (booth 1.2.60 or newer).
 2. Pick the booth. The trial goes on the computer paired to it.
 
-While the trial runs your account is Pix Pro. If you **Deactivate** that computer on the Computers page, the trial returns to your pool and the next computer that checks in takes it. It still ends for good 3 days after it started.
+While the trial runs your account is Pix Pro. If you **Unlink** that computer, the trial returns to your pool and the next computer you pair takes it. It still ends for good 3 days after it started. About a day before, you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass.
+
+Pix Starter runs one computer, so a second booth on Pix Starter does not offer the trial.
 
 ## Pix AI credits
 
