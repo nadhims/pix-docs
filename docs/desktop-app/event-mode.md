@@ -86,6 +86,8 @@ The menu card shows the event name and the computer's station, and a **Licence**
 | "Event Pass runs until Sun 18 Oct, 14:32." | An Event Pass is running here |
 | "That uses a free Pix Pro." | **Start Booth** will put a Pix Pro from your account on this computer |
 | "That starts 1 Event Pass (2 left)." | **Start Booth** will start one of your unused Event Passes |
+| "That starts your free 3-day trial." | **Start Booth** will offer your unused free trial (booth 1.2.60 or newer) |
+| "That uses your free trial." | Your free trial waits in your account and **Start Booth** will put it on this computer (booth 1.2.60 or newer) |
 | "No Event Pass or Pix Pro left. Buy one before Start Booth." | Nothing to use |
 
 The top bar has **Back to events** and **Start Booth**. The settings column has the usual Camera, Printer, Capture and Hardware API settings, the Admin Panel, **Extend Event Pass 24h (N left)**, **Pair with a code** and **Exit**. **Use an Event Pass on this computer** is a kiosk button and does not appear here.
@@ -98,7 +100,8 @@ The top bar has **Back to events** and **Start Booth**. The settings column has 
 2. No internet: "Connect to the internet to start the booth". Nothing is used.
 3. A Pix Pro in your account that is on no computer: it goes on this computer, no question asked, and the booth starts.
 4. An unused Event Pass: the **Use 1 Event Pass** card shows **Active until** with the end time and how many passes are left. Its **Start Booth** starts the pass; **Not yet** closes the card. If a pass was set aside when another Event computer logged out, that one continues first, with its own end time.
-5. Nothing: **No Event Pass or Pix Pro**, "Scan to buy one on your phone", with a QR code to `pixture.io/licenses`, **Check again** and **Not yet**. While the card is open the booth checks every few seconds and moves on by itself once your purchase lands.
+5. Your free trial, still unused (booth 1.2.60 or newer): the **Free trial** card shows **Active until** with the end time, 3 days from now, and "Once per account". **Start free 3-day trial** starts it on this computer; **Not yet** closes the card.
+6. Nothing: **No Event Pass or Pix Pro**, "Scan to buy one on your phone", with a QR code to `pixture.io/licenses`, **Check again** and **Not yet**. While the card is open the booth checks every few seconds and moves on by itself once your purchase lands.
 
 A computer started this way comes back to the start screen after a restart or power cut, never to the menu.
 
@@ -118,7 +121,7 @@ A computer started this way comes back to the start screen after a restart or po
 An Event computer runs on an Event Pass or Pix Pro and never watermarked. The badges, the warnings before a pass ends and the Computers page are the same as on any computer; see [Pix Pro on the Booth](./licence-on-the-booth.md).
 
 - **When a pass runs out mid-event**, the next guest who taps start keeps the booth going: the booth puts a free Pix Pro on the computer, or else starts one of your unused Event Passes, with no question asked. When it next sits idle, a notice tells the operator, for example **New Event Pass started** with "Runs until … · 1 left". It does this only at a guest's tap, after checking that templates and the camera are ready, never on the idle screen.
-- **When there is nothing to use**, or the booth is offline, the guest's tap opens the license screen instead ("Use an Event Pass for today?", **Use Pix Pro**, or "No Event Passes left" with **Buy Event Passes** and **Recheck**). Its buttons sit behind the menu PIN. See [On an Event](./licence-on-the-booth.md#on-an-event).
+- **When there is nothing to use**, or the booth is offline, the guest's tap opens the license screen instead ("Use an Event Pass for today?", **Use Pix Pro**, "Start your free trial?" with **Start free 3-day trial** while the trial is unused, or "No Event Passes left" with **Buy Event Passes** and **Recheck**). Its buttons sit behind the menu PIN. From booth 1.2.60 this also happens when the Event Pass or free trial on this computer has ended: an event computer never starts a watermarked, unpaid session. See [On an Event](./licence-on-the-booth.md#on-an-event).
 - **Extend Event Pass 24h (N left)** in the menu shows while an Event Pass runs on this computer and you have an unused one. It spends that pass to add 24 hours, then reads "Extended until …". **Extend 24h** on the event page does the same from the dashboard.
 
 ## When an Event Is Archived or the Computer Is Removed
@@ -127,7 +130,8 @@ An Event computer is never stopped by the event's dates: an ended event keeps ru
 
 | On the dashboard | What the Event computer does |
 |---|---|
-| **Archive event**, **Unlink** on the computer's row on the event page, or the event deleted | Stops taking new guests, then goes back to the event list, still signed in. **Start Booth** in the menu reads "This event was closed on the dashboard." |
+| **Archive event**, or the event deleted | Stops taking new guests, then goes back to the event list, still signed in. **Start Booth** in the menu reads "This event was closed on the dashboard." |
+| **Unlink** on the computer's row on the event page, or in its **Manage** menu on the **Computers** page | Leaves the event and signs out at its next idle moment. Pix Pro or the trial goes back to your account for the next computer you pair |
 | **Remove** on the computer's menu on the **Computers** page | Signs out to the login screen |
 
 ## Payment
