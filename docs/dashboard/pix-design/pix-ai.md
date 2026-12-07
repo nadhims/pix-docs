@@ -90,5 +90,5 @@ The booth also needs at least one preset ticked for it on the Pix AI page and an
 
 - [Sell AI portraits](../../tutorials/sell-ai-portraits.md)
 - [Microsite (Share Page)](./microsite.md)
-- [Device Management](../device-management.md)
+- [Computers and Pairing](../device-management.md)
 - [Booth Pricing](../booth-pricing.md)
