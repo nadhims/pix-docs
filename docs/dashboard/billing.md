@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Computers
-description: The Computers page, where you see which computers run Pix Pro, add computers, buy Event Passes, and deactivate or remove a computer.
+description: The Computers page, where you see which computers run Pix Pro, add computers, buy Event Passes, and unlink or remove a computer.
 tags: [dashboard, computers, billing, subscription]
 ---
 
@@ -23,24 +23,26 @@ Beta accounts also see a **Pix AI credits** box under the cards: credits left, w
 
 ## The Computers Table
 
-Search by computer or booth name at the top of the page. The table lists each computer that holds Pix Pro or an Event Pass, and each event computer.
+Search by computer or booth name at the top of the page. The table lists every computer on your account: those on Pix Pro, an Event Pass or the trial, event computers, and computers that are paired to nothing.
 
 | Column | What it shows |
 |---|---|
 | **Computer** | The computer's name. Click the pencil to rename it |
-| **Booth** | The booth it is paired to, "On its event list" for an event computer, or "Not paired to a booth" |
+| **Booth** | The booth it is paired to, "On its event list" for an event computer, or "Not paired" |
 | **Last seen** | When it last checked in |
 | **Version** | The Pixture Photobooth app version it runs |
-| **Plan** | **Pix Pro**, **Event Pass**, **Trial**, "Pix Pro, payment failed", **Needs a pass**, **Blocked** or **Watermarked** |
-| **Manage** (last column) | A button opening **Rename**, **Copy computer ID**, the renewal date ("Renews …"), **Manage billing**, **Deactivate**, and **Remove** for an event computer |
+| **Plan** | **Pix Pro**, **Event Pass**, **Trial**, "Pix Pro, payment failed", **Needs a pass**, **Blocked**, **Watermarked** or **Not in use** |
+| **Manage** (last column) | A button opening **Rename**, **Copy computer ID**, the renewal or end date ("Renews …" or "Ends …"), **Manage billing**, **Unlink**, and **Remove** for an event computer. Rename, Unlink and Remove need the **manage booths** permission |
 
 A computer does not need activating by hand. When your subscription has a place to spare, the next computer that checks in takes it. An Event Pass is used at the booth, on the computer that needs it: on the event start screen or from the operator menu.
 
-## Deactivate
+## Unlink
 
-![Deactivate this computer popup: a place on your subscription frees up, with Keep Pix Pro or Deactivate](/img/docs/licenses-deactivate-modal.webp)
+![Computers page Manage menu: Rename, Copy computer ID, Ends 7 Jan 2027 and Unlink](/img/docs/computers-manage-menu.webp)
 
-**Deactivate** (in the **Manage** menu) takes Pix Pro off a computer: "This computer stops running Pix Pro right away. It stays paired, and its place on the subscription is free for another computer." The next computer that checks in claims the place. An Event Pass on the computer is not lost: it keeps running with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Deactivate never pauses an Event Pass or puts it back to unused: its 24 hours keep counting. The modal offers **Keep Pix Pro** or **Deactivate**.
+**Unlink** (in the **Manage** menu) is the same Unlink as on the booth page. The popup says "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." with **Cancel** and **Unlink**. The computer leaves its booth or event, and the next computer you pair takes the place. An Event Pass on the computer is not lost: it keeps running with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Unlink never pauses an Event Pass or puts it back to unused: its 24 hours keep counting.
+
+![Unlink confirm with Cancel and Unlink](/img/docs/computer-unlink-dialog.webp)
 
 ## Remove an Event Computer
 
@@ -88,6 +90,7 @@ A checkout opened from an event takes you back to the event instead.
 ## Before Pix Pro Ends
 
 - An Event Pass or the free trial warns on the booth's idle screen 60 and 15 minutes before it ends. When it has ended, a popup on the booth names what ended (for example "Your Event Pass has ended") and offers **Manage devices**, a QR code to this page.
+- About a day before the free trial ends, the account owner gets one email, "Your free trial ends soon". It is not sent once you have bought Pix Pro, or while an Event Pass you bought is waiting.
 - A subscription that will not renew (cancelled, or a prepaid rupiah purchase) warns by email and a dashboard banner 7 days and 1 day before it ends.
 - If a subscription renewal payment fails, you get an email and a dashboard banner at once, the computer's Plan column reads "Pix Pro, payment failed" and the booth shows a payment-failed banner. The computer keeps Pix Pro for a 3-day grace, then is blocked. Fix the card under **Settings > Pixture billing**.
 
@@ -97,7 +100,7 @@ Stop a card subscription from **Settings > Pixture billing > Manage subscription
 
 ## The Free Trial
 
-Every organization can start one free 3-day Pix Pro trial on one computer, with no card. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, or from the Updates bell, and pick your booth: the trial goes on the computer paired to it. It starts when the booth computer connects. While it runs your account is Pix Pro on that computer. After 3 days that computer goes back to watermarked unless you buy Pix Pro.
+Every organization can start one free 3-day Pix Pro trial on one computer, with no card. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, or from the Updates bell, and pick your booth: the trial goes on the computer paired to it. It starts when the booth computer connects. While it runs your account is Pix Pro on that computer. After 3 days that computer goes back to watermarked unless you buy Pix Pro. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. When it ends, a booth in Kiosk mode turns watermarked and an event computer (booth 1.2.60 or newer) stops starting sessions until it has an Event Pass or Pix Pro.
 
 An Event Pass bought while the trial runs is saved for your next event: a computer on its trial cannot take a pass, because the trial already gives it clean output. The **Event Pass** option in **Add computer** says so while a trial runs, for example "Free trial runs until Nov 26. A pass bought now waits for your next event.". If the trial ends with a pass still unused, Lucy reminds you once on the dashboard and you get one email, "Your Event Pass is waiting".
 
