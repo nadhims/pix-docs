@@ -44,7 +44,7 @@ Every account can start one free trial: 3 days of Pix Pro on one computer, no ca
 
    ![The free trial popup with the unlocks list, the booth picker and the Start free trial button](/img/docs/trial-popup.webp)
 
-The trial starts when the booth computer connects. If the booth already has a computer it starts at once; if not, the popup walks you through installing the app and pairing, and your 3 days begin when the computer connects. After 3 days that computer goes back to watermarked. Everything you built during the trial stays in your account. The trial can be moved to another computer from the Computers page before it ends.
+The trial starts when the booth computer connects. If the booth already has a computer it starts at once; if not, the popup walks you through installing the app and pairing, and your 3 days begin when the computer connects. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. After 3 days that computer goes back to watermarked. Everything you built during the trial stays in your account. To move the trial to another computer before it ends, **Unlink** its computer and pair the next one.
 
 ## Activate a Computer
 
@@ -68,7 +68,7 @@ What happens next depends on what you bought:
 - **Event Pass:** unused Event Passes wait in your account. Use one at the booth: tap **Use Event Pass** on the event start screen, or open the operator menu and tap **Use an Event Pass on this computer**. It runs for 24 hours. If that computer is unlinked, deactivated or signs out, the Event Pass keeps its end time and the next event computer that starts its booth continues it. Its 24 hours keep counting: a started Event Pass cannot be paused or put back to unused.
 
 :::info
-The rule that matters most: one Pix Pro covers one computer. A computer past your subscription stays paired, but it will not start a session until you deactivate another computer or add one. Freeing a place takes one click: **Deactivate**, in the computer's **Manage** menu on the Computers page.
+The rule that matters most: one Pix Pro covers one computer. A computer past your subscription stays paired, but it will not start a session until you unlink another computer or add one. Freeing a place takes one click: **Unlink**, in the computer's **Manage** menu on the Computers page.
 :::
 
 ## Which One?
