@@ -1,80 +1,83 @@
 ---
 sidebar_position: 6
 title: Computers and Pairing
-description: The Computer tab of a booth, pairing a computer with a 10-minute code, replacing a computer, and what Unlink, Remove and Deactivate each do.
+description: The Computer tab of a booth, pairing a computer with a 10-minute code, replacing a computer, and what Unlink and Remove do.
 tags: [dashboard, computers, pairing]
 ---
 
 # Computers and Pairing
 
-Each computer running the Pixture Photobooth app is paired to exactly one booth with a code from the dashboard. Everything about the computer lives on the booth's **Computer** tab.
+Each computer running the Pixture Photobooth app is paired to exactly one booth with a code from the dashboard. Everything about the computer lives on the booth's **Computer** tab, in one card.
 
-![Booth Computer tab before pairing: Computer card with Bind existing computer, and Pairing & access with Generate code](/img/docs/booth-device-tab-unpaired.webp)
+![Booth Computer tab with no computer: No computer yet, Pair a computer, and the open code with its countdown](/img/docs/booth-computer-card-unpaired.webp)
 
 ## Pair Your Booth First
 
-A booth with no computer shows the status **Unknown**, a dash for the plan and "No computer" in the grid. The first time you open it, a popup says "Pair your booth first: [booth name] isn't paired to a computer yet. Generate a code and enter it on the booth app to go live." with **Generate pairing code** and **Maybe later**.
-
-![Pair your booth first popup on an unpaired booth with Generate pairing code](/img/docs/booth-pair-first-popup.webp)
+A booth with no computer shows the status **No computer**, a dash for the plan and "No computer" in the grid. The first time you open it, a popup says "Pair your booth first: [booth name] has no computer yet." with **Pair a computer** and **Maybe later**.
 
 ## Pairing a Computer
 
 1. Install the Pixture Photobooth app on the booth PC. See [Install the Pixture Photobooth app](../getting-started/download-desktop-app.md).
-2. On the booth's **Computer** tab, under **Pairing & access**, click **Generate code**. The **Pair a computer** popup shows a 6-digit code with "Open Pixture Photobooth on the booth computer and enter this Pairing Code." and a countdown from 10 minutes. Until the app is installed on one of your computers, the popup shows two steps instead: "Install Pixture Photobooth on the booth computer" with **Download for Windows** and **Download for Mac**, then "Open it and enter this code". Use **Copy code**, or **New code** if it expires. If your free trial is unused and no Pix Pro or Event Pass is free for the computer, the popup first offers **Start free trial** or **Pair without the trial**.
+2. On the booth's **Computer** tab, click **Pair a computer**. The **Pair a computer** popup shows a 6-digit code with "Enter this Pairing Code in Pixture Photobooth.", **Waiting...** and a countdown from 10 minutes. Until the app is installed on one of your computers, the popup shows two steps instead: "Install Pixture Photobooth on the booth computer" with **Download for Mac** and **Download for Windows**, then "Open it and enter this code". Use **Copy**, or **New code** if it expires. If your free trial is unused and no Pix Pro or Event Pass is free for the computer, the popup first offers **Start free trial** or **Pair without the trial**.
 3. Type the code on the booth's pairing screen.
-4. Click **Done**. The computer downloads the booth's templates, screen design, filters and prices and goes to the start screen.
+4. The popup says "Pixture Photobooth paired!" and the page reloads. The computer downloads the booth's templates, screen design, filters and prices and goes to the start screen.
 
-![Pair a computer popup showing the 6-digit code, Code expires in, Copy code, New code, Done](/img/docs/booth-pairing-code.webp)
+![Pair a computer popup: the 6-digit code, Waiting... with the countdown, Copy and New code](/img/docs/booth-pair-popup-code.webp)
+
+If you close the popup before the code is used, the code stays open: the card shows it ("Code 181 122 · expires in 9:48"), and **Pair a computer** opens the same code again until it expires.
+
+While one of your events runs today, the card and the popup add "Running an event? Pair from the event page." An event computer is paired from the event page instead. See [Events](./events.md).
 
 On a Pix Pro account, a spare place on your subscription attaches itself at this first check-in, so the computer runs Pix Pro straight away. An Event Pass is never started automatically: use one at the booth when the day starts.
 
 ## The Computer Card
 
-![Booth Computer tab with a paired computer: name, fingerprint, registered, last seen, Rename computer, Generate code greyed out and Unlink](/img/docs/booth-device-tab-paired.webp)
+![Booth Computer card with a paired computer: Lobby PC, Online, Pix Pro until, Unlink and the open menu with Rename, Pair a different computer, Copy fingerprint and Remove](/img/docs/booth-computer-card-paired.webp)
 
-| Field or button | What it is |
+The card shows the computer's name, whether it is **Online** or **Offline**, and its plan, for example "Pix Pro until 7 Jan 2027". Next to it:
+
+| Button | What it does |
 |---|---|
-| Name | Click **Rename computer** to name it by place ("Mall Kiosk PC 2"); the Computers page lists it by this name |
-| Fingerprint | The computer's hardware id, with a copy button |
-| Registered, Last seen | When it was paired and when it last checked in |
-| **Bind existing computer** | Shown only while nothing is paired: attach a computer that is already registered on your account |
-| **Generate code** | Greyed out while a computer is linked |
-| **Unlink** | Detaches the computer from this booth |
-| **Remove** | In the Danger zone: permanently retires the computer |
+| **Unlink** | The computer leaves this booth. See below |
+| **⋯** > **Rename** | Name it by place ("Mall Kiosk PC 2"); the Computers page lists it by this name |
+| **⋯** > **Pair a different computer** | Opens the pairing popup for a new computer. The old one is unlinked when the new one enters the code |
+| **⋯** > **Copy fingerprint** | Copies the computer's hardware id |
+| **⋯** > **Remove** | Forgets the computer for good |
 
-## Unlink, Remove or Deactivate
+Unlink, Rename and Remove need the **manage booths** permission.
 
-Three actions look alike and do different things.
+## Unlink or Remove
 
-| Action | Where | What happens |
-|---|---|---|
-| **Unlink** | Booth > Computer | The computer signs out within a few minutes and stops acting as this booth. Pix Pro from a subscription or the free trial returns to your account. A running Event Pass keeps running with the same end time, and the next event computer that starts its booth continues it. Photo sessions already uploaded stay in your account |
-| **Remove** | Booth > Computer, Danger zone | Retires the computer for good. Use it for a computer you have sold or scrapped. Pix Pro on it can be reused, and a running Event Pass moves on the same way as with **Unlink** |
-| **Deactivate** | Computers page, **Manage** menu | Frees the computer's place on your subscription for another computer. The computer stays paired but cannot start a session until a place is free again. A running Event Pass on it keeps running, and the next event computer that starts its booth continues it |
+Only two actions take a computer away, and they mean the same on every page: the booth page, the Booths list, the event page and the Computers page.
+
+| Action | What happens |
+|---|---|
+| **Unlink** | The computer leaves this booth or event and signs out at its next idle moment. Pix Pro from a subscription, or the free trial, goes back to your account for the next computer you pair. A running Event Pass keeps running with the same end time, and the next event computer that starts its booth continues it. Photo sessions already uploaded stay in your account |
+| **Remove** | Forgets the computer for good and signs it out. Use it for a computer you have sold or scrapped. "This cannot be undone." Pix Pro on it can be reused, and a running Event Pass moves on the same way as with **Unlink** |
+
+![Unlink confirm: It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair. Cancel or Unlink](/img/docs/computer-unlink-dialog.webp)
 
 Logging out of the booth does the same as **Unlink**. Unlink a computer before you sell it, repurpose it or send it for repair. A computer in Kiosk mode cannot continue a running Event Pass; only an event computer can.
 
 ## Replacing a Computer
 
-1. Open the booth's **Computer** tab. If **Generate code** is greyed out because the old computer is still linked, click **Unlink** first.
-2. Click **Generate code** and pair the new computer.
-
-![The booth Computer tab with a paired computer, the Unlink button and Generate code under Pairing & access](/img/docs/steps/dashboard-device-management--booth-device-tab-paired.webp)
+1. Open the booth's **Computer** tab and click **⋯** > **Pair a different computer**. (Or click **Unlink** first, then **Pair a computer**.)
+2. Enter the code on the new computer. The old computer is unlinked from the booth.
 
 The booth's settings live in the dashboard, not on the computer, so the new machine is identical after pairing. Pix Pro from a subscription or the trial reaches it at its first check-in. A running Event Pass waits for the next event computer that starts its booth. Replacing a booth PC always works, even on Pix Starter.
 
 ## One Computer per Booth
 
-Two computers cannot be paired to the same booth at once. **Unlink** the first before you pair the next.
+Two computers cannot be paired to the same booth at once. Pairing a new one takes the booth from the old one.
 
 ## When Pairing Is Refused
 
-- **Pix Starter runs one computer.** Once one booth has a paired computer, **Generate code** on a second booth is refused. The popup says "Pix Starter runs on one computer" with **Buy Pix Pro** and **Manage computers**. Add Pix Pro, buy an Event Pass or start the free trial first.
-- **Pix Pro with every computer in use.** The popup shows "All N computers are in use" with **Manage computers** and **Add computers**. Deactivate a computer on the [Computers](./billing.md) page or click **Add computer** there, then generate the code again. If you hold an unused Event Pass, the computer pairs anyway and waits, blocked, until you use the Event Pass on it at the booth.
+- **Pix Starter runs one computer.** Once one booth has a paired computer, **Pair a computer** on a second booth says "Pix Starter runs on one computer: Add Pix Pro to pair a second computer." with **Buy Pix Pro** and **Manage computers**. It does not offer the free trial there. Add Pix Pro or an Event Pass first.
+- **Pix Pro with every computer in use.** The popup says "All N computers are in use: Unlink one, or add another computer to your subscription." with **Manage computers** and **Get Pix Pro**. Unlink a computer on the [Computers](./billing.md) page, or add a computer there, then pair again. If you hold an unused Event Pass, the computer pairs anyway and waits, blocked, until you use the Event Pass on it at the booth.
 - **Event booths** are never refused or blocked: they run watermarked outside a live event and the event covers them on the day. See [Events](./events.md).
 
 :::caution Pix Pro never moves from the booth
-Taking Pix Pro off one computer and giving it to another happens only on the dashboard: **Deactivate** or **Unlink** the first, and the next computer that checks in picks it up. The booth's operator menu can use an Event Pass, but only for the computer it runs on.
+Taking Pix Pro off one computer and giving it to another happens only on the dashboard: **Unlink** the first, and the next computer you pair picks it up. The booth's operator menu can use an Event Pass, but only for the computer it runs on.
 :::
 
 ## Related
