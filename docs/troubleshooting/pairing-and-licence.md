@@ -108,7 +108,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Fix:**
 1. Tap **Manage devices** and scan the QR code to open the Computers page on your phone.
 2. Start another Event Pass with **Use an Event Pass on this computer**, or renew Pix Pro. A session already running finishes clean.
-3. From booth 1.2.60, a Kiosk computer whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
+3. From booth 1.2.60, a computer in Kiosk mode whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
 
 **Still stuck:** Send support the booth name and the time the popup appeared.
 

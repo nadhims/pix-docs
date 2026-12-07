@@ -67,7 +67,7 @@ The operator menu has **Pair with a code**. Enter the 6-digit code from the dash
 
 Sixty minutes and fifteen minutes before an Event Pass or the free trial ends, the booth shows a notice on the idle Home screen. When the time comes, a popup names exactly what ended, for example "Your Event Pass has ended", the free trial, or Pix Pro on this computer. Its **Manage devices** button shows a QR code to your Computers page so you can sort it out from your phone while standing at the booth.
 
-From booth 1.2.60, when the free trial ends on a Kiosk computer and there is nothing to use instead, the operator sees "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial has ended stops starting sessions and asks for an Event Pass; it never runs watermarked. About a day before the trial ends, the account owner also gets one email, "Your free trial ends soon".
+From booth 1.2.60, when the free trial ends on a computer in Kiosk mode and there is nothing to use instead, the operator sees "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial has ended stops starting sessions and asks for an Event Pass; it never runs watermarked. About a day before the trial ends, the account owner also gets one email, "Your free trial ends soon".
 
 Two things never happen mid-session: a running photo session is never downgraded or stopped because Pix Pro changed, and a session that started clean finishes clean.
 
