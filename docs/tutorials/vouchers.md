@@ -80,7 +80,7 @@ The batch appears under the **Batches** tab.
 ## Step 5: Use a Code at the Booth
 
 1. The customer starts a session. On the Payment screen they tap the voucher button (**Use Voucher** in the default design) and type the code.
-2. The booth checks the code with Pixture. A good code pays for one Single session and the session continues to the templates, with no charge.
+2. The booth checks the code with Pixture. A good code pays for one Single session and the session continues to the templates, with no charge. On app 1.2.60 and later with the Light or Dark designs, the guest types the code on **Pay with**, first. It is only used when they pay, a free voucher is one Single of any print type they pick, and a percent voucher comes off the whole total.
 3. A code that cannot be used shows why: "This voucher has expired.", "This voucher has been fully redeemed.", "This voucher is not valid for this booth." or "This voucher is no longer active."
 
 ![The voucher window with a code typed in and Apply Voucher marked](/img/docs/steps/tutorials-vouchers--voucher-entry.webp)

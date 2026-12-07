@@ -80,7 +80,7 @@ Batch-nya muncul di tab **Batches**.
 ## Langkah 5: Pakai Kode di Booth {#step-5-use-a-code-at-the-booth}
 
 1. Pelanggan mulai sesi. Di layar Payment mereka tap tombol voucher (**Use Voucher** di desain default) dan ketik kodenya.
-2. Booth ngecek kode ke Pixture. Kode yang valid membayar satu sesi Single dan sesi lanjut ke template, tanpa tagihan.
+2. Booth ngecek kode ke Pixture. Kode yang valid membayar satu sesi Single dan sesi lanjut ke template, tanpa tagihan. Di app 1.2.60 atau lebih baru dengan desain Light atau Dark, tamu mengetik kode di **Pay with**, paling awal. Kode baru terpakai saat tamu bayar, voucher gratis = satu Single dari type apa saja yang dipilih tamu, dan voucher persen memotong seluruh total.
 3. Kode yang gak bisa dipakai nampilin alasannya: "This voucher has expired.", "This voucher has been fully redeemed.", "This voucher is not valid for this booth." atau "This voucher is no longer active."
 
 ![Jendela voucher dengan kode yang sudah diketik dan Apply Voucher ditandai](/img/docs/steps/tutorials-vouchers--voucher-entry.webp)

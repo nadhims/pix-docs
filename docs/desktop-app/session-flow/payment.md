@@ -23,16 +23,16 @@ Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) whe
 
 ## Choose Your Print and How Many
 
-When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. The order is **Choose your print**, then **How many?**, then **Pay with**.
+When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. On app 1.2.60 and later with the Light or Dark designs, the order is **Pay with**, then **Choose your print**, then **How many?**, then the payment. Booths on older apps, and Classic designs, keep the older order described below.
 
 <!-- SHOT-NEEDED: Choose your print with two print type cards and Next -->
 
 - **Choose your print** shows one card per print type with its price. It is skipped when the booth sells only one type.
 - **How many?** shows the packages (Single, Double, Group), a copies stepper with the extra copy price and a Save badge, and the **Total**. It is skipped when there is nothing to choose: one type, no packages and no copy price.
-- **Pay with** shows the chosen total on the QR tile, so the guest pays the number they saw.
+- **Pay with** comes first and has the payment tiles plus **Have a code?** (see [Codes on Pay with](#codes-on-pay-with)). The guest pays the rest with the method picked there: QR, Card or Cash. On older booths, **Pay with** comes last and shows the chosen total on the QR tile, so the guest pays the number they saw.
 - Prices show in your account's currency, in that currency's usual format, for example Rp 35.000 or $35.00.
 - **Templates** then shows only frames of the chosen print type.
-- A voucher or session ticket covers one Single of the chosen type, and the guest pays the rest. A promo is applied to the total as in [Booth Pricing](../../dashboard/booth-pricing.md#promos-vouchers-and-tickets-with-print-types).
+- A promo is applied to the total as in [Booth Pricing](../../dashboard/booth-pricing.md#promos-vouchers-and-tickets-with-print-types).
 - If you change a price while a guest is on How many?, the booth shows the new total with "Prices have changed. Please check your total." The guest is never charged an amount the screen did not show.
 
 <!-- SHOT-NEEDED: How many? with packages, copies stepper, Save badge and Total -->
@@ -43,12 +43,23 @@ When the booth has **Print types** priced (see [Print Types](../../dashboard/boo
 
 **AI** keeps its own mode price and never asks. **Events** keep their own price and never show print types. **Extra prints** on the Sharing screen stay one flat price. The extra sessions stepper is hidden while print types are on, because How many? already has the packages.
 
+### Codes on Pay with
+
+On app 1.2.60 and later with the Light or Dark designs, the guest types a code on **Pay with**, before choosing a print.
+
+- The code is checked there but only used when the guest pays. If the guest walks away, the code is not used up.
+- A **free voucher** is one Single of any print type the guest picks. **How many?** is skipped and there is nothing to pay.
+- A **discount code** shows "CODE applied, -10%" and every price after it shows the list price crossed out. A percent voucher comes off the guest's whole total, package and copies too. An amount voucher takes that amount off the total. One discount per session.
+- If a live automatic promo gives a better price, that price wins, the code is not used, and **Pay with** says "CODE: a better price applies".
+- The rest is paid with the method picked on **Pay with**.
+- Offline voucher codes and the offline static QR work as before.
+
 ## Steps
 
 The screen starts on the methods you have designed, then moves to a sub-step:
 
 - **QR / QRIS.** The booth shows a QR code from your payment gateway. In Indonesia that is QRIS through DOKU, Midtrans or Xendit, scanned with any banking or e-wallet app. In India it is a UPI QR through Razorpay, in Egypt a Kashier QR that opens its payment page, and in the Philippines, Thailand and Singapore the local QR through Xendit. Elsewhere it is a Stripe QR code that opens the checkout on the customer's phone. The booth creates the charge only when the customer asks for it, so no bank QR is minted for a customer who just looks. The QR image is served through Pixture rather than fetched from the gateway directly, so it loads on venue networks that block other hosts. The code stays valid for the **Payment timeout** set under **Booth Pricing > Time**.
-- **Voucher.** The customer types a code into the voucher box and taps the button or presses Enter. The box accepts 6, 7 or 8 character codes: single and batch vouchers from the dashboard's **Vouchers** page (6), package codes bought in the online voucher shop (7, they carry Single, Double or Group), and group codes bought at a Multi-Booth central cashier (8, they work at any booth in the group). Offline voucher codes are checked on the booth itself, so they work without internet. A voucher that covers the whole price goes straight to Payment Success.
+- **Voucher.** On older booths and Classic designs, the customer types a code into the voucher box and taps the button or presses Enter. The box accepts 6, 7 or 8 character codes: single and batch vouchers from the dashboard's **Vouchers** page (6), package codes bought in the online voucher shop (7, they carry Single, Double or Group), and group codes bought at a Multi-Booth central cashier (8, they work at any booth in the group). Offline voucher codes are checked on the booth itself, so they work without internet. A voucher that covers the whole price goes straight to Payment Success.
 - **Coin.** A running total while a coin or note acceptor sends keystrokes. See [Hardware Payments](../hardware-payments.md).
 - **Card.** Waits for a card reader or cash system to report the payment. Outside Indonesia, Stripe Terminal card readers are the usual choice. Packages need a reader that can charge a variable amount.
 - **Payment Success.** Every paid route ends here, including a voucher that covered everything. It dwells 3 seconds by default, and the customer can tap any empty area to continue sooner. A free session skips it.

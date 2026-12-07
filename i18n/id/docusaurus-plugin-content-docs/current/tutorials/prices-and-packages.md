@@ -77,8 +77,8 @@ Kalau template booth bikin dua jenis cetakan atau lebih (misalnya Photo 4R dan P
 
 Yang dilihat tamu di booth:
 
-- **Choose your print**, lalu **How many?**, lalu **Pay with**. Templates cuma nampilin frame untuk cetakan yang dipilih.
-- **Choose your print** dilewati kalau cuma ada satu type. **How many?** dilewati kalau gak ada yang bisa dipilih. **Pay with** nampilin total yang sama di tile QR.
+- **Pay with**, lalu **Choose your print**, lalu **How many?**, lalu bayar. Templates cuma nampilin frame untuk cetakan yang dipilih. Urutan ini butuh app 1.2.60 atau lebih baru dengan desain Light atau Dark; app lama dan desain Classic nanya **Pay with** paling akhir.
+- **Choose your print** dilewati kalau cuma ada satu type. **How many?** dilewati kalau gak ada yang bisa dipilih. Di booth lama, **Pay with** nampilin total yang sama di tile QR.
 - Desain **Classic** nanya dua langkah itu di popup di atas layar Payment.
 - **AI** tetap pakai harga mode-nya dan gak nanya. **Event** tetap pakai harga event. **Extra prints** di layar Sharing tetap satu harga.
 
@@ -87,7 +87,8 @@ Promo, voucher dan tiket:
 - Promo persen atau potongan nominal berlaku untuk seluruh total.
 - Promo harga tetap (misalnya "Single Rp 30.000") menurunkan harga paket di tiap type yang lebih mahal. Copy tambahan tetap harga normal.
 - Pay 1 get 1 jalan seperti biasa.
-- Voucher dan tiket sesi menutup satu Single dari type yang dipilih tamu. Sisanya dibayar tamu. Tiket yang nilainya lebih kecil dari Single type itu, misalnya tiket harga 4R dipakai untuk strips, bayar selisihnya.
+- Di app 1.2.60 atau lebih baru, tamu masukin kode di **Pay with**, sebelum pilih cetakan. Voucher gratis = satu Single dari type apa saja yang dipilih tamu, **How many?** dilewati dan gak ada yang dibayar. Voucher persen memotong seluruh total, termasuk paket dan copy. Voucher nominal memotong total sebesar nominalnya. Satu diskon per sesi. Kalau promo otomatis kasih harga lebih baik, promo yang dipakai dan kodenya gak terpakai.
+- Di booth lama, voucher dan tiket sesi menutup satu Single dari type yang dipilih tamu. Sisanya dibayar tamu. Tiket yang nilainya lebih kecil dari Single type itu, misalnya tiket harga 4R dipakai untuk strips, bayar selisihnya.
 
 :::note Booth versi lama
 Booth di app 1.2.55 atau lebih lama tetap menagih harga booth. Kartu Print types menulisnya di bawah daftar. Update app dari [pixture.io/download](https://pixture.io/download).
