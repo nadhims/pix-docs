@@ -22,14 +22,14 @@ Pakai website untuk beli Pix Pro atau Event Pass, desain layar booth di UI Edito
 
 ## Sebelum Mulai {#before-you-start}
 
-- iPhone dengan iOS 18 atau lebih baru. iPad bisa install aplikasinya, tapi tampil seukuran iPhone.
+- iPhone dengan iOS 18 atau lebih baru. iPad bisa install aplikasinya, tapi tampil seukuran iPhone. Di Android, aplikasi yang sama ada di Google Play untuk Android 8.0 atau lebih baru; tab-nya sama dengan layar iPhone di bawah.
 - Akun Pixture kamu: login Google, Apple atau email yang sama dengan di website.
 - Paket apa saja: aplikasinya gratis dan jalan di Pix Starter, Pix Pro maupun dengan Event Pass.
 - Role kamu menentukan apa yang kamu lihat. Anggota tim yang role-nya gak bisa lihat transaksi gak dapat tab **Finance**. Lihat [Tambah Tim dan Atur Role](./team-and-roles.md).
 
 ## Langkah 1: Install aplikasinya dan login {#step-1-install-the-app-and-sign-in}
 
-1. Di iPhone, buka App Store dan cari **Pixture**, atau buka [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305). Tap **Get**. Di home screen namanya **Pixture Manager**.
+1. Di iPhone, buka App Store dan cari **Pixture**, atau buka [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305). Di Android, buka [Pixture Manager di Google Play](https://play.google.com/store/apps/details?id=io.pixture.dashboard) lalu tap **Install**. Tap **Get**. Di home screen namanya **Pixture Manager**.
 2. Buka aplikasinya dan pilih cara login yang sama dengan di website: **Continue with Google**, **Continue with Apple** atau **or continue with email**. Tombol yang terakhir kamu pakai ada chip **Last used**-nya.
 3. Kalau pakai email, isi **Email**, tap **Continue**, terus password dan **Sign in**.
 

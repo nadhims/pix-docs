@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Everything Pixture Does
-description: Every Pixture feature on one page, from cameras, printers and capture modes to payments, events, self-service booths, design tools, sharing and the iPhone app, each linked to its full guide.
+description: Every Pixture feature on one page, from cameras, printers and capture modes to payments, events, self-service booths, design tools, sharing and the phone app, each linked to its full guide.
 tags: [features, overview, reference]
 ---
 
@@ -80,7 +80,7 @@ Pixture is photobooth software in two parts: the **Pixture Photobooth** app runs
 - **Statements by email.** Each partner gets their own statement with the PDF attached, every month or every week, and you and your accountant get the Profit and Loss Statement. Mark statements as paid (Pix Pro). See [Statements by Email](../dashboard/finance.md#statements-by-email). Tutorial: [Share Revenue and Profit with Partners](../tutorials/share-revenue-and-profit.md).
 - **Your team.** Members and roles, down to which booths each person can reach. See [Settings](../dashboard/settings.md). Tutorial: [Add Your Team and Set Roles](../tutorials/team-and-roles.md).
 - **Any country, any currency.** Any timezone and ISO currency, a different currency per booth if you need it. The dashboard is in English and Bahasa Indonesia, and the booth's customer language is your choice. See [Settings](../dashboard/settings.md). Tutorial: [Set Your Country, Currency and Language](../tutorials/country-currency-language.md).
-- **The iPhone app.** Pixture Manager runs your account from your phone, with booth alerts. See [Pixture Manager for iPhone](../iphone-app/overview.md). Tutorial: [Run Your Account from Your iPhone](../tutorials/iphone-app.md).
+- **The phone app.** Pixture Manager runs your account from your iPhone or Android phone, with booth alerts. See [Pixture Manager for iPhone and Android](../iphone-app/overview.md). Tutorial: [Run Your Account from Your iPhone](../tutorials/iphone-app.md).
 - **Lucy and AI assistants.** Lucy answers questions in the dashboard and the iPhone app, and Claude or ChatGPT can work with your account through the Pixture connector. See [Connect an AI Assistant](../guides/connect-an-ai-assistant.md). Tutorial: [Ask Lucy and Connect Claude or ChatGPT](../tutorials/lucy-and-ai-assistants.md).
 - **Plans.** Pix Starter is free on one computer with a watermark. Pix Pro is per computer, monthly or yearly. See [Plans & Pricing](../pricing/plans.md) and [Feature Comparison](../pricing/feature-comparison.md). Tutorial: [Add a Second Computer or Move Pix Pro](../tutorials/add-or-move-a-computer.md).
 

@@ -22,14 +22,14 @@ Use the website instead for buying Pix Pro or Event Passes, designing booth scre
 
 ## Before You Start
 
-- An iPhone with iOS 18 or later. An iPad can install the app, but it runs at iPhone size.
+- An iPhone with iOS 18 or later. An iPad can install the app, but it runs at iPhone size. On Android, the same app is on Google Play for Android 8.0 or later; its tabs match the iPhone screens below.
 - Your Pixture account: the same Google, Apple or email sign-in you use on the website.
 - Any plan: the app is free and works on Pix Starter, Pix Pro and with Event Passes.
 - Your role decides what you see. A team member whose role cannot see transactions gets no **Finance** tab. See [Add Your Team and Set Roles](./team-and-roles.md).
 
 ## Step 1: Install the app and sign in
 
-1. On your iPhone, open the App Store and search for **Pixture**, or open [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305). Tap **Get**. On the home screen it is called **Pixture Manager**.
+1. On your iPhone, open the App Store and search for **Pixture**, or open [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305). On Android, open [Pixture Manager on Google Play](https://play.google.com/store/apps/details?id=io.pixture.dashboard) and tap **Install** instead. Tap **Get**. On the home screen it is called **Pixture Manager**.
 2. Open it and choose the way you sign in on the website: **Continue with Google**, **Continue with Apple** or **or continue with email**. The button you used last carries a **Last used** chip.
 3. With email, enter your **Email**, tap **Continue**, then your password and **Sign in**.
 

@@ -1,13 +1,13 @@
 ---
 sidebar_position: 1
-title: Pixture Manager for iPhone
-description: Run your booths from your iPhone. Get the Pixture Manager app, sign in or create an account, set up your first booth, and find your way around the tabs and the side menu.
-tags: [iphone, ios, app, dashboard, mobile]
+title: Pixture Manager for iPhone and Android
+description: Run your booths from your iPhone or Android phone. Get the Pixture Manager app, sign in or create an account, set up your first booth, and find your way around the tabs and the side menu.
+tags: [iphone, ios, android, app, dashboard, mobile]
 ---
 
-# Pixture Manager for iPhone
+# Pixture Manager for iPhone and Android
 
-**Pixture: Photobooth Manager** is the dashboard as an iPhone app. Watch revenue, run events, pair computers, check booth health, answer alerts and edit templates from your phone. It uses the same account as the [dashboard at pixture.io](../dashboard/overview.md): anything you change in the app shows on the website, and the other way round.
+**Pixture: Photobooth Manager** is the dashboard as an app for iPhone and Android. Watch revenue, run events, pair computers, check booth health, answer alerts and edit templates from your phone. It uses the same account as the [dashboard at pixture.io](../dashboard/overview.md): anything you change in the app shows on the website, and the other way round.
 
 The app manages your account. It does not take photos: your booths still run the [Pixture Photobooth app](../desktop-app/overview.md) on a computer.
 
@@ -15,11 +15,13 @@ The app manages your account. It does not take photos: your booths still run the
 
 ## Get the App
 
-1. On your iPhone, open the App Store and search for **Pixture**, or open [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305).
+1. On your iPhone, open the App Store and search for **Pixture**, or open [Pixture: Photobooth Manager](https://apps.apple.com/app/pixture-photobooth-manager/id6819138305). On an Android phone, open Google Play and search for **Pixture Manager**, or open [Pixture Manager on Google Play](https://play.google.com/store/apps/details?id=io.pixture.dashboard).
 2. Tap **Get**. The app is free and needs iOS 18 or later.
 3. On your home screen it is called **Pixture Manager**.
 
-The app is made for iPhone. An iPad can install it, but it runs at iPhone size.
+The app is made for phones: an iPhone, or an Android phone with Android 8.0 or later. An iPad can install it, but it runs at iPhone size.
+
+The Android app has the same tabs and side menu. The pictures in these guides show the iPhone; where the iPhone uses Face ID, Android uses your fingerprint or face unlock.
 
 ## Sign In
 
@@ -82,7 +84,7 @@ A few things live only on [pixture.io](https://pixture.io). The app says so when
 
 ## Language and Dark Mode
 
-The app's screens are in English. Lucy answers in your phone's language. The app follows your iPhone's light or dark setting.
+On iPhone the app's screens are in English; on Android they follow your phone's language (English or Indonesian). Lucy answers in your phone's language. The app follows your phone's light or dark setting.
 
 ## Related
 
