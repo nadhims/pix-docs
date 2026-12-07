@@ -190,7 +190,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'iPhone App',
+      label: 'Phone App',
       link: {type: 'doc', id: 'iphone-app/overview'},
       items: [
         'iphone-app/events-and-booths',
