@@ -80,10 +80,10 @@ Tiap penjualan kasir pusat ngasih kode 8 karakter (tampil sebagai empat karakter
 ## Langkah 5: Pairing Satu Komputer per Booth {#step-5-pair-one-computer-per-booth}
 
 1. Di **Photo Booths**, buka panah booth dan pilih **Pairing code** (atau **Configure**, lalu tab **Computer**).
-2. Klik **Generate code** dan ketik kodenya di aplikasi Pixture Photobooth di komputer booth itu.
+2. Klik **Pair a computer** dan ketik kodenya di aplikasi Pixture Photobooth di komputer booth itu.
 3. Ulangi untuk tiap booth. Status tiap baris berubah dari **Not paired** begitu komputernya masuk.
 
-![Tab Computer booth dengan tab Computer dan Generate code ditandai](/img/docs/steps/guides-multi-booth-setup--booth-device-tab-unpaired.webp)
+![Tab Computer booth yang belum punya komputer, dengan tombol Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
 Di tiap komputer, cek paketnya di menu operator: harusnya Pix Pro atau Event Pass. Komputer di luar jatah paket kamu diblokir: tambah komputer di **Computers > Add computer**, atau pakai Event Pass. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md).
 

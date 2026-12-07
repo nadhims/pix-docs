@@ -61,15 +61,15 @@ Bukan untuk booth yang tiap hari jalan di satu tempat buat pelanggan walk-in: it
 
    ![Tab Setup event dengan kartu Computers, Booth mode dengan kartu mode dan Edit modes, dan tab Appearance dengan Edit appearance](/img/docs/event-setup-computers.webp)
 
-2. Di kartu **Computers**, klik **+ Pair a computer** (atau pakai popup yang terbuka setelah event dibuat). Kamu dapat kode 6 digit, dengan **Copy code** dan **New code**, kalau ada Event Pass atau Pix Pro cadangan: Event Pass yang belum terpakai, atau Pix Pro yang gak ada di komputer mana pun. Kalau gak ada, popup bilang "Get Pix Pro or an Event Pass first": klik **Add computer**, pilih **Event Pass** (untuk event) atau **Pix Pro** (untuk pemakaian rutin), bayar, dan dashboard bawa kamu balik ke sini dengan kodenya. **Pair later** menutup popup; baris yang menunggu lalu punya **Show code**.
+2. Di kartu **Computers**, klik **+ Pair a computer** (atau pakai popup yang terbuka setelah event dibuat). Kamu dapat kode 6 digit, dengan **Copy** dan **New code**, kalau ada Event Pass atau Pix Pro cadangan: Event Pass yang belum terpakai, atau Pix Pro yang gak ada di komputer mana pun. Free trial kamu lagi jalan di komputer booth dan event-nya hari ini? Popup ngasih kode dan nyebut komputer itu ("Enter it on Studio PC. Its free trial runs this event."); masukkan kodenya di komputer itu. Kalau gak ada semuanya, popup bilang "Get Pix Pro or an Event Pass first": klik **Get Pix Pro or an Event Pass**, pilih **Event Pass** (untuk event) atau **Pix Pro** (untuk pemakaian rutin), bayar, dan dashboard bawa kamu balik ke sini dengan kodenya. **Pair later** menutup popup; baris yang menunggu lalu punya **Show code**.
 
-   ![Popup Pair a computer dengan kode 6 digit, "This computer has an Event Pass or Pix Pro.", Copy code, New code dan Pair later](/img/docs/event-pair-popup.webp)
+   ![Popup Pair a computer dengan kode 6 digit, Waiting... dengan hitung mundur, Copy, New code, "You have Pix Pro or an Event Pass ready for a computer." dan Pair later](/img/docs/event-pair-popup-code.webp)
 
 3. Di venue, buka aplikasi Pixture Photobooth. Di komputer baru, masukkan kodenya di layar login. Di komputer yang sudah ter-setup, buka menu operator dan tap **Pair with a code**; ini gak bikin kamu logout. Ulangi untuk tiap komputer di event.
 4. Tiap komputer yang ter-pairing muncul di kartu **Computers**. **Needs Pix Pro or Event Pass** artinya belum ada Event Pass atau Pix Pro yang jalan di komputer itu; itu normal sampai hari H (langkah berikutnya).
 
 :::tip Bawa komputer yang sudah pakai Pix Pro
-Unlink dulu dari booth hariannya di dashboard. Pix Pro-nya balik ke akun kamu, event nampilin kode pairing, dan komputer itu masuk ke event pakai Pix Pro-nya sendiri.
+Unlink dulu dari booth hariannya di dashboard. Komputernya logout dan Pix Pro-nya balik ke akun kamu, event nampilin kode pairing, dan komputer itu masuk ke event pakai Pix Pro-nya sendiri.
 :::
 
 ## Langkah 4: Mulai Event Pass di Hari H {#step-4-start-the-event-pass-on-the-day}
@@ -158,7 +158,7 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| **Pair a computer** bilang "Get Pix Pro or an Event Pass first" | Gak ada Event Pass yang belum terpakai dan gak ada Pix Pro yang lagi gak dipakai komputer mana pun | Klik **Add computer**, atau unlink komputer Pix Pro dari booth-nya untuk membebaskan Pix Pro-nya |
+| **Pair a computer** bilang "Get Pix Pro or an Event Pass first" | Gak ada Event Pass yang belum terpakai dan gak ada Pix Pro yang lagi gak dipakai komputer mana pun | Klik **Get Pix Pro or an Event Pass**, atau unlink komputer Pix Pro dari booth-nya untuk membebaskan Pix Pro-nya |
 | Komputer nampilin **Needs Pix Pro or Event Pass** | Belum ada yang memulai pass di komputer itu | Di booth, tap **Use Event Pass** (atau **Use Pix Pro**); atau klik **Use Pix Pro** di barisnya kalau ada Pix Pro yang nganggur |
 | Booth bilang event "needs an Event Pass or Pix Pro before it can start sessions" | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Tap **Buy Event Passes**, bayar lewat HP dari QR-nya, lalu tap **Recheck** |
 | Tamu gak bisa mulai sesi di malam hari | Pass 24 jam habis dan gak ada pass cadangan, atau booth offline | Beli pass, lalu **Extend 24h** di baris komputer atau di menu operator; cek internetnya |

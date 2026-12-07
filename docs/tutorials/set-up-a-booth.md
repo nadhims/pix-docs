@@ -31,7 +31,7 @@ Not the right page when you only add a second computer to Pix Pro: see [Add a Se
 
 ![Create Booth modal on the Single booth tab with Booth Name and Location filled in](/img/docs/steps/tutorials-set-up-a-booth--booths-create-modal.webp)
 
-The new booth appears in the list with a dash under **DEVICE** and **PLAN**, because no computer is paired yet. Click **Configure** to open it. The first time it opens, the popup "Pair your booth first" offers **Generate pairing code**. Click **Maybe later** for now; you pair the computer in Step 7, once the booth is ready for customers.
+The new booth appears in the list with a dash under **COMPUTER** and **PLAN**, because no computer is paired yet. Click **Configure** to open it. The first time it opens, the popup "Pair your booth first" offers **Pair a computer**. Click **Maybe later** for now; you pair the computer in Step 7, once the booth is ready for customers.
 
 ## Step 2: Assign print templates
 
@@ -88,15 +88,15 @@ The same tab sets the booth's **Active Gateway** (**Organization Default** unles
 
 ## Step 7: Pair the computer
 
-1. Open the **Computer** tab and, under **Pairing & access**, click **Generate code**.
-2. The **Pair a computer** popup shows a 6-digit code that expires in 10 minutes. **Copy code** puts it on the clipboard; **New code** issues a fresh one. If your free trial is unused and no Pix Pro or Event Pass is free for the computer, the popup first offers **Start free trial** (your 3 days start when the computer connects) or **Pair without the trial**.
+1. Open the **Computer** tab and click **Pair a computer**.
+2. The **Pair a computer** popup shows a 6-digit code and **Waiting...** with a countdown from 10 minutes. **Copy** puts the code on the clipboard; **New code** issues a fresh one. If your free trial is unused and no Pix Pro or Event Pass is free for the computer, the popup first offers **Start free trial** (your 3 days start when the computer connects) or **Pair without the trial**.
 
-![Pair a computer popup with the 6-digit code, the expiry countdown, Copy code, New code and Done](/img/docs/steps/tutorials-set-up-a-booth--booth-pairing-code.webp)
+![Pair a computer popup with the 6-digit code, Waiting... with the countdown, Copy and New code](/img/docs/booth-pair-popup-code.webp)
 
 3. On the booth PC, open the Pixture Photobooth app and enter the code on its pairing screen.
-4. Back in the dashboard, click **Done**.
+4. Back in the dashboard, the popup says "Pixture Photobooth paired!" and the page reloads.
 
-If the modal shows "Device limit reached" instead of a code, every place on your subscription is taken. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).
+If the popup shows "All N computers are in use" or "Pix Starter runs on one computer" instead of a code, every place on your subscription is taken. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).
 
 ## Step 8: Run a test photo session
 
@@ -134,7 +134,7 @@ If **Payment on this booth** is on, either switch it off for the test or create 
 | Problem | Why | Fix |
 |---|---|---|
 | The pairing code is refused | Codes expire after 10 minutes | Click **New code** and enter the new code |
-| "Device limit reached" instead of a code | Every place on your subscription is active, or this is a second computer on Pix Starter | Deactivate a computer on the Computers page, add a computer, or use an Event Pass. Pix Starter runs one computer |
+| "All N computers are in use" or "Pix Starter runs on one computer" instead of a code | Every place on your subscription is active, or this is a second computer on Pix Starter | Unlink a computer on the Computers page, add a computer, or use an Event Pass. Pix Starter runs one computer |
 | The booth shows Offline or Unknown | No contact from the computer in the last 12 minutes | Check the computer's internet connection and that the Pixture Photobooth app is running |
 | Customers see no templates | Nothing is assigned on the Templates tab | Assign at least one template and click **Save Templates** |
 | Every session is free | **Payment on this booth** is off, or the computer is on Pix Starter | Turn the switch on and connect a gateway; Pix Starter skips the Payment screen |

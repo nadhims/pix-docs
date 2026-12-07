@@ -61,15 +61,15 @@ Not for a booth that runs every day in one place for walk-in customers: that is 
 
    ![Event Setup tab with the Computers card, Booth mode with its mode cards and Edit modes, and the Appearance tab with Edit appearance](/img/docs/event-setup-computers.webp)
 
-2. In the **Computers** card, click **+ Pair a computer** (or use the popup that opened after you created the event). You get a 6-digit code, with **Copy code** and **New code**, when an Event Pass or a spare Pix Pro is available for it: an unused Event Pass, or a Pix Pro that is on no computer. If not, the popup says "Get Pix Pro or an Event Pass first": click **Add computer**, choose **Event Pass** (for an event) or **Pix Pro** (for regular use), pay, and the dashboard brings you back here with the code. **Pair later** closes the popup; a waiting row then has **Show code**.
+2. In the **Computers** card, click **+ Pair a computer** (or use the popup that opened after you created the event). You get a 6-digit code, with **Copy** and **New code**, when an Event Pass or a spare Pix Pro is available for it: an unused Event Pass, or a Pix Pro that is on no computer. Is your free trial running on a booth computer and the event today? The popup gives a code and names that computer ("Enter it on Studio PC. Its free trial runs this event."); enter the code on that computer. Otherwise the popup says "Get Pix Pro or an Event Pass first": click **Get Pix Pro or an Event Pass**, choose **Event Pass** (for an event) or **Pix Pro** (for regular use), pay, and the dashboard brings you back here with the code. **Pair later** closes the popup; a waiting row then has **Show code**.
 
-   ![Pair a computer popup with a 6-digit code, "This computer has an Event Pass or Pix Pro.", Copy code, New code and Pair later](/img/docs/event-pair-popup.webp)
+   ![Pair a computer popup with a 6-digit code, Waiting... with the countdown, Copy, New code, "You have Pix Pro or an Event Pass ready for a computer." and Pair later](/img/docs/event-pair-popup-code.webp)
 
 3. At the venue, open the Pixture Photobooth app. On a fresh computer, enter the code on the login screen. On a computer that is already set up, open the operator menu and tap **Pair with a code**; it does not log you out. Repeat for every computer at the event.
 4. Each paired computer appears in the **Computers** card. **Needs Pix Pro or Event Pass** means it has no Event Pass or Pix Pro running yet; that is normal until the day (next step).
 
 :::tip Bringing a computer that already runs Pix Pro
-Unlink it from its everyday booth on the dashboard first. That puts its Pix Pro back in your account, the event shows a pairing code, and the computer pairs in on its own Pix Pro.
+Unlink it from its everyday booth on the dashboard first. That signs it out and puts its Pix Pro back in your account; the event shows a pairing code, and the computer pairs in on its own Pix Pro.
 :::
 
 ## Step 4: Start the Event Pass on the Day
@@ -158,7 +158,7 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 
 | Problem | Why | Fix |
 |---|---|---|
-| **Pair a computer** says "Get Pix Pro or an Event Pass first" | No unused Event Pass and no Pix Pro that is on no computer | Click **Add computer**, or unlink a Pix Pro computer from its booth to free its Pix Pro |
+| **Pair a computer** says "Get Pix Pro or an Event Pass first" | No unused Event Pass and no Pix Pro that is on no computer | Click **Get Pix Pro or an Event Pass**, or unlink a Pix Pro computer from its booth to free its Pix Pro |
 | A computer shows **Needs Pix Pro or Event Pass** | Nobody has started a pass on it yet | On the booth, tap **Use Event Pass** (or **Use Pix Pro**); or click **Use Pix Pro** on its row if a Pix Pro is free |
 | The booth says the event "needs an Event Pass or Pix Pro before it can start sessions" | The account has no unused pass and no spare Pix Pro | Tap **Buy Event Passes**, pay on your phone from the QR, then tap **Recheck** |
 | Guests cannot start a session in the evening | The 24-hour pass ran out and there was no spare pass, or the booth was offline | Buy a pass, then **Extend 24h** on the row or in the operator menu; check the internet |

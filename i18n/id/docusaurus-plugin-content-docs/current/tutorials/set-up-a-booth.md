@@ -31,7 +31,7 @@ Kalau kamu cuma mau nambah komputer kedua di Pix Pro, ini bukan halamannya: liha
 
 ![Modal Create Booth di tab Single booth dengan Booth Name dan Location sudah diisi](/img/docs/steps/tutorials-set-up-a-booth--booths-create-modal.webp)
 
-Booth baru muncul di daftar dengan tanda strip di bawah **DEVICE** dan **PLAN**, soalnya belum ada komputer yang di-pairing. Klik **Configure** untuk membukanya. Saat pertama dibuka, muncul popup "Pair your booth first" dengan tombol **Generate pairing code**. Klik **Maybe later** dulu. Kamu pairing komputernya di Langkah 7, setelah booth siap dipakai pelanggan.
+Booth baru muncul di daftar dengan tanda strip di bawah **COMPUTER** dan **PLAN**, soalnya belum ada komputer yang di-pairing. Klik **Configure** untuk membukanya. Saat pertama dibuka, muncul popup "Pair your booth first" dengan tombol **Pair a computer**. Klik **Maybe later** dulu. Kamu pairing komputernya di Langkah 7, setelah booth siap dipakai pelanggan.
 
 ## Langkah 2: Pasang template print {#step-2-assign-print-templates}
 
@@ -88,15 +88,15 @@ Di tab yang sama kamu juga ngatur **Active Gateway** booth (**Organization Defau
 
 ## Langkah 7: Pairing komputer {#step-7-pair-the-computer}
 
-1. Buka tab **Computer** dan, di **Pairing & access**, klik **Generate code**.
-2. Popup **Pair a computer** nampilin kode 6 digit yang kedaluwarsa dalam 10 menit. **Copy code** nyalin kode ke clipboard, **New code** bikin kode baru. Kalau free trial kamu belum dipakai dan gak ada Pix Pro atau Event Pass yang kosong untuk komputer ini, popup akan nawarin dulu **Start free trial** (3 hari kamu mulai dihitung saat komputer tersambung) atau **Pair without the trial**.
+1. Buka tab **Computer** dan klik **Pair a computer**.
+2. Popup **Pair a computer** nampilin kode 6 digit dan **Waiting...** dengan hitung mundur 10 menit. **Copy** nyalin kode ke clipboard, **New code** bikin kode baru. Kalau free trial kamu belum dipakai dan gak ada Pix Pro atau Event Pass yang kosong untuk komputer ini, popup akan nawarin dulu **Start free trial** (3 hari kamu mulai dihitung saat komputer tersambung) atau **Pair without the trial**.
 
-![Popup Pair a computer dengan kode 6 digit, hitung mundur kedaluwarsa, Copy code, New code dan Done](/img/docs/steps/tutorials-set-up-a-booth--booth-pairing-code.webp)
+![Popup Pair a computer dengan kode 6 digit, Waiting... dengan hitung mundur, Copy dan New code](/img/docs/booth-pair-popup-code.webp)
 
 3. Di komputer booth, buka aplikasi Pixture Photobooth dan masukkan kodenya di layar pairing.
-4. Balik ke dashboard, klik **Done**.
+4. Balik ke dashboard, popup bilang "Pixture Photobooth paired!" dan halamannya reload sendiri.
 
-Kalau modal nampilin "Device limit reached" alih-alih kode, berarti semua jatah komputer di langganan kamu sudah terpakai. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md).
+Kalau popup nampilin "All N computers are in use" atau "Pix Starter runs on one computer" alih-alih kode, berarti semua jatah komputer di langganan kamu sudah terpakai. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md).
 
 ## Langkah 8: Coba satu sesi foto {#step-8-run-a-test-photo-session}
 
@@ -134,7 +134,7 @@ Kalau **Payment on this booth** nyala, matiin dulu untuk tes, atau bikin voucher
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Kode pairing ditolak | Kode kedaluwarsa setelah 10 menit | Klik **New code** dan masukkan kode barunya |
-| Muncul "Device limit reached" alih-alih kode | Semua jatah komputer di langganan kamu aktif, atau ini komputer kedua di Pix Starter | Nonaktifkan satu komputer di halaman Computers, tambah komputer, atau pakai Event Pass. Pix Starter cuma untuk satu komputer |
+| Muncul "All N computers are in use" atau "Pix Starter runs on one computer" alih-alih kode | Semua jatah komputer di langganan kamu aktif, atau ini komputer kedua di Pix Starter | Unlink satu komputer di halaman Computers, tambah komputer, atau pakai Event Pass. Pix Starter cuma untuk satu komputer |
 | Booth tampil Offline atau Unknown | Gak ada kabar dari komputer dalam 12 menit terakhir | Cek koneksi internet komputer dan pastikan aplikasi Pixture Photobooth jalan |
 | Pelanggan gak lihat template apa pun | Belum ada yang dipasang di tab Templates | Pasang minimal satu template dan klik **Save Templates** |
 | Semua sesi gratis | **Payment on this booth** mati, atau komputernya di Pix Starter | Nyalain switch-nya dan sambungkan gateway. Pix Starter melewati layar Payment |
