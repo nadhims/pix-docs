@@ -36,7 +36,7 @@ If your account has events, the bottom of the sidebar has a switcher between **P
 | **Marketing Studio** | Pix Pro only: consent photos, audience, Promo, Frame Lab, campaigns and performance |
 | **Gallery** | Browse, download and delete the photos your booths produced |
 | **Health** | Live booth status, what each booth reports now, today's sessions, last seen, 60 days of history per booth, and incidents to download |
-| **Computers** | Your computers, Pix Pro and Event Passes. **Add computer** and **Deactivate** (in each row's **Manage** menu) live here |
+| **Computers** | Every computer on your account, Pix Pro and Event Passes. Adding a computer to Pix Pro and **Unlink** (in each row's **Manage** menu) live here |
 | **Pix Design** | Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI (beta) |
 | **Help** | Opens a chat with Lucy, the in-dashboard assistant |
 | **Settings** | Organisation, preferences, members, payment gateway, profile, Pixture billing, security and data |
