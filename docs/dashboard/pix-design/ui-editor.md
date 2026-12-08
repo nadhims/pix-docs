@@ -125,7 +125,7 @@ Light needs booth app 1.2.63 or newer for the new look. Older booths keep the pr
 - **Right rail.** **Page Background** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start Screen only), then the page's own settings, then the selected block's properties.
 - **Layers.** The stacking order of the page's blocks, at the bottom of the rail.
 
-The editor shows each block exactly as the booth draws it, with sample photos and your templates and prices.
+The editor shows each block exactly as the booth draws it, with sample templates and photos, and your prices.
 
 Pages have an **Enabled in session flow** checkbox in their settings: "When off, the kiosk skips this screen." This is how you drop the tutorial, run free sessions without a Payment screen, or send photos out unfiltered.
 
