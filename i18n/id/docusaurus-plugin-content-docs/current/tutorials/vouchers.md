@@ -87,7 +87,7 @@ Batch-nya muncul di tab **Batches**.
    - Voucher persen memotong seluruh total. Voucher nominal memotong total sebesar nominalnya.
    - Harga tampil "CODE applied, -10%" dengan harga normal dicoret.
    - Kalau promo otomatis kasih harga lebih baik, promo yang dipakai dan kodenya gak terpakai. Pay with nulis "CODE: a better price applies".
-   - Sisanya dibayar pakai metode yang dipilih di **Pay with**.
+   - Sisanya dibayar pakai metode yang dipilih di **Pay with**. Setelah kode diskon, jendela kode langsung nampilin **Pay the rest with:** dan tombol bayarnya. Sekali tap langsung ke **Choose your print**.
 3. Kode yang gak bisa dipakai nampilin alasannya: "This voucher has expired.", "This voucher has been fully redeemed.", "This voucher is not valid for this booth." atau "This voucher is no longer active."
 
 ![Jendela voucher dengan kode yang sudah diketik dan Apply Voucher ditandai](/img/docs/steps/tutorials-vouchers--voucher-entry.webp)

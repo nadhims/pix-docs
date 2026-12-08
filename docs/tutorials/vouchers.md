@@ -87,6 +87,7 @@ The batch appears under the **Batches** tab.
    - A percent voucher comes off the whole total. An amount voucher takes that amount off the total.
    - Prices show "CODE applied, -10%" and the list price crossed out.
    - If a live promo gives a better price, the promo wins and the code is not used. Pay with says "CODE: a better price applies".
+   - The code window then shows **Pay the rest with:** and the payment buttons. One tap goes straight to **Choose your print**.
 3. A code that cannot be used shows why: "This voucher has expired.", "This voucher has been fully redeemed.", "This voucher is not valid for this booth." or "This voucher is no longer active."
 
 ![The voucher window with a code typed in and Apply Voucher marked](/img/docs/steps/tutorials-vouchers--voucher-entry.webp)

@@ -51,7 +51,7 @@ On app 1.2.60 and later with the Light or Dark designs and the phone app's built
 - A **free voucher** is one Single of any print type the guest picks. **How many?** is skipped and there is nothing to pay.
 - A **discount code** shows "CODE applied, -10%" and every price after it shows the list price crossed out. A percent voucher comes off the guest's whole total, package and copies too. An amount voucher takes that amount off the total. One discount per session.
 - If a live automatic promo gives a better price, that price wins, the code is not used, and **Pay with** says "CODE: a better price applies".
-- The rest is paid with the method picked on **Pay with**.
+- After a discount code, the code window shows **Pay the rest with:** and the booth's payment buttons (QR, Card, Cash). One tap goes straight to **Choose your print**. Closing the window keeps the code, and the guest picks a tile on **Pay with** instead.
 - When the booth is offline, a code typed on **Pay with** is checked on the booth itself, as before. The offline static QR works as before.
 
 ## Steps
