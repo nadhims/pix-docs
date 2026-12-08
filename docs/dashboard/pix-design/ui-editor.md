@@ -53,7 +53,7 @@ On Pix Starter you can edit and save your screen design.
 5. Pick the **Look**:
 
    - **Light** (ticked by default): "Bright, clean, studio style." A white, Korean self photo studio look: a title made of letter tiles ("photobooth"), black pill buttons and a studio-paper backdrop on the capture screens.
-   - **Dark**: "Same layout, dark colours." The Light layout with a dark page, light text and white pill buttons. Prints, strips and sheets stay white paper. Needs Pixture Photobooth 1.2.60 or newer; an older booth shows the project with Light pieces.
+   - **Dark**: "Same layout, dark colours." The Light layout with a dark page, light text and white pill buttons. Prints, strips and sheets stay white paper. Needs Pixture Photobooth 1.2.61 or newer; an older booth shows the project with Light pieces.
    - **Classic**: "Today's look."
 
    If you pick only Newspaper, the Look switches to Classic and Light and Dark are switched off with the line "Light and Dark aren't ready for this mode yet". Light works for landscape and portrait, and for Photo, Studio, Simple and several modes together. Decor on Light runs after Photo or Studio.
