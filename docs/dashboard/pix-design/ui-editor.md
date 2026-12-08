@@ -298,6 +298,8 @@ The last screen: QR code, print, and back to Start.
 
 Every block has a position and size, a corner radius (0 by default), and, where it draws text, a font, size, weight and colour. Buttons and click areas carry an action such as start, next, retake, apply voucher or finish, so you can build a screen entirely from your own artwork and invisible click areas. To change a number quickly, drag its label in the properties panel left or right.
 
+The **Capture guide** block and the newer block settings need booth app 1.2.61 or newer. On an older booth the capture guide still shows, and the guest can tap the live view under it.
+
 ## Preview
 
 **Preview** opens the Kiosk Simulator: the booth's own screens at full size, on the page you are editing. **Go to page** opens any other page. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again on the Start Screen; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
