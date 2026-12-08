@@ -104,7 +104,7 @@ On a Light project these pages have a timer. None of them runs while a payment i
 - **Filter**: continues with the current filter.
 - **Choose your photos** (Assign): fills the empty slots and continues.
 
-Light needs booth app 1.2.58 or newer for the new look. Older booths keep the previous Light look.
+Light needs booth app 1.2.61 or newer for the new look. Older booths keep the previous Light look.
 
 ## Editor Anatomy
 
