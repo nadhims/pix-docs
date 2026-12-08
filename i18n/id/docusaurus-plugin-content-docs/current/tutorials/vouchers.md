@@ -81,7 +81,7 @@ Batch-nya muncul di tab **Batches**.
 
 1. Pelanggan mulai sesi. Di layar Payment mereka tap tombol voucher (**Use Voucher** di desain default) dan ketik kodenya.
 2. Booth ngecek kode ke Pixture. Kode yang valid membayar satu sesi Single dan sesi lanjut ke template, tanpa tagihan.
-   - Di app 1.2.60 atau lebih baru dengan desain Light atau Dark dan layar booth bawaan di app HP, tamu ngetik kode di **Pay with**, paling awal.
+   - Di app 1.2.61 atau lebih baru dengan desain Light atau Dark dan layar booth bawaan di app HP, tamu ngetik kode di **Pay with**, paling awal.
    - Kode baru terpakai saat tamu bayar.
    - Voucher gratis = satu Single dari type apa saja yang dipilih tamu.
    - Voucher persen memotong seluruh total. Voucher nominal memotong total sebesar nominalnya.

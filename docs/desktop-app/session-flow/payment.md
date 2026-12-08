@@ -23,7 +23,7 @@ Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) whe
 
 ## Choose Your Print and How Many
 
-When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. On app 1.2.60 and later with the Light or Dark designs and the phone app's built-in booth screens, the order is Start, **Pay with**, **Choose your print**, **How many?**, payment, then Templates. Booths on older apps, and Classic designs, keep the older order described below.
+When the booth has **Print types** priced (see [Print Types](../../dashboard/booth-pricing.md#print-types)), the guest picks the print before paying. On app 1.2.61 and later with the Light or Dark designs and the phone app's built-in booth screens, the order is Start, **Pay with**, **Choose your print**, **How many?**, payment, then Templates. Booths on older apps, and Classic designs, keep the older order described below.
 
 <!-- SHOT-NEEDED: Choose your print with two print type cards and Next -->
 
@@ -45,7 +45,7 @@ When the booth has **Print types** priced (see [Print Types](../../dashboard/boo
 
 ### Codes on Pay with
 
-On app 1.2.60 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types a code on **Pay with**, before choosing a print.
+On app 1.2.61 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types a code on **Pay with**, before choosing a print.
 
 - The code is checked there but only used when the guest pays. If the guest walks away, the code is not used up.
 - A **free voucher** is one Single of any print type the guest picks. **How many?** is skipped and there is nothing to pay.

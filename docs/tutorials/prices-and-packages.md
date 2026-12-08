@@ -75,7 +75,7 @@ When the booth's templates make two or more kinds of print (Photo 4R and Photo s
 
 <!-- SHOT-NEEDED: Print types card with Photo strips On at Rp 40.000 and copy prices Rp 15.000, Rp 13.000, Rp 12.000 -->
 
-Guests then go from Start to **Pay with**, **Choose your print**, **How many?** and payment, and Templates shows only that print. This order needs app 1.2.60 or later with the Light or Dark designs and the phone app's built-in booth screens; older apps and Classic designs ask **Pay with** last. Booths on app 1.2.55 or older keep charging the booth price. More in [Booth Pricing](../dashboard/booth-pricing.md#print-types).
+Guests then go from Start to **Pay with**, **Choose your print**, **How many?** and payment, and Templates shows only that print. This order needs app 1.2.61 or later with the Light or Dark designs and the phone app's built-in booth screens; older apps and Classic designs ask **Pay with** last. Booths on app 1.2.55 or older keep charging the booth price. More in [Booth Pricing](../dashboard/booth-pricing.md#print-types).
 
 ## Step 4: Set How Long Customers Have to Pay
 
