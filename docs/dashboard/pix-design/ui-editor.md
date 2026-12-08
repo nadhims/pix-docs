@@ -29,7 +29,13 @@ On Pix Starter you can edit and save your screen design.
    ![New UI Project modal with Project Name, Orientation and the mode tiles](/img/docs/pix-design-new-ui-project-modal.webp)
 
 2. Enter a **Project Name**.
-3. Choose the **Orientation**: **Landscape** (1920 x 1080) or **Portrait** (1080 x 1920). Match the booth's screen.
+3. Choose the **Screen** the project runs on:
+
+   - **Computer**: **Landscape** (1920 x 1080) or **Portrait** (1080 x 1920), as before.
+   - **iPhone**, **iPad** or **Android**: pick the model, then **Portrait** or **Landscape**. Android has one general phone and one general tablet.
+   - **Custom**: type the width and height in pixels, each from 320 to 4096.
+
+   The line under it shows what you picked, for example "iPhone 15 Pro, 393 x 852, portrait". The project is drawn at that exact shape, so a phone or tablet fills its whole screen with no empty bands. On phones, text and buttons are made larger so guests can read and tap them. In the editor, the project shows its screen name, and on an iPhone a dashed line marks the notch and home bar area: keep important blocks inside it. A landscape iPad layout may need a small nudge by hand.
 4. Tick one or more **Modes**. They set the pages the project has and the flow the booth runs:
 
    | Mode | On the tile | Flow on the booth |
@@ -47,11 +53,12 @@ On Pix Starter you can edit and save your screen design.
 5. Pick the **Look**:
 
    - **Light** (ticked by default): "Bright, clean, studio style." A white, Korean self photo studio look: a title made of letter tiles ("photobooth"), black pill buttons and a studio-paper backdrop on the capture screens.
+   - **Dark**: "Same layout, dark colours." The Light layout with a dark page, light text and white pill buttons. Prints, strips and sheets stay white paper. Needs Pixture Photobooth 1.2.60 or newer; an older booth shows the project with Light pieces.
    - **Classic**: "Today's look."
 
-   If you pick only Newspaper, the Look switches to Classic and Light is switched off with the line "Light isn't ready for this mode yet". Light works for landscape and portrait, and for Photo, Studio, Simple and several modes together. Decor on Light runs after Photo or Studio.
+   If you pick only Newspaper, the Look switches to Classic and Light and Dark are switched off with the line "Light and Dark aren't ready for this mode yet". Light works for landscape and portrait, and for Photo, Studio, Simple and several modes together. Decor on Light runs after Photo or Studio.
 
-   <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Look choice, Light and Classic -->
+   <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Screen row and the Look choice, Light, Dark and Classic -->
 
 6. Click **Create Project**. It opens in the editor.
 

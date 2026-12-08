@@ -180,7 +180,7 @@ s **Pay Per Session** switch decides: off, every session is free. Run a one-off 
 
 **Also described as:** "desain UI tidak sesuai dengan device", "tampilan terpotong", "aplikasi tidak full layar".
 
-**Check first:** The UI project's **Orientation** (**Landscape** 1920 x 1080 or **Portrait** 1080 x 1920) against the booth's screen.
+**Check first:** The UI project's **Screen** (Computer Landscape 1920 x 1080 or Portrait 1080 x 1920, or a phone, tablet or custom size) against the booth's screen.
 
 **Fix:**
 1. The booth scales the whole design to fit the screen and keeps its shape, so a landscape design on a portrait screen, or the other way round, shows small with bands. Use a UI project whose orientation matches the screen. See [UI Editor](../dashboard/pix-design/ui-editor.md).

@@ -40,7 +40,7 @@ Cuma mau warna dan logo kamu ada di mana-mana tanpa mendesain setiap layar? Atur
 
 ![Daftar UI Projects dengan kartu project, Manage UI Project dan New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Ketik **Project Name**, pilih **Orientation** (**Landscape** 1920×1080 atau **Portrait** 1080×1920), centang satu atau beberapa **Modes**.
+3. Ketik **Project Name**, pilih **Screen** (**Computer** Landscape 1920×1080 atau Portrait 1080×1920, model **iPhone**, **iPad** atau **Android**, atau ukuran **Custom**), centang satu atau beberapa **Modes**. Project digambar pas sesuai bentuk layar itu, jadi HP atau tablet penuh tanpa pinggiran kosong.
 
 ![Jendela New UI Project dengan Project Name, Orientation dan pilihan mode](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 
@@ -56,7 +56,7 @@ Setiap mode menentukan alur sesinya:
 
 "Pick one or more. Photo, Studio and Decor can change later in the editor; Simple and Newspaper can't be combined." Dengan dua mode atau lebih, pelanggan milih salah satunya pakai **Mode buttons** di Start Screen; ini butuh Pixture Photobooth 1.2.4 atau lebih baru. Mode Studio butuh 1.1.98 atau lebih baru. Lihat [Sesi Studio](../desktop-app/studio-sessions.md).
 
-4. Pilih **Look**: **Light** ("Bright, clean, studio style") atau **Classic** ("Today's look"). **Light** tercentang secara default. Light itu tampilan putih ala self photo studio Korea, dengan judul dari tile huruf, tombol pill hitam dan latar kertas studio. Semua bagiannya blok biasa yang bisa kamu geser, ubah ukurannya dan ganti warnanya. Kalau kamu cuma pilih Newspaper dan/atau Decor, Look pindah ke Classic dan Light dimatikan dengan tulisan "Light isn't ready for this mode yet". Terus klik **Create Project**.
+4. Pilih **Look**: **Light** ("Bright, clean, studio style") , **Dark** ("Same layout, dark colours": layout Light dengan warna gelap, butuh Pixture Photobooth 1.2.60 atau lebih baru) atau **Classic** ("Today's look"). **Light** tercentang secara default. Light itu tampilan putih ala self photo studio Korea, dengan judul dari tile huruf, tombol pill hitam dan latar kertas studio. Semua bagiannya blok biasa yang bisa kamu geser, ubah ukurannya dan ganti warnanya. Kalau kamu cuma pilih Newspaper dan/atau Decor, Look pindah ke Classic dan Light dimatikan dengan tulisan "Light and Dark aren't ready for this mode yet". Terus klik **Create Project**.
 
 <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Look choice, Light and Classic -->
 

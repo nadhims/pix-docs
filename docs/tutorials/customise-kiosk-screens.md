@@ -40,7 +40,7 @@ Just want your colours and logo everywhere without designing each screen? Set up
 
 ![UI Projects list with project cards, Manage UI Project and New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Type a **Project Name**, pick the **Orientation** (**Landscape 1920×1080** or **Portrait 1080×1920**), tick one or more **Modes**.
+3. Type a **Project Name**, pick the **Screen** (**Computer** Landscape 1920×1080 or Portrait 1080×1920, an **iPhone**, **iPad** or **Android** model, or a **Custom** size), tick one or more **Modes**.
 
 ![New UI Project modal with Project Name, Orientation and the mode tiles](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 
@@ -56,7 +56,7 @@ Each mode sets the flow its sessions follow:
 
 "Pick one or more. Photo, Studio and Decor can change later in the editor; Simple and Newspaper can't be combined." With two or more modes, customers pick one with the **Mode buttons** on the Start Screen; that needs Pixture Photobooth 1.2.4 or newer. Studio mode needs 1.1.98 or newer. See [Studio Sessions](../desktop-app/studio-sessions.md).
 
-4. Pick the **Look**: **Light** ("Bright, clean, studio style") or **Classic** ("Today's look"). **Light** is ticked by default. Light is a white, Korean self photo studio look with a letter-tile title, black pill buttons and a studio-paper backdrop. Every part of it is a normal block you can move, resize and recolour. If you pick only Newspaper and/or Decor, the Look switches to Classic and Light is switched off with "Light isn't ready for this mode yet". Then click **Create Project**.
+4. Pick the **Look**: **Light** ("Bright, clean, studio style"), **Dark** ("Same layout, dark colours": the Light layout in dark colours, needs Pixture Photobooth 1.2.60 or newer) or **Classic** ("Today's look"). **Light** is ticked by default. Light is a white, Korean self photo studio look with a letter-tile title, black pill buttons and a studio-paper backdrop. Every part of it is a normal block you can move, resize and recolour. If you pick only Newspaper and/or Decor, the Look switches to Classic and Light and Dark are switched off with "Light and Dark aren't ready for this mode yet". Then click **Create Project**.
 
 <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Look choice, Light and Classic -->
 
