@@ -125,6 +125,8 @@ Light needs booth app 1.2.63 or newer for the new look. Older booths keep the pr
 - **Right rail.** **Page Background** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start Screen only), then the page's own settings, then the selected block's properties.
 - **Layers.** The stacking order of the page's blocks, at the bottom of the rail.
 
+The editor shows each block exactly as the booth draws it, with sample photos and your templates and prices.
+
 Pages have an **Enabled in session flow** checkbox in their settings: "When off, the kiosk skips this screen." This is how you drop the tutorial, run free sessions without a Payment screen, or send photos out unfiltered.
 
 ## The Pages
@@ -298,7 +300,7 @@ Every block has a position and size, a corner radius (0 by default), and, where 
 
 ## Preview
 
-**Preview** runs the current page the way the booth will, with sample photos and mock payment blocks, so you can check the flow and the touch targets before saving. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
+**Preview** opens the Kiosk Simulator: the booth's own screens at full size, starting on the Start Screen. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
 
 ## Saving and Publishing
 
