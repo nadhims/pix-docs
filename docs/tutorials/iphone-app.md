@@ -46,22 +46,14 @@ The app opens the organization you last picked on the website. To switch, log in
 Alerts are why most owners install the app: they reach you when the app is closed.
 
 1. Allow notifications when the app asks. Missed it? Open the side menu (swipe in from the left edge), tap your profile at the bottom, open **Settings** and turn on **Push Notifications**.
-2. Open **Notification Settings** and keep the alerts you want:
+2. Open **Notification Settings**. Your role decides which groups you can get: **Booth health**, **Sales**, **Finance**, **Marketing**, **Booths and team**, **Account** and **Tips and news**. Switch off what you do not need, and under **Sales** pick **Every sale**, **Daily summary** or **Weekly summary**.
+3. Tap **Booths** to get alerts only for the regions or booths you look after.
+4. Going on holiday or into a meeting? **Pause** stops alerts popping up for 1 hour, until tomorrow 08:00, or until you turn it back on.
+5. Tap **Send a test notification** to check this phone gets them.
 
-| Alert | When it arrives |
-|---|---|
-| **Booth Offline** / **Booth Online** | A booth loses or gets back its connection |
-| **Booth Error** | The camera, printer or app reports a problem |
-| **Paper low** | A printer is running out of paper |
-| **Payment Received** / **Payment Failed** | A customer's payment goes through or fails |
-| **Pix Pro Ending** | A computer's Pix Pro is about to end |
-| **Event Pass Started** / **Event Pass Ended** | An Event Pass starts or ends on a computer |
+<!-- SHOT-NEEDED: phone: iPhone Settings > Notification Settings with Pause, Booths and the group switches marked (iPhone stage 5 build) -->
 
-3. Going on holiday or into a meeting? **Pause All Notifications** turns every alert off until you switch it back on.
-
-<!-- SHOT-NEEDED: phone: Settings > Notification Settings in Pixture Manager with Push Notifications and the alert switches marked -->
-
-Every alert also lands in the inbox behind the bell at the top of the side menu. **Mark All Read** clears the dots.
+Every alert also lands in the inbox behind the bell at the top of the side menu, with its picture, even while paused. **Mark All Read** clears the dots. Every alert, its buttons and the summaries are in [Get the Right Alerts on Your Phone](./phone-notifications.md).
 
 ## Step 3: Check the day on the Dashboard
 
@@ -113,7 +105,7 @@ Press and hold a session for **Open Softfile** (the photo page guests get from t
 ## Check It Worked
 
 - The app opens on your Dashboard with the same revenue as the website for the same period and workspace.
-- **Settings** shows **Push Notifications** on, and a test brings a **Booth Offline** alert: unplug a booth's internet for about 15 minutes while it is open (a booth is offline after 12 minutes without a check-in).
+- **Settings** shows **Push Notifications** on, and a test brings an offline alert: unplug a booth's internet for about 15 minutes while it is open (a booth is offline after 12 minutes without a check-in).
 - **Health** lists every booth you can see on the website.
 
 ## Tips
@@ -128,7 +120,7 @@ Press and hold a session for **Open Softfile** (the photo page guests get from t
 
 | Problem | Why | Fix |
 |---|---|---|
-| No alerts arrive | Notifications are off for Pixture Manager in the iPhone's Settings, **Push Notifications** is off in the app, or **Pause All Notifications** is on | Turn notifications on in iPhone Settings > Notifications > Pixture Manager, then check the app's **Settings** and **Notification Settings** |
+| No alerts arrive | Notifications are off for Pixture Manager in the iPhone's Settings, or **Pause** is on | Tap **Send a test notification** in **Notification Settings** and do what its message says. See [Get the Right Alerts on Your Phone](./phone-notifications.md) |
 | A booth closed for the night shows as offline | The app counts any booth without a recent check-in as offline | Nothing is wrong. The website's **Health** page knows the booth's opening hours |
 | No **Finance** tab | Your role cannot see transactions | Ask the owner to add it to your role |
 | The app shows the wrong business | It opens the organization you last picked on the website | Pick the right one on pixture.io, then reopen the app |

@@ -9,24 +9,20 @@ tags: [iphone, ios, app, notifications, lucy, settings]
 
 ## Notifications
 
-Pixture Manager can tell you when something happens at a booth, even when the app is closed. Allow notifications when the app asks, or turn on **Push Notifications** in **Settings**.
+Pixture Manager tells you when something happens at a booth or with your money, even when the app is closed. Allow notifications when the app asks, or turn on **Push Notifications** in **Settings**.
 
-Open **Notification Settings** to choose which alerts you get:
+**Settings > Notification Settings** has:
 
-| Alert | When it arrives |
-|---|---|
-| **Booth Offline** / **Booth Online** | A booth loses or gets back its connection |
-| **Booth Error** | The camera, printer or app reports a problem |
-| **Paper low** | A printer is running out of paper |
-| **Payment Received** / **Payment Failed** | A customer's payment goes through or fails |
-| **Pix Pro Ending** | A computer's Pix Pro is about to end |
-| **Event Pass Started** / **Event Pass Ended** | An Event Pass starts or ends on a computer |
+- **Pause**: for 1 hour, until tomorrow 08:00, or until you turn it back on. Alerts still land in the inbox.
+- **Booths**: all your booths, or chosen regions and booths.
+- One card per group: **Booth health**, **Sales**, **Finance**, **Marketing**, **Booths and team**, **Account** and **Tips and news**. A lock means your role decides.
+- **Send a test notification**.
 
-A booth with [opening hours](../dashboard/health.md#opening-hours) stays quiet when it is switched off outside them, and sends **Not Open Yet** when it is not online in time.
+Your role decides which alerts you can get; the owner sets this per role on the website. A booth with [opening hours](../dashboard/health.md#opening-hours) stays quiet when it is switched off outside them.
 
-**Pause All Notifications** turns every alert off until you switch it back on.
+Every alert also lands in the inbox behind the bell at the top of the side menu, with its picture. **Mark All Read** clears the dots.
 
-Every alert also lands in the inbox behind the bell at the top of the side menu. **Mark All Read** clears the dots.
+Every alert, who gets it, its buttons and the summary times: [Get the Right Alerts on Your Phone](../tutorials/phone-notifications.md).
 
 ## Lucy
 

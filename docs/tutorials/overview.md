@@ -74,6 +74,7 @@ Each tutorial takes one job from start to finish: when it is worth using, what t
 
 - [Read Your Dashboard](./read-your-dashboard.md). Pick the right workspace, set the period, and read revenue, sessions, prints, templates and your best booths on the Dashboard, so you know how the business did today, this week or this month.
 - [Watch Booth Health and Get Alerts](./booth-health-alerts.md). See which booths are online and working, give each booth opening hours so a closed night is not an outage, get alerts on your iPhone, and report, note and resolve incidents with your team.
+- [Get the Right Alerts on Your Phone](./phone-notifications.md). Choose which alerts each role gets and for which regions, set your own alerts, booths and Pause on your phone, act from a notification, and read the morning brief and the sales summaries.
 - [Find a Photo or a Payment](./gallery-and-transactions.md). Find one customer's photo and send them their link again, download many photos at once, find one payment, check it against your payment gateway, and export the month for your bookkeeping.
 - [Track Profit and Loss](./profit-and-loss.md). Enter your costs, paper price, tax and event booking fees once, then read each month's profit and loss for the whole business or one kiosk or event, and download it as a PDF.
 - [Share Revenue and Profit with Partners](./share-revenue-and-profit.md). Set up a venue on a revenue share, an investor on a profit share with a capital repayment, and staff on a profit share, read what each one gets, and download each partner's own statement.
