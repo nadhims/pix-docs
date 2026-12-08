@@ -300,7 +300,7 @@ Every block has a position and size, a corner radius (0 by default), and, where 
 
 ## Preview
 
-**Preview** opens the Kiosk Simulator: the booth's own screens at full size, starting on the Start Screen. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
+**Preview** opens the Kiosk Simulator: the booth's own screens at full size, on the page you are editing. **Go to page** opens any other page. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again on the Start Screen; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
 
 ## Saving and Publishing
 
