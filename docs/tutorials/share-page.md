@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Set Up the Share Page
-description: Choose what customers get on the page their QR code opens, brand it in your colours with your links and a promo, save it to your booths, and know how long the photos stay, what the Pixture footer and watermark do, and how to ask for your own domain.
+description: Choose what customers get on the page their QR code opens, brand it in your colours with your links and a promo, save it to your booths, and know how long the photos stay, what the Pixture footer and watermark do, and how to add your own domain.
 tags: [tutorials, sharing, share page, microsite, branding]
 ---
 
@@ -23,7 +23,7 @@ The share page is one page per session. For one page with every photo of an even
 ## Before You Start
 
 - **Any plan for the share page itself.** Every session on a paired booth gets one.
-- **Pix Pro on the booth's computer to save a design for it.** On Pix Starter you can open **Pix Design > Microsite** and try every setting, but the save needs Pix Pro on that booth's computer. An Event Pass counts as Pix Pro.
+- **Any plan to design it.** Pix Starter can design the page in **Pix Design > Microsite** and save it to its booth.
 - **Pix Pro on the booth's computer for clean files and extra outputs.** On Pix Starter the photos on the page carry the Pixture watermark, and the **Singles Upload**, **GIF Upload** and **Live Photo Upload** switches are greyed out.
 - **Pix Pro Yearly** only if you want to hide the **Powered by Pixture** footer (Step 5).
 
@@ -80,7 +80,7 @@ The share page design is held per booth, so you choose which booths get it.
 2. Click **Choose**, untick the booths that should keep their own design, for example a client's booth at an event, and click **Apply**.
 3. Click **Save**. The message reads "Saved to N booths."
 
-A booth whose computer is not on Pix Pro is skipped, and the message says how many were skipped. With only one booth, **Save changes** saves straight away.
+With only one booth, **Save changes** saves straight away.
 
 ![Save to booths window with Choose and Save, and the booth list with Apply](/img/docs/steps/tutorials-share-page--save-to-booths.webp)
 
@@ -97,11 +97,11 @@ On any other plan the switch stays on and locked, with "Yearly plan." and a **Go
 
 ## Step 6: Put the links on your own domain (optional)
 
-Share links use the Pixture address by default, free on every plan. Your own address, such as photos.yourbusiness.com, is set up on request.
+Share links use the Pixture address by default, free on every plan. Your own address, such as photos.yourbusiness.com, is the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 or Rp 5.400.000), on your Pix Pro bill.
 
-1. Click **Settings** in the sidebar, then **Own domain** (under **Advanced**). The **Pixture Address** card shows the address your links use today.
-2. On the **Own domain** card ("Use your own domain for guest links."), click **Contact us**. Pixture sets it up with you.
-3. Once your account is unlocked, the same card asks for your domain and shows the DNS record to add at your domain provider. Add it, then click **Verify DNS**.
+1. Click **Settings** in the sidebar, then **Custom domain** (under **Advanced**). The **Pixture Address** card shows the address your links use today.
+2. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page. If your account pays by card or invoice, the card shows **Contact us** and our team adds it.
+3. Choose your address, add the one DNS record the card shows where your domain is managed, then click **Check my domain**.
 
 ![Settings Own domain with the Pixture Address card and the Own domain card's Contact us marked](/img/docs/steps/tutorials-share-page--own-domain.webp)
 
@@ -130,8 +130,7 @@ Share links use the Pixture address by default, free on every plan. Your own add
 
 | Problem | Why | Fix |
 |---|---|---|
-| The page still has the plain Pixture look | The design was not saved to this booth, or the booth's computer is not on Pix Pro | Click **Save changes** and tick this booth; put the computer on Pix Pro or an Event Pass |
-| "Saved · 1 booth skipped" | That booth's computer is not on Pix Pro | Add Pix Pro or an Event Pass to that computer, then save again |
+| The page still has the plain Pixture look | The design was not saved to this booth | Click **Save changes** and tick this booth |
 | The photos carry a Pixture watermark | The booth's computer is on Pix Starter, or its Pix Pro ran out | Put the computer on Pix Pro or an Event Pass. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
 | No GIF, Live Photo or Singles button | The switch is off in **Output Settings**, or the computer is on Pix Starter | Turn it on in Step 1 (needs Pix Pro) |
 | The QR opens but the photos are missing | The booth is offline or still uploading | The page fills in by itself once the booth is back online. See [Keep the Booth Running Offline](./keep-running-offline.md) |

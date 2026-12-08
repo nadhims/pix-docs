@@ -11,7 +11,7 @@ Customers (or guests at an event) meet your brand on the booth screen, on the pr
 
 ## Before you start
 
-- Pix Pro on the account. On Pix Starter every tool below is open to browse and try, but saving needs Pix Pro.
+- Any plan for templates, screens and the share page. Pix Starter saves them too, but its photos carry the Pixture watermark, and Brand and custom filters need Pix Pro.
 - Your logo as a PNG or SVG, up to 2 MB. A transparent background looks cleanest.
 - Template artwork as a PNG with transparent areas where photos go, under 15 MB.
 

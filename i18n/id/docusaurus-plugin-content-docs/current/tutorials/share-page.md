@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Atur Halaman Share
-description: Pilih apa yang didapat pelanggan di halaman yang dibuka dari QR code, kasih warna, link dan promo kamu, simpan ke booth-booth kamu, dan pahami berapa lama foto disimpan, apa fungsi footer Pixture dan watermark, serta cara minta domain sendiri.
+description: Pilih apa yang didapat pelanggan di halaman yang dibuka dari QR code, kasih warna, link dan promo kamu, simpan ke booth-booth kamu, dan pahami berapa lama foto disimpan, apa fungsi footer Pixture dan watermark, serta cara pasang domain sendiri.
 tags: [tutorials, sharing, share page, microsite, branding]
 ---
 
@@ -23,7 +23,7 @@ Halaman share itu satu halaman per sesi. Kalau mau satu halaman berisi semua fot
 ## Sebelum Mulai {#before-you-start}
 
 - **Paket apa saja untuk halaman share-nya.** Setiap sesi di booth yang sudah di-pairing dapat satu.
-- **Pix Pro di komputer booth untuk menyimpan desain.** Di Pix Starter kamu tetap bisa buka **Pix Design > Microsite** dan nyobain semua setelan, tapi menyimpannya butuh Pix Pro di komputer booth itu. Event Pass dihitung sebagai Pix Pro.
+- **Paket apa saja untuk mendesainnya.** Di Pix Starter kamu bisa desain halaman ini di **Pix Design > Microsite** dan menyimpannya ke booth kamu.
 - **Pix Pro di komputer booth untuk file bersih dan output tambahan.** Di Pix Starter foto di halaman share kena watermark Pixture, dan switch **Singles Upload**, **GIF Upload** dan **Live Photo Upload** gak bisa diklik.
 - **Pix Pro Yearly** cuma kalau kamu mau nyembunyiin footer **Powered by Pixture** (Langkah 5).
 
@@ -80,7 +80,7 @@ Desain halaman share disimpan per booth, jadi kamu yang pilih booth mana yang da
 2. Klik **Choose**, hapus centang booth yang mau tetap pakai desainnya sendiri, misalnya booth klien di event, lalu klik **Apply**.
 3. Klik **Save**. Pesannya bilang "Saved to N booths."
 
-Booth yang komputernya belum Pix Pro dilewati, dan pesannya nyebutin berapa yang dilewati. Kalau booth kamu cuma satu, **Save changes** langsung menyimpan.
+Kalau booth kamu cuma satu, **Save changes** langsung menyimpan.
 
 ![Jendela Save to booths dengan Choose dan Save, serta daftar booth dengan Apply](/img/docs/steps/tutorials-share-page--save-to-booths.webp)
 
@@ -97,11 +97,11 @@ Di paket lain switch-nya tetap nyala dan terkunci, dengan tulisan "Yearly plan."
 
 ## Langkah 6: Pakai domain sendiri untuk link (opsional) {#step-6-put-the-links-on-your-own-domain-optional}
 
-Link share pakai alamat Pixture secara bawaan, gratis di semua paket. Alamat sendiri, misalnya foto.bisniskamu.com, dipasang atas permintaan.
+Link share pakai alamat Pixture secara bawaan, gratis di semua paket. Alamat sendiri, misalnya foto.bisniskamu.com, adalah add-on **Custom domain**: Rp 650.000 per bulan atau Rp 5.400.000 per tahun untuk satu akun ($29.99 atau $249.99), masuk ke tagihan Pix Pro kamu.
 
-1. Klik **Settings** di sidebar, terus **Own domain** (di bawah **Advanced**). Kartu **Pixture Address** nampilin alamat yang dipakai link kamu sekarang.
-2. Di kartu **Own domain** ("Use your own domain for guest links."), klik **Contact us**. Pixture yang bantu pasang bareng kamu.
-3. Setelah akun kamu dibuka aksesnya, kartu yang sama minta domain kamu dan nampilin record DNS yang perlu ditambahkan di penyedia domain kamu. Tambahkan, terus klik **Verify DNS**.
+1. Klik **Settings** di sidebar, terus **Custom domain** (di bawah **Advanced**). Kartu **Pixture Address** nampilin alamat yang dipakai link kamu sekarang.
+2. Di kartu **Use your own domain**, klik **Use your domain** dan bayar di halaman Computers. Kalau akun kamu bayar pakai kartu atau invoice, kartunya nampilin **Contact us** dan tim kami yang pasang.
+3. Pilih alamatnya, tambahkan satu record DNS yang ditampilkan kartu di tempat domain kamu dikelola, terus klik **Check my domain**.
 
 ![Own domain di Settings dengan kartu Pixture Address dan Contact us di kartu Own domain ditandai](/img/docs/steps/tutorials-share-page--own-domain.webp)
 
@@ -130,8 +130,7 @@ Link share pakai alamat Pixture secara bawaan, gratis di semua paket. Alamat sen
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini, atau komputer booth-nya belum Pix Pro | Klik **Save changes** dan centang booth ini. Pasang Pix Pro atau Event Pass di komputernya |
-| "Saved · 1 booth skipped" | Komputer booth itu belum Pix Pro | Pasang Pix Pro atau Event Pass di komputer itu, terus simpan lagi |
+| Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini | Klik **Save changes** dan centang booth ini |
 | Foto kena watermark Pixture | Komputer booth pakai Pix Starter, atau Pix Pro-nya sudah habis | Pasang Pix Pro atau Event Pass di komputernya. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
 | Gak ada tombol GIF, Live Photo atau Singles | Switch-nya mati di **Output Settings**, atau komputernya pakai Pix Starter | Nyalakan di Langkah 1 (butuh Pix Pro) |
 | QR-nya kebuka tapi fotonya belum ada | Booth lagi offline atau masih upload | Halamannya keisi sendiri begitu booth online lagi. Lihat [Booth Tetap Jalan Saat Offline](./keep-running-offline.md) |

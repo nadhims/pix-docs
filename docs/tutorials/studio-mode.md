@@ -21,7 +21,7 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 
 ## Before You Start
 
-- **Pix Pro.** You can try the UI Editor on Pix Starter, but saving a project needs Pix Pro.
+- **Pix Pro.** Studio mode needs a UI project in Studio mode, so Pix Pro. See [Feature Comparison](../pricing/feature-comparison.md).
 - **Pixture Photobooth 1.1.98 or newer** on the booth. An older booth runs the normal photo session until it updates.
 - **A print template assigned to the booth.** Its number of photo slots is the fewest shots a customer can end with. See [Design a Print Template](./design-a-print-template.md).
 - Optional: a remote shutter, foot switch or presenter clicker plugged into the booth computer.

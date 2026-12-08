@@ -191,7 +191,7 @@ A Pix AI preset is a saved look chosen under **Pix Design > Pix AI** and assigne
 
 ### Pix Design
 
-The design studio in the dashboard: the Template Editor for prints, the UI Editor for booth screens, filters and overlays, the Microsite for the share page, and Pix AI looks. Open to try on Pix Starter; saving your own designs needs Pix Pro.
+The design studio in the dashboard: the Template Editor for prints, the UI Editor for booth screens, filters and overlays, the Microsite for the share page, and Pix AI looks. Open on Pix Starter: design and save your own templates and screens.
 
 ### Pixture Photobooth
 
@@ -199,11 +199,11 @@ The Pixture Photobooth app installed on the booth PC, for Mac and Windows. It ru
 
 ### Pix Pro
 
-The paid tier, bought per computer, monthly or yearly. An Event Pass gives 24 hours of it. Clean photos and prints, unlimited templates and UI projects, saving in Pix Design and Marketing Studio, payments at the booth. An account is Pix Pro while any computer has it.
+The paid tier, bought per computer, monthly or yearly. An Event Pass gives 24 hours of it. Clean photos and prints, unlimited templates and UI projects, Marketing Studio, payments at the booth. An account is Pix Pro while any computer has it, and for 30 days after you buy an Event Pass you have not used yet.
 
 ### Pix Starter
 
-The free tier. One computer, watermarked photos and prints, no Payment screen. It comes with two ready-made templates and the default screen design. Pix Design is open to try, but creating or saving your own designs needs Pix Pro. Marketing Studio needs Pix Pro.
+The free tier. One computer, watermarked photos, prints, GIFs and videos, no Payment screen. It comes with two templates and one screen design, and Pix Design saves your own. Sharing is included, watermarked. Marketing Studio needs Pix Pro.
 
 ### Pixture
 

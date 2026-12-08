@@ -80,17 +80,17 @@ Titled **Billing & Payment**, in three blocks: the subscription state ("Subscrip
 | **Menu Access PIN** | 4 to 8 digits that lock the operator menu on every booth: **Set PIN** or **Disable PIN**. A single booth can override it on its Settings tab |
 | **Session** | **Sign Out** |
 
-## Own Domain
+## Custom Domain {#own-domain}
 
-**Settings > Own domain** shows the **Pixture Address** your share links use. It is free on every plan.
+**Settings > Custom domain** shows the **Pixture Address** your share links use. It is free on every plan.
 
-To put your share links on your own domain, such as photos.yourbusiness.com, click **Contact us**. The price depends on the domain, so we set it up with you. Once your account is unlocked, the same card shows a box for your domain:
+To put your share links on your own domain, such as photos.yourbusiness.com, use the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 per month or Rp 5.400.000 per year), on your Pix Pro bill. You connect a domain you already own.
 
-1. Enter your domain and click **Save Domain**.
-2. At your domain provider, create a **CNAME** record pointing to `pixapp.id`. The card shows the exact name and target.
-3. Click **Verify DNS**. DNS changes can take up to 48 hours. Once it shows **Verified**, new share links use your domain.
+1. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page.
+2. Choose the address for your guest links and click **Continue**.
+3. Add the one DNS record the card shows where your domain is managed, then click **Check my domain**. New records can take up to 30 minutes to show.
 
-**Remove** goes back to the Pixture Address.
+If your account pays Pix Pro by card or by invoice, the card shows **Contact us** instead, and our team adds the add-on for you.
 
 To also hide the **Powered by Pixture** footer, see [Pixture Footer](./pix-design/brand.md#pixture-footer).
 

@@ -22,7 +22,7 @@ Cuma mau warna dan logo kamu ada di mana-mana tanpa mendesain setiap layar? Atur
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Paket:** Pix Pro atau free trial. Pix Starter bisa buka UI Editor dan nyobain semuanya, tapi bikin project atau menyimpan butuh Pix Pro.
+- **Paket:** apa saja. Pix Starter bisa edit dan simpan satu desain layarnya; project baru butuh Pix Pro atau free trial.
 - **Orientasi layar booth kamu:** Landscape (1920 x 1080) atau Portrait (1080 x 1920). Orientasi gak bisa diubah setelah project dibuat.
 - **Booth** yang sudah di-pairing dengan aplikasi Pixture Photobooth, untuk nge-tes desainnya. Lihat [Bikin Booth dari Nol](./set-up-a-booth.md).
 
@@ -152,7 +152,7 @@ Kalau coin acceptor atau card reader memulai sesi dengan menekan F13, centang **
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| **Save** membuka modal Pix Pro | Akunnya di Pix Starter | Mulai free trial atau beli Pix Pro |
+| **New Project** bertuliskan **Upgrade to Create** | Pix Starter cuma punya satu desain layar | Mulai free trial atau beli Pix Pro |
 | Satu layar gak pernah muncul di booth | **Enabled in session flow** mati untuk halaman itu; untuk Payment Screen, **Payment on this booth** mati atau komputernya di Pix Starter | Nyalakan halamannya; cek tab Pricing di booth |
 | Booth masih nampilin desain lama | Project-nya belum dipasang ke booth itu | Booth > tab **UI Project**, pilih project, **Save** |
 | Booth dengan project Studio masih jalanin sesi foto biasa | Aplikasi Pixture Photobooth di booth lebih lama dari 1.1.98; halaman booth-nya nampilin peringatan untuk update. Booth yang lebih lama tetap jalanin sesi foto biasa sampai di-update | Update aplikasinya dari menu operator (**Check for Updates**) |

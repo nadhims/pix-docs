@@ -59,7 +59,7 @@ The footer is on by default. It covers the share page and album, the AI photo pa
 On every other plan (Pix Pro Monthly, an Event Pass, the free trial or Pix Starter) the switch stays on and is locked, with "Yearly plan." and a **Go yearly** link to the Computers page. If your account stops having Pix Pro Yearly, the footer comes back on its own. Your choice is kept, so it hides again when you go back to yearly.
 
 :::info
-Want your share links on your own domain too, such as photos.yourbusiness.com? See [Own Domain](../settings.md#own-domain).
+Want your share links on your own domain too, such as photos.yourbusiness.com? See [Custom Domain](../settings.md#own-domain).
 :::
 
 ## Where Your Brand Shows Up

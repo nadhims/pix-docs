@@ -28,15 +28,16 @@ Your account is **Pix Starter** while no computer has Pix Pro. On Pix Starter:
 
 - The Pixture Photobooth app runs on **one computer**. Pairing a second computer is refused at the pairing code. Replacing the computer on a booth that already has one still works.
 - Every photo, print, GIF and video carries the **Pixture watermark**.
-- You get two ready-made 4x6 print templates and the default screen design. Pix Design is open to try every tool; creating a new project or saving needs Pix Pro, and the button reads **Upgrade to Create**.
+- You get two print templates and one screen design. Pix Design is open: design and save your own.
+- Sharing works, watermarked: the QR code, the share page, the Microsite and soft files.
 - The booth **skips the Payment screen**. Every photo session is free.
 - **Marketing Studio** is not shown in the sidebar.
 
-The moment one computer holds Pix Pro, through a subscription, a running Event Pass or the free trial, the whole account is **Pix Pro**: unlimited templates and screen designs, no watermark, payments, Marketing Studio. A computer beyond what your subscription covers stays paired but is blocked from starting sessions until you deactivate another computer or add a computer.
+The moment one computer holds Pix Pro, through a subscription, a running Event Pass or the free trial, the whole account is **Pix Pro**: unlimited templates and screen designs, no watermark, payments, Marketing Studio. An Event Pass you have not used yet opens the same dashboard features for 30 days after you buy it. A computer beyond what your subscription covers stays paired but is blocked from starting sessions until you deactivate another computer or add a computer.
 
 ## Try Pix Pro Free for 3 Days
 
-Every account can start one free trial: 3 days of Pix Pro on one computer, no card needed, and nothing is charged when it ends. It unlocks no Pixture watermark on prints and soft files, unlimited templates, Pix Design, and Frame Lab, Marketing Studio and every Pro feature.
+Every account can start one free trial: 3 days of Pix Pro on one computer, no card needed, and nothing is charged when it ends. It unlocks no Pixture watermark on prints and soft files, unlimited templates, payments, Frame Lab and Marketing Studio. Like an Event Pass, it does not publish a Website or hide the Pixture footer. It does not start by itself: you start it.
 
 1. When the trial is still unused and no Pix Pro or Event Pass is waiting for the computer, the **Pair a computer** popup can offer it first, on a card that reads **You have a 3-day free trial**. Click **Start free trial** and the code that follows carries a **Free trial ready for this computer** chip. **Later** closes the card without using the trial, and **Pair without the trial** (on a booth) gives a plain code.
 

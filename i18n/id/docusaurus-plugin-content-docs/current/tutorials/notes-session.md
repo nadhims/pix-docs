@@ -35,7 +35,7 @@ Kurang cocok kalau antrean panjang dan setiap detik berharga, misalnya Sabtu ram
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Booth yang jalan di Pix Pro.** Di Kiosk, menyimpan desain layar di Pix Design butuh Pix Pro. Di event, setiap komputer butuh Pix Pro atau Event Pass.
+- **Di event, Pix Pro atau Event Pass di setiap komputer.** Di Kiosk, Decor diatur di desain layar, yang bisa disimpan di paket apa saja.
 - **Pixture Photobooth di komputer booth:**
   - 1.2.39 atau lebih baru buat mengetik di pesan (booth yang lebih lama cuma nampilin pena).
   - 1.2.45 atau lebih baru buat **Decor template** di Kiosk (Langkah 3).
