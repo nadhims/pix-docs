@@ -22,7 +22,7 @@ This screen belongs to one event. For a booth that runs on its own day after day
 
 - **An event** created in **Events**, with its modes picked. See [Run an Event](./run-an-event.md).
 - **Plan:** you can design the start screen on any plan. To run the event, each computer needs Pix Pro or an Event Pass.
-- **Booth app:** Pixture Photobooth 1.2.57 or newer shows the **Light** default look (bright studio paper, Outfit type, sharp corners on photos), Event Decor with stickers, and AI photo review. Booths older than 1.2.57 automatically fall back to Darkroom so live events never break. Booths on 1.2.44 or newer show the Darkroom look, Gradient backgrounds, the **Templates** start and the lock in the timer. The event page names any booth that needs an update.
+- **Booth app:** Pixture Photobooth 1.2.61 or newer shows the **Light** default look (bright studio paper, Outfit type, sharp corners on photos), Event Decor with stickers, and AI photo review. Booths older than 1.2.61 automatically fall back to Darkroom so live events never break. Booths on 1.2.44 or newer show the Darkroom look, Gradient backgrounds, the **Templates** start and the lock in the timer. The event page names any booth that needs an update.
 - **Templates** on the event if you offer **Photo**, **Studio** or **Decor**: their buttons stay hidden until the event has a template.
 
 ## Prepare
@@ -105,7 +105,7 @@ Booths on the event pick up the new look for their next session: a booth waiting
 | Problem | Why | Fix |
 |---|---|---|
 | The Photo, Studio or Decor button does not show | The event has no template yet | Add a template on the event's **Template** tab |
-| A Light event shows Darkroom on a booth | The booth runs Pixture Photobooth older than 1.2.57 (it falls back to Darkroom automatically so live events never break) | Update the app on that booth to 1.2.57 or newer |
+| A Light event shows Darkroom on a booth | The booth runs Pixture Photobooth older than 1.2.61 (it falls back to Darkroom automatically so live events never break) | Update the app on that booth to 1.2.61 or newer |
 | A booth shows an older look | The booth runs Pixture Photobooth 1.2.43 or older | Update the app on that booth |
 | The changes do not show on a booth | The booth is in the middle of a session, or the design was not saved | Click **Save**; the booth picks it up when the session ends |
 | The words are hard to read on the photo | The background is too bright or busy | Raise **Darken** and **Blur**, or set the text colour to **Auto** |

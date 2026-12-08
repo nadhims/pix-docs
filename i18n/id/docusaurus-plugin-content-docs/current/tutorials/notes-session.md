@@ -39,7 +39,7 @@ Kurang cocok kalau antrean panjang dan setiap detik berharga, misalnya Sabtu ram
 - **Pixture Photobooth di komputer booth:**
   - 1.2.39 atau lebih baru buat mengetik di pesan (booth yang lebih lama cuma nampilin pena).
   - 1.2.56 atau lebih baru buat tab **Draw**, **Aa**, dan **Stickers** di project Light.
-  - 1.2.57 atau lebih baru buat **Event Decor** di event Light (stiker, roda warna, dan alur setelah Filter di Photo dan Studio).
+  - 1.2.61 atau lebih baru buat **Event Decor** di event Light (stiker, roda warna, dan alur setelah Filter di Photo dan Studio).
   - 1.2.45 atau lebih baru buat **Decor template** di Kiosk (Langkah 3).
   - 1.2.48 atau lebih baru buat **Move drawing** dan **Turn text**.
 - **Minimal satu template cetak** di booth atau event: Decor ngambil foto dulu, sama seperti Photo.
@@ -67,7 +67,7 @@ Lewati Langkah 1 dan 2 kalau project atau event kamu pakai tampilan Light.
 </TabItem>
 <TabItem value="event" label="Event">
 
-Event Light baru mulai dengan **Event Decor** menyala dari awal, jalan setelah Filter di mode **Photo** maupun **Studio** (Pixture Photobooth 1.2.57 atau lebih baru).
+Event Light baru mulai dengan **Event Decor** menyala dari awal, jalan setelah Filter di mode **Photo** maupun **Studio** (Pixture Photobooth 1.2.61 atau lebih baru).
 
 1. Buka **Events**, buka event kamu, lalu ke tab **Setup**.
 2. Di **Decorate**, pilih **The print** (tamu mendekorasi langsung di cetakan fotonya) atau **Its own template** (template Decor tersendiri yang dipilih di Langkah 3).
@@ -214,7 +214,7 @@ Jalankan sesi seperti pelanggan: pilih **Decor** (atau **Photo**, kalau pakai pi
 2. **Baris font** di atas pesan: tap font buat mengganti font teks yang dipilih. Warna dan slider ukuran juga berlaku buat teks.
 3. **Turn text** (1.2.48): geser pegangan bulat di bawah teks yang dipilih buat memutarnya. Kalau sudah hampir datar atau tegak, teksnya langsung lurus.
 4. **Move drawing** (1.2.48, ikon empat panah): geser di atas pesan buat memindahkan seluruh gambar, pena dan teks sekaligus, misalnya kalau tulisannya kepepet di pinggir.
-5. **Stickers** (project Light 1.2.56+, event Light 1.2.57+): buka tab **Stickers** dan ketuk stiker buat menambahnya. Seret buat menggeser. Handle kanan atas memutar, handle kanan bawah mengubah ukuran, dan tanda silang menghapusnya.
+5. **Stickers** (project Light 1.2.56+, event Light 1.2.61+): buka tab **Stickers** dan ketuk stiker buat menambahnya. Seret buat menggeser. Handle kanan atas memutar, handle kanan bawah mengubah ukuran, dan tanda silang menghapusnya.
 6. **Done**: di event tulisannya **Skip** selama pesannya masih kosong. Kalau gak ada yang ditulis, sesi lanjut tanpa pesan. Kalau waktunya habis, booth lanjut sendiri.
 
 ![Layar pesan dengan Text tool, baris font, Turn text, Move drawing dan Done ditandai](/img/docs/steps/tutorials-notes-session--write-a-note.webp)
@@ -249,7 +249,7 @@ Penanya ada **Pen**, **Marker**, **Pencil** dan **Highlighter**, di samping **Er
 | Orang menulis di atas foto mereka | Template Kiosk gak punya **Decor area** | Tambahkan pakai **+ Add decor area**, atau pakai **Decor template** |
 | Kiosk gak pakai Decor template | Aplikasi booth lebih lama dari 1.2.45, template-nya gak ada di tab **Templates** booth, atau desain booth gak punya Decor | Update booth, pasang template-nya, dan cek desainnya mencentang **Decor** |
 | Gak ada yang dicetak setelah sesi Decor | Pilihan **Decor button, not printed** yang aktif | Pilihan itu memang gak pernah mencetak. Pilih yang dicetak |
-| Gak ada **Stickers** atau Event Decor Light di booth event | Aplikasi booth lebih lama dari 1.2.57 (booth lama otomatis balik ke Darkroom) | Update booth ke 1.2.57 atau lebih baru |
+| Gak ada **Stickers** atau Event Decor Light di booth event | Aplikasi booth lebih lama dari 1.2.61 (booth lama otomatis balik ke Darkroom) | Update booth ke 1.2.61 atau lebih baru |
 | Font sendiri gak muncul | File-nya terlalu besar atau bukan file font | Pakai WOFF2, WOFF, TTF atau OTF, maksimal 4 MB |
 
 ## Terkait {#related}

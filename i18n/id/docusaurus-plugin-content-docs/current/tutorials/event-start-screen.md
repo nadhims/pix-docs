@@ -22,7 +22,7 @@ Layar ini milik satu event. Untuk booth yang jalan sendiri tiap hari (booth Kios
 
 - **Event** yang sudah dibuat di **Events**, dengan mode yang sudah dipilih. Lihat [Jalankan Event](./run-an-event.md).
 - **Paket:** layar start bisa kamu desain di paket apa saja. Untuk menjalankan event, setiap komputer butuh Pix Pro atau Event Pass.
-- **Aplikasi booth:** Pixture Photobooth 1.2.57 atau lebih baru nampilin tampilan bawaan **Light** (kertas studio cerah, font Outfit, foto bersudut tajam), Event Decor dengan stiker, dan konfirmasi foto AI. Booth di bawah 1.2.57 otomatis balik ke Darkroom supaya event yang sedang jalan gak pernah terganggu. Booth 1.2.44 atau lebih baru nampilin look Darkroom, background Gradient, start **Templates** dan gembok di dalam timer. Halaman event menyebut booth mana yang perlu di-update.
+- **Aplikasi booth:** Pixture Photobooth 1.2.61 atau lebih baru nampilin tampilan bawaan **Light** (kertas studio cerah, font Outfit, foto bersudut tajam), Event Decor dengan stiker, dan konfirmasi foto AI. Booth di bawah 1.2.61 otomatis balik ke Darkroom supaya event yang sedang jalan gak pernah terganggu. Booth 1.2.44 atau lebih baru nampilin look Darkroom, background Gradient, start **Templates** dan gembok di dalam timer. Halaman event menyebut booth mana yang perlu di-update.
 - **Template** di event kalau kamu nawarin **Photo**, **Studio** atau **Decor**: tombol mode itu tetap tersembunyi sampai event punya template.
 
 ## Persiapan {#prepare}
@@ -105,7 +105,7 @@ Booth di event ini ngambil tampilan baru untuk sesi berikutnya: booth yang lagi 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Tombol Photo, Studio atau Decor gak muncul | Event belum punya template | Tambahkan template di tab **Template** event |
-| Event Light tampil Darkroom di booth | Booth jalan di Pixture Photobooth lebih lama dari 1.2.57 (otomatis balik ke Darkroom supaya event live gak terganggu) | Update aplikasinya ke 1.2.57 atau lebih baru |
+| Event Light tampil Darkroom di booth | Booth jalan di Pixture Photobooth lebih lama dari 1.2.61 (otomatis balik ke Darkroom supaya event live gak terganggu) | Update aplikasinya ke 1.2.61 atau lebih baru |
 | Satu booth nampilin tampilan lama | Booth-nya jalan di Pixture Photobooth 1.2.43 atau lebih lama | Update aplikasinya di booth itu |
 | Perubahan gak muncul di booth | Booth lagi di tengah sesi, atau desainnya belum disimpan | Klik **Save**; booth ngambil desainnya begitu sesi selesai |
 | Tulisannya susah dibaca di atas foto | Background-nya terlalu terang atau ramai | Naikkan **Darken** dan **Blur**, atau atur warna teks ke **Auto** |
