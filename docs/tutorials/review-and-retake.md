@@ -22,7 +22,7 @@ Retake does not apply to Studio sessions in the same way: there customers keep o
 
 ## Before You Start
 
-- **For a booth:** a UI project from Pix Design on the booth. Saving a project needs **Pix Pro**.
+- **For a booth:** a UI project from Pix Design on the booth. You can save one on any plan.
 - **For an event:** an event with a Photo, Decor or Mingle mode. Every computer on an event needs Pix Pro or an **Event Pass**.
 - **Pixture Photobooth 1.2.6 or newer** for the Adjust your photos screen.
 

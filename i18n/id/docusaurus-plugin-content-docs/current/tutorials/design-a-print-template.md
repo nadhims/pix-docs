@@ -20,7 +20,7 @@ Yang kamu butuhkan desain layar booth (tombol dan background yang di-tap pelangg
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Paket:** Pix Pro atau free trial untuk bikin dan simpan template sendiri. Di Pix Starter kamu dapat dua template siap pakai (Classic Black dan Classic White) dan bisa nyobain semua tool di editor, tapi nyimpan template baru butuh Pix Pro (lihat [Tips](#tips)).
+- **Paket:** apa saja. Di Pix Starter kamu dapat dua template siap pakai (Classic Black dan Classic White) dan bisa desain dan simpan template sendiri, maksimal dua template. Pix Pro atau free trial gak ada batasnya (lihat [Tips](#tips)).
 - **Aplikasi desain yang bisa export PNG transparan:** Photoshop, Affinity, Figma, Canva, GIMP atau sejenisnya.
 - **Kertas kamu:** tahu kertas apa yang dipasang di printer (4x6, strip 2x6 dari potongan 4x6, 6x8 dan seterusnya).
 
@@ -143,7 +143,7 @@ Untuk masang nanti, buka menu kartu di **Template Projects** dan pilih **Assign 
 - **Cek urutan slot sebelum menyimpan.** Slot 1 dapat foto pertama. Kalau layout kamu dibaca dengan urutan lain selain baris per baris, atur ulang atau gambar ulang slotnya.
 - **2 inch cut dan Triple strip:** atur **Print format** di tab [Pricing](../dashboard/booth-pricing.md) booth, biar booth nampilin jumlah cetakan yang benar ke pelanggan.
 - **Category** di template jadi tombol di layar Templates booth, praktis kalau booth nawarin banyak desain. Lihat [Folder dan Kategori](../dashboard/pix-design/folders-and-collections.md).
-- **Di Pix Starter:** **Upgrade to Create** dan **Save** membuka jendela "Pix Pro keeps your work" dengan **Not now**, **Start free trial** dan **Buy Pix Pro**.
+- **Di Pix Starter:** begitu ada dua template, **Upgrade to Create** membuka jendela "Pix Pro keeps your work" dengan **Not now**, **Start free trial** dan **Buy Pix Pro**.
 
 ## Kalau Ada Masalah {#troubleshooting}
 

@@ -15,12 +15,12 @@ The **UI Editor** is where you design what customers see on the booth. A design 
 
 ![UI Projects list showing a Client projects folder with three project cards, Manage UI Project and New Project](/img/docs/pix-design-ui-projects.webp)
 
-- **New Project** creates a project (on Pix Starter the button reads **Upgrade to Create**).
+- **New Project** creates a project (on Pix Starter, which holds one screen design, the button reads **Upgrade to Create**).
 - **Manage UI Project** lists booths and jumps to a booth's UI Project tab.
 - **New Folder** in the left column groups projects, for example by client or venue. Tick cards, or **Select All**, then **Move to** files them; **All Projects** always shows everything.
 - The card menu offers **Duplicate**, **Rename**, **Assign to booths**, **Add frame template to this project** (attaches a print template to the project) and **Delete**.
 
-On Pix Starter a banner explains that you can try the UI editor freely, but saving a project needs Pix Pro.
+On Pix Starter you can edit and save your screen design.
 
 ## Creating a Project
 
@@ -270,7 +270,7 @@ Every block has a position and size, a corner radius (0 by default), and, where 
 
 ## Saving and Publishing
 
-**Save** publishes the design and the toolbar shows "Saved". Booths running the project pick up the design on their next idle refresh, usually within seconds, without a restart; a photo session in progress finishes on the old design. On Pix Starter every tool works, but **Save** needs Pix Pro (see [Pix Design Overview](./overview.md)).
+**Save** publishes the design and the toolbar shows "Saved". Booths running the project pick up the design on their next idle refresh, usually within seconds, without a restart; a photo session in progress finishes on the old design. Saving works on every plan (see [Pix Design Overview](./overview.md)).
 
 ## Assigning to Booths
 

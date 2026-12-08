@@ -56,7 +56,7 @@ Match the orientation to the booth's camera framing: a landscape booth needs a l
 
 ## Pix Starter
 
-Both pages open on Pix Starter, but saving in Pix Design needs Pix Pro, so uploading a filter or an overlay is a Pix Pro action. The built-in filters are available to every booth.
+Both pages open on Pix Starter. Uploading your own .cube filter needs Pix Pro. The built-in filters are available to every booth.
 
 ## Related
 

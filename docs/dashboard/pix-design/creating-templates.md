@@ -12,7 +12,7 @@ A print template is the layout a customer's photos land in: the 4x6" print, the 
 ## Before You Start
 
 - A PNG of your design at the print size you want (see [Preparing the PNG](#preparing-the-png)). The file can be up to 30 MB.
-- Pix Pro on your account. On Pix Starter the editor opens and you can try everything, but creating a new project needs Pix Pro; see [Pix Design Overview](./overview.md).
+- Any plan. Pix Starter holds two templates; Pix Pro has no limit. See [Pix Design Overview](./overview.md).
 
 ## The Template Projects List
 
@@ -25,7 +25,7 @@ A print template is the layout a customer's photos land in: the 4x6" print, the 
 - Each card carries a booth count badge, such as "20 booths", so you can see where a design is in use. The card menu offers **Rename**, **Assign to booths** and **Delete**.
 - **Delete** asks you to type DELETE. If booths still use the template, a second step lists them ("In use on ...") and offers **Unassign & delete**, which removes it from those booths and deletes it in one go.
 - **Manage Template** picks a booth and opens that booth's template list in a window on this page.
-- **New Project** starts a template. On Pix Starter the header reads **2 / 2** and the button reads **Upgrade to Create**, as in the screenshot above; the two ready-made templates, Classic Black and Classic White, come with every account.
+- **New Project** starts a template. On Pix Starter, once you have two templates, the header reads **2 / 2** and the button reads **Upgrade to Create**, as in the screenshot above; the two ready-made templates, Classic Black and Classic White, come with every account.
 
 ## Preparing the PNG
 

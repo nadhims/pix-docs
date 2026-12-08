@@ -20,7 +20,7 @@ Need a booth screen design (the buttons and backgrounds customers tap), not a pr
 
 ## Before You Start
 
-- **Plan:** Pix Pro or the free trial to create and save your own templates. On Pix Starter you get two ready-made templates (Classic Black and Classic White) and can try every tool in the editor, but saving a new one needs Pix Pro (see [Tips](#tips)).
+- **Plan:** any. On Pix Starter you get two ready-made templates (Classic Black and Classic White) and can design and save your own, up to two templates. Pix Pro or the free trial has no limit (see [Tips](#tips)).
 - **A design tool that exports PNG with transparency:** Photoshop, Affinity, Figma, Canva, GIMP or similar.
 - **Your paper:** know what your printer loads (4x6, 2x6 strips cut from 4x6, 6x8 and so on).
 
@@ -143,7 +143,7 @@ To assign later, open the card's menu on **Template Projects** and choose **Assi
 - **Check slot order before saving.** Slot 1 gets the first photo. If your layout reads in a different order than row by row, rearrange or redraw the slots.
 - **2 inch cut and Triple strip:** set **Print format** on the booth's [Pricing](../dashboard/booth-pricing.md) tab, so the booth shows customers the right number of prints.
 - **Categories** on templates become buttons on the booth's Templates screen, handy when a booth offers many designs. See [Template Categories](../dashboard/pix-design/folders-and-collections.md).
-- **On Pix Starter:** **Upgrade to Create** and **Save** open the "Pix Pro keeps your work" window with **Not now**, **Start free trial** and **Buy Pix Pro**.
+- **On Pix Starter:** at two templates, **Upgrade to Create** opens the "Pix Pro keeps your work" window with **Not now**, **Start free trial** and **Buy Pix Pro**.
 
 ## Troubleshooting
 

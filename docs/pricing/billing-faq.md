@@ -78,7 +78,7 @@ US dollars internationally, rupiah in Indonesia. The currency follows your locat
 
 ## How does the free trial work?
 
-Once per account: 3 days of Pix Pro on one computer, no card. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (on an event computer, **Start free 3-day trial** at **Start Booth**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
+Once per account: 3 days of Pix Pro on one computer, no card. It does not start by itself. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (on an event computer, **Start free 3-day trial** at **Start Booth**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
 
 ## Can I pair a second computer on Pix Starter?
 
@@ -91,6 +91,10 @@ Every computer on your subscription is already active. On **Computers**, unlink 
 ## Can I buy Event Passes ahead of an event?
 
 Yes. Tap **Buy Event Passes** on the **Event Passes** card of the **Computers** page, or pick **Event Pass** under **Add computer**. Buy as many as you need. They wait in your account and the card shows how many are unused. On the day, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?", or open the operator menu on each computer and tap **Use an Event Pass on this computer**. The 24 hours start from that moment.
+
+## Does an unused Event Pass expire?
+
+No. An Event Pass waits in your account until you use it. For the first 30 days after you buy it, an unused Event Pass also opens the Pix Pro features in the dashboard, so you can set up designs and prices before the event.
 
 ## Is there a limit on how many sessions or photos I can take at an event?
 
@@ -114,7 +118,7 @@ Yes, on **Pix Pro Yearly**. Turn off **Show on guest pages** under **Pix Design 
 
 ## Can I use my own domain for share links?
 
-Yes, on request. Open **Settings > Own domain** and click **Contact us**. The price depends on the domain. See [Own Domain](../dashboard/settings.md#own-domain).
+Yes, with the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 per month or Rp 5.400.000 per year), on your Pix Pro bill. Open **Settings > Custom domain** and click **Use your domain**. See [Custom Domain](../dashboard/settings.md#own-domain).
 
 ## Related
 

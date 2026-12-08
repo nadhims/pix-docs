@@ -22,7 +22,7 @@ Di sesi Studio, Retake jalan agak beda: pelanggan simpan atau buang tiap foto, l
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Untuk booth:** UI project dari Pix Design yang sudah dipasang di booth. Nyimpan project butuh **Pix Pro**.
+- **Untuk booth:** UI project dari Pix Design yang sudah dipasang di booth. Bisa disimpan di paket apa saja.
 - **Untuk event:** event dengan mode Photo, Decor atau Mingle. Setiap komputer di event butuh Pix Pro atau **Event Pass**.
 - **Pixture Photobooth 1.2.6 atau lebih baru** untuk layar Adjust your photos.
 

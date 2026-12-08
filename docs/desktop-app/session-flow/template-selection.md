@@ -34,7 +34,7 @@ The booth's Templates tab marks one of the assigned designs with a **Default** b
 - **Pix Starter**: up to 2 templates, and the output carries the Pixture watermark.
 - **Pix Pro** (subscription, Event Pass or trial): unlimited templates.
 
-On Pix Starter you can open the template editor and try any design, but saving needs Pix Pro. See [Plans](../../pricing/plans.md).
+On Pix Starter you can design and save your own templates in the template editor, up to two. See [Plans](../../pricing/plans.md).
 
 ## During an Event
 

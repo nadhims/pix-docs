@@ -19,7 +19,7 @@ Newspaper adalah mode booth untuk booth kiosk, dengan template khusus. Mode ini 
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Pix Pro.** Nyimpan template dan UI project butuh Pix Pro.
+- **Pix Pro.** Newspaper butuh template dan UI project sendiri, lebih dari dua template dan satu desain layar di Pix Starter.
 - **Pixture Photobooth 1.2.19 atau lebih baru.** Booth yang lebih lama jalanin desainnya sebagai photobooth biasa.
 - **Layar portrait.** Layar Newspaper cuma portrait (1080×1920).
 - **Printer yang bisa nyetak ukuran kertas yang kamu desain.** A3 adalah ukuran yang disarankan untuk template koran, tapi ukuran apa pun bisa.

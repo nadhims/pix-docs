@@ -35,7 +35,7 @@ Not worth it when the queue is long and every second counts, for example a busy 
 
 ## Before You Start
 
-- **A plan that runs the booth on Pix Pro.** On a Kiosk, saving a screen design in Pix Design needs Pix Pro. At an event, every computer needs Pix Pro or an Event Pass.
+- **At an event, Pix Pro or an Event Pass on every computer.** On a Kiosk, Decor is set in the screen design, which you can save on any plan.
 - **Pixture Photobooth on the booth computer:**
   - 1.2.39 or newer to type (an older booth shows the pens only).
   - 1.2.56 or newer for the **Draw**, **Aa** and **Stickers** tabs on a Light project.

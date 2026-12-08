@@ -74,7 +74,7 @@ Two computers cannot be paired to the same booth at once. Pairing a new one take
 
 - **Pix Starter runs one computer.** Once one booth has a paired computer, **Pair a computer** on a second booth says "Pix Starter runs on one computer: Add Pix Pro to pair a second computer." with **Buy Pix Pro** and **Manage computers**. It does not offer the free trial there. Add Pix Pro or an Event Pass first.
 - **Pix Pro with every computer in use.** The popup says "All N computers are in use: Unlink one, or add another computer to your subscription." with **Manage computers** and **Get Pix Pro**. Unlink a computer on the [Computers](./billing.md) page, or add a computer there, then pair again. If you hold an unused Event Pass, the computer pairs anyway and waits, blocked, until you use the Event Pass on it at the booth.
-- **Event booths** are never refused or blocked: they run watermarked outside a live event and the event covers them on the day. See [Events](./events.md).
+- **Event booths** are never refused at pairing. An event computer never runs watermarked: it starts sessions only once it has an Event Pass or Pix Pro. See [Events](./events.md).
 
 :::caution Pix Pro never moves from the booth
 Taking Pix Pro off one computer and giving it to another happens only on the dashboard: **Unlink** the first, and the next computer you pair picks it up. The booth's operator menu can use an Event Pass, but only for the computer it runs on.

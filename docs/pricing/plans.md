@@ -9,17 +9,20 @@ tags: [pricing, plans, starter, event-pass, pix-pro]
 
 Pixture is priced per computer, not per account. Booths are free profiles: create as many as you like in the Pixture dashboard. What you pay for is Pix Pro on each computer that runs the Pixture Photobooth app.
 
-Your account is **Pix Starter** while no computer has Pix Pro, and **Pix Pro** the moment one does, whether through a subscription, a running Event Pass or the free trial. You buy and manage everything on the **Computers** page of the dashboard.
+Your account is **Pix Starter** while no computer has Pix Pro, and **Pix Pro** the moment one does, whether through a subscription, a running Event Pass or the free trial. An Event Pass you have not used yet also opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can prepare. You buy and manage everything on the **Computers** page of the dashboard.
 
 ## Pix Starter (free)
 
 Pix Starter is for trying Pixture and for booths that do not charge customers.
 
 - **One computer.** Pairing a second computer is refused at the pairing code. Replacing the computer on a booth that already has one still works.
-- **Watermarked output.** Every photo and every print carries the Pixture watermark.
-- **Unlimited booth profiles**, two ready-made print templates and the default screen design.
-- **Pix Design is open to try.** Creating or saving your own designs needs Pix Pro; the dashboard offers **Start free trial** or **Buy Pix Pro** when you try. Marketing Studio needs Pix Pro.
-- **No payment screen.** Every photo session is free and the booth skips the Payment screen.
+- **Watermarked output.** Every photo, print, GIF and video carries the Pixture watermark.
+- **Unlimited booth profiles**, two print templates and one screen design.
+- **Pix Design is open.** Design and save your own templates and screens.
+- **Sharing is included**, watermarked: the QR code, the share page, the Microsite and soft files.
+- **Free on every plan:** Booth Health, Gallery, Transactions, team roles and the Pixture Manager phone app.
+- **No payments.** Every photo session is free and the booth skips the Payment screen. No packages or vouchers.
+- **Not included:** Promo, Frame Lab, Email my photos, publishing a Website, Queue line, custom .cube filters, Brand, Finance Partners and Statements, and the action tools of the AI connector. Marketing Studio is not in the sidebar.
 
 You do not even need an account to try the booth: install the Pixture Photobooth app and tap **Try it without an account** on the login screen. It runs with built-in frames and screens, watermarked, without cloud sharing.
 
@@ -27,7 +30,9 @@ You do not even need an account to try the booth: install the Pixture Photobooth
 
 **$5 or Rp 85.000.** 24 hours of Pix Pro on one computer. The 24 hours start only when you use the Event Pass at the booth.
 
-- Buy any time, in any quantity, at a flat price. Unused Event Passes wait in your account; the **Event Passes** card on the Computers page shows "N unused".
+- Same features as Pix Pro, except two: publishing a Website needs Pix Pro Monthly or Yearly, and hiding the Pixture footer needs Pix Pro Yearly.
+- Buy any time, in any quantity, at a flat price. Unused Event Passes wait in your account; the **Event Passes** card on the Computers page shows "N unused". An unused Event Pass never expires.
+- An Event Pass you have not used yet opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can set up designs and prices before the event.
 - Use one at the booth: on an event, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?". Any other time, open the operator menu and tap **Use an Event Pass on this computer**. A computer paired while you hold unused Event Passes stays blocked until you use one on it.
 - While it runs, the booth shows a badge "Event Pass until HH:mm".
 - If its computer is unlinked, removed or signs out, a running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Its 24 hours keep counting while it waits.
@@ -57,9 +62,13 @@ Adding several computers in one purchase gives a volume discount on Pix Pro. Ope
 
 Running a large fleet? The **Enterprise** tab on [pixture.io/pricing](https://pixture.io/pricing) offers "Many booths, one quote": click **Contact sales**, fill in the form and click **Send to sales**.
 
+## Custom domain add-on
+
+Put your share links on your own domain, such as photos.yourbusiness.com: **$29.99 per month or $249.99 per year** for the account (Rp 650.000 per month or Rp 5.400.000 per year), on your Pix Pro bill. See [Custom Domain](../dashboard/settings.md#own-domain).
+
 ## Free 3-Day Trial
 
-Every account can start one free trial: 3 days of Pix Pro on one computer, no card needed. It starts when the booth computer connects.
+Every account can start one free trial: 3 days of Pix Pro on one computer, no card needed. It does not start by itself: you start it, and its 3 days begin when the booth computer connects. It has the same two exceptions as an Event Pass: no Website publishing and no footer switch.
 
 1. In the dashboard, tap **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, or open the trial popup from the bell menu. On the booth, the operator menu offers the same, and on an event computer **Start Booth** offers **Start free 3-day trial** (booth 1.2.60 or newer).
 2. Pick the booth. The trial goes on the computer paired to it.

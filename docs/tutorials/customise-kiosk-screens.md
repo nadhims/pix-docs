@@ -22,7 +22,7 @@ Just want your colours and logo everywhere without designing each screen? Set up
 
 ## Before You Start
 
-- **Plan:** Pix Pro or the free trial. Pix Starter can open the UI Editor and try everything, but creating a project or saving needs Pix Pro.
+- **Plan:** any. Pix Starter can edit and save its one screen design; a new project needs Pix Pro or the free trial.
 - **Your booth screen's orientation:** Landscape (1920 x 1080) or Portrait (1080 x 1920). It is fixed once the project is created.
 - **A booth** paired with the Pixture Photobooth app, to test the design. See [Set Up a Booth From Scratch](./set-up-a-booth.md).
 
@@ -152,7 +152,7 @@ If a coin acceptor or card reader starts sessions by pressing F13, tick **F13** 
 
 | Problem | Why | Fix |
 |---|---|---|
-| **Save** opens the Pix Pro modal | The account is on Pix Starter | Start the free trial or buy Pix Pro |
+| **New Project** reads **Upgrade to Create** | Pix Starter holds one screen design | Start the free trial or buy Pix Pro |
 | A screen never appears on the booth | **Enabled in session flow** is off for that page; for the Payment Screen, **Payment on this booth** is off or the computer is on Pix Starter | Turn the page on; check the booth's Pricing tab |
 | The booth still shows the old design | The project is not assigned to that booth | Booth > **UI Project** tab, pick the project, **Save** |
 | A booth with a Studio project still runs the normal photo session | The booth's Pixture Photobooth app is older than 1.1.98; the booth's page shows a warning to update it. An older booth runs the normal photo session until it updates | Update the app from the operator menu (**Check for Updates**) |

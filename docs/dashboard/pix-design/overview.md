@@ -39,10 +39,10 @@ A new account starts with two ready-made 4x6" print templates, Classic Black and
 
 ![Pix Design hub on Pix Starter with the banner You are on Pix Starter, its Computers button, and the Brand, Website, Template Editor, UI Editor, Photo Filters, GIF/Video overlay and Microsite cards](/img/docs/pix-design-starter.webp)
 
-On Pix Starter the hub shows the banner "You are on Pix Starter. Try everything here; saving needs Pix Pro." In practice:
+On Pix Starter Pix Design is open. In practice:
 
-- Every editor opens. You can upload a PNG, place blocks on booth screens and try each tool.
-- Creating a new project or saving one needs Pix Pro. The Template Projects header reads **2 / 2** and its button reads **Upgrade to Create**; the UI Projects page shows a banner saying you can try the UI editor freely, but saving a project needs Pix Pro.
+- Every editor opens and saves. You can upload a PNG, place blocks on booth screens and save your designs.
+- Pix Starter holds two print templates and one screen design. At the limit the Template Projects header reads **2 / 2** and its button reads **Upgrade to Create**.
 - Prints and shared files carry the Pixture watermark until the computer runs Pix Pro.
 
 Clicking **Upgrade to Create** opens the "Pix Pro keeps your work" modal with three choices: **Not now**, **Start free trial** and **Buy Pix Pro**.

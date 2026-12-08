@@ -21,7 +21,7 @@ Kurang cocok untuk booth pesta yang ramai dan antre: foto bebas makan waktu lebi
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Pix Pro.** Kamu bisa nyobain UI Editor di Pix Starter, tapi nyimpan project butuh Pix Pro.
+- **Pix Pro.** Studio mode butuh UI project dalam mode Studio, jadi butuh Pix Pro. Lihat [Perbandingan Fitur](../pricing/feature-comparison.md).
 - **Pixture Photobooth 1.1.98 atau lebih baru** di booth. Booth yang lebih lama tetap jalanin sesi foto biasa sampai di-update.
 - **Template cetak yang sudah di-assign ke booth.** Jumlah slot fotonya jadi jumlah foto paling sedikit yang harus dimiliki pelanggan. Lihat [Design a Print Template](./design-a-print-template.md).
 - Opsional: remote shutter, foot switch atau presenter clicker yang dicolok ke komputer booth.

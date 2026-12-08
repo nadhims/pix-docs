@@ -19,7 +19,7 @@ Newspaper is a booth mode for a kiosk booth, with its own templates. It does not
 
 ## Before You Start
 
-- **Pix Pro.** Saving templates and UI projects needs Pix Pro.
+- **Pix Pro.** Newspaper needs its own templates and a UI project, more than the two templates and one screen design on Pix Starter.
 - **Pixture Photobooth 1.2.19 or newer.** An older booth runs the design as a normal photobooth.
 - **A portrait screen.** Newspaper screens are portrait only (1080×1920).
 - **A printer that takes the paper size you design for.** A3 is the recommended size for newspaper templates; any size works.
