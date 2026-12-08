@@ -81,13 +81,15 @@ What changes for a booth with hours:
 
 ## Step 4: Turn on alerts on your iPhone
 
-Health alerts arrive as push notifications in the Pixture Manager iPhone app, on every iPhone signed in to the account. There are no alert emails or WhatsApp messages for booth problems.
+Health alerts arrive as push notifications in the Pixture Manager app on iPhone and Android. They go to people whose role has **View health** or **Operate booths**, and only for the booths their role covers. There are no alert emails or WhatsApp messages for booth problems.
 
 1. Install Pixture Manager and sign in with your Pixture account.
-2. Allow notifications when the app asks, or turn on **Push Notifications** in the app's **Settings**.
-3. Open **Notification Settings** and choose which alerts this iPhone gets.
+2. Allow notifications when the app asks.
+3. Open **Settings > Notification Settings**, keep **Booth health** on, and tap **Send a test notification**.
 
-<!-- SHOT-NEEDED: phone: Pixture Manager Notification Settings screen with Push Notifications and the alert switches marked -->
+![Notification Settings with Pause, Booths and the Booth health switches](/img/docs/steps/tutorials-phone-notifications--settings.webp)
+
+Who gets which alert, the buttons on an alert (**Mute 1 hour**, **New roll loaded**), the morning brief and the "still offline" reminder are in [Get the Right Alerts on Your Phone](./phone-notifications.md).
 
 What sends an alert:
 
@@ -99,7 +101,7 @@ What sends an alert:
 | Booth error | The camera, the printer (paper out, jam, cover open, off, error, missing), the screen, memory, temperature, low storage, or a wrong computer clock. Once per new problem |
 | Paper low | At 20% of the roll and again at 10 prints left, then once more when it reaches 0 |
 
-The same alert about the same thing on the same booth is sent at most once every 5 minutes, so a flickering printer does not flood your phone.
+The same alert about the same thing on the same booth is sent at most once every 5 minutes, so a flickering printer does not flood your phone. When several booths go offline within 2 minutes, you get one alert for all of them.
 
 ## Step 5: Work through incidents
 
@@ -171,7 +173,7 @@ The column on the right is how much of its opening hours each booth was open. A 
 | New hours do nothing today | Hours start the day after you set or change them | Wait until tomorrow |
 | No **Opening hours** button | You are in Pixture Event, or your role does not manage every booth | Switch to Pixture Kiosk, or ask the owner |
 | Paper shows nothing | The booth has not counted a roll yet, runs app older than 1.2.44, or is offline | Update the app, then **New roll loaded** |
-| No alerts on my iPhone | Notifications are off for the app or for that alert, or the iPhone is signed in to another account | Turn on **Push Notifications** and the alert in **Notification Settings** |
+| No alerts on my phone | Notifications are off for the app or for that alert, Pause is on, or the phone is signed in to another account | Tap **Send a test notification** in **Notification Settings**. See [Get the Right Alerts on Your Phone](./phone-notifications.md) |
 | A reported incident is still open after the booth recovered | Reported incidents only close by hand | Open it and click **Mark resolved** |
 
 ## Related
@@ -179,5 +181,6 @@ The column on the right is how much of its opening hours each booth was open. A 
 - [Health](../dashboard/health.md)
 - [Read Your Dashboard](./read-your-dashboard.md)
 - [Run Your Account from Your iPhone](./iphone-app.md)
+- [Get the Right Alerts on Your Phone](./phone-notifications.md)
 - [Printer Setup](../desktop-app/printer-setup.md)
 - [Booth Operations Checklist](../guides/booth-operations-checklist.md)

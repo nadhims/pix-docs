@@ -74,6 +74,7 @@ Tiap tutorial ngerjain satu pekerjaan dari awal sampai selesai: kapan worth dipa
 
 - [Baca Dashboard Kamu](./read-your-dashboard.md). Pilih workspace yang tepat, atur periodenya, terus baca omzet, sesi, cetakan, template dan booth terbaik di Dashboard, biar kamu tahu hasil bisnis hari ini, minggu ini atau bulan ini.
 - [Pantau Kondisi Booth dan Dapat Notifikasi](./booth-health-alerts.md). Lihat booth mana yang online dan normal, kasih jam buka ke tiap booth biar malam tutup gak dihitung gangguan, dapat notifikasi di iPhone, dan catat, kasih catatan dan selesaikan insiden bareng tim.
+- [Atur Notifikasi yang Pas di HP](./phone-notifications.md). Pilih notifikasi apa yang didapat tiap role dan untuk wilayah mana, atur notifikasi, booth dan Pause kamu sendiri di HP, kerjakan langsung dari notifikasi, dan baca ringkasan pagi serta ringkasan penjualan.
 - [Cari Foto atau Pembayaran](./gallery-and-transactions.md). Cari foto satu pelanggan dan kirim ulang link-nya, download banyak foto sekaligus, cari satu pembayaran, cek ke payment gateway kamu, dan export sebulan untuk pembukuan.
 - [Pantau Laba Rugi](./profit-and-loss.md). Masukkan biaya, harga kertas, pajak dan booking fee event sekali, terus baca laba rugi tiap bulan untuk seluruh bisnis atau satu kiosk atau event, dan download sebagai PDF.
 - [Bagi Omzet dan Profit dengan Partner](./share-revenue-and-profit.md). Atur venue dengan bagi omzet, investor dengan bagi profit plus cicilan modal, dan crew dengan bagi profit, baca bagian masing-masing, dan download laporan untuk tiap partner.

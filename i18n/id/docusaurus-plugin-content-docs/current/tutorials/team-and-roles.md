@@ -64,8 +64,9 @@ Role preset di halaman itu sudah bisa langsung dipakai. Bikin salinan kalau kamu
 
 1. Klik **Create Role** dan ketik **Role Name**, misalnya "Manajer Grand Mall". **Description (optional)** membantu kamu ingat role ini buat apa.
 2. Di **Permissions**, centang apa yang boleh dilihat dan dikerjakan orang itu. Untuk partner venue: **View dashboard**, **Revenue and metric cards**, **View booths** dan **View transactions**.
-3. Di **Booth Access**, hapus centang **All booths**, terus centang booth yang boleh dibuka role ini.
-4. Klik **Create Role**.
+3. Di **Booth Access**, hapus centang **All booths**, terus centang **Regions** (wilayah) yang utuh, atau klik **Choose** di **Single booths**. Wilayah juga mencakup booth yang nanti kamu tambahkan ke situ.
+4. Di **Notifications**, matiin grup notifikasi yang gak perlu didapat role ini di HP mereka. Lihat [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
+5. Klik **Create Role**.
 
 ![Create Role dengan Role Name, daftar Permissions, All booths di Booth Access dan Create Role ditandai](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
 

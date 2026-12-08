@@ -64,8 +64,9 @@ The preset roles on the page already work as they are. Make a copy when you want
 
 1. Click **Create Role** and type a **Role Name**, for example "Grand Mall manager". **Description (optional)** helps you remember what it is for.
 2. Under **Permissions**, tick what the person may see and do. For a venue partner: **View dashboard**, **Revenue and metric cards**, **View booths** and **View transactions**.
-3. Under **Booth Access**, untick **All booths**, then tick the booths this role can open.
-4. Click **Create Role**.
+3. Under **Booth Access**, untick **All booths**, then tick whole **Regions**, or click **Choose** under **Single booths**. A region also covers booths you add to it later.
+4. Under **Notifications**, switch off the alert groups this role should not get on their phones. See [Get the Right Alerts on Your Phone](./phone-notifications.md).
+5. Click **Create Role**.
 
 ![Create Role with Role Name, the Permissions list, All booths under Booth Access and Create Role marked](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
 

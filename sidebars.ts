@@ -138,6 +138,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'tutorials/read-your-dashboard',
             'tutorials/booth-health-alerts',
+            'tutorials/phone-notifications',
             'tutorials/gallery-and-transactions',
             'tutorials/profit-and-loss',
             'tutorials/share-revenue-and-profit',

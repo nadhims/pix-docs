@@ -46,22 +46,14 @@ Aplikasi membuka organisasi yang terakhir kamu pilih di website. Untuk pindah, l
 Notifikasi adalah alasan kebanyakan owner install aplikasi ini: notifikasinya tetap sampai walaupun aplikasinya ditutup.
 
 1. Izinkan notifikasi waktu aplikasinya minta. Kelewat? Buka menu samping (geser dari tepi kiri layar), tap profil kamu di bawah, buka **Settings** dan nyalakan **Push Notifications**.
-2. Buka **Notification Settings** dan pilih notifikasi yang kamu mau:
+2. Buka **Notification Settings**. Role kamu nentuin grup apa saja yang bisa kamu dapat: **Booth health**, **Sales**, **Finance**, **Marketing**, **Booths and team**, **Account** dan **Tips and news**. Matiin yang gak kamu perlu, dan di **Sales** pilih **Every sale**, **Daily summary** atau **Weekly summary**.
+3. Tap **Booths** untuk dapat notifikasi cuma dari wilayah atau booth yang kamu pegang.
+4. Lagi liburan atau meeting? **Pause** bikin notifikasi gak muncul selama 1 jam, sampai besok jam 08.00, atau sampai kamu nyalain lagi.
+5. Tap **Send a test notification** untuk ngecek HP ini dapat notifikasinya.
 
-| Notifikasi | Kapan datangnya |
-|---|---|
-| **Booth Offline** / **Booth Online** | Booth kehilangan atau dapat lagi koneksinya |
-| **Booth Error** | Kamera, printer atau aplikasi melaporkan masalah |
-| **Paper low** | Kertas printer hampir habis |
-| **Payment Received** / **Payment Failed** | Pembayaran pelanggan berhasil atau gagal |
-| **Pix Pro Ending** | Pix Pro di satu komputer hampir habis |
-| **Event Pass Started** / **Event Pass Ended** | Event Pass mulai atau selesai di satu komputer |
+<!-- SHOT-NEEDED: phone: iPhone Settings > Notification Settings with Pause, Booths and the group switches marked (iPhone stage 5 build) -->
 
-3. Lagi liburan atau meeting? **Pause All Notifications** matiin semua notifikasi sampai kamu nyalain lagi.
-
-<!-- SHOT-NEEDED: phone: Settings > Notification Settings in Pixture Manager with Push Notifications and the alert switches marked -->
-
-Setiap notifikasi juga masuk ke inbox di balik ikon lonceng di atas menu samping. **Mark All Read** ngilangin titik-titiknya.
+Setiap notifikasi juga masuk ke inbox di balik ikon lonceng di atas menu samping, lengkap dengan gambarnya, termasuk selama dijeda. **Mark All Read** ngilangin titik-titiknya. Semua notifikasi, tombolnya dan ringkasannya ada di [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
 
 ## Langkah 3: Cek hari ini di Dashboard {#step-3-check-the-day-on-the-dashboard}
 
@@ -113,7 +105,7 @@ Tekan lama satu sesi untuk **Open Softfile** (halaman foto yang tamu dapat dari 
 ## Cek Hasilnya {#check-it-worked}
 
 - Aplikasi terbuka di Dashboard kamu dengan omzet yang sama seperti di website untuk periode dan workspace yang sama.
-- **Settings** nunjukin **Push Notifications** nyala, dan tes ini menghasilkan notifikasi **Booth Offline**: cabut internet satu booth sekitar 15 menit selama jam bukanya (booth dianggap offline setelah 12 menit tanpa check-in).
+- **Settings** nunjukin **Push Notifications** nyala, dan tes ini menghasilkan notifikasi offline: cabut internet satu booth sekitar 15 menit selama jam bukanya (booth dianggap offline setelah 12 menit tanpa check-in).
 - **Health** nampilin semua booth yang bisa kamu lihat di website.
 
 ## Tips {#tips}
@@ -128,7 +120,7 @@ Tekan lama satu sesi untuk **Open Softfile** (halaman foto yang tamu dapat dari 
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Notifikasi gak pernah masuk | Notifikasi untuk Pixture Manager mati di Settings iPhone, **Push Notifications** mati di aplikasi, atau **Pause All Notifications** nyala | Nyalakan di Settings iPhone > Notifications > Pixture Manager, terus cek **Settings** dan **Notification Settings** di aplikasi |
+| Notifikasi gak pernah masuk | Notifikasi untuk Pixture Manager mati di Settings iPhone, atau **Pause** nyala | Tap **Send a test notification** di **Notification Settings** dan ikuti pesannya. Lihat [Atur Notifikasi yang Pas di HP](./phone-notifications.md) |
 | Booth yang tutup malam ini kelihatan offline | Aplikasi nganggap booth tanpa check-in terbaru sebagai offline | Gak ada yang salah. Halaman **Health** di website tahu jam buka booth |
 | Gak ada tab **Finance** | Role kamu gak bisa lihat transaksi | Minta owner nambahin ke role kamu |
 | Aplikasi nampilin bisnis yang salah | Aplikasi membuka organisasi yang terakhir kamu pilih di website | Pilih yang benar di pixture.io, terus buka ulang aplikasinya |

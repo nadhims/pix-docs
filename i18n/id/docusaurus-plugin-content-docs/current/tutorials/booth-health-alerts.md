@@ -81,13 +81,15 @@ Yang berubah untuk booth yang punya jam buka:
 
 ## Langkah 4: Nyalain notifikasi di iPhone {#step-4-turn-on-alerts-on-your-iphone}
 
-Notifikasi Health datang sebagai push notification di aplikasi iPhone Pixture Manager, di setiap iPhone yang login ke akun. Gak ada email atau pesan WhatsApp untuk masalah booth.
+Notifikasi Health datang sebagai push notification di aplikasi Pixture Manager di iPhone dan Android. Notifikasinya dikirim ke orang yang role-nya punya **View health** atau **Operate booths**, dan cuma untuk booth yang dicakup role-nya. Gak ada email atau pesan WhatsApp untuk masalah booth.
 
 1. Install Pixture Manager dan login pakai akun Pixture kamu.
-2. Izinkan notifikasi saat aplikasi minta, atau nyalakan **Push Notifications** di **Settings** aplikasi.
-3. Buka **Notification Settings** dan pilih notifikasi apa saja yang masuk ke iPhone ini.
+2. Izinkan notifikasi saat aplikasi minta.
+3. Buka **Settings > Notification Settings**, biarkan **Booth health** nyala, terus tap **Send a test notification**.
 
-<!-- SHOT-NEEDED: phone: Pixture Manager Notification Settings screen with Push Notifications and the alert switches marked -->
+![Notification Settings dengan Pause, Booths dan switch Booth health](/img/docs/steps/tutorials-phone-notifications--settings.webp)
+
+Siapa dapat notifikasi apa, tombol di notifikasi (**Mute 1 hour**, **New roll loaded**), ringkasan pagi dan pengingat "masih offline" ada di [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
 
 Yang ngirim notifikasi:
 
@@ -99,7 +101,7 @@ Yang ngirim notifikasi:
 | Error booth | Kamera, printer (kertas habis, macet, tutup terbuka, mati, error, gak terdeteksi), layar, memori, suhu, penyimpanan hampir penuh, atau jam komputer salah. Sekali per masalah baru |
 | Kertas menipis | Di 20% roll dan sekali lagi saat sisa 10 cetakan, terus sekali lagi saat sampai 0 |
 
-Notifikasi yang sama tentang hal yang sama di booth yang sama dikirim paling banyak sekali tiap 5 menit, jadi printer yang hidup-mati gak bikin HP kamu kebanjiran.
+Notifikasi yang sama tentang hal yang sama di booth yang sama dikirim paling banyak sekali tiap 5 menit, jadi printer yang hidup-mati gak bikin HP kamu kebanjiran. Kalau beberapa booth offline dalam 2 menit, kamu dapat satu notifikasi untuk semuanya.
 
 ## Langkah 5: Tangani insiden {#step-5-work-through-incidents}
 
@@ -171,7 +173,7 @@ Kolom paling kanan nunjukin berapa persen jam buka tiap booth benar-benar buka. 
 | Jam buka baru gak ngaruh hari ini | Jam buka mulai sehari setelah diatur atau diubah | Tunggu sampai besok |
 | Gak ada tombol **Opening hours** | Kamu di Pixture Event, atau role kamu gak mengelola semua booth | Pindah ke Pixture Kiosk, atau tanya pemilik akun |
 | Kertas gak nampilin apa-apa | Booth belum ngitung roll, aplikasinya lebih lama dari 1.2.44, atau booth offline | Update aplikasinya, terus **New roll loaded** |
-| Gak ada notifikasi di iPhone | Notifikasi untuk aplikasi atau untuk jenis itu mati, atau iPhone login ke akun lain | Nyalakan **Push Notifications** dan notifikasinya di **Notification Settings** |
+| Gak ada notifikasi di HP | Notifikasi untuk aplikasi atau untuk jenis itu mati, Pause nyala, atau HP login ke akun lain | Tap **Send a test notification** di **Notification Settings**. Lihat [Atur Notifikasi yang Pas di HP](./phone-notifications.md) |
 | Insiden yang dilaporkan masih terbuka padahal booth sudah pulih | Insiden yang dilaporkan cuma bisa ditutup manual | Buka dan klik **Mark resolved** |
 
 ## Terkait {#related}
@@ -179,5 +181,6 @@ Kolom paling kanan nunjukin berapa persen jam buka tiap booth benar-benar buka. 
 - [Health](../dashboard/health.md)
 - [Baca Dashboard Kamu](./read-your-dashboard.md)
 - [Kelola Akun dari iPhone](./iphone-app.md)
+- [Atur Notifikasi yang Pas di HP](./phone-notifications.md)
 - [Printer Setup](../desktop-app/printer-setup.md)
 - [Booth Operations Checklist](../guides/booth-operations-checklist.md)
