@@ -73,7 +73,7 @@ Two things never happen mid-session: a running photo session is never downgraded
 
 ## Offline
 
-The booth does not need the internet to keep Pix Pro. If Pix Pro expires while the booth is offline, the booth turns watermarked rather than blocked and the badge reads "Pix Pro ended, reconnect to check". As soon as it reconnects it checks in, and a renewed subscription or a freed place clears the watermark on its own.
+The booth does not need the internet every day to keep Pix Pro, but it must check in with Pixture at least once every 30 days (from booth 1.2.61). After 30 days without a check-in, or if Pix Pro expires while the booth is offline, the booth turns watermarked rather than blocked and the badge reads "Pix Pro ended, reconnect to check". The dates follow Pixture's clock, so changing the computer's own clock does not extend Pix Pro. As soon as it reconnects it checks in, and a renewed subscription or a freed place clears the watermark on its own.
 
 ## Logout and Pix Pro
 
