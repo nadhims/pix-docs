@@ -23,7 +23,7 @@ Bukan untuk booth yang tiap hari jalan di satu tempat buat pelanggan walk-in: it
 - **Lisensi untuk tiap komputer di event**: Pix Pro, atau **Event Pass**: 24 jam Pix Pro di satu komputer seharga Rp 85.000 ($5), mulai dihitung saat kamu pakai di booth, bukan saat dibeli. Beli pass duluan di halaman **Computers** (**Buy Event Passes**), atau dari halaman event waktu pairing.
 - **Template untuk event**, punya kamu sendiri di Pix Design atau salah satu template pack gratis dari Pixture (kalau pack-nya tersedia).
 - **Payment gateway yang sudah tersambung** (**Settings > Payment Gateway**), cuma kalau tamu bayar per sesi foto.
-- **Pixture Photobooth 1.2.1 atau lebih baru** di tiap komputer (1.2.2 atau lebih baru untuk harga per mode, 1.2.29 atau lebih baru untuk Photographer dengan template, atau untuk Mingle, dan 1.2.61 atau lebih baru untuk tampilan Light event, Event Decor dengan stiker, dan konfirmasi foto AI). Booth di bawah 1.2.61 otomatis balik ke Darkroom supaya event live gak pernah terganggu.
+- **Pixture Photobooth 1.2.1 atau lebih baru** di tiap komputer (1.2.2 atau lebih baru untuk harga per mode, 1.2.29 atau lebih baru untuk Photographer dengan template, atau untuk Mingle, dan 1.2.63 atau lebih baru untuk tampilan Light event, Event Decor dengan stiker, dan konfirmasi foto AI). Booth di bawah 1.2.63 otomatis balik ke Darkroom supaya event live gak pernah terganggu.
 
 ## Persiapan {#prepare}
 
@@ -164,7 +164,7 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 | Booth bilang event "needs an Event Pass or Pix Pro before it can start sessions" | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Tap **Buy Event Passes**, bayar lewat HP dari QR-nya, lalu tap **Recheck** |
 | Tamu gak bisa mulai sesi di malam hari | Pass 24 jam habis dan gak ada pass cadangan, atau booth offline | Beli pass, lalu **Extend 24h** di baris komputer atau di menu operator; cek internetnya |
 | Booth masih nampilin template hariannya | Komputer gak ter-pairing ke event, atau tanggal event gak mencakup hari ini | Cek kartu **Computers** dan tanggal di **Edit** |
-| Event Light tampil Darkroom di booth | Booth jalan di Pixture Photobooth lebih lama dari 1.2.61 (otomatis balik ke Darkroom supaya event live gak terganggu) | Update aplikasinya ke 1.2.61 atau lebih baru |
+| Event Light tampil Darkroom di booth | Booth jalan di Pixture Photobooth lebih lama dari 1.2.63 (otomatis balik ke Darkroom supaya event live gak terganggu) | Update aplikasinya ke 1.2.63 atau lebih baru |
 | Booth nampilin Photo strip, bukan tombol mode | Pixture Photobooth-nya versi lama | Update aplikasinya; halaman event nyebut nama komputernya |
 | Tamu gak lihat apa-apa di layar template | Belum ada template yang dipasang ke event | Tambahkan di tab **Setup** |
 | Link album gak kebuka | **Link Sharing** OFF | Nyalakan lagi |

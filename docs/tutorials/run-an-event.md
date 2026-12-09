@@ -23,7 +23,7 @@ Not for a booth that runs every day in one place for walk-in customers: that is 
 - **A license for every computer on the event**: Pix Pro, or an **Event Pass**: 24 hours of Pix Pro on one computer for $5 (Rp 85.000), starting when you use it at the booth, not when you buy it. Buy passes ahead on the **Computers** page (**Buy Event Passes**), or from the event page when you pair.
 - **Templates for the event**, your own in Pix Design or one of Pixture's free template packs (when packs are available).
 - **A payment gateway connected** (**Settings > Payment Gateway**) only if guests pay per photo session.
-- **Pixture Photobooth 1.2.1 or newer** on each computer (1.2.2 or newer for a price per mode, 1.2.29 or newer for Photographer with a template, or for Mingle, and 1.2.61 or newer for the Light event look, Event Decor with stickers, and AI photo review). Booths running older than 1.2.61 automatically fall back to Darkroom so live events never break.
+- **Pixture Photobooth 1.2.1 or newer** on each computer (1.2.2 or newer for a price per mode, 1.2.29 or newer for Photographer with a template, or for Mingle, and 1.2.63 or newer for the Light event look, Event Decor with stickers, and AI photo review). Booths running older than 1.2.63 automatically fall back to Darkroom so live events never break.
 
 ## Prepare
 
@@ -164,7 +164,7 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 | The booth says the event "needs an Event Pass or Pix Pro before it can start sessions" | The account has no unused pass and no spare Pix Pro | Tap **Buy Event Passes**, pay on your phone from the QR, then tap **Recheck** |
 | Guests cannot start a session in the evening | The 24-hour pass ran out and there was no spare pass, or the booth was offline | Buy a pass, then **Extend 24h** on the row or in the operator menu; check the internet |
 | The booth still shows its everyday templates | The computer is not paired to the event, or the event's dates do not include today | Check the **Computers** card and the dates under **Edit** |
-| A Light event shows Darkroom on a booth | The booth runs Pixture Photobooth older than 1.2.61 (older booths fall back to Darkroom automatically so live events never break) | Update the app to 1.2.61 or newer |
+| A Light event shows Darkroom on a booth | The booth runs Pixture Photobooth older than 1.2.63 (older booths fall back to Darkroom automatically so live events never break) | Update the app to 1.2.63 or newer |
 | The booth shows Photo strip instead of the mode buttons | It runs an older Pixture Photobooth | Update the app; the event page names the computer |
 | Guests see nothing on the template screen | No template is assigned to the event | Add one on the **Setup** tab |
 | The album link does not open | **Link Sharing** is OFF | Turn it on again |

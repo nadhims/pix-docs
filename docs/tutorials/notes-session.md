@@ -39,7 +39,7 @@ Not worth it when the queue is long and every second counts, for example a busy 
 - **Pixture Photobooth on the booth computer:**
   - 1.2.39 or newer to type (an older booth shows the pens only).
   - 1.2.56 or newer for the **Draw**, **Aa** and **Stickers** tabs on a Light project.
-  - 1.2.61 or newer for Light **Event Decor** (stickers, colour wheel, and Decor after Filter on Photo and Studio events).
+  - 1.2.63 or newer for Light **Event Decor** (stickers, colour wheel, and Decor after Filter on Photo and Studio events).
   - 1.2.45 or newer for a **Decor template** on a Kiosk (Step 3).
   - 1.2.48 or newer for **Move drawing** and **Turn text**.
 - **At least one print template** on the booth or the event: Decor takes the photos first, like Photo.
@@ -67,7 +67,7 @@ Skip Steps 1 and 2 if your project or event uses the Light look.
 </TabItem>
 <TabItem value="event" label="Event">
 
-New Light events start with **Event Decor** on by default, running after Filter on both **Photo** and **Studio** modes (Pixture Photobooth 1.2.61 or newer).
+New Light events start with **Event Decor** on by default, running after Filter on both **Photo** and **Studio** modes (Pixture Photobooth 1.2.63 or newer).
 
 1. Open **Events**, open your event, and go to the **Setup** tab.
 2. Under **Decorate**, pick **The print** (guests decorate their photo print) or **Its own template** (a separate Decor template picked in Step 3).
@@ -214,7 +214,7 @@ Run a session as a customer would: choose **Decor** (or **Photo**, with an After
 2. **The font row** at the top of the note: tap a font to change the picked text. The colours and the size slider work on text too.
 3. **Turn text** (1.2.48): drag the round handle under the picked text to turn it. Close to level or upright, it snaps straight.
 4. **Move drawing** (1.2.48, the four arrows): drag on the note to slide the whole drawing, pens and texts together, for example when it ended up too close to the edge.
-5. **Stickers** (Light project 1.2.56+, Light event 1.2.61+): open the **Stickers** tab and tap a sticker to add it. Drag it to move it. The top-right handle turns it, the bottom-right handle resizes it, and the cross removes it.
+5. **Stickers** (Light project 1.2.56+, Light event 1.2.63+): open the **Stickers** tab and tap a sticker to add it. Drag it to move it. The top-right handle turns it, the bottom-right handle resizes it, and the cross removes it.
 6. **Done**: at an event this reads **Skip** until something is on the note. With nothing written, the session goes on without a note. When the time runs out, the booth goes on by itself.
 
 ![The note screen with the Text tool, the font row, Turn text, Move drawing and Done marked](/img/docs/steps/tutorials-notes-session--write-a-note.webp)
@@ -249,7 +249,7 @@ The pens are **Pen**, **Marker**, **Pencil** and **Highlighter**, next to the **
 | People write over their photos | The Kiosk template has no **Decor area** | Add one with **+ Add decor area**, or use a **Decor template** |
 | The Kiosk ignores the Decor template | The booth runs an app older than 1.2.45, the template is not on the booth's **Templates** tab, or the booth's design has no Decor | Update the booth, assign the template, and check the design has **Decor** ticked |
 | Nothing prints after a Decor session | **Decor button, not printed** is picked | That choice never prints. Pick a printed choice |
-| No **Stickers** or Light Event Decor on an event booth | The booth runs Pixture Photobooth older than 1.2.61 (older booths fall back to Darkroom automatically) | Update the booth to 1.2.61 or newer |
+| No **Stickers** or Light Event Decor on an event booth | The booth runs Pixture Photobooth older than 1.2.63 (older booths fall back to Darkroom automatically) | Update the booth to 1.2.63 or newer |
 | Your own font does not show | The file is too big or not a font file | Use WOFF2, WOFF, TTF or OTF, up to 4 MB |
 
 ## Related

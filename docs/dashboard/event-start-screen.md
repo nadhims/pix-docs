@@ -21,11 +21,11 @@ Events created before the start screen keep working as they are, with one booth 
 
 ## The Default Look
 
-New events start on the **Light** look (Pixture Photobooth 1.2.61 or newer): bright studio paper, Outfit type, and sharp corners on photos. With your [Brand](./pix-design/brand.md) set up, a Light event picks up your Brand logo (shown on the Start and Sharing screens only), accent colour, and dark ink automatically.
+New events start on the **Light** look (Pixture Photobooth 1.2.63 or newer): bright studio paper, Outfit type, and sharp corners on photos. With your [Brand](./pix-design/brand.md) set up, a Light event picks up your Brand logo (shown on the Start and Sharing screens only), accent colour, and dark ink automatically.
 
 Existing events stay on **Darkroom** (a warm red-brown gradient, prints on cream paper, the Bricolage Grotesque and Instrument Sans fonts, and a big number countdown) until you tap **Switch to Light** in **Edit appearance**. Switching is one click, and you can switch back any time by picking **Darkroom** under **Colours**. On Darkroom, an unstyled event with a Brand takes your Brand colours (a dark Brand gets a soft **Gradient** background; a light Brand keeps its light background).
 
-Booths running Pixture Photobooth older than 1.2.61 automatically fall back to Darkroom so live events never break. Booths on 1.2.43 or older show the older event look.
+Booths running Pixture Photobooth older than 1.2.63 automatically fall back to Darkroom so live events never break. Booths on 1.2.43 or older show the older event look.
 
 Your first change in **Edit appearance** keeps the rest of the look as it is.
 
@@ -121,7 +121,7 @@ When the event takes payment, guests pay after tapping a mode, and turning payme
 
 ## Booths and Versions
 
-Booths in the event pick up your changes for their next session. A booth needs Pixture Photobooth 1.2.1 or newer to show the start screen as designed, 1.2.2 or newer to charge each mode its own price (an older one sells every mode at the event price), 1.2.44 or newer for the Darkroom look, a Gradient background, the Templates Start and the lock in the timer, and 1.2.61 or newer for the Light look, Light Event Decor with stickers, and AI photo review. Booths running older than 1.2.61 automatically fall back to Darkroom so live events never break. The event page names each booth that needs an update, for example "Booth 1 runs an older Pixture Photobooth. Update it to show this start screen as designed." A booth older than 1.2.0 keeps running Photo strip from the event's default UI project. Update the app on any booth that should show the mode buttons.
+Booths in the event pick up your changes for their next session. A booth needs Pixture Photobooth 1.2.1 or newer to show the start screen as designed, 1.2.2 or newer to charge each mode its own price (an older one sells every mode at the event price), 1.2.44 or newer for the Darkroom look, a Gradient background, the Templates Start and the lock in the timer, and 1.2.63 or newer for the Light look, Light Event Decor with stickers, and AI photo review. Booths running older than 1.2.63 automatically fall back to Darkroom so live events never break. The event page names each booth that needs an update, for example "Booth 1 runs an older Pixture Photobooth. Update it to show this start screen as designed." A booth older than 1.2.0 keeps running Photo strip from the event's default UI project. Update the app on any booth that should show the mode buttons.
 
 ## Related
 
