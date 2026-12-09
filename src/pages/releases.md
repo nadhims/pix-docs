@@ -7,6 +7,21 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.61 (9 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Check in at least once every 30 days**: a computer on Pix Pro, an Event Pass or the free trial now needs to reach Pixture at least once every 30 days. After 30 days without the internet it keeps running, with the watermark on photos and prints, until it is back online. It is never locked. Pix Pro's dates follow Pixture's clock, not the computer's own clock. See [Pix Pro on the Booth](/docs/desktop-app/licence-on-the-booth).
+- **Fujifilm cameras say why a photo was refused**: when a Fujifilm camera refuses a photo, the **CAMERA LOG** now says which shutter press it refused, where the drive dial is and the camera's firmware. Live view working but every photo refused usually means the drive dial is on movie, ADV, panorama or multiple exposure: set it to **S**. See [Fujifilm Setup](/docs/desktop-app/camera-setup/fujifilm).
+- **Trial times in your account's time zone**: "Trial ends at" on the booth now reads in your account's time zone, the same as the dashboard.
+- **Unlink wording**: when every place on your subscription is taken, the booth now says to unlink a computer on its booth page.
+
+On a Pix Starter computer (watermarked):
+
+- **Video and Slow-mo clips carry the watermark**, like photos and prints. A clip that could not get the watermark is not shared, and "Keep original clip" is off.
+- **Every shared file follows the watermark**: single photos, GIFs, live photos and AirDrop are shared only when soft files are on, and always with the watermark.
+- **Two templates offline**: a Kiosk that drops to Pix Starter while offline keeps at most two of its saved templates.
+
 ## 1.2.53 (24 November 2026, Mac and Windows)
 
 Every booth:
