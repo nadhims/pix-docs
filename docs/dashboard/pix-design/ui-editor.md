@@ -239,6 +239,8 @@ When the review moves on by itself, the **Looks good** button can empty as the t
 
 The page is on by default in new projects. A project that booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust tab and save, so their sessions don't change without you. The booth shows this screen from Pixture Photobooth 1.2.6.
 
+On Light and Dark projects the hint, the photo editor, the zoom slider, **Beautify** and **Mirror** are blocks of their own: move, resize and restyle each one like any block, or add one back from the block bar. **Update to the latest Light layout** adds them to older projects. They need booth app 1.2.61 or newer; an older booth shows the Adjust screen it always has.
+
 ### Assign photos (Studio only)
 
 The screen where a Studio customer places pool shots into the template: a **Template Slots** block and a **Photo Pool** block that shares the Filter Strip's grid options. Highlight options set the ring on the selected slot, the outline on the selected photo, how used photos dim, and the slot-number badges. The customer taps a slot, then a photo; **Take more** returns to Capture with the pool kept. A Studio session ends on its session length, its photo limit (up to 40 shots) or **Done**, which appears once every slot can be filled.
