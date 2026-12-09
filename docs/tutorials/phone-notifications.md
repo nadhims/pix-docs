@@ -1,7 +1,7 @@
 ---
 sidebar_position: 67
 title: Get the Right Alerts on Your Phone
-description: "Pixture Manager notifications: which alerts exist and who gets them, how the owner sets alerts and regions per role, each person's own switches, booths, Pause and test button, the buttons on an alert, the morning brief, summaries, tips and milestones, and what to do when alerts do not arrive."
+description: "Pixture Manager notifications: which alerts exist and who gets them, how the owner sets alerts and regions per role, each person's own switches, booths, Pause and test button, the buttons on an alert, the morning brief, summaries, tips and milestones, a live event on the lock screen, and what to do when alerts do not arrive."
 tags: [tutorials, notifications, alerts, push, phone, iphone, android, roles, regions, summaries]
 ---
 
@@ -175,11 +175,53 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 
 **Still offline and still out of paper.** When a booth is still offline or still out of paper after one hour of its opening hours, and nobody on the team has read the first alert, it is sent once more: "Wynwood Mall is still offline. No signal for over an hour." Outside opening hours it waits.
 
+**Opening hours keep closed hours quiet.** Offline alerts are skipped outside a booth's opening hours, but only when the booth follows opening hours (**Health > Opening hours**, on the phone or the website). A booth without opening hours counts as open all day. See [Give your booths opening hours](./booth-health-alerts.md#step-3-give-your-booths-opening-hours).
+
+## Step 9: Follow an event on your lock screen
+
+While an event runs, your locked phone shows it live: the event's times, today's sessions and prints, the lowest paper level among its booths, and a health line. Money is never shown.
+
+It needs Pixture Manager 1.0.6 or newer on iPhone, or 1.0.3 or newer on Android. There is nothing to switch on: everyone whose role has **View events** gets every running event of the account, on every phone they are signed in on.
+
+![A sample iPhone lock screen drawn by the app: Rina & Dimas Wedding, 18:00 - 23:00, 148 Sessions, 212 Prints, 8% Paper, 1 problem · Kemang Mall paper 8%, with Photos, Event and Health](/img/docs/steps/tutorials-phone-notifications--live-iphone.webp)
+
+- **Times** at the top: "18:00 - 23:00". Before the start: "Starts 18:00". On a multi-day event: "Day 2 of 3 · 10:00 - 22:00", with that day's numbers. When it is over: "Ended 23:08".
+- **The health line** has its own icon and colour: "All good · 3 of 3 online" in green, "1 warning · Hall B paper 18%" in amber, "1 problem · Kemang Mall paper 8%" in red. The Paper number turns amber or red too.
+- **Buttons:** **Photos** opens the event's album, **Event** the event page, and **Health** the Health page, or that booth's health page when only one booth needs you. **Health** shows only when your role can see Health. After the event ends, only **Photos** and **Event** stay. Each button opens the app once you unlock the phone.
+
+**Late.** Only for an event with a date and a start time:
+
+- After the start time plus your late allowance (**Count as late after** in [Health > Opening hours](./booth-health-alerts.md#step-3-give-your-booths-opening-hours), 15 minutes unless you changed it), a booth that is not on yet shows in red: "Kemang Mall 17 min late". When no booth is on, the whole event shows **Late**.
+- A booth that came on late shows "Kemang Mall started 19 min late" in amber for 30 minutes.
+- Each late booth also sends one alert with sound, once per event day, in the Booth health group: "Kemang Mall is not open yet. Rina & Dimas Wedding started at 18:00. It has not come online yet."
+
+![A sample iPhone lock screen drawn by the app for a late event: Late, 18:00 - 23:00, 0 Sessions, 0 Prints, Late 17 min · 0 of 3 online](/img/docs/steps/tutorials-phone-notifications--live-late-iphone.webp)
+
+**When it runs:**
+
+- **Starts** when the first booth of the event comes online, or at the event's start time, whichever comes first.
+- **Ends** when the event ends, or after every booth has been offline for 30 minutes (not while the event is late). The final numbers stay for about 1 hour.
+- It never makes a sound, and **Pause** does not stop it. A real problem still arrives as its own alert.
+
+**On iPhone** it sits on the lock screen and in the Dynamic Island. Press and hold the Dynamic Island for the numbers, the health line and the buttons. Up to 5 events show at once, the earliest start first. A long day carries on past Apple's 8-hour limit.
+
+**On Android** it is a notification at the top of the lock screen with **Photos**, **Event** and **Health**. On Android 16 a chip in the status bar shows the session count, or the problem ("17 min late"). Older Android phones show the same notification without the chip. Swipe it away and it stays away on that phone for the rest of the day.
+
+![The live event on an Android lock screen: Live · 18:00 - 23:00, 148 sessions, 212 prints, Paper 63%, All good · 3 of 3 online, with Photos, Event and Health](/img/docs/steps/tutorials-phone-notifications--live-android.webp)
+
+**To turn it off**, use the phone's settings. The app has no switch for it.
+
+- iPhone: **Settings > Pixture Manager > Live Activities**.
+- Android: the **Live events** notifications of Pixture Manager.
+
+When the phone blocks it, the event page shows "Lock screen: off in phone settings · Open settings". Tap **Open settings** to allow it again.
+
 ## Check It Worked
 
 - **Send a test notification** says "Sent to 1 phone." and a sample pops up for each group you have on.
 - Ask a teammate with a region role to look at their **Booths** row: it lists only their regions.
 - Quit the Pixture Photobooth app on a test booth during its opening hours. Within about 12 minutes your phone gets "🔴 ... is offline" with **Mute 1 hour** and **Mark as read**.
+- On an event day, lock your phone. Once a booth of the event is online, the event shows with its times, numbers and health line.
 
 ## Tips
 
@@ -198,11 +240,15 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 | A teammate gets alerts about booths that are not theirs | Their role covers **All booths** | Limit the role to regions or booths (Step 1) |
 | No alert for every sale | Every sale is off by default for roles without **Manage finance** | Switch **Every sale** on under **Sales** |
 | Too many sale alerts | **Every sale** is on | Switch it off and keep **Daily summary** |
-| No offline alert at night | The booth is closed by its opening hours | That is intended. Change the hours on Health if the booth should be open |
+| No offline alert at night | The booth follows opening hours and is closed now (Step 8) | That is intended. Change the hours in **Health > Opening hours** if the booth should be open |
 | No morning brief | Your booths have no opening hours today, or **Morning brief** is off | Give the booths opening hours |
 | Alerts in the wrong language | Alerts follow the language your phone had when Pixture Manager last opened. Older versions of the app always get English | Update Pixture Manager, set the phone's language, then open the app again (or tap **Send a test notification**) |
 | No picture or buttons on an alert | They show only when the alert is opened up. Older versions of the app have none | Press and hold it (iPhone) or open it up (Android). Update Pixture Manager |
 | A button says "Did not work" | No internet, or your role cannot do it at that booth | Open the app and do it there |
+| No live event on the lock screen | Pixture Manager is older than 1.0.6 (iPhone) or 1.0.3 (Android), or your role lacks **View events** | Update Pixture Manager. Ask the owner for **View events** |
+| The event page says "Lock screen: off in phone settings" | The phone blocks it | Tap **Open settings**. On iPhone, allow **Live Activities**. On Android, allow the app's notifications, including **Live events** |
+| An iPhone shows only some of the running events | An iPhone shows up to 5 at once, the earliest start first | Open the others in the app |
+| A booth never shows as late | The event has no date or no start time | Give the event a date and a start time |
 
 ## Related
 
