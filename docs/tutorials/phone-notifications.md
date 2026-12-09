@@ -1,7 +1,7 @@
 ---
 sidebar_position: 67
 title: Get the Right Alerts on Your Phone
-description: "Pixture Manager notifications: which alerts exist and who gets them, how the owner sets alerts and regions per role, each person's own switches, booths, Pause and test button, the buttons on an alert, the morning brief, summaries, tips and milestones, and what to do when alerts do not arrive."
+description: "Pixture Manager notifications: which alerts exist and who gets them, how the owner sets alerts and regions per role, each person's own switches, booths, Pause and test button, the buttons on an alert, the morning brief, summaries, tips and milestones, a live event on the lock screen, and what to do when alerts do not arrive."
 tags: [tutorials, notifications, alerts, push, phone, iphone, android, roles, regions, summaries]
 ---
 
@@ -175,11 +175,36 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 
 **Still offline and still out of paper.** When a booth is still offline or still out of paper after one hour of its opening hours, and nobody on the team has read the first alert, it is sent once more: "Wynwood Mall is still offline. No signal for over an hour." Outside opening hours it waits.
 
+## Step 9: Follow an event on your lock screen
+
+While an event runs, your locked phone shows it live: today's sessions and prints, the lowest paper level among its booths, and how many booths are online. When a booth needs you, that line turns orange, for example "Kemang Mall paper 8%". Money is never shown.
+
+It needs Pixture Manager 1.0.5 or newer on iPhone, or 1.0.2 or newer on Android.
+
+1. Open the event in Pixture Manager.
+2. Under the numbers, switch on **On my lock screen**.
+
+The switch is off by default and is yours alone, for this one event. It shows on every phone you are signed in on, not on your teammates' phones. Everyone whose role has **View events** has the switch.
+
+- **Starts** when the first booth of the event comes online, or at the event's start time, whichever comes first.
+- **Ends** when the event ends, or after every booth has been offline for 30 minutes. The final numbers stay for about 1 hour.
+- **Multi-day events** show that day's numbers, with "Day 2 of 3" next to the name.
+- It never makes a sound, and **Pause** does not stop it. A real problem still arrives as its own alert.
+
+![A sample iPhone lock screen drawn by the app: Rina & Dimas Wedding, Live, 148 Sessions, 212 Prints, 63% Paper, 2 booths online, Until 23:00](/img/docs/steps/tutorials-phone-notifications--live-iphone.webp)
+
+**On iPhone** it sits on the lock screen and in the Dynamic Island. Press and hold the Dynamic Island to see each booth. A long day carries on past Apple's 8-hour limit.
+
+**On Android** it is a notification at the top of the lock screen with **Open event** and **Turn off**. **Turn off** asks you to unlock the phone first. On Android 16 a chip in the status bar shows the session count, or the problem. Older Android phones show the same notification without the chip. Swipe it away and it stays away on that phone for the rest of the day. The switch stays on.
+
+![The live event on an Android lock screen: 148 sessions, 212 prints, Paper 63%, 2 booths online, Until 23:00, with Open event and Turn off](/img/docs/steps/tutorials-phone-notifications--live-android.webp)
+
 ## Check It Worked
 
 - **Send a test notification** says "Sent to 1 phone." and a sample pops up for each group you have on.
 - Ask a teammate with a region role to look at their **Booths** row: it lists only their regions.
 - Quit the Pixture Photobooth app on a test booth during its opening hours. Within about 12 minutes your phone gets "🔴 ... is offline" with **Mute 1 hour** and **Mark as read**.
+- On an event day, switch on **On my lock screen** and lock your phone. Once a booth of the event is online, the event shows with its numbers.
 
 ## Tips
 
@@ -203,6 +228,8 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 | Alerts in the wrong language | Alerts follow the language your phone had when Pixture Manager last opened. Older versions of the app always get English | Update Pixture Manager, set the phone's language, then open the app again (or tap **Send a test notification**) |
 | No picture or buttons on an alert | They show only when the alert is opened up. Older versions of the app have none | Press and hold it (iPhone) or open it up (Android). Update Pixture Manager |
 | A button says "Did not work" | No internet, or your role cannot do it at that booth | Open the app and do it there |
+| No **On my lock screen** switch on the event page | Pixture Manager is older than 1.0.5 (iPhone) or 1.0.2 (Android), or your role lacks **View events** | Update Pixture Manager. Ask the owner for **View events** |
+| The live event does not show, and the switch row says "Off in phone settings" | The phone blocks it | Tap the row. On iPhone, allow **Live Activities** in **Settings > Pixture Manager**. On Android, allow the app's notifications, including **Live events** |
 
 ## Related
 
