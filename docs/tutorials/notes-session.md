@@ -59,7 +59,7 @@ Skip Steps 1 and 2 if your project or event uses the Light look.
 <TabItem value="kiosk" label="Kiosk">
 
 1. Open **Pix Design > UI Editor** and your Light project. It needs **Photo** or **Studio** among its modes. Decor is not ticked as a mode.
-2. Open the **Decor** page tab.
+2. Open the **Decor** page.
 3. Check **Enabled in session flow**. When it is off, guests go from Filter straight to Sharing.
 4. Under **Decor goes**, pick **On the print** (the decor is on the print and the soft file) or **Soft file only** (the print stays clean, the soft file has the decor).
 5. Pick a **Decor template** as in Step 3 if you want the decor on its own design. Then **Save**.
@@ -89,7 +89,7 @@ On the booth, the guest decorates in three tabs. **Draw** has the pens, 15 pen c
 
 ![New UI Project with Project Name, the Decor tile and Create Project marked](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
 
-For a design you already use, open it in the UI Editor and, on the **Start Screen** tab, click **Edit modes** under **Modes**.
+For a design you already use, open it in the UI Editor and, on the **Start** page, click **Edit modes** under **Modes**.
 
 </TabItem>
 <TabItem value="event" label="Event">
@@ -168,7 +168,7 @@ Up to 8 fonts, at least one. The first one turned on is the font a new text star
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-1. In the UI Editor, open the **Decor** tab and click the **Decor Palette** block.
+1. In the UI Editor, open the **Decor** page and click the **Decor Palette** block.
 2. Under **Text fonts**, click a font to turn it on or off.
 3. To add your own, click **＋ Upload font…** and pick the file. It is added and turned on.
 4. While you are here, check the **Palette** settings: **Colors** (the pen colours, as hex codes), **Min size** and **Max size** of the pen, **Show colour disc** and **Stabilizer** (smooths shaky lines, 0 is off).
@@ -194,7 +194,7 @@ People need time to decorate. Too short and they rush; too long and the queue st
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-Set the page timer on the **Decor** tab of the UI Editor, and make sure the page has a button or click area whose action is **Done (continue to Sharing)**, so people can finish early. Save the project.
+Set the page timer on the **Decor** page of the UI Editor, and make sure the page has a button or click area whose action is **Done (continue to Sharing)**, so people can finish early. Save the project.
 
 </TabItem>
 <TabItem value="event" label="Event">

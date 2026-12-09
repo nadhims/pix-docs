@@ -33,7 +33,7 @@ Retake does not apply to Studio sessions in the same way: there customers keep o
 
 ## Step 1: Set the review on a booth
 
-1. In **Pix Design > UI Editor**, open the booth's project and click the **Review** tab.
+1. In **Pix Design > UI Editor**, open the booth's project and click **Review** (under **Capture**) in the page list.
 2. In the right rail, under **Review Settings**, leave **Auto-advance after review** on and set its **Duration** (3 to 60 seconds, 15 by default). The Next button counts down, for example "Next (8s)", and the booth keeps the photo when it reaches zero. With it off, customers must tap **Next** or **Retake**.
 3. Turn **Retake button** off to remove Retake from the review (Next moves to the centre). Turn **Photo counter** off to hide the "Photo 2 of 4" line.
 4. Click **Save**.
@@ -48,14 +48,14 @@ When the Capture page's **Session Time** runs out, Retake disappears by itself, 
 
 The booth draws a built-in review layout. To place everything yourself:
 
-1. On the **Review** tab, turn on **Advanced mode** under **Review Settings**.
-2. The tab becomes a canvas with a **Review Photo** block, **Retake** and **Next** buttons and a **Photo Counter**, placed where the built-in layout has them. Move them, add text and images, or give the page its own background.
+1. On the **Review** page, turn on **Advanced mode** under **Review Settings**.
+2. The page becomes a canvas with a **Review Photo** block, **Retake** and **Next** buttons and a **Photo Counter**, placed where the built-in layout has them. Move them, add text and images, or give the page its own background.
 3. Keep at least one element whose action is Retake if customers should be able to retake. A new button or click area on this page starts as Next.
 4. Click **Save**.
 
 ## Step 3: Turn on Adjust your photos on a booth
 
-1. Click the **Adjust** tab.
+1. Click **Adjust** in the page list.
 2. Turn on **Enabled in session flow**. It is on by default in new projects; a project your booths already run keeps it off until you turn it on, so their sessions do not change without you.
 3. Click **Save**.
 
@@ -106,7 +106,7 @@ Photo review shows for events with Photo, Decor or Mingle; at an event, Adjust y
 |---|---|---|
 | Retake is missing | **Retake button** is off in Review Settings, Retake is off in the event's **Steps**, or the session time ran out | Turn it back on, or give the session more time |
 | The booth never moves on from the review | **Auto-advance after review** is off | Turn it on and set a **Duration** |
-| Adjust your photos never shows | **Enabled in session flow** is off on the Adjust tab, the booth app is older than 1.2.6, or it is a Studio session | Turn it on and save, update the booth |
+| Adjust your photos never shows | **Enabled in session flow** is off on the Adjust page, the booth app is older than 1.2.6, or it is a Studio session | Turn it on and save, update the booth |
 | The event review time is not used | The change was not saved, or the session is not Photo, Decor or Mingle | Click **Save** in Edit appearance; other modes have no photo review |
 | After Advanced mode, customers cannot retake | No element on the Review page has the Retake action | Add a Retake button or set a click area to Retake |
 

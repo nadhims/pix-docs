@@ -43,7 +43,7 @@ The customer taps **Done**, or the page timer set in the Sharing page settings r
 
 ## Design
 
-The preview or showcase loop, the **QR Code** block, the print and extra prints buttons, the consent prompt and any text are arranged on the **Sharing** tab of the UI Editor. Keep the QR large and near eye level; customers scan it from arm's length while holding their print.
+The preview or showcase loop, the **QR Code** block, the print and extra prints buttons, the consent prompt and any text are arranged on the **Sharing** page of the UI Editor. Keep the QR large and near eye level; customers scan it from arm's length while holding their print.
 
 ## Related
 

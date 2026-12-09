@@ -38,13 +38,13 @@ Kurang cocok untuk booth pesta yang ramai dan antre: foto bebas makan waktu lebi
 1. Buka **Pix Design > UI Editor**, klik **New Project** dan ketik **Project Name**.
 2. Pilih **Orientation**: **Landscape** (1920×1080) atau **Portrait** (1080×1920), sesuai layar booth.
 3. Di **Modes**, centang **Studio** ("Free shots, then pick the best for the layout."). Hapus centang **Photo** untuk booth khusus Studio, atau biarkan supaya pelanggan bisa milih Photo atau Studio di layar Start (ini butuh Pixture Photobooth 1.2.4 atau lebih baru).
-4. Klik **Create Project**. Editor terbuka dengan tab **Assign photos** setelah **Review**.
+4. Klik **Create Project**. Editor terbuka dengan halaman **Assign photos** setelah **Capture** di daftar halaman.
 
 ![Modal New UI Project dengan Project Name, Orientation, tile Studio dan Create Project ditandai](/img/docs/steps/tutorials-studio-mode--new-project.webp)
 
 ## Langkah 2: Atur waktu dan batas foto {#step-2-set-the-time-and-the-photo-limit}
 
-1. Buka tab **Capture**.
+1. Buka halaman **Capture**.
 2. Di panel kanan, di bagian **Studio session**, isi **Session length** dalam detik. 0 artinya tanpa batas waktu.
 3. Isi **Max photos**. 0 artinya tanpa batas, dan 40 adalah jumlah paling banyak yang bisa ditampung satu sesi.
 4. Di **Camera trigger**, pilih **Trigger**: **Tap to start** (pelanggan tap live view), **Shutter button** (tombol di layar) atau **Camera shutter** (tombol shutter kamera sendiri yang ngambil foto, tanpa hitung mundur; ini butuh kamera Canon).
@@ -57,7 +57,7 @@ Sekalian atur blok-blok di halaman Capture. Halaman Capture Studio pakai kartu *
 
 ## Langkah 3: Desain layar Assign photos {#step-3-design-the-assign-photos-screen}
 
-1. Buka tab **Assign photos**. Isinya blok **Template Slots** (cetakan dengan slot-slotnya) dan blok **Photo Pool** (foto-foto pelanggan).
+1. Buka halaman **Assign photos**. Isinya blok **Template Slots** (cetakan dengan slot-slotnya) dan blok **Photo Pool** (foto-foto pelanggan).
 2. Klik salah satu blok untuk ngatur warna dan badge nomornya di panel kanan.
 3. Klik **Save**.
 
@@ -107,7 +107,7 @@ Setelah semua slot terisi, tap foto yang sudah ditaruh untuk zoom, **Mirror** at
 
 - **Sesi yang dipegang fotografer:** isi **Session length** dengan 0 dan biarkan fotografer tap **Done** atau berhenti di **Max photos**.
 - **Self-service:** **Session Timer** yang kelihatan bikin pelanggan gak kaget waktu waktunya habis.
-- **Remote clicker:** di tab **Start Screen**, centang **Space, S, Page Up, Page Down Keys** (atau **F13**) di session trigger. Selama sesi Studio, tombol-tombol itu ngambil foto. Untuk kasih button box tombol Capture, Retake dan Keep sendiri, lihat [Use a Button Box](./use-a-button-box.md).
+- **Remote clicker:** di halaman **Start**, centang **Space, S, Page Up, Page Down Keys** (atau **F13**) di session trigger. Selama sesi Studio, tombol-tombol itu ngambil foto. Untuk kasih button box tombol Capture, Retake dan Keep sendiri, lihat [Use a Button Box](./use-a-button-box.md).
 - **Di event**, Studio jalan di layar event sendiri: foto-foto berjejer di bawah, dan tamu tap tanda x bulat di foto untuk menghapusnya (tanpa konfirmasi). Lihat [Run an Event](./run-an-event.md).
 - Menu operator juga bisa dibuka di layar Assign photos: tap sudut kanan atas dua kali dalam 3 detik.
 
@@ -119,7 +119,7 @@ Setelah semua slot terisi, tap foto yang sudah ditaruh untuk zoom, **Mirror** at
 | **Done** gak pernah muncul | Foto pelanggan masih lebih sedikit dari jumlah slot template | Lanjut foto, Done muncul begitu jumlahnya sama dengan slot |
 | Sesi tetap jalan padahal waktu sudah habis | Foto belum cukup untuk semua slot | Ambil foto yang kurang, sesi selesai begitu sudah cukup |
 | **Take more** gak ngapa-ngapain | Waktu sudah habis, atau **Max photos** atau batas 40 foto sudah tercapai | Taruh foto yang ada dan tap **Next** |
-| Remote clicker gak jalan | Tombolnya belum dicentang sebagai session trigger | Centang **Space, S, Page Up, Page Down Keys** atau **F13** di tab Start Screen dan simpan |
+| Remote clicker gak jalan | Tombolnya belum dicentang sebagai session trigger | Centang **Space, S, Page Up, Page Down Keys** atau **F13** di halaman Start dan simpan |
 | Halaman share cuma ada cetakan | **Singles Upload** mati di booth itu | Nyalakan di **Settings > Output Settings** booth |
 
 ## Terkait {#related}

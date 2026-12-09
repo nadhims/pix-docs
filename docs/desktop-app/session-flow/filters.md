@@ -48,7 +48,7 @@ A beachside booth can offer warm looks only, a corporate activation only monochr
 
 ## Turning the Screen On or Off
 
-The Filter screen is a page of the booth's UI project. In the UI Editor, open the **Filter** tab and tick or untick **Enabled in session flow** in the page settings. With it off, the session goes from Capture straight to Sharing, which shaves a few seconds off every session at a high-traffic booth.
+The Filter screen is a page of the booth's UI project. In the UI Editor, open the **Filter** page and tick or untick **Enabled in session flow** in the page settings. With it off, the session goes from Capture straight to Sharing, which shaves a few seconds off every session at a high-traffic booth.
 
 :::tip
 Previews render on the booth and appear in the background while the customer looks, so a long strip of custom filters does not slow the screen down.

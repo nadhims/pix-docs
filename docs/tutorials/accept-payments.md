@@ -77,7 +77,7 @@ Every field, with the know-how for packages, print counts and tax, is in [Set Pr
 
 What the customer can tap on the Payment screen comes from the booth's screen design in the UI Editor, not from the Pricing tab.
 
-1. Open **Pix Design**, open the booth's screen design in the UI Editor, and click the **Payment Screen** tab.
+1. Open **Pix Design**, open the booth's screen design in the UI Editor, and click **Payment** in the page list.
 2. Under **Payment Methods**, keep **QR Pay** (your gateway) and **Voucher** on. Turn on **Debit/Credit Card** only with a card reader and **Coin Acceptor** only with a coin or note box (see [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md)). The last method that is on cannot be turned off.
 3. Leave **Enabled in session flow** on. When it is off, the booth skips the Payment screen.
 4. Click **Save**.

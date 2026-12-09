@@ -15,7 +15,7 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 
 **Also described as:** "voucher code masih muncul setiap mau foto", "payment screen at a free event".
 
-**Check first:** The booth's UI project, **Payment Screen** tab, **Voucher** under **Payment Methods**.
+**Check first:** The booth's UI project, **Payment** page, **Voucher** under **Payment Methods**.
 
 **Fix:** Switch **Payment on this booth** off and update the app to 1.2.21 or later; older versions keep the voucher screen while the Payment page has the Voucher method on. Follow [A voucher or payment screen shows at a free booth](./templates-and-screens.md#a-voucher-or-payment-screen-shows-at-a-free-booth).
 

@@ -53,7 +53,7 @@ Which one fits your business is covered in [Payment Setups by Use Case](./paymen
 
 Every setup except the start-gate goes through the booth's Payment screen, and what that screen offers is set in the UI Editor.
 
-1. Open **Pix Design > UI Editor**, open the booth's project and click the **Payment Screen** tab.
+1. Open **Pix Design > UI Editor**, open the booth's project and click **Payment** in the page list.
 2. Under **Payment Methods**, turn on the methods the booth takes: **QR Pay** (the gateway), **Debit/Credit Card** (a card reader: it shows a tap-to-pay popup until the reader confirms), **Coin Acceptor** (it shows an insert-coins popup until enough is in) and **Voucher**. The last method on cannot be turned off.
 3. **Advanced mode** turns those popups into full screens you design yourself, with a **Payment Success** page. Leave it off to keep the built-in popups.
 4. **Enabled in session flow** under Payment Page Settings is the switch the start-gate setup turns off. Click **Save**.
@@ -119,7 +119,7 @@ The customer pays the cash system first. When the credit reaches the price, the 
 
 1. In the CI2 software, set the receiver name to `Pix - START`, the hotkey to **F13**, and the costs to your session price. For coins and notes, that is all; the board's channel values already carry each coin's worth.
 2. For a Nayax reader, log in to the Nayax portal, open **Operations > Machines**, pick the reader and set the **Pulse/ccTalk** attributes: **Credit per Pulse** to your session price, **Number of Pulses per Vend** to 1, **Pulse Inhibit** to "03 - Inhibit Enabled and Active on logic 1", and the **Pulse Line Welcome Message** and **Pulse Title** to what the reader should display (the price and "1 Photo", for example). Save, send **Update Queue** from Actions, then reboot the reader so the settings take effect. Set the CI2 board's channel value to the same credit per pulse.
-3. In the UI Editor, open the booth's project. On the **Payment Screen** tab, turn **Enabled in session flow** off. On the **Start Screen** tab, under **Session Trigger**, tick **F13** only and untick **Touch Screen**, the keys and **Start Button**, so nobody starts a session without paying. **Save**.
+3. In the UI Editor, open the booth's project. On the **Payment** page, turn **Enabled in session flow** off. On the **Start** page, under **Session Trigger**, tick **F13** only and untick **Touch Screen**, the keys and **Start Button**, so nobody starts a session without paying. **Save**.
 
 ![UI Editor on the Start Screen with the Session Trigger checkboxes, including F13](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
 

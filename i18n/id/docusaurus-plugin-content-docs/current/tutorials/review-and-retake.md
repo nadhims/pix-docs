@@ -33,7 +33,7 @@ Di sesi Studio, Retake jalan agak beda: pelanggan simpan atau buang tiap foto, l
 
 ## Langkah 1: Atur review di booth {#step-1-set-the-review-on-a-booth}
 
-1. Di **Pix Design > UI Editor**, buka project booth-nya dan klik tab **Review**.
+1. Di **Pix Design > UI Editor**, buka project booth-nya dan klik **Review** (di bawah **Capture**) di daftar halaman.
 2. Di panel kanan, di **Review Settings**, biarkan **Auto-advance after review** nyala dan atur **Duration**-nya (3 sampai 60 detik, default 15). Tombol Next menghitung mundur, contohnya "Next (8s)", dan booth nyimpan fotonya begitu sampai nol. Kalau dimatikan, pelanggan harus tap **Next** atau **Retake**.
 3. Matikan **Retake button** untuk menghilangkan Retake dari review (Next pindah ke tengah). Matikan **Photo counter** untuk menyembunyikan baris "Photo 2 of 4".
 4. Klik **Save**.
@@ -48,14 +48,14 @@ Kalau **Session Time** di halaman Capture habis, Retake hilang sendiri, jadi pel
 
 Booth punya layout review bawaan. Untuk naruh semuanya sendiri:
 
-1. Di tab **Review**, nyalakan **Advanced mode** di **Review Settings**.
+1. Di halaman **Review**, nyalakan **Advanced mode** di **Review Settings**.
 2. Tab-nya jadi kanvas dengan blok **Review Photo**, tombol **Retake** dan **Next**, dan **Photo Counter**, di posisi yang sama dengan layout bawaan. Geser, tambah teks dan gambar, atau kasih background sendiri.
 3. Kalau pelanggan boleh foto ulang, sisakan minimal satu elemen dengan action Retake. Tombol atau click area baru di halaman ini selalu mulai sebagai Next.
 4. Klik **Save**.
 
 ## Langkah 3: Nyalakan Adjust your photos di booth {#step-3-turn-on-adjust-your-photos-on-a-booth}
 
-1. Klik tab **Adjust**.
+1. Klik **Adjust** di daftar halaman.
 2. Nyalakan **Enabled in session flow**. Di project baru ini sudah nyala. Project yang sudah dipakai booth tetap mati sampai kamu nyalakan, supaya sesi mereka gak berubah tanpa sepengetahuan kamu.
 3. Klik **Save**.
 

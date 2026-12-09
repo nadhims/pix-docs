@@ -89,7 +89,7 @@ Di booth, tamu mendekorasi lewat tiga tab. **Draw** punya pena, 15 warna pena pl
 
 ![New UI Project dengan Project Name, tile Decor dan Create Project ditandai](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
 
-Buat desain yang sudah kamu pakai, buka di UI Editor, terus di tab **Start Screen** klik **Edit modes** di bawah **Modes**.
+Buat desain yang sudah kamu pakai, buka di UI Editor, terus di halaman **Start** klik **Edit modes** di bawah **Modes**.
 
 </TabItem>
 <TabItem value="event" label="Event">
@@ -168,7 +168,7 @@ Maksimal 8 font, minimal satu. Font pertama yang menyala jadi font awal setiap t
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-1. Di UI Editor, buka tab **Decor** dan klik blok **Decor Palette**.
+1. Di UI Editor, buka halaman **Decor** dan klik blok **Decor Palette**.
 2. Di **Text fonts**, klik font buat nyalain atau matiin.
 3. Buat nambah font sendiri, klik **＋ Upload font…** dan pilih file-nya. Font itu ditambahkan dan langsung menyala.
 4. Sekalian cek setelan **Palette**: **Colors** (warna pena, dalam kode hex), **Min size** dan **Max size** pena, **Show colour disc** dan **Stabilizer** (merapikan garis yang goyang, 0 = mati).
@@ -194,7 +194,7 @@ Orang butuh waktu buat mikir pesannya. Terlalu pendek, mereka buru-buru; terlalu
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-Atur page timer di tab **Decor** UI Editor, dan pastikan halamannya punya tombol atau click area dengan action **Done (continue to Sharing)**, supaya orang bisa selesai lebih cepat. Simpan project-nya.
+Atur page timer di halaman **Decor** UI Editor, dan pastikan halamannya punya tombol atau click area dengan action **Done (continue to Sharing)**, supaya orang bisa selesai lebih cepat. Simpan project-nya.
 
 </TabItem>
 <TabItem value="event" label="Event">

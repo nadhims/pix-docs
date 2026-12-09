@@ -28,7 +28,7 @@ Mau pelanggan bayar online di HP dan dapat kode sendiri? Pakai [Jual Sesi Online
 ## Sebelum Mulai {#before-you-start}
 
 - **Pix Pro di komputer booth, dengan pembayaran nyala.** Kode diketik di layar Payment, jadi booth Pix Starter, atau booth dengan **Payment on this booth** mati, gak pernah minta kode.
-- **Voucher** nyala di **Payment Methods** pada **Payment Screen** desain booth di UI Editor. Di desain default sudah nyala.
+- **Voucher** nyala di **Payment Methods** pada halaman **Payment** desain booth di UI Editor. Di desain default sudah nyala.
 - **Internet di booth.** Booth ngecek kode ini ke Pixture waktu diketik.
 - Akses owner atau admin (atau role yang boleh mengelola voucher).
 

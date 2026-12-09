@@ -77,7 +77,7 @@ Semua kolom, lengkap dengan trik paket, jumlah cetak dan pajak, ada di [Atur Har
 
 Apa yang bisa di-tap pelanggan di layar Payment datang dari desain layar booth di UI Editor, bukan dari tab Pricing.
 
-1. Buka **Pix Design**, buka desain layar booth di UI Editor, dan klik tab **Payment Screen**.
+1. Buka **Pix Design**, buka desain layar booth di UI Editor, dan klik **Payment** di daftar halaman.
 2. Di **Payment Methods**, biarkan **QR Pay** (gateway kamu) dan **Voucher** nyala. Nyalakan **Debit/Credit Card** cuma kalau ada card reader dan **Coin Acceptor** cuma kalau ada kotak koin atau uang kertas (lihat [Terima Bayaran Kartu, Koin dan Tunai](./connect-a-coin-or-card-reader.md)). Metode terakhir yang nyala gak bisa dimatikan.
 3. Biarkan **Enabled in session flow** nyala. Kalau mati, booth melewati layar Payment.
 4. Klik **Save**.

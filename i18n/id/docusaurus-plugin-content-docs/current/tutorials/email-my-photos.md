@@ -38,7 +38,7 @@ Tempat tombolnya muncul:
 Halaman Sharing yang cuma pakai blok **QR Code**, tanpa baris **Share buttons**, gak punya tempat untuk tombol ini. Untuk nambahin barisnya:
 
 1. Buka **Pix Design > UI Editor** dan buka UI project booth tersebut.
-2. Buka tab **Sharing**.
+2. Buka halaman **Sharing**.
 3. Dari bar blok di bawah kanvas, tambahkan **Share buttons (QR, AirDrop, Print)**.
 4. Di setelan bloknya, biarkan **Scan QR** tercentang. Centang **Show the QR code** kalau kamu mau QR-nya langsung tampil di layar, tanpa perlu tap dulu.
 5. Klik **Save**. Booth yang pakai project ini ngambil desain barunya di sela-sela sesi.

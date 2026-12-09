@@ -92,7 +92,7 @@ Light projects need Pixture Photobooth 1.2.56 or newer to show the letter tiles 
 
 ### Update to the latest Light layout
 
-A Light project made before this update keeps its old pages until you ask. Open the **Start Screen** settings and click **Update to the latest Light layout** under **Light layout**. The pages are rebuilt with the newest Light design: blocks move to the new design and blocks you deleted come back. Your colours, logo, texts and page settings stay. Nothing is kept until you click **Save**, and **Undo** takes it back.
+A Light project made before this update keeps its old pages until you ask. Open the **Start** page settings and click **Update to the latest Light layout** under **Light layout**. The pages are rebuilt with the newest Light design: blocks move to the new design and blocks you deleted come back. Your colours, logo, texts and page settings stay. Nothing is kept until you click **Save**, and **Undo** takes it back.
 
 ### Button icons
 
@@ -117,12 +117,15 @@ Light needs booth app 1.2.63 or newer for the new look. Older booths keep the pr
 
 ![UI Editor on the Start Screen of a Photo and Decor project: page tabs, the canvas with the Mode buttons, Page Background, Modes with Edit modes, Session Trigger checkboxes and Home Page Settings](/img/docs/pix-design-ui-editor-start.webp)
 
-- **Header.** The project name and where it is used ("Unused" or "N booths").
-- **Page tabs.** Start Screen, Custom Screen, Payment Screen, Templates, Capture, Review, Adjust, Filter, Sharing. Studio projects add Assign photos and Decor projects add Decor. Adjust is there for Photo and Decor projects; Simple projects have no Custom Screen, Templates or Adjust.
-- **Toolbar.** **Fit**, zoom and **1:1**; **Snap**; undo and redo; a "Saved" state; **Preview**; **Save**.
+The editor fills the whole window, in dark grey, so the design stands out.
+
+- **Top bar.** The Pixture logo at the top left goes back to the dashboard, and the arrow next to it goes back to your UI projects. If you have unsaved changes, the editor asks first. Then the project name, its screen and where it is used ("Unused" or "N booths"). At the top right: undo and redo, a "Saved" state, **Preview** and **Save**.
+- **Page list.** Down the left side, every page in the order guests see them, each with a small picture: Start, Custom, Payment, Templates, Capture, Adjust, Filter, Sharing. Studio projects add Assign photos and Decor projects add Decor. Adjust is there for Photo and Decor projects; Simple projects have no Custom, Templates or Adjust. Review sits under Capture, and on a Light project Payment's own pages sit under Payment. Click a page to open it. A page the booth skips is crossed out. Hide the list with the button at its top, and bring it back with **Pages** on the canvas.
+- **View.** At the top right of the canvas: **Snap**, then **Popup** (show one of the booth's popups over the page) with **Style**, and **Print** (the sample print the preview draws: **2x6 strip** or **4x6**). None of these change the design.
+- **Zoom.** At the bottom right of the canvas: **Fit**, zoom out, the zoom level, zoom in and **1:1**.
 - **Canvas.** The screen at booth resolution. Drag a block to move it, drag its corners to resize it.
 - **Block palette.** A floating bar at the bottom of the canvas adds blocks to the current page.
-- **Right rail.** **Page Background** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start Screen only), then the page's own settings, then the selected block's properties.
+- **Right rail.** **Page Background** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start page only), then the page's own settings, then the selected block's properties.
 - **Layers.** The stacking order of the page's blocks, at the bottom of the rail.
 
 The editor shows each block exactly as the booth draws it, with sample templates and photos, and your prices.
@@ -131,7 +134,7 @@ Pages have an **Enabled in session flow** checkbox in their settings: "When off,
 
 ## The Pages
 
-### Start Screen
+### Start
 
 The idle screen customers walk up to. Its settings:
 
@@ -147,7 +150,7 @@ With several modes the **Mode buttons** block starts the session instead of a si
 **Show as** decides how guests pick a mode:
 
 - **Buttons**: the round mode buttons on Start.
-- **Popup after Touch to start**: Start shows **Touch to start**, and tapping it opens a **Pick a mode** popup. It needs a **Touch to start** button on the Start Screen.
+- **Popup after Touch to start**: Start shows **Touch to start**, and tapping it opens a **Pick a mode** popup. It needs a **Touch to start** button on the Start page.
 
 A Light project with more than one mode uses the popup. Booths older than 1.2.56 show the round mode buttons instead. A paid start from a cash or coin device (F13) must pick a mode: the popup can't be cancelled.
 
@@ -174,23 +177,23 @@ Two popup details apply to every project, Light or not. **Consent** shows **No t
 
 AI projects on the Light look use four screens: **Pick a style**, **Look at the camera**, **Keep this photo?** and **Making your AI portrait**. The guest checks the photo on **Keep this photo?** before the AI portrait is made, with **Retake** and **Looks good**. A retake never costs a second AI portrait. Retake follows the project's Retake setting.
 
-In the Start Screen settings, the **AI screens** section shows the four screens as previews. **Keep this photo? timer** sets how long the guest has to decide: 5 to 60 seconds, 10 if empty.
+In the Start page settings, the **AI screens** section shows the four screens as previews. **Keep this photo? timer** sets how long the guest has to decide: 5 to 60 seconds, 10 if empty.
 
 <!-- SHOT-NEEDED: dashboard: Start Screen settings with the AI screens section and the Keep this photo? timer -->
 
-### Custom Screen
+### Custom
 
 An optional tutorial or intro screen between Start and Payment. Turn on **Enabled in session flow** to use it.
 
-### Payment Screen
+### Payment
 
-![UI Editor on the Payment Screen](/img/docs/pix-design-ui-editor-payment.webp)
+![UI Editor on the Payment page](/img/docs/pix-design-ui-editor-payment.webp)
 
 Where customers pay before choosing a template. Prices come from the booth's [Pricing](../booth-pricing.md) tab; the editor decides how the screen looks and behaves.
 
-- On a Light project the **Payment Screen** tab has a row of sub-tabs: **Choose your print**, **How many?**, **Pay with** and **QR Pay**. **Advanced** adds **Voucher**, **Coin**, **Card** and **Payment Success**. The canvas shows a real preview of each Light page.
-<!-- TODO screenshot: dashboard: UI Editor Payment Screen tab with the sub-tabs row on a Light project (replaces the old Payment Screen shot for Light) -->
-- The main page shows the packages and the payment methods. Each method has its own sub-screen: **voucher**, **coins**, **card** and **success**. Turn a method on and its sub-screen tab appears; a click area wired to a method counts as turning it on.
+- On a Light project, Payment has its own pages under it in the page list: **Choose your print**, **How many?**, **Pay with** and **QR Pay**. **Advanced** adds **Voucher**, **Coin**, **Card** and **Payment Success**. The canvas shows a real preview of each Light page.
+<!-- TODO screenshot: dashboard: UI Editor on Payment with its pages in the page list on a Light project (replaces the old Payment shot for Light) -->
+- The main page shows the packages and the payment methods. Each method has its own sub-screen: **voucher**, **coins**, **card** and **success**. Turn a method on and its sub-screen appears under Payment in the page list; a click area wired to a method counts as turning it on.
 - Payment blocks: **Payment method** (one tile per method: **QR / QRIS payment**, **Voucher code**, **Card**, **Cash** or **Staff access**; a method the booth can't take is hidden there and the tiles close up), **Payment QR** (the QR code the customer scans; its popup takes your colours, fonts and buttons), **Voucher Input** (a ready-made card with an editable title, subtitle and button), **Voucher Field** (only the code box, for your own artwork; Enter or your own button redeems) and **Payment Status**.
 - **Timeout**: after 120 s idle on Payment the booth returns to Start (0 = never); on the voucher, coin or card step it returns to the methods after 60 s; the success screen dwells 3 s (0 = wait for a tap), and tapping any empty area continues.
 - Every paid route ends on the success screen, including a voucher that covers the whole price. A free session skips Payment entirely.
@@ -215,7 +218,7 @@ The shooting screen, and the page whose settings change the booth's behaviour mo
 - **Session Time**: the length of the session from the first capture, and what happens when it runs out. It runs whether or not you place a **Session Timer** block; the block only displays it. A **Photo Counter** block shows "n of N".
 - **Preview Cards**: one square card per template slot, numbered while empty, filled as shots land, the current slot ringed; the row scrolls on templates with many slots.
 
-A remote plugged into the booth follows the Start Screen's session triggers: Space, S, Page Up, Page Down or F13 take the shot. To set your own keys for Capture, Retake and Keep, see [Button keys](./button-keys.md).
+A remote plugged into the booth follows the Start page's session triggers: Space, S, Page Up, Page Down or F13 take the shot. To set your own keys for Capture, Retake and Keep, see [Button keys](./button-keys.md).
 
 ### Review
 
@@ -223,7 +226,7 @@ After each shot the customer checks the photo with **Retake** and **Next**; with
 
 On a Light project the guest can also tap any photo in the strip to see it big. **Retake** then replaces that photo, and **Looks good** carries on with the next empty photo. A hint, "Tap a photo to retake it", shows under the strip while a photo can be retaken. Studio projects don't have this. To set it, select the **Preview Cards** block on the Review tab: the **Tap a photo to retake it** checkbox is on by default for Light projects, and a text field next to it changes the hint.
 
-When the review moves on by itself, the **Looks good** button can empty as the time runs out, instead of showing seconds. Select the button on the Review tab and tick **Countdown inside the button** under **Countdown**.
+When the review moves on by itself, the **Looks good** button can empty as the time runs out, instead of showing seconds. Select the button on the Review page and tick **Countdown inside the button** under **Countdown**.
 
 <!-- SHOT-NEEDED: dashboard: UI Editor on the Review tab with the Preview Cards block selected and Tap a photo to retake it ticked -->
 
@@ -237,7 +240,7 @@ When the review moves on by itself, the **Looks good** button can empty as the t
 
 <!-- SHOT-NEEDED: booth: Adjust your photos screen with the Beautify button above Mirror -->
 
-The page is on by default in new projects. A project that booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust tab and save, so their sessions don't change without you. The booth shows this screen from Pixture Photobooth 1.2.6.
+The page is on by default in new projects. A project that booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust page and save, so their sessions don't change without you. The booth shows this screen from Pixture Photobooth 1.2.6.
 
 On Light and Dark projects the hint, the photo editor, the zoom slider, **Beautify** and **Mirror** are blocks of their own: move, resize and restyle each one like any block, or add one back from the block bar. **Update to the latest Light layout** adds them to older projects. They need booth app 1.2.61 or newer; an older booth shows the Adjust screen it always has.
 
@@ -273,7 +276,7 @@ Customers can type as well as draw: they tap **Aa**, tap the print and type. How
 
 You choose the fonts they can type with:
 
-1. On the **Decor** tab, click the **Decor Palette** block.
+1. On the **Decor** page, click the **Decor Palette** block.
 2. In its settings, find **Text fonts**, under **Palette**.
 3. Click a font to turn it on or off. Up to 8 can be on, and at least one stays on. The first one that is on is the font a new text starts with.
 4. To use your own font, click **+ Upload font…** and pick a WOFF2, WOFF, TTF or OTF file, up to 4 MB. It is added to the list and turned on.
@@ -304,11 +307,11 @@ The **Capture guide** block and the newer block settings need booth app 1.2.61 o
 
 ## Preview
 
-**Preview** opens the Kiosk Simulator: the booth's own screens at full size, on the page you are editing. **Go to page** opens any other page. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again on the Start Screen; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
+**Preview**, at the top right, opens the Kiosk Simulator: the booth's own screens at full size, on the page you are editing. **Go to page** opens any other page. Tap through a session as a guest would. Buttons go from page to page, timers run, sample photos stand in for the camera, and payment shows the QR and then Paid. Nothing is charged, taken or sent. The restart button starts again on the Start Screen; the close button or Esc closes it. Test on the real screen once: targets that look fine on a laptop can be small on a 24-inch display.
 
 ## Saving and Publishing
 
-**Save** publishes the design and the toolbar shows "Saved". Booths running the project pick up the design on their next idle refresh, usually within seconds, without a restart; a photo session in progress finishes on the old design. Saving works on every plan (see [Pix Design Overview](./overview.md)).
+**Save**, at the top right, publishes the design and the top bar shows "Saved". Booths running the project pick up the design on their next idle refresh, usually within seconds, without a restart; a photo session in progress finishes on the old design. Saving works on every plan (see [Pix Design Overview](./overview.md)).
 
 ## Assigning to Booths
 

@@ -68,18 +68,18 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 
 ## Langkah 2: Kenali editornya {#step-2-find-your-way-around-the-editor}
 
-- **Tab halaman** di bagian atas: Start Screen, Custom Screen, Payment Screen, Templates, Capture, Review, Adjust, Filter dan Sharing (project Studio nambah Assign photos, project Decor nambah Decor). Setiap tab adalah satu layar booth. Custom Screen adalah halaman tambahan opsional; masukkan ke alur pakai **Enabled in session flow**.
-- **Kanvas** di tengah, dengan kontrol **Fit**, zoom dan **1:1**, **Snap** untuk perataan, undo dan redo.
+- **Daftar halaman** di sebelah kiri: Start, Custom, Payment, Templates, Capture, Adjust, Filter dan Sharing (project Studio nambah Assign photos, project Decor nambah Decor). Review ada di bawah Capture, dan halaman pembayaran project Light ada di bawah Payment. Setiap halaman adalah satu layar booth; klik untuk membukanya. Custom adalah halaman tambahan opsional; masukkan ke alur pakai **Enabled in session flow**.
+- **Kanvas** di tengah. Di kanan atasnya ada **Snap** untuk perataan, **Popup** untuk nampilin popup booth di atas halaman, dan **Print** untuk contoh cetakan. Di kanan bawahnya ada **Fit**, zoom dan **1:1**.
 - **Palet mengambang** di bawah kanvas untuk menambah blok: Text, Image, Start Button, Next Button, Live View, Template Cards, Preview Cards, QR Code, Session Timer, Filter Strip dan lainnya.
-- **Panel kanan**: **PAGE BACKGROUND** paling atas (Type: **Solid Color**, **Image**, **Gradient**, atau **Video** di Start Screen), terus setelan halaman itu, terus setelan blok yang dipilih.
+- **Panel kanan**: **PAGE BACKGROUND** paling atas (Type: **Solid Color**, **Image**, **Gradient**, atau **Video** di halaman Start), terus setelan halaman itu, terus setelan blok yang dipilih.
 - **LAYERS** di bawah panel mencantumkan blok-blok di halaman.
-- Header nampilin nama project dan di mana project dipakai (**Unused** atau **N booths**). **Preview** nampilin desainnya seperti di booth; **Save** menyimpannya, dan toolbar bertuliskan **Saved** kalau gak ada yang tertunda.
+- Bilah atas nampilin nama project dan di mana project dipakai (**Unused** atau **N booths**). Logo Pixture di kirinya balik ke dashboard. Di kanannya: undo dan redo, **Preview**, yang nampilin desainnya seperti di booth, dan **Save**, yang menyimpannya. Bilah atas bertuliskan **Saved** kalau gak ada yang tertunda.
 
 ## Langkah 3: Desain Start Screen {#step-3-design-the-start-screen}
 
-1. Di tab **Start Screen**, atur **PAGE BACKGROUND > Type** ke **Image** dan upload artwork kamu, atau **Video** untuk klip looping. **Solid Color** dan **Gradient** juga bisa.
+1. Di halaman **Start**, atur **PAGE BACKGROUND > Type** ke **Image** dan upload artwork kamu, atau **Video** untuk klip looping. **Solid Color** dan **Gradient** juga bisa.
 2. Di **SESSION TRIGGER**, centang cara sesi dimulai: **Touch Screen** (tap di mana saja), **Start Button** (nambah blok tombol yang bisa kamu atur gayanya), **F13** (untuk sistem kas atau tombol remote) dan **Space, S, Page Up, Page Down Keys**.
-3. Di **Home Page Settings**, biarkan **Enabled in session flow** nyala dan atur **Idle Timeout**, jumlah detik sebelum booth balik ke awal.
+3. Di setelan halaman **Start**, biarkan **Enabled in session flow** nyala dan atur **Idle Timeout**, jumlah detik sebelum booth balik ke awal.
 
 ![UI Editor di Start Screen dengan Page Background, Session Trigger dan Idle Timeout ditandai](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
 
@@ -87,7 +87,7 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 
 ## Langkah 4: Desain Payment Screen {#step-4-design-the-payment-screen}
 
-1. Buka tab **Payment Screen**. Di project Light ada sub-tab: **Choose your print**, **How many?**, **Pay with** dan **QR Pay**. **Advanced** menambah **Voucher**, **Coin**, **Card** dan **Payment Success**. Selain layar utama dengan pembayaran QR, ada sub-layar untuk **voucher**, **coins**, **card** dan **success**. Desain yang bakal ditemui pelanggan kamu; sub-layar yang cuma punya background dihitung sudah didesain.
+1. Buka halaman **Payment**. Di project Light, halaman-halamannya ada di bawahnya di daftar halaman: **Choose your print**, **How many?**, **Pay with** dan **QR Pay**. **Advanced** menambah **Voucher**, **Coin**, **Card** dan **Payment Success**. Selain layar utama dengan pembayaran QR, ada sub-layar untuk **voucher**, **coins**, **card** dan **success**. Desain yang bakal ditemui pelanggan kamu; sub-layar yang cuma punya background dihitung sudah didesain.
 2. Tambahkan blok yang dibutuhkan: **Payment QR** nampilin QR code dari gateway; **Voucher Input** punya judul, subjudul dan warna tombol yang bisa diubah (judul kosong menyembunyikan barisnya), atau pakai kotak kode **Voucher Field** yang polos untuk artwork kamu sendiri; **Payment Status** nampilin posisi pembayaran.
 3. Di **Timeout**, pakai atau ubah default-nya: layar balik ke awal setelah 120 detik diam (0 = gak pernah), langkah voucher, koin atau kartu balik ke pilihan metode setelah 60 detik, dan layar success tampil 3 detik (0 = tunggu tap).
 
@@ -105,27 +105,27 @@ Layar success juga muncul kalau voucher menutup seluruh harga; sesi gratis melew
 
 ## Langkah 5: Desain layar Templates {#step-5-design-the-templates-screen}
 
-1. Buka tab **Templates** dan pilih blok **Template Cards**. Blok ini nampilin semua template yang dipasang ke booth, pakai thumbnail dari Template Editor.
+1. Buka halaman **Templates** dan pilih blok **Template Cards**. Blok ini nampilin semua template yang dipasang ke booth, pakai thumbnail dari Template Editor.
 2. Atur ukuran dan posisi bloknya, plus bayangan dan sudut membulat kartunya (default radius 0). Template dengan kategori dapat deretan kategori yang bisa digeser kalau jumlahnya banyak.
 
 ![UI Editor di layar Templates](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-templates.webp)
 
 ## Langkah 6: Desain layar Capture dan Review {#step-6-design-the-capture-and-review-screens}
 
-1. Di tab **Capture**, taruh blok **Live View** di tempat pelanggan melihat dirinya waktu berpose, dan atur rasio frame kameranya sesuai slot template kamu. Hitung mundur setiap foto jalan di layar ini.
+1. Di halaman **Capture**, taruh blok **Live View** di tempat pelanggan melihat dirinya waktu berpose, dan atur rasio frame kameranya sesuai slot template kamu. Hitung mundur setiap foto jalan di layar ini.
 2. Atur **Session Time** di setelan halaman. Hitung mundurnya mulai di foto pertama; blok **Session Timer** cuma menampilkannya, selalu dalam format MM:SS.
 3. Tambahkan blok **Preview Cards**: satu kartu persegi per slot template, bernomor selama kosong, terisi begitu foto masuk, dengan slot yang sedang aktif dilingkari. Blok **Photo Counter** nampilin berapa foto yang sudah diambil.
 
 ![UI Editor di layar Capture](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-capture.webp)
 
-4. Di tab **Review**, taruh blok **Review Photo** plus **Retake Button** dan **Next Button**; tombol bawaannya menyesuaikan ukuran bloknya. Di **Review Settings**, nyalakan **Advanced mode** kalau pelanggan boleh mengatur setiap foto: tap satu slot di preview gabungan untuk memperbesar, menggeser dan membalik foto itu.
+4. Di halaman **Review**, taruh blok **Review Photo** plus **Retake Button** dan **Next Button**; tombol bawaannya menyesuaikan ukuran bloknya. Di **Review Settings**, nyalakan **Advanced mode** kalau pelanggan boleh mengatur setiap foto: tap satu slot di preview gabungan untuk memperbesar, menggeser dan membalik foto itu.
 
 Di project Light, tamu juga bisa tap satu foto di strip untuk foto ulang foto itu saja. Pilih **Preview Cards** untuk mengubahnya, dan centang **Countdown inside the button** di tombol Next kalau mau tombolnya mengosong, bukan menampilkan detik. Di layar Adjust, tamu dapat tombol **Beautify** di atas Mirror.
 
 ## Langkah 7: Desain layar Filter dan Sharing {#step-7-design-the-filter-and-sharing-screens}
 
-1. Di tab **Filter**, tambahkan blok **Filter Strip**, grid kartu filter, dan pilih rasio kartunya (16:9 sampai persegi; default persegi). Kartu filter ngambil sudut membulatnya dari strip. Tambahkan blok **Filter Preview** biar pelanggan lihat filter pilihannya di foto mereka.
-2. Di tab **Sharing**, tambahkan blok **QR Code** (link ke foto pelanggan), blok **Composed Preview** (hasil cetakan) dan **Finish Button**. Kalau showcase loop mati, preview nampilin live photo begitu siap; preview GIF nampilin GIF aslinya. Kalau kamu jual cetakan tambahan, harganya diambil dari tab **Pricing > Extra prints** di booth, dan kontrol cetakan tambahan muncul di layar ini.
+1. Di halaman **Filter**, tambahkan blok **Filter Strip**, grid kartu filter, dan pilih rasio kartunya (16:9 sampai persegi; default persegi). Kartu filter ngambil sudut membulatnya dari strip. Tambahkan blok **Filter Preview** biar pelanggan lihat filter pilihannya di foto mereka.
+2. Di halaman **Sharing**, tambahkan blok **QR Code** (link ke foto pelanggan), blok **Composed Preview** (hasil cetakan) dan **Finish Button**. Kalau showcase loop mati, preview nampilin live photo begitu siap; preview GIF nampilin GIF aslinya. Kalau kamu jual cetakan tambahan, harganya diambil dari tab **Pricing > Extra prints** di booth, dan kontrol cetakan tambahan muncul di layar ini.
 
 ![UI Editor di layar Sharing](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-sharing.webp)
 

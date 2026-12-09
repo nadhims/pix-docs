@@ -167,7 +167,7 @@ s **Pay Per Session** switch decides: off, every session is free. Run a one-off 
 **Check first:** The booth's UI project in **Pix Design > UI Editor > Review** tab. With **Advanced mode** on, the booth shows only what the design has: a customer can retake only if a **Retake Button** or a click area with the action **Retake** is on the page.
 
 **Fix:**
-1. On the **Review** tab, select each button and click area and check its action. A new button or click area on this page starts as **Next**, so a design built from click areas easily ends up with Next everywhere.
+1. On the **Review** page, select each button and click area and check its action. A new button or click area on this page starts as **Next**, so a design built from click areas easily ends up with Next everywhere.
 2. Set one of them to **Retake**, or add a **Retake Button**. Or turn **Advanced mode** off: the fixed Review layout always has Retake.
 3. Check **Review Settings**: Retake shows only while the hide-Retake switch is off.
 4. Save the UI project and start a new session to check. Retake still disappears on its own when the **Session Time** runs out.

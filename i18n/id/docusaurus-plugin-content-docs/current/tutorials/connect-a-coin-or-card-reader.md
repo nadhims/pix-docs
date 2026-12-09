@@ -53,7 +53,7 @@ Setup mana yang cocok untuk bisnis kamu dibahas di [Setup Pembayaran per Model B
 
 Semua setup kecuali start-gate lewat layar Payment booth, dan apa yang ditawarkan layar itu diatur di UI Editor.
 
-1. Buka **Pix Design > UI Editor**, buka project booth dan klik tab **Payment Screen**.
+1. Buka **Pix Design > UI Editor**, buka project booth dan klik **Payment** di daftar halaman.
 2. Di **Payment Methods**, nyalakan metode yang diterima booth: **QR Pay** (gateway), **Debit/Credit Card** (card reader: nampilin popup tap-to-pay sampai reader konfirmasi), **Coin Acceptor** (nampilin popup masukkan koin sampai cukup) dan **Voucher**. Metode terakhir yang nyala gak bisa dimatikan.
 3. **Advanced mode** mengubah popup itu jadi layar penuh yang kamu desain sendiri, dengan halaman **Payment Success**. Biarkan mati untuk pakai popup bawaan.
 4. **Enabled in session flow** di Payment Page Settings adalah switch yang dimatikan setup start-gate. Klik **Save**.
@@ -119,7 +119,7 @@ Pelanggan bayar ke sistem tunai dulu. Begitu kredit mencapai harga, sistem menek
 
 1. Di software CI2, atur receiver name ke `Pix - START`, hotkey ke **F13**, dan costs ke harga sesi kamu. Untuk koin dan uang kertas, cuma itu; channel value di board sudah membawa nilai tiap koin.
 2. Untuk reader Nayax, login ke portal Nayax, buka **Operations > Machines**, pilih reader-nya dan atur atribut **Pulse/ccTalk**: **Credit per Pulse** ke harga sesi kamu, **Number of Pulses per Vend** ke 1, **Pulse Inhibit** ke "03 - Inhibit Enabled and Active on logic 1", serta **Pulse Line Welcome Message** dan **Pulse Title** ke tulisan yang mau ditampilkan reader (misalnya harga dan "1 Photo"). Simpan, kirim **Update Queue** dari Actions, lalu reboot reader supaya setelannya berlaku. Atur channel value board CI2 ke credit per pulse yang sama.
-3. Di UI Editor, buka project booth. Di tab **Payment Screen**, matikan **Enabled in session flow**. Di tab **Start Screen**, di **Session Trigger**, centang **F13** saja dan hapus centang **Touch Screen**, tombol-tombol dan **Start Button**, supaya gak ada yang bisa mulai sesi tanpa bayar. **Save**.
+3. Di UI Editor, buka project booth. Di halaman **Payment**, matikan **Enabled in session flow**. Di halaman **Start**, di **Session Trigger**, centang **F13** saja dan hapus centang **Touch Screen**, tombol-tombol dan **Start Button**, supaya gak ada yang bisa mulai sesi tanpa bayar. **Save**.
 
 ![UI Editor di Start Screen dengan checkbox Session Trigger, termasuk F13](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
 

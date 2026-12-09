@@ -38,13 +38,13 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 1. Go to **Pix Design > UI Editor**, click **New Project** and type a **Project Name**.
 2. Choose the **Orientation**: **Landscape** (1920×1080) or **Portrait** (1080×1920), to match the booth's screen.
 3. Under **Modes**, tick **Studio** ("Free shots, then pick the best for the layout."). Untick **Photo** for a Studio-only booth, or keep it so customers choose between Photo and Studio on the Start screen (this needs Pixture Photobooth 1.2.4 or newer).
-4. Click **Create Project**. The editor opens with an **Assign photos** tab after **Review**.
+4. Click **Create Project**. The editor opens with an **Assign photos** page after **Capture** in the page list.
 
 ![New UI Project modal with Project Name, Orientation, the Studio tile and Create Project marked](/img/docs/steps/tutorials-studio-mode--new-project.webp)
 
 ## Step 2: Set the time and the photo limit
 
-1. Open the **Capture** tab.
+1. Open the **Capture** page.
 2. In the right rail, under **Studio session**, set **Session length** in seconds. 0 means no time limit.
 3. Set **Max photos**. 0 means no limit, and 40 is the most a session can hold.
 4. Under **Camera trigger**, pick the **Trigger**: **Tap to start** (customers tap the live view), **Shutter button** (an on-screen button) or **Camera shutter** (the camera's own shutter button takes the photo, with no countdown; this needs a Canon camera).
@@ -57,7 +57,7 @@ Arrange the Capture blocks while you are here. A Studio Capture page uses the **
 
 ## Step 3: Design the Assign photos screen
 
-1. Open the **Assign photos** tab. It shows the **Template Slots** block (the print with its slots) and the **Photo Pool** block (the customer's shots).
+1. Open the **Assign photos** page. It shows the **Template Slots** block (the print with its slots) and the **Photo Pool** block (the customer's shots).
 2. Click either block to set its colours and the number badges in the right rail.
 3. Click **Save**.
 
@@ -107,7 +107,7 @@ Once every slot is filled, tap a placed photo to zoom it, **Mirror** it or **Rep
 
 - **Photographer-led sessions:** set **Session length** to 0 and let the photographer tap **Done** or stop at **Max photos**.
 - **Self-service:** a visible **Session Timer** stops customers from being surprised when the time runs out.
-- **Remote clicker:** on the **Start Screen** tab, tick **Space, S, Page Up, Page Down Keys** (or **F13**) under the session triggers. During a Studio session those keys take a shot. To give a button box its own Capture, Retake and Keep keys, see [Use a Button Box](./use-a-button-box.md).
+- **Remote clicker:** on the **Start** page, tick **Space, S, Page Up, Page Down Keys** (or **F13**) under the session triggers. During a Studio session those keys take a shot. To give a button box its own Capture, Retake and Keep keys, see [Use a Button Box](./use-a-button-box.md).
 - **At an event**, Studio runs on the event's own screens: the shots sit in a row along the bottom, and guests tap the round x on a photo to delete it (there is no confirm). See [Run an Event](./run-an-event.md).
 - The operator menu opens on the Assign photos screen too: tap the top-right corner twice within 3 seconds.
 
@@ -119,7 +119,7 @@ Once every slot is filled, tap a placed photo to zoom it, **Mirror** it or **Rep
 | **Done** never shows | The customer has fewer photos than the template has slots | Keep shooting; Done shows at the slot count |
 | The session keeps going after the time ran out | Not enough photos for every slot yet | Take the missing shots; the session ends as soon as there are enough |
 | **Take more** does nothing | The time is up, or **Max photos** or the 40-shot limit is reached | Place the photos you have and tap **Next** |
-| The remote clicker does nothing | Its key is not ticked as a session trigger | Tick **Space, S, Page Up, Page Down Keys** or **F13** on the Start Screen tab and save |
+| The remote clicker does nothing | Its key is not ticked as a session trigger | Tick **Space, S, Page Up, Page Down Keys** or **F13** on the Start page and save |
 | The share page has only the print | **Singles Upload** is off for the booth | Turn it on under **Settings > Output Settings** on the booth |
 
 ## Related

@@ -28,7 +28,7 @@ Want customers to pay online on their phone and get a code by themselves? Use [S
 ## Before You Start
 
 - **Pix Pro on the booth computer, with payment on.** Codes are typed on the Payment screen, so a booth on Pix Starter, or with **Payment on this booth** off, never asks for one.
-- **Voucher** switched on under **Payment Methods** on the booth design's **Payment Screen** in the UI Editor. It is on in the default design.
+- **Voucher** switched on under **Payment Methods** on the booth design's **Payment** page in the UI Editor. It is on in the default design.
 - **Internet on the booth.** The booth checks these codes with Pixture when they are typed.
 - Owner or admin access (or a role that can manage vouchers).
 

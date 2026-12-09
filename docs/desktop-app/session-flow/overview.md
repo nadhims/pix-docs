@@ -39,16 +39,16 @@ There is no separate "Thank you" screen. Sharing is the last screen.
 
 | Screen | Switched on by | Designed in |
 |---|---|---|
-| Home | Always on | UI Editor, **Start Screen** tab |
-| Tutorial | **Enabled in session flow** on the page | UI Editor, **Custom Screen** tab |
-| Payment | **Payment on this booth** (Booth Pricing) | UI Editor, **Payment Screen** tab and its sub-screens |
-| Template Selection | Always on for photo sessions | UI Editor, **Templates** tab |
-| Capture and Review | Always on | UI Editor, **Capture** and **Review** tabs |
-| Pool Assignment | Studio mode UI project | UI Editor, **Assign photos** tab |
-| Adjust your photos | **Enabled in session flow** on the page (Photo and Decor) | UI Editor, **Adjust** tab |
-| Filter | **Enabled in session flow** on the page | UI Editor, **Filter** tab |
-| Decor | Decor mode UI project | UI Editor, **Decor** tab |
-| Sharing | Always on | UI Editor, **Sharing** tab |
+| Home | Always on | UI Editor, **Start** page |
+| Tutorial | **Enabled in session flow** on the page | UI Editor, **Custom** page |
+| Payment | **Payment on this booth** (Booth Pricing) | UI Editor, **Payment** page and its sub-screens |
+| Template Selection | Always on for photo sessions | UI Editor, **Templates** page |
+| Capture and Review | Always on | UI Editor, **Capture** and **Review** pages |
+| Pool Assignment | Studio mode UI project | UI Editor, **Assign photos** page |
+| Adjust your photos | **Enabled in session flow** on the page (Photo and Decor) | UI Editor, **Adjust** page |
+| Filter | **Enabled in session flow** on the page | UI Editor, **Filter** page |
+| Decor | Decor mode UI project | UI Editor, **Decor** page |
+| Sharing | Always on | UI Editor, **Sharing** page |
 
 Page settings such as the Capture **Session Time**, the Payment **Timeout** values, the Review **Advanced mode** and each page's idle timer sit in the right-hand rail of the UI Editor, under the page background. Nothing about the flow is set on the booth itself; the booth's own pages cover only camera, printer, hardware payments and the upload queue. See [UI Editor](../../dashboard/pix-design/ui-editor.md).
 

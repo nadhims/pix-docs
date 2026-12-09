@@ -68,18 +68,18 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 
 ## Step 2: Find your way around the editor
 
-- **Page tabs** across the top: Start Screen, Custom Screen, Payment Screen, Templates, Capture, Review, Adjust, Filter and Sharing (a Studio project adds Assign photos, a Decor project adds Decor). Each tab is one booth screen. Custom Screen is an optional extra page; include it with **Enabled in session flow**.
-- **Canvas** in the middle, with **Fit**, zoom and **1:1** controls, **Snap** for alignment, undo and redo.
+- **Page list** down the left: Start, Custom, Payment, Templates, Capture, Adjust, Filter and Sharing (a Studio project adds Assign photos, a Decor project adds Decor). Review sits under Capture, and a Light project's payment pages sit under Payment. Each page is one booth screen; click it to open it. Custom is an optional extra page; include it with **Enabled in session flow**.
+- **Canvas** in the middle. At its top right, **Snap** for alignment, **Popup** to show a booth popup over the page, and **Print** for the sample print. At its bottom right, **Fit**, zoom and **1:1**.
 - **Floating palette** at the bottom of the canvas adds blocks: Text, Image, Start Button, Next Button, Live View, Template Cards, Preview Cards, QR Code, Session Timer, Filter Strip and more.
-- **Right rail**: **PAGE BACKGROUND** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start Screen), then the page's own settings, then the settings of the selected block.
+- **Right rail**: **PAGE BACKGROUND** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start page), then the page's own settings, then the settings of the selected block.
 - **LAYERS** at the bottom of the rail lists the blocks on the page.
-- The header shows the project name and where it is used (**Unused** or **N booths**). **Preview** shows the design as the booth will; **Save** stores it, and the toolbar reads **Saved** when nothing is pending.
+- The top bar shows the project name and where it is used (**Unused** or **N booths**). The Pixture logo at its left goes back to the dashboard. At its right: undo and redo, **Preview**, which shows the design as the booth will, and **Save**, which stores it. The top bar reads **Saved** when nothing is pending.
 
 ## Step 3: Design the Start Screen
 
-1. On the **Start Screen** tab, set **PAGE BACKGROUND > Type** to **Image** and upload your artwork, or **Video** for a looping clip. **Solid Color** and **Gradient** work too.
+1. On the **Start** page, set **PAGE BACKGROUND > Type** to **Image** and upload your artwork, or **Video** for a looping clip. **Solid Color** and **Gradient** work too.
 2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (adds a button block you can style), **F13** (for a cash system or a remote button) and **Space, S, Page Up, Page Down Keys**.
-3. Under **Home Page Settings**, keep **Enabled in session flow** on and set the **Idle Timeout**, the number of seconds before the booth returns to the start.
+3. In the **Start** page settings, keep **Enabled in session flow** on and set the **Idle Timeout**, the number of seconds before the booth returns to the start.
 
 ![UI Editor on the Start Screen with the page tabs, the canvas with a Start button, Page Background, Modes, Session Trigger checkboxes and Home Page Settings](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
 
@@ -87,7 +87,7 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 
 ## Step 4: Design the Payment Screen
 
-1. Open the **Payment Screen** tab. On a Light project it has sub-tabs: **Choose your print**, **How many?**, **Pay with** and **QR Pay**. **Advanced** adds **Voucher**, **Coin**, **Card** and **Payment Success**. Besides the main screen with the QR payment, it has sub-screens for **voucher**, **coins**, **card** and **success**. Design the ones your customers will meet; a sub-screen with only a background counts as designed.
+1. Open the **Payment** page. On a Light project its pages sit under it in the page list: **Choose your print**, **How many?**, **Pay with** and **QR Pay**. **Advanced** adds **Voucher**, **Coin**, **Card** and **Payment Success**. Besides the main screen with the QR payment, it has sub-screens for **voucher**, **coins**, **card** and **success**. Design the ones your customers will meet; a sub-screen with only a background counts as designed.
 2. Add the blocks the screen needs: **Payment QR** shows the gateway's QR code; **Voucher Input** has an editable title, subtitle and button colours (an empty title hides the line), or use the plain **Voucher Field** code box for your own artwork; **Payment Status** shows where the payment stands.
 3. Under **Timeout**, keep or adjust the defaults: the screen returns to the start after 120 seconds idle (0 = never), a voucher, coin or card step returns to the methods after 60 seconds, and the success screen stays 3 seconds (0 = wait for a tap).
 
@@ -105,27 +105,27 @@ The success screen also shows when a voucher covers the whole price; free sessio
 
 ## Step 5: Design the Templates screen
 
-1. Open the **Templates** tab and select the **Template Cards** block. It shows every template assigned to the booth, using the thumbnail rendered in the Template Editor.
+1. Open the **Templates** page and select the **Template Cards** block. It shows every template assigned to the booth, using the thumbnail rendered in the Template Editor.
 2. Size and place the block, and set the card shadow and corner radius (the default radius is 0). Templates with categories get a category rail that scrolls when there are many.
 
 ![UI Editor on the Templates screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-templates.webp)
 
 ## Step 6: Design the Capture and Review screens
 
-1. On the **Capture** tab, place the **Live View** block where customers see themselves while they pose, and set its camera frame ratio to match your template's slots. The countdown to each shot runs on this screen.
+1. On the **Capture** page, place the **Live View** block where customers see themselves while they pose, and set its camera frame ratio to match your template's slots. The countdown to each shot runs on this screen.
 2. Set **Session Time** in the page settings. The countdown starts at the first capture; a **Session Timer** block only displays it, always as MM:SS.
 3. Add the **Preview Cards** block: one square card per template slot, numbered while empty, filled as the shots land, with the current slot ringed. A **Photo Counter** block shows how many shots are done.
 
 ![UI Editor on the Capture screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-capture.webp)
 
-4. On the **Review** tab, place the **Review Photo** block and the **Retake Button** and **Next Button**; the built-in buttons size to their blocks. Under **Review Settings**, turn on **Advanced mode** if customers should adjust each photo: tapping a slot on the composed preview lets them scale, move and mirror that one photo.
+4. On the **Review** page, place the **Review Photo** block and the **Retake Button** and **Next Button**; the built-in buttons size to their blocks. Under **Review Settings**, turn on **Advanced mode** if customers should adjust each photo: tapping a slot on the composed preview lets them scale, move and mirror that one photo.
 
 On a Light project, guests can also tap a photo in the strip to retake just that one. Select **Preview Cards** to change it, and tick **Countdown inside the button** on the Next button if you want the button to empty instead of showing seconds. On the Adjust screen, guests get a **Beautify** button above Mirror.
 
 ## Step 7: Design the Filter and Sharing screens
 
-1. On the **Filter** tab, add the **Filter Strip** block, a grid of filter cards, and choose its card ratio (16:9 to square; square is the default). Filter cards take their corner radius from the strip. Add a **Filter Preview** block so customers see the chosen filter on their photo.
-2. On the **Sharing** tab, add the **QR Code** block (the link to the customer's photos), the **Composed Preview** block (the finished print) and a **Finish Button**. With the showcase loop off, the preview shows the live photo once it is ready; GIF previews show the real GIF. If you sell extra prints, the price comes from the booth's **Pricing > Extra prints** tab and the extra prints control appears on this screen.
+1. On the **Filter** page, add the **Filter Strip** block, a grid of filter cards, and choose its card ratio (16:9 to square; square is the default). Filter cards take their corner radius from the strip. Add a **Filter Preview** block so customers see the chosen filter on their photo.
+2. On the **Sharing** page, add the **QR Code** block (the link to the customer's photos), the **Composed Preview** block (the finished print) and a **Finish Button**. With the showcase loop off, the preview shows the live photo once it is ready; GIF previews show the real GIF. If you sell extra prints, the price comes from the booth's **Pricing > Extra prints** tab and the extra prints control appears on this screen.
 
 ![UI Editor on the Sharing screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-sharing.webp)
 

@@ -18,7 +18,7 @@ Two details make the screen feel quick on a booth with many designs:
 - A **category rail** runs alongside the cards. Templates with a category get their own button; the rail scrolls when there are more categories than fit. Uncategorised templates show under All.
 - Cards **load progressively** and fade in as their thumbnails arrive, so the customer can start choosing while the rest are still coming.
 
-The card layout, spacing, corner radius, selection ring and shadow are all set on the Template Cards block in the UI Editor's **Templates** tab.
+The card layout, spacing, corner radius, selection ring and shadow are all set on the Template Cards block on the UI Editor's **Templates** page.
 
 ## Where the Templates Come From
 

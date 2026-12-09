@@ -38,7 +38,7 @@ Where the button shows:
 A Sharing page built only from a **QR Code** block, with no **Share buttons** row, has no place for the button. To add the row:
 
 1. Open **Pix Design > UI Editor** and open the booth's UI project.
-2. Open the **Sharing** tab.
+2. Open the **Sharing** page.
 3. From the block bar at the bottom of the canvas, add **Share buttons (QR, AirDrop, Print)**.
 4. In the block's settings, keep **Scan QR** ticked. Tick **Show the QR code** if you want the QR on the screen itself, with no tap first.
 5. Click **Save**. Booths running the project pick it up between sessions.
