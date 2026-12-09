@@ -141,7 +141,7 @@ Tombolnya nyelesaiin urusan tanpa buka aplikasi.
 | **Copy code** | Kode pairing kamu | Nyalin kodenya, siap diketik di komputer booth |
 | **Mark as read** | Semua notifikasi | Nandain sudah dibaca di inbox kamu dan ngilangin notifikasinya |
 
-<!-- SHOT-NEEDED: phone: Android notification shade with the dark-circle photo-strip badge, one alert closed (red round icon, title starting with 🔴) and one opened up with its red picture, Mute 1 hour and Mark as read -->
+![Notifikasi offline di Android dengan gambarnya, Mute 1 hour dan Mark as read](/img/docs/steps/tutorials-phone-notifications--push.webp)
 
 Kalau tombolnya gak bisa nyambung ke Pixture (gak ada internet, atau role kamu gak boleh), notifikasinya tetap ada dan ditambah "Did not work. Open the app to try again." Tap notifikasinya sendiri untuk buka halaman yang pas, misalnya halaman booth.
 
