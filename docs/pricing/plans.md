@@ -21,7 +21,7 @@ Pix Starter is for trying Pixture and for booths that do not charge customers.
 - **Pix Design is open.** Design and save your own templates and screens.
 - **Sharing is included**, watermarked: the QR code, the share page, the Microsite and soft files.
 - **Free on every plan:** Booth Health, Gallery, Transactions, team roles and the Pixture Manager phone app.
-- **No payments.** Every photo session is free and the booth skips the Payment screen. No packages or vouchers.
+- **No payments.** Every photo session is free and the booth skips the Payment screen. No packages, vouchers or online shop (guests can still find their photos online).
 - **Not included:** Promo, Frame Lab, Email my photos, publishing a Website, Queue line, custom .cube filters, Brand, Finance Partners and Statements, and the action tools of the AI connector. Marketing Studio is not in the sidebar.
 
 You do not even need an account to try the booth: install the Pixture Photobooth app and tap **Try it without an account** on the login screen. It runs with built-in frames and screens, watermarked, without cloud sharing.
