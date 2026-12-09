@@ -139,7 +139,7 @@ The buttons do the job without opening the app.
 | **Copy code** | Your pairing code | Copies the code, ready to type on the booth computer |
 | **Mark as read** | Every alert | Marks it read in your inbox and clears it |
 
-<!-- SHOT-NEEDED: phone: Android notification shade with the dark-circle photo-strip badge, one alert closed (red round icon, title starting with 🔴) and one opened up with its red picture, Mute 1 hour and Mark as read -->
+![An offline alert on Android with its picture, Mute 1 hour and Mark as read](/img/docs/steps/tutorials-phone-notifications--push.webp)
 
 If a button cannot reach Pixture (no internet, or your role does not allow it), the alert stays and adds "Did not work. Open the app to try again." Tapping the alert itself opens the right page, for example the booth.
 
