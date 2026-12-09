@@ -7,6 +7,24 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.63 (10 December 2026, Mac and Windows)
+
+Every booth:
+
+- **New Light look**: a bright studio look for the whole session, from Start through Pick a mode, Templates, Capture, Review, Adjust and Sharing, on computers, tablets and phones. New projects start on it; projects you already have keep their look. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **New Dark look**: the same screens in a dark style, popups and keyboard included. Pick it in the UI Editor. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Pay with comes first**: guests pick how to pay first, then can enter a discount code. A code is used only when the payment goes through. See [Payment](/docs/desktop-app/session-flow/payment).
+- **Adjust does more**: Beautify, Filter and Decor with stickers and text on the Adjust screen. On a Mac, pinch the trackpad to resize a sticker. See [Review and Adjust](/docs/desktop-app/session-flow/review-and-adjust).
+- **Your own pictures on Pay with**: replace the drawing on each payment method tile with your own picture, or reset it. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Your colour for the picked photo**: set the highlight colour of the selected photo on the Adjust strip.
+- **Fits any screen**: Pix Design pages fill any display shape, and blocks pinned to an edge stay there.
+- **Smaller fixes**: Back on Filter and Adjust, the screen stays awake in kiosk mode, prices show in your currency's usual format, and Crop line shows even when the camera box is already the photo's shape.
+
+Events:
+
+- **Light Sharing**: print progress, the live photo, and QR, Email and AirDrop on one screen. When the free prints run out, guests can buy more prints from the same screen. See [Sharing](/docs/desktop-app/session-flow/sharing).
+- **Light screens for Photographer and Roaming** on phones and tablets.
+
 ## 1.2.62 (9 December 2026, Mac and Windows)
 
 Events:
