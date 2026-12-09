@@ -109,7 +109,7 @@ While paused, nothing pops up on any of your phones, but every alert still lands
 
 ## Step 6: Send yourself a test
 
-At the bottom of **Notification Settings**, tap **Send a test notification**. Within a few seconds a test alert arrives. The line under the button says what happened:
+At the bottom of **Notification Settings**, tap **Send a test notification**. Within a few seconds one sample alert arrives for each alert group you have on, for example "🔴 Test booth is offline" for Booth health. Each one starts with "Test:". A group that is off for you or your role sends nothing, so the test also shows which alerts you get. If every group is off, one plain test alert arrives instead. The line under the button says what happened:
 
 | Message | What it means |
 |---|---|
@@ -120,7 +120,7 @@ At the bottom of **Notification Settings**, tap **Send a test notification**. Wi
 | "Could not reach your phone. Try again." | The phone's push service did not answer. Try again in a minute |
 | "Wait a moment before sending another test." | One test every 30 seconds |
 
-The test does not go into the inbox.
+Test alerts do not go into the inbox.
 
 ## Step 7: Act from the notification
 
@@ -177,7 +177,7 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 
 ## Check It Worked
 
-- **Send a test notification** says "Sent to 1 phone." and the test pops up.
+- **Send a test notification** says "Sent to 1 phone." and a sample pops up for each group you have on.
 - Ask a teammate with a region role to look at their **Booths** row: it lists only their regions.
 - Quit the Pixture Photobooth app on a test booth during its opening hours. Within about 12 minutes your phone gets "🔴 ... is offline" with **Mute 1 hour** and **Mark as read**.
 

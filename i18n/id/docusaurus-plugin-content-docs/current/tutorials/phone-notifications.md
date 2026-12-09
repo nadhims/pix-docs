@@ -111,7 +111,7 @@ Selama dijeda, gak ada yang muncul di HP mana pun milik kamu, tapi semua notifik
 
 ## Langkah 6: Kirim tes ke diri sendiri {#step-6-send-yourself-a-test}
 
-Di bagian bawah **Notification Settings**, tap **Send a test notification**. Dalam beberapa detik notifikasi tes masuk. Baris di bawah tombolnya ngasih tahu hasilnya:
+Di bagian bawah **Notification Settings**, tap **Send a test notification**. Dalam beberapa detik masuk satu contoh notifikasi untuk tiap grup notifikasi yang nyala buat kamu, misalnya "🔴 Booth uji coba offline" untuk Booth health. Isinya selalu diawali "Uji coba:". Grup yang mati buat kamu atau role kamu gak ngirim apa-apa, jadi tes ini juga nunjukin notifikasi apa aja yang kamu dapat. Kalau semua grup mati, yang masuk satu notifikasi tes biasa. Baris di bawah tombolnya ngasih tahu hasilnya:
 
 | Pesan | Artinya |
 |---|---|
@@ -122,7 +122,7 @@ Di bagian bawah **Notification Settings**, tap **Send a test notification**. Dal
 | "Could not reach your phone. Try again." | Layanan push HP gak menjawab. Coba lagi semenit kemudian |
 | "Wait a moment before sending another test." | Satu tes tiap 30 detik |
 
-Tes ini gak masuk ke inbox.
+Notifikasi tes gak masuk ke inbox.
 
 ## Langkah 7: Kerjakan langsung dari notifikasi {#step-7-act-from-the-notification}
 
@@ -179,7 +179,7 @@ Ringkasan pakai angka yang sama dengan Dashboard kamu dan cuma ngitung booth kam
 
 ## Cek Hasilnya {#check-it-worked}
 
-- **Send a test notification** bilang "Sent to 1 phone." dan notifikasi tesnya muncul.
+- **Send a test notification** bilang "Sent to 1 phone." dan contoh notifikasi muncul untuk tiap grup yang nyala.
 - Minta teman satu tim dengan role wilayah lihat baris **Booths** mereka: isinya cuma wilayah mereka.
 - Tutup aplikasi Pixture Photobooth di booth uji coba saat jam bukanya. Dalam sekitar 12 menit HP kamu dapat notifikasi "🔴 ... offline" dengan **Mute 1 hour** dan **Mark as read**.
 
