@@ -81,7 +81,7 @@ The batch appears under the **Batches** tab.
 
 1. The customer starts a session. On the Payment screen they tap the voucher button (**Use Voucher** in the default design) and type the code.
 2. The booth checks the code with Pixture. A good code pays for one Single session and the session continues to the templates, with no charge.
-   - On app 1.2.61 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types the code on **Pay with**, first.
+   - On app 1.2.63 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types the code on **Pay with**, first.
    - The code is only used when they pay.
    - A free voucher is one Single of any print type they pick.
    - A percent voucher comes off the whole total. An amount voucher takes that amount off the total.
