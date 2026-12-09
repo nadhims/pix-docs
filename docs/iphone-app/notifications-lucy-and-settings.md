@@ -20,7 +20,9 @@ Pixture Manager tells you when something happens at a booth or with your money, 
 
 Your role decides which alerts you can get; the owner sets this per role on the website. A booth with [opening hours](../dashboard/health.md#opening-hours) stays quiet when it is switched off outside them.
 
-Every alert also lands in the inbox behind the bell at the top of the side menu, with its picture. **Mark All Read** clears the dots.
+Every alert also lands in the inbox behind the bell at the top of the side menu. Its icon colour tells you the kind: green good news, red a problem, amber a warning, orange info. **Mark All Read** clears the dots.
+
+On the lock screen, a problem starts with 🔴 and a warning with ⚠️. Press and hold an alert to see its big picture and buttons.
 
 Every alert, who gets it, its buttons and the summary times: [Get the Right Alerts on Your Phone](../tutorials/phone-notifications.md).
 

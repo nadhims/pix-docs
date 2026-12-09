@@ -126,7 +126,11 @@ Tes ini gak masuk ke inbox.
 
 ## Langkah 7: Kerjakan langsung dari notifikasi {#step-7-act-from-the-notification}
 
-Beberapa notifikasi punya tombol yang nyelesaiin urusannya tanpa buka aplikasi. Di Android, buka lebar notifikasinya untuk lihat tombolnya. Di iPhone, tekan dan tahan notifikasinya.
+**Tampilan notifikasi.** Judul notifikasi masalah diawali 🔴, misalnya booth offline. Judul peringatan diawali ⚠️, misalnya kertas menipis. Kabar baik dan info gak pakai tanda. Di iPhone notifikasinya nampilin ikon Pixture Manager. Di Android nampilin logo photo strip Pixture warna putih di lingkaran gelap, plus ikon bulat kecil sesuai warna notifikasinya.
+
+Tekan dan tahan notifikasinya di iPhone, atau buka lebar di Android, untuk lihat gambar besar dan tombolnya. Warna gambarnya sama: hijau untuk kabar baik, merah untuk masalah, kuning untuk peringatan, oranye untuk info. Contohnya, pembayaran masuk nampilin kartu di atas mesin pembayaran.
+
+Tombolnya nyelesaiin urusan tanpa buka aplikasi.
 
 <!-- UNCONFIRMED-IPHONE: the iPhone build is not ready. Its button label is planned as "Mute this booth for 1 hour" (Android shows "Mute 1 hour" because Android cuts long labels), and the picture on iPhone needs the new app version too. -->
 
@@ -137,7 +141,7 @@ Beberapa notifikasi punya tombol yang nyelesaiin urusannya tanpa buka aplikasi. 
 | **Copy code** | Kode pairing kamu | Nyalin kodenya, siap diketik di komputer booth |
 | **Mark as read** | Semua notifikasi | Nandain sudah dibaca di inbox kamu dan ngilangin notifikasinya |
 
-![Notifikasi offline di Android dengan gambarnya, Mute 1 hour dan Mark as read](/img/docs/steps/tutorials-phone-notifications--push.webp)
+<!-- SHOT-NEEDED: phone: Android notification shade with the dark-circle photo-strip badge, one alert closed (red round icon, title starting with 🔴) and one opened up with its red picture, Mute 1 hour and Mark as read -->
 
 Kalau tombolnya gak bisa nyambung ke Pixture (gak ada internet, atau role kamu gak boleh), notifikasinya tetap ada dan ditambah "Did not work. Open the app to try again." Tap notifikasinya sendiri untuk buka halaman yang pas, misalnya halaman booth.
 
@@ -145,9 +149,9 @@ Kalau tombolnya gak bisa nyambung ke Pixture (gak ada internet, atau role kamu g
 
 ## Langkah 8: Kenali yang datang sendiri {#step-8-know-what-arrives-on-its-own}
 
-**Inbox.** Tap ikon lonceng di menu samping. Semua notifikasi ada di situ lengkap dengan gambarnya selama 90 hari, termasuk yang gak sempat kamu lihat waktu muncul. Status dibaca atau belum itu milik kamu sendiri: kamu baca satu notifikasi, punya teman satu tim gak ikut jadi dibaca. **Mark All Read** ngilangin titik-titik kamu.
+**Inbox.** Tap ikon lonceng di menu samping. Semua notifikasi ada di situ selama 90 hari, termasuk yang gak sempat kamu lihat waktu muncul. Tiap baris punya ikon kecil di lingkaran berwarna: hijau kabar baik, merah masalah, kuning peringatan, oranye info. Judul di inbox gak pakai 🔴 atau ⚠️. Status dibaca atau belum itu milik kamu sendiri: kamu baca satu notifikasi, punya teman satu tim gak ikut jadi dibaca. **Mark All Read** ngilangin titik-titik kamu.
 
-![Inbox Notifications dengan notifikasi kertas, pembayaran, offline, ringkasan harian dan online lagi, masing-masing dengan gambarnya](/img/docs/steps/tutorials-phone-notifications--inbox.webp)
+![Inbox Notifications di Android dengan notifikasi offline, pembayaran, kertas menipis, selamat pagi dan Pix Pro, masing-masing dengan ikon berwarna](/img/docs/steps/tutorials-phone-notifications--inbox.webp)
 
 **Ringkasan dan jamnya**, mengikuti zona waktu akun kamu:
 
@@ -177,7 +181,7 @@ Ringkasan pakai angka yang sama dengan Dashboard kamu dan cuma ngitung booth kam
 
 - **Send a test notification** bilang "Sent to 1 phone." dan notifikasi tesnya muncul.
 - Minta teman satu tim dengan role wilayah lihat baris **Booths** mereka: isinya cuma wilayah mereka.
-- Tutup aplikasi Pixture Photobooth di booth uji coba saat jam bukanya. Dalam sekitar 12 menit HP kamu dapat notifikasi "offline" dengan **Mute 1 hour** dan **Mark as read**.
+- Tutup aplikasi Pixture Photobooth di booth uji coba saat jam bukanya. Dalam sekitar 12 menit HP kamu dapat notifikasi "🔴 ... offline" dengan **Mute 1 hour** dan **Mark as read**.
 
 ## Tips {#tips}
 
@@ -199,7 +203,7 @@ Ringkasan pakai angka yang sama dengan Dashboard kamu dan cuma ngitung booth kam
 | Gak ada notifikasi offline di malam hari | Booth tutup sesuai jam bukanya | Memang begitu. Ubah jam buka di Health kalau booth-nya harusnya buka |
 | Gak ada ringkasan pagi | Booth kamu gak punya jam buka hari ini, atau **Morning brief** mati | Kasih jam buka ke booth-nya |
 | Notifikasi pakai bahasa yang salah | Notifikasi ikut bahasa HP waktu Pixture Manager terakhir dibuka. Aplikasi versi lama selalu dapat bahasa Inggris | Update Pixture Manager, atur bahasa HP, terus buka aplikasinya lagi (atau tap **Send a test notification**) |
-| Gak ada gambar atau tombol di notifikasi | Aplikasi versi lama | Update Pixture Manager |
+| Gak ada gambar atau tombol di notifikasi | Gambar dan tombol cuma muncul kalau notifikasinya dibuka lebar. Aplikasi versi lama gak punya keduanya | Tekan dan tahan (iPhone) atau buka lebar (Android). Update Pixture Manager |
 | Tombol bilang "Did not work" | Gak ada internet, atau role kamu gak boleh melakukannya di booth itu | Buka aplikasinya dan kerjakan dari situ |
 
 ## Terkait {#related}
