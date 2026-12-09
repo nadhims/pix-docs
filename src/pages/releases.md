@@ -7,6 +7,12 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.62 (9 December 2026, Mac and Windows)
+
+Events:
+
+- **The Gallery keeps every photo of the event**: an event's **Gallery** on the booth now shows every photo taken on that booth during the event, from the first session to the last, so you can scan or print any of them again. Before, it showed only about the last 50 sessions and older photos had to be downloaded from the dashboard. Photos stay on the booth for 7 days after they are uploaded, or less when the computer is almost out of space. See [Event Start Screen](/docs/dashboard/event-start-screen).
+
 ## 1.2.61 (9 December 2026, Mac and Windows)
 
 Every booth:
