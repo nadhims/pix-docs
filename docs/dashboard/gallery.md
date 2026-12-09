@@ -54,7 +54,14 @@ Every photo, GIF, live photo and video from a session is deleted automatically *
 
 ## Deleting and the 30-Day Window
 
-Deleting does not erase a photo at once. It disappears from the Gallery and from the customer's sharing page immediately, but the files stay in storage for **30 days** before they are removed for good. There is no restore button in the dashboard: if you delete something by mistake, contact Pixture support within those 30 days with the booth and roughly when the photo was taken. After 30 days nothing can be recovered.
+Deleting does not erase a photo at once. It disappears from the Gallery and from the customer's sharing page immediately, but the files stay in storage for **30 days** before they are removed for good. There is no restore button in the dashboard: if you delete something by mistake, contact Pixture support with the booth or event and roughly when you deleted it. The team can bring the photos back, with their sharing links.
+
+The 60-day limit above still applies to a deleted photo. Support can restore it only while both are true:
+
+- it was deleted less than **30 days** ago, and
+- it was taken less than **60 days** ago.
+
+So a photo taken 50 days ago and deleted today can be recovered for 10 more days, not 30. After that nothing can be recovered.
 
 ## Consented Photos
 
