@@ -242,7 +242,7 @@ When the review moves on by itself, the **Looks good** button can empty as the t
 
 The page is on by default in new projects. A project that booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust page and save, so their sessions don't change without you. The booth shows this screen from Pixture Photobooth 1.2.6.
 
-On Light and Dark projects the hint, the photo editor, the zoom slider, **Beautify** and **Mirror** are blocks of their own: move, resize and restyle each one like any block, or add one back from the block bar. **Update to the latest Light layout** adds them to older projects. They need booth app 1.2.61 or newer; an older booth shows the Adjust screen it always has.
+On Light and Dark projects the hint, the photo editor, the zoom slider, **Beautify** and **Mirror** are blocks of their own: move, resize and restyle each one like any block, or add one back from the block bar. **Update to the latest Light layout** adds them to older projects. They need booth app 1.2.63 or newer; an older booth shows the Adjust screen it always has.
 
 ### Assign photos (Studio only)
 
@@ -303,7 +303,7 @@ The last screen: QR code, print, and back to Start.
 
 Every block has a position and size, a corner radius (0 by default), and, where it draws text, a font, size, weight and colour. Buttons and click areas carry an action such as start, next, retake, apply voucher or finish, so you can build a screen entirely from your own artwork and invisible click areas. To change a number quickly, drag its label in the properties panel left or right.
 
-The **Capture guide** block and the newer block settings need booth app 1.2.61 or newer. On an older booth the capture guide still shows, and the guest can tap the live view under it.
+The **Capture guide** block and the newer block settings need booth app 1.2.63 or newer. On an older booth the capture guide still shows, and the guest can tap the live view under it.
 
 ## Preview
 
