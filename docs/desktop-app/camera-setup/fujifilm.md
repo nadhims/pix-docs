@@ -22,6 +22,7 @@ No driver install is needed on either Mac or Windows.
 
 - **A USB cable** to the camera's USB-C port, connected straight to the computer.
 - **Close other tethering software.** Fujifilm X Acquire, Lightroom tethering and similar tools claim the camera, and only one program can hold it.
+- **Set the camera for photos.** The drive dial on **S** (or CL, CH or BKT), and a STILL/MOVIE switch, if the body has one, on **STILL**. On movie, ADV, panorama or multiple exposure, live view still shows but the camera refuses every photo.
 - **Set the image format to JPEG** (Fine), or JPEG + RAW. The app cannot take HEIF: a HEIF shot is dropped. If the body is set to RAW only, the app switches it to JPEG Fine by itself.
 
 ## Connecting the Camera
@@ -52,7 +53,7 @@ With a Fujifilm connected, **CAMERA SETTINGS** on the Camera Settings page shows
 | The camera is not detected | Set the connection mode to **USB TETHER SHOOTING AUTO** (or **PC SHOOT AUTO**), close other tethering software, then replug |
 | A shot is taken but no photo appears | The body is set to HEIF. Switch the image format to JPEG |
 | The camera's buttons do nothing while connected | Expected on the older bodies listed above; the computer has control. Unplug to use the camera by hand |
-| Every photo fails with "Fujifilm capture failed (4104)" | The camera refused the shutter. Update the Pixture Photobooth app to 1.2.42 or newer: it hands the camera to the computer and takes the shot. If it still fails, copy the **CAMERA LOG**, which now says why the camera refused, and send it to us |
+| Live view works, but every photo fails with "Fujifilm capture failed (4104)" | The camera refused the shutter. First check the camera is set for photos: the **drive dial** (on the X-T3, the ring under the ISO dial) must be on **S**, CL, CH or BKT, not the movie camera, ADV, panorama or multiple exposure. On bodies with a **STILL/MOVIE** switch, such as the X-T4, set it to **STILL**. Then update the Pixture Photobooth app to 1.2.42 or newer: it hands the camera to the computer and takes the shot. If it still fails, copy the **CAMERA LOG**, which says why the camera refused, and send it to us |
 
 The **CAMERA LOG** at the bottom of the Camera Settings page shows what the app sees. See [Troubleshooting](../troubleshooting.md) for more.
 
