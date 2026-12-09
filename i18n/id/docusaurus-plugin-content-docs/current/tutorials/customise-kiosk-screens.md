@@ -97,7 +97,7 @@ Di Light, kalau waktu **Pay with** habis, booth balik ke Start dan gak ada yang 
 
 Harga tampil dalam mata uang akun kamu, misalnya Rp 35.000 atau $35.00.
 
-**Project Light lama?** Klik **Update to the latest Light layout** di editor. Halaman dibangun ulang ke desain Light terbaru, dan warna, logo, teks dan setelan halaman kamu tetap. Gak ada yang berubah sebelum kamu klik. Tampilan baru butuh booth app 1.2.61 atau lebih baru.
+**Project Light lama?** Klik **Update to the latest Light layout** di editor. Halaman dibangun ulang ke desain Light terbaru, dan warna, logo, teks dan setelan halaman kamu tetap. Gak ada yang berubah sebelum kamu klik. Tampilan baru butuh booth app 1.2.63 atau lebih baru.
 
 Di project Light, tombol bisa menampilkan ikon: pilih tombolnya lalu buka **Properties > Icon**.
 

@@ -97,7 +97,7 @@ On Light, running out of time on **Pay with** goes back to Start and nothing is 
 
 Prices show in your account's currency, for example Rp 35.000 or $35.00.
 
-**Older Light project?** Click **Update to the latest Light layout** in the editor. It rebuilds the pages to the newest Light design and keeps your colours, logo, texts and page settings. Nothing changes until you click it. The new look needs booth app 1.2.61 or newer.
+**Older Light project?** Click **Update to the latest Light layout** in the editor. It rebuilds the pages to the newest Light design and keeps your colours, logo, texts and page settings. Nothing changes until you click it. The new look needs booth app 1.2.63 or newer.
 
 On Light projects a button can show an icon: select it and open **Properties > Icon**.
 
