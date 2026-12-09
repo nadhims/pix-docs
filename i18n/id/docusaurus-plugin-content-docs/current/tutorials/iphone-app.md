@@ -53,7 +53,11 @@ Notifikasi adalah alasan kebanyakan owner install aplikasi ini: notifikasinya te
 
 <!-- SHOT-NEEDED: phone: iPhone Settings > Notification Settings with Pause, Booths and the group switches marked (iPhone stage 5 build) -->
 
-Setiap notifikasi juga masuk ke inbox di balik ikon lonceng di atas menu samping, lengkap dengan gambarnya, termasuk selama dijeda. **Mark All Read** ngilangin titik-titiknya. Semua notifikasi, tombolnya dan ringkasannya ada di [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
+Setiap notifikasi juga masuk ke inbox di balik ikon lonceng di atas menu samping, termasuk selama dijeda. Warna ikonnya nunjukin jenisnya: hijau kabar baik, merah masalah, kuning peringatan, oranye info. **Mark All Read** ngilangin titik-titiknya. Di layar kunci, notifikasi masalah diawali 🔴 dan peringatan diawali ⚠️. Tekan dan tahan notifikasinya untuk lihat gambar besar dan tombolnya.
+
+![Inbox Notifications di iPhone dengan notifikasi offline, pembayaran, kertas menipis, selamat pagi dan Pix Pro, masing-masing dengan ikon berwarna](/img/docs/steps/tutorials-iphone-app--iphone-inbox.webp)
+
+Semua notifikasi, tombolnya dan ringkasannya ada di [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
 
 ## Langkah 3: Cek hari ini di Dashboard {#step-3-check-the-day-on-the-dashboard}
 

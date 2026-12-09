@@ -124,7 +124,11 @@ The test does not go into the inbox.
 
 ## Step 7: Act from the notification
 
-Some alerts carry buttons that do the job without opening the app. On Android, expand the notification to see them. On iPhone, press and hold it.
+**What an alert looks like.** A problem starts with 🔴 ("🔴 Mall Kiosk 1 is offline") and a warning with ⚠️ ("⚠️ Mall Kiosk 1 paper is low"). Good news and info have no mark. On iPhone the alert shows the Pixture Manager icon. On Android it shows the Pixture photo-strip mark, white on a dark circle, and a small round icon in the alert's colour.
+
+Press and hold the alert on iPhone, or open it up on Android, to see its big picture and its buttons. The picture has the same colour: green for good news, red for a problem, amber for a warning, orange for info. A payment, for example, shows a card on a payment reader.
+
+The buttons do the job without opening the app.
 
 <!-- UNCONFIRMED-IPHONE: the iPhone build is not ready. Its button label is planned as "Mute this booth for 1 hour" (Android shows "Mute 1 hour" because Android cuts long labels), and the picture on iPhone needs the new app version too. -->
 
@@ -135,7 +139,7 @@ Some alerts carry buttons that do the job without opening the app. On Android, e
 | **Copy code** | Your pairing code | Copies the code, ready to type on the booth computer |
 | **Mark as read** | Every alert | Marks it read in your inbox and clears it |
 
-![An offline alert on Android with its picture, Mute 1 hour and Mark as read](/img/docs/steps/tutorials-phone-notifications--push.webp)
+<!-- SHOT-NEEDED: phone: Android notification shade with the dark-circle photo-strip badge, one alert closed (red round icon, title starting with 🔴) and one opened up with its red picture, Mute 1 hour and Mark as read -->
 
 If a button cannot reach Pixture (no internet, or your role does not allow it), the alert stays and adds "Did not work. Open the app to try again." Tapping the alert itself opens the right page, for example the booth.
 
@@ -143,9 +147,9 @@ If a button cannot reach Pixture (no internet, or your role does not allow it), 
 
 ## Step 8: Know what arrives on its own
 
-**The inbox.** Tap the bell in the side menu. Every alert is there with its picture for 90 days, even the ones you did not see pop up. Read and unread are yours: reading an alert does not mark it read for your teammates. **Mark All Read** clears your dots.
+**The inbox.** Tap the bell in the side menu. Every alert is there for 90 days, even the ones you did not see pop up. Each row has a small icon in a coloured circle: green good news, red a problem, amber a warning, orange info. Inbox titles have no 🔴 or ⚠️. Read and unread are yours: reading an alert does not mark it read for your teammates. **Mark All Read** clears your dots.
 
-![The Notifications inbox with a paper, payment, offline, daily summary and back online alert, each with its picture](/img/docs/steps/tutorials-phone-notifications--inbox.webp)
+![The Notifications inbox on Android with an offline, payment, paper low, good morning and Pix Pro alert, each with its coloured icon](/img/docs/steps/tutorials-phone-notifications--inbox.webp)
 
 **Summaries and their times**, in your account's time zone:
 
@@ -175,7 +179,7 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 
 - **Send a test notification** says "Sent to 1 phone." and the test pops up.
 - Ask a teammate with a region role to look at their **Booths** row: it lists only their regions.
-- Quit the Pixture Photobooth app on a test booth during its opening hours. Within about 12 minutes your phone gets "is offline" with **Mute 1 hour** and **Mark as read**.
+- Quit the Pixture Photobooth app on a test booth during its opening hours. Within about 12 minutes your phone gets "🔴 ... is offline" with **Mute 1 hour** and **Mark as read**.
 
 ## Tips
 
@@ -197,7 +201,7 @@ Summaries use the same numbers as your Dashboard and count only your booths. Amo
 | No offline alert at night | The booth is closed by its opening hours | That is intended. Change the hours on Health if the booth should be open |
 | No morning brief | Your booths have no opening hours today, or **Morning brief** is off | Give the booths opening hours |
 | Alerts in the wrong language | Alerts follow the language your phone had when Pixture Manager last opened. Older versions of the app always get English | Update Pixture Manager, set the phone's language, then open the app again (or tap **Send a test notification**) |
-| No pictures or buttons on alerts | An older version of the app | Update Pixture Manager |
+| No picture or buttons on an alert | They show only when the alert is opened up. Older versions of the app have none | Press and hold it (iPhone) or open it up (Android). Update Pixture Manager |
 | A button says "Did not work" | No internet, or your role cannot do it at that booth | Open the app and do it there |
 
 ## Related

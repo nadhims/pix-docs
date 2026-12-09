@@ -53,7 +53,11 @@ Alerts are why most owners install the app: they reach you when the app is close
 
 <!-- SHOT-NEEDED: phone: iPhone Settings > Notification Settings with Pause, Booths and the group switches marked (iPhone stage 5 build) -->
 
-Every alert also lands in the inbox behind the bell at the top of the side menu, with its picture, even while paused. **Mark All Read** clears the dots. Every alert, its buttons and the summaries are in [Get the Right Alerts on Your Phone](./phone-notifications.md).
+Every alert also lands in the inbox behind the bell at the top of the side menu, even while paused. Its icon colour tells you the kind: green good news, red a problem, amber a warning, orange info. **Mark All Read** clears the dots. On the lock screen, a problem starts with 🔴 and a warning with ⚠️. Press and hold an alert to see its big picture and buttons.
+
+![The Notifications inbox on iPhone with an offline, payment, paper low, good morning and Pix Pro alert, each with its coloured icon](/img/docs/steps/tutorials-iphone-app--iphone-inbox.webp)
+
+Every alert, its buttons and the summaries are in [Get the Right Alerts on Your Phone](./phone-notifications.md).
 
 ## Step 3: Check the day on the Dashboard
 
