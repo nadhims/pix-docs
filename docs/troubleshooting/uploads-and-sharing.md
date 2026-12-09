@@ -120,12 +120,13 @@ To prevent it, Pix Pro booths on 1.2.31 or newer can show an **Email** button so
 
 **On screen:** The photo is gone from the Gallery.
 
-**Also described as:** "foto kehapus", "deleted photo, is there a trash bin".
+**Also described as:** "foto kehapus", "deleted photo, is there a trash bin", "I deleted a whole event album", "can you get my photos back".
 
-**Check first:** When it was deleted. There is no restore button in the dashboard.
+**Check first:** When it was deleted and when it was taken. There is no restore button in the dashboard, but Pixture support can restore deleted photos.
 
 **Fix:**
-1. **Contact support within 30 days** of deleting it, with the booth and roughly when the photo was taken. After 30 days it cannot be recovered.
+1. **Contact support as soon as possible** with the booth or event name and roughly when you deleted the photos. The team restores them, sharing links included.
+2. Recovery works only while the photo was deleted less than **30 days** ago **and** taken less than **60 days** ago, whichever ends first. A photo taken 50 days ago and deleted today has 10 days left.
 
 **Still stuck:** See [Gallery](../dashboard/gallery.md).
 
