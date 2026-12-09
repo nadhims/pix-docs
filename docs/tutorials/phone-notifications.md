@@ -124,7 +124,7 @@ Test alerts do not go into the inbox.
 
 ## Step 7: Act from the notification
 
-**What an alert looks like.** A problem starts with 🔴 ("🔴 Mall Kiosk 1 is offline") and a warning with ⚠️ ("⚠️ Mall Kiosk 1 paper is low"). Good news and info have no mark. On iPhone the alert shows the Pixture Manager icon. On Android it shows the Pixture photo-strip mark, white on a dark circle, and a small round icon in the alert's colour.
+**What an alert looks like.** A problem starts with 🔴 ("🔴 Mall Booth 1 is offline") and a warning with ⚠️ ("⚠️ Mall Booth 1 paper is low"). Good news and info have no mark. On iPhone the alert shows the Pixture Manager icon. On Android it shows the Pixture photo-strip mark, white on a dark circle, and a small round icon in the alert's colour.
 
 Press and hold the alert on iPhone, or open it up on Android, to see its big picture and its buttons. The picture has the same colour: green for good news, red for a problem, amber for a warning, orange for info. A payment, for example, shows a card on a payment reader.
 
