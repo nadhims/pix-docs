@@ -103,7 +103,7 @@ Link share pakai alamat Pixture secara bawaan, gratis di semua paket. Alamat sen
 2. Di kartu **Use your own domain**, klik **Use your domain** dan bayar di halaman Computers. Kalau akun kamu bayar pakai kartu atau invoice, kartunya nampilin **Contact us** dan tim kami yang pasang.
 3. Pilih alamatnya, tambahkan satu record DNS yang ditampilkan kartu di tempat domain kamu dikelola, terus klik **Check my domain**.
 
-![Own domain di Settings dengan kartu Pixture Address dan Contact us di kartu Own domain ditandai](/img/docs/steps/tutorials-share-page--own-domain.webp)
+Panduan lengkapnya, dengan record DNS dan solusi kalau pengecekan gagal, ada di [Pakai Domain Sendiri untuk Link Tamu](./custom-domain.md).
 
 ## Langkah 7: Tes pakai HP kamu {#step-7-test-it-on-your-phone}
 

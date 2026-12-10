@@ -103,7 +103,7 @@ Share links use the Pixture address by default, free on every plan. Your own add
 2. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page. If your account pays by card or invoice, the card shows **Contact us** and our team adds it.
 3. Choose your address, add the one DNS record the card shows where your domain is managed, then click **Check my domain**.
 
-![Settings Own domain with the Pixture Address card and the Own domain card's Contact us marked](/img/docs/steps/tutorials-share-page--own-domain.webp)
+The full walk-through, with the DNS record and fixes for a failed check, is in [Put Your Own Domain on Guest Links](./custom-domain.md).
 
 ## Step 7: Test it on your phone
 
