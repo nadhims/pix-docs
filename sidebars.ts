@@ -98,6 +98,7 @@ const sidebars: SidebarsConfig = {
             'tutorials/mingle-mode',
             'tutorials/review-and-retake',
             'tutorials/share-page',
+            'tutorials/custom-domain',
             'tutorials/email-my-photos',
             'tutorials/event-album-and-slideshow',
           ],

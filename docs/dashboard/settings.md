@@ -97,10 +97,12 @@ Titled **Billing & Payment**, in three blocks: the subscription state ("Subscrip
 To put your share links on your own domain, such as photos.yourbusiness.com, use the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 per month or Rp 5.400.000 per year), on your Pix Pro bill. You connect a domain you already own.
 
 1. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page.
-2. Choose the address for your guest links and click **Continue**.
+2. Type the word in front (photos is filled in) and your domain in the two boxes, then click **Continue**.
 3. Add the one DNS record the card shows where your domain is managed, then click **Check my domain**. New records can take up to 30 minutes to show.
 
 If your account pays Pix Pro by card or by invoice, the card shows **Contact us** instead, and our team adds the add-on for you.
+
+For the full walk-through, see [Put Your Own Domain on Guest Links](../tutorials/custom-domain.md).
 
 To also hide the **Powered by Pixture** footer, see [Pixture Footer](./pix-design/brand.md#pixture-footer).
 
