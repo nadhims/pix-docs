@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.66 (11 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Two strips on a 2 inch cut**: a 2x6 template on a 2 inch cut now shows as the two strips the guest takes home, on **Choose your print** and **How many?** (for example "4 strips to take home" for 2 copies). Prices and sheets printed do not change.
+- **Ready for Dark events**: this version can run an event in the Dark look, from Start to Sharing. The Dark choice on the event page comes with a dashboard update. Older booths show a Dark event in Light.
+- **Decor matches the event**: on a Light event, the Draw, Text and Stickers panel now follows the event's look, even when the booth's UI project is Dark.
+
 ## 1.2.65 (11 December 2026, Mac and Windows)
 
 Every booth:
