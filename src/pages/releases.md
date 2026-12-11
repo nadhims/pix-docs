@@ -7,6 +7,17 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.64 (11 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Packages on How many?**: on a Light or Dark design, a booth that sells Single, Double and Group packages now lets guests pick their package on the **How many?** page, with additional sessions and the total shown before they pay. The package popup no longer opens over it. Classic designs keep the popup. The Pricing tab's preview on the dashboard shows the same page. See [Payment](/docs/desktop-app/session-flow/payment).
+- **Choose the print on How many?**: in the UI Editor, **Print shown** on the How many? preview picks a 4x6 sheet, a 2x6 strip or two 2x6 strips. Automatic follows your templates. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Bigger QRIS codes**: QRIS codes from Midtrans now show at full size on the payment screen, the same size as other QR codes, so they are easier to scan.
+- **Staff access link**: easier to tap, and in the UI Editor you can change its words, colour and size, or hide its lock. It shows only on booths with a PIN. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Touch to start**: on the Light Start screen you can change the circle colour, hide the circle, or pick another icon or none.
+- **Rupiah and Ringgit prices take a space**: Rp 35.000 and RM 35.00, the same as the dashboard.
+
 ## 1.2.63 (10 December 2026, Mac and Windows)
 
 Every booth:
