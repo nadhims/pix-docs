@@ -7,6 +7,18 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.65 (11 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Staff access on a click area**: in the UI Editor, a click area on the Pay with page can be **Staff access (asks for the PIN)**. Tapping it opens the PIN pad, and only the right PIN starts a free staff session. Booths with no PIN ignore the tap. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Move the Staff access link anywhere**: in the UI Editor, **Move freely** turns the link under the payment cards into its own block that you can drag anywhere on the page. This works on every booth version.
+- **QRIS codes from Midtrans load again**: on 1.2.64 they could stay on a grey box. This was fixed on our side the same day, so no update was needed.
+
+Phones:
+
+- **Event codes link the phone to your account**: a phone paired with an event's code can change events and use every event mode, like a computer. It now shows its own name (for example "iPhone 15 Pro") instead of a model code.
+
 ## 1.2.64 (11 December 2026, Mac and Windows)
 
 Every booth:
