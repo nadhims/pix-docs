@@ -29,6 +29,18 @@ Booths running Pixture Photobooth older than 1.2.63 automatically fall back to D
 
 Your first change in **Edit appearance** keeps the rest of the look as it is.
 
+## Light, Dark or a UI Project
+
+On the event page's **Appearance** tab, pick the event's look:
+
+- **Light**: the bright studio look, the default for new events.
+- **Dark**: the same screens in a dark style (Pixture Photobooth 1.2.66 or newer; older booths show it in Light).
+- **UI project**: the event runs one of your UI projects instead of its start screen. Pick the project in the window that opens. Picking Light or Dark again brings the start screen back.
+
+**Your design** shows when the event has its own look, like a photo background, its own colours or Darkroom.
+
+On Pixture Photobooth 1.2.67 or newer, a Light or Dark event's Pick a frame, Capture, Adjust, Filter, Decor and Sharing are the pages of the event's UI project, with the event's colours, logo and timers on top. The Start screen stays the event's own.
+
 ## Modes
 
 The modes are **Photo**, **Video**, **360/Slow-mo**, **Studio**, **Decor**, **Photographer** and **Mingle**, plus **AI** for accounts in the Pix AI beta. Each one you turn on becomes a round button, and guests pick one every session, except **Photographer** and **Mingle**. They do not show as buttons to guests: a Photographer computer skips the start screen and opens straight into shooting, and a Mingle computer goes straight into Mingle (see [Photographer](./events.md#photographer) and [Mingle](./events.md#mingle)). The event page shows the modes you picked as cards under Booth mode; turn them on or off with **Edit modes** there (the editor's **Change modes on the event page** leads to it).

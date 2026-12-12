@@ -7,6 +7,22 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.67 (12 December 2026, Mac and Windows)
+
+Events:
+
+- **Light and Dark events use the Light pages**: on a Light or Dark event, Pick a frame, Capture, Adjust, Filter, Decor and Sharing are now the pages of the event's UI project, in the event's colours, logo and timers. The free print limit and the price of extra prints work as before. The Start screen stays the event's own. Booths on 1.2.66 or older keep the event screens. See [Event Start Screen](/docs/dashboard/event-start-screen).
+- **Pick a frame in 4 columns**: on a landscape screen, the frames show in 4 columns that scroll down.
+- **Two strips on a 2 inch cut**: the Light event screens now show a 2x6 template on a 2 inch cut as the two strips the guest takes home.
+- **Upright screens**: an upright computer runs the Light event screens in the portrait layout.
+- **Decor keeps the Note time**: a **Note time** longer than 90 seconds is no longer cut to 90 seconds on Decor.
+
+Every booth:
+
+- **Photo slots**: empty photo slots can show as numbered colours or transparent. Pick **Photo slots** in the UI Editor or in the event's **Edit appearance**, under Colours. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Fast cameras keep every photo**: a very fast camera could lose a photo at capture. Fixed.
+- **Promo badges show the full amount**: for example Rp 10.000, never Rp10k.
+
 ## 1.2.66 (11 December 2026, Mac and Windows)
 
 Every booth:
