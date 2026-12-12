@@ -24,3 +24,6 @@ yarn-error.log*
 .superpowers/
 __pycache__/
 *.pyc
+
+# Copied from src/pages/releases.md by the build script
+static/releases.md
