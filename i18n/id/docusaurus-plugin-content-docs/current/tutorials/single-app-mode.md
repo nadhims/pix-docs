@@ -3,7 +3,7 @@ sidebar_position: 71
 slug: /single-app-mode
 title: Kunci iPad dengan Single App Mode
 description: Jaga tamu tetap di dalam Pixture Photobooth di iPad dengan Guided Access, atau bikin iPad membuka aplikasi lagi sendiri setelah restart dengan Single App Mode dan Apple Configurator di Mac.
-tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode]
+tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode, full-screen]
 ---
 
 # Kunci iPad dengan Single App Mode
@@ -11,6 +11,15 @@ tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode]
 Di tutorial ini kamu menjaga tamu tetap di dalam aplikasi Pixture Photobooth di iPad. Ada dua cara: **Guided Access** untuk pemakaian sehari-hari, dan **Single App Mode** untuk iPad yang harus balik ke booth sendiri setelah restart.
 
 Aplikasi sendiri tidak bisa mengunci iPad. Apple cuma mengizinkannya lewat Guided Access (kamu yang mulai) atau Single App Mode (diatur dari Mac).
+
+## Pertama: Jalankan Aplikasi Layar Penuh {#first-run-the-app-full-screen}
+
+Mulai iPadOS 26, iPad bisa membuka aplikasi di jendela yang ukurannya bisa diubah. Aplikasi tidak bisa membuat dirinya layar penuh, jadi atur di iPad:
+
+1. Buka **Settings > Multitasking & Gestures**.
+2. Pilih **Full Screen Apps**.
+
+Kalau aplikasi masih di jendela, menu samping sisi bisnis menampilkan **Belum layar penuh** sampai kamu mengubahnya.
 
 ## Pilih yang Mana {#which-one-to-pick}
 
