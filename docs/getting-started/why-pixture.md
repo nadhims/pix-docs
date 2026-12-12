@@ -75,6 +75,8 @@ Booth apps for **iPhone, iPad and Android tablets are coming soon**, on the same
 
 Lucy, Pixture's support assistant, answers 24/7 in the dashboard, in Pixture Manager and on WhatsApp, in the language you write in, on every plan. When a question needs a person, tap **Chat with our team on WhatsApp** or Lucy brings in the team on the same thread. See [Lucy and AI Assistants](../tutorials/lucy-and-ai-assistants.md).
 
+Need a hand getting started? Our team sets up the booth, calibrates the camera and printer, and trains your crew with you remotely, included and on request. For bulk orders, we come on site.
+
 ## Pricing That Gets Cheaper as You Grow
 
 - **Volume pricing:** buy several Pix Pro computers in one purchase and each costs 10% less from 2 computers, 20% less from 5. Works on Monthly and Yearly.
@@ -112,13 +114,14 @@ See [Everything Pixture Does](../reference/feature-map.md) for the full list.
 
 ## Compared With Other Photobooth Apps
 
-Whatever app you are comparing, check these five things:
+Whatever app you are comparing, check these six things:
 
 1. **A cut of your payments.** Several apps add a per-transaction fee to booth payments (LumaBooth 5%, Snappic 5% on a subscription and 15% per event, Touchpix 7.5%). Pixture takes 0%.
 2. **Branding.** Can share links run on your own domain, not a subdomain of theirs? Does removing the app's name or designing the booth screens cost an extra plan or add-on?
 3. **Platforms.** Some apps run only on an iPad, or bill Windows separately from Apple. Pixture runs on Windows and Mac with one licence.
 4. **The business side.** Finance, partner statements, marketing, upsells and remote monitoring are often separate tools. In Pixture they are in the same account.
-5. **Price per booth as you grow.** Pixture's price per computer drops by 10% from 2 computers and 20% from 5.
+5. **A phone app to run the business.** LumaBooth and Snappic are managed from a web dashboard in the browser; their phone and tablet apps run the booth. Pixture Manager is a free iPhone and Android app for revenue, events, transactions and Booth Health alerts.
+6. **Price per booth as you grow.** Pixture's price per computer drops by 10% from 2 computers and 20% from 5.
 
 ## Try It Yourself
 
