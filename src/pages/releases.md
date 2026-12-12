@@ -7,6 +7,18 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.70 (13 December 2026, Mac and Windows)
+
+Events:
+
+- **Pick a frame slides again**: on a Light or Dark event, a computer or a sideways tablet shows the picked frame big in the middle, with the other frames on each side. Slide with the arrows or a swipe. The frame's name shows under it.
+- **The frame on Capture**: on a Light or Dark event, the column next to the live view now shows the picked frame, and each photo lands in its slot as it is taken.
+- **New events use the Light design**: a new event on the Default Layout now gets a Light Default Layout, also in accounts made before Light became the default. Events you already made keep their design. An account with a computer on 1.2.55 or older keeps the Classic one.
+
+Every booth:
+
+- **A softer Dark**: Dark is now a charcoal grey instead of near black, on the booth and in the dashboard previews.
+
 ## 1.2.69 (12 December 2026, Mac and Windows)
 
 Every booth:
