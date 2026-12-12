@@ -39,7 +39,7 @@ On the event page's **Appearance** tab, pick the event's look:
 
 **Your design** shows when the event has its own look, like a photo background, its own colours or Darkroom.
 
-On Pixture Photobooth 1.2.67 or newer, a Light or Dark event's Pick a frame, Capture, Adjust, Filter, Decor and Sharing are the pages of the event's UI project, with the event's colours, logo and timers on top. The Start screen stays the event's own.
+On Pixture Photobooth 1.2.67 or newer, a Light or Dark event's Pick a frame, Capture, Adjust, Filter, Decor and Sharing are the pages of the event's UI project, with the event's colours, logo and timers on top. On 1.2.68 or newer, so are the Start screen (still showing what you set in **Edit appearance**) and the Mingle, Studio, AI, Video and Slow-mo sessions. Photographer keeps its own screens.
 
 ## Modes
 

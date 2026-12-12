@@ -7,6 +7,15 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.68 (12 December 2026, Mac and Windows)
+
+Events:
+
+- **The Start screen on the Light pages**: on a Light or Dark event, the Start screen is now the Home page of the event's UI project. It still shows what you set in **Edit appearance**: background, title, date, logo, Gallery and lock. Modes, prices and payment work as before.
+- **Mingle, Studio and AI on the Light pages**: these sessions now use the pages of the event's UI project, in the event's colours, logo and timers. AI still asks **Keep this photo?** first, so a retake never uses an extra AI credit.
+- **Video and Slow-mo on the Light pages**: Record shows each step (Get ready, the countdown, Recording, Watch it back) with **Retake** and **Next**, in the event's language. Share plays the video and shows its QR code. A video has no print.
+- Booths on 1.2.67 or older keep the event screens for these. See [Event Start Screen](/docs/dashboard/event-start-screen).
+
 ## 1.2.67 (12 December 2026, Mac and Windows)
 
 Events:
