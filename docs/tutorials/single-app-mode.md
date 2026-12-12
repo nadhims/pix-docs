@@ -3,7 +3,7 @@ sidebar_position: 71
 slug: /single-app-mode
 title: Lock an iPad with Single App Mode
 description: Keep guests inside Pixture Photobooth on an iPad with Guided Access, or make the iPad open the app again by itself after a restart with Single App Mode and Apple Configurator on a Mac.
-tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode]
+tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode, full-screen]
 ---
 
 # Lock an iPad with Single App Mode
@@ -11,6 +11,15 @@ tags: [tutorials, ipad, ios, kiosk, lock, single-app-mode]
 In this tutorial you will keep guests inside the Pixture Photobooth app on an iPad. There are two ways: **Guided Access** for everyday use, and **Single App Mode** for an iPad that must come back to the booth by itself after a restart.
 
 An iPad cannot be locked by the app alone. Apple only allows it through Guided Access (you start it) or Single App Mode (set up from a Mac).
+
+## First: Run the App Full Screen
+
+From iPadOS 26 an iPad can open apps in windows you can resize. The app cannot make itself full screen, so set it on the iPad:
+
+1. Open **Settings > Multitasking & Gestures**.
+2. Pick **Full Screen Apps**.
+
+If the app is in a window, the business side menu shows **Not full screen** until you change it.
 
 ## Which One to Pick
 

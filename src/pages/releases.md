@@ -7,6 +7,21 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.69 (12 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Photo cards match the frame**: on the Light pages, the photo cards on Capture now take the shape of the picked frame's photo slot (for example 4:3 for a landscape slot) instead of always being upright.
+
+Events:
+
+- **The lock on Sharing**: on a Light or Dark event, the lock now sits in the timer chip on Sharing, as on the other pages.
+
+Phones and iPads (with the next phone app update):
+
+- **Phones use the Light pages**: a phone on the Default Layout, or at a Light or Dark event, shows the pages of your UI project laid out for its screen. iPads keep today's screens.
+- **Full screen on iPad**: from iPadOS 26 an iPad can open apps in a window. The business side menu says when the app is not full screen. See [Lock an iPad with Single App Mode](/docs/single-app-mode).
+
 ## 1.2.68 (12 December 2026, Mac and Windows)
 
 Events:
