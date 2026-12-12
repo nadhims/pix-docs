@@ -26,9 +26,9 @@ Customers pay through **your own** payment gateway account. The money goes strai
 
 LumaBooth's subscription is cheaper on paper. LumaBooth for Windows is $17 per month billed yearly ($204 a year) or $49.99 month to month, with two devices included. But LumaBooth's own payments page says: "A transaction fee of 5% is applied per successful charge." That is 5% of every paid session, on top of the subscription, for as long as the booth runs. Their booth payments also run only on LumaBooth for Windows and in 41 listed countries.
 
-Pixture Pix Pro Yearly is $299.99 per computer per year, and buying two or more computers at once takes 10% off each. Here is the software cost per month for **two booths** that take payments:
+Pix Pro Yearly is $299.99 per computer per year, and buying two or more computers at once takes 10% off each. Here is the software cost per month for **two booths** that take payments:
 
-| Booth sales per month (both booths) | LumaBooth for Windows, yearly ($17/mo + 5%) | Pixture Pix Pro Yearly, 2 computers ($45/mo, 0%) |
+| Booth sales per month (both booths) | LumaBooth for Windows, yearly ($17/mo + 5%) | Pixture yearly, 2 computers ($45/mo, 0%) |
 |---|---|---|
 | $560 | $45 | $45 |
 | $2,000 | $117 | $45 |
@@ -61,9 +61,11 @@ Photo emails show your business name as the sender, sent through Pixture's mail 
 
 By comparison, LumaBooth's galleries carry no LumaBooth branding, but your logo and your own address there mean a subdomain of their sharing service (yourcompany.fotoshare.co) on fotoShare Business at $39.99 a month. Their own comparison page lists white-label emails as not offered.
 
-## Windows and Mac, One Licence
+## Windows and Mac Today, iPhone and Android Next
 
 The Pixture Photobooth app runs on **Windows 10 and 11** and **macOS 13 or newer**, with Canon, Sony, Nikon and Fujifilm cameras or a webcam. A Pix Pro licence belongs to the computer slot, not the operating system: move it from a Windows PC to a Mac by unlinking one and pairing the other. See [System Requirements](../reference/system-requirements.md).
+
+Booth apps for **iPhone, iPad and Android tablets are coming soon**, on the same account, templates, screen designs and payments. See [Coming Soon](../reference/coming-soon.md).
 
 ## Run the Business From Your Phone
 
