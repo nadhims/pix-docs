@@ -63,7 +63,7 @@ Pixture is photobooth software in two parts: the **Pixture Photobooth** app runs
 
 - **Brand Kit.** Logo, colours and fonts that every screen, page and event starts from. See [Brand](../dashboard/pix-design/brand.md). Tutorial: [Set Up Your Brand](../tutorials/set-up-your-brand.md).
 - **Template Editor.** From your own PNG or JPG, with photo slots, folders and categories. See [Template Editor](../dashboard/pix-design/creating-templates.md) and [Design a Print Template](../tutorials/design-a-print-template.md).
-- **GIF & Video Overlays.** See [Photo Filters and Overlays](../dashboard/pix-design/filters-and-overlays.md). Tutorial: [Add GIF and Video Overlays](../tutorials/gif-and-video-overlays.md).
+- **GIF & Video Overlays.** Your logo, event name or frame on every GIF, video and 360 clip, from one transparent PNG. See [Photo Filters and Overlays](../dashboard/pix-design/filters-and-overlays.md). Tutorial: [Add GIF and Video Overlays](../tutorials/gif-and-video-overlays.md).
 - **White Label.** Make Pixture your own brand: the UI Editor, the Template Editor, your Business Website, your Brand Kit, the Pixture footer switched off (yearly Pix Pro only) and a Custom Domain. See [Pixture Footer](../dashboard/pix-design/brand.md#pixture-footer).
 - **Custom Domain.** Guest links on your own address, like photos.yourbrand.com, as a paid add-on for any Pix Pro account. See [Custom Domain](../dashboard/settings.md#own-domain). Tutorial: [Put Your Own Domain on Guest Links](../tutorials/custom-domain.md).
 
