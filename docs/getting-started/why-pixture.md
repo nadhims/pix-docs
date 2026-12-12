@@ -71,6 +71,10 @@ Booth apps for **iPhone, iPad and Android tablets are coming soon**, on the same
 
 **Pixture Manager** is free on the App Store and Google Play, on every plan. See revenue, events and transactions, get Booth Health alerts, pair computers, edit templates and ask Lucy, from your phone. See [Pixture Manager](../iphone-app/overview.md).
 
+## 24/7 Support
+
+Lucy, Pixture's support assistant, answers 24/7 in the dashboard, in Pixture Manager and on WhatsApp, in the language you write in, on every plan. When a question needs a person, tap **Chat with our team on WhatsApp** or Lucy brings in the team on the same thread. See [Lucy and AI Assistants](../tutorials/lucy-and-ai-assistants.md).
+
 ## Pricing That Gets Cheaper as You Grow
 
 - **Volume pricing:** buy several Pix Pro computers in one purchase and each costs 10% less from 2 computers, 20% less from 5. Works on Monthly and Yearly.
@@ -103,7 +107,6 @@ See [Plans & Pricing](../pricing/plans.md).
 **Operations**
 - [Booth Health](../dashboard/health.md): know what is broken (camera, printer, paper) before you drive out, with push alerts.
 - Offline mode, multi-booth groups, queue line, shared printer, and team roles limited to the booths each person runs.
-- Lucy, the assistant in the dashboard and the phone app, answers how-to questions any time.
 
 See [Everything Pixture Does](../reference/feature-map.md) for the full list.
 
