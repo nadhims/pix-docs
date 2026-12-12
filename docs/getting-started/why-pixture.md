@@ -7,7 +7,7 @@ tags: [getting-started, comparison, pricing, white-label, lumabooth]
 
 # Why Pixture?
 
-Pixture is built to run a photobooth **business**, not just a camera on a stand. The booth app, your brand on every screen, payments, finance, marketing and monitoring all come in one account, and Pixture takes **0% of the money your booth takes**.
+Pixture is built to run a photobooth **business**, not just a camera on a stand. The booth app, your brand on every screen, payments, finance, marketing and monitoring all come in one account, and Pixture takes **0% of the money your booth takes**. Photo booth operators in **58+ countries** use Pixture.
 
 Some apps have a cheaper subscription. Before comparing prices, ask two questions:
 
