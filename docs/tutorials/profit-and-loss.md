@@ -131,7 +131,7 @@ A kiosk with a healthy contribution margin pays its way, even if its net profit 
 
 ![Profit and Loss Statement PDF for October 2026, number PL-2026-10: revenue, costs, net profit, profit distribution and performance by unit](/img/docs/finance-pl-pdf.webp)
 
-The PDF carries your logo from **Pix Design > Brand** and comes in your dashboard language, English or Bahasa Indonesia. Without paid Pix Pro the button carries a **Pix Pro** tag and opens the **Computers** page.
+The PDF carries your logo from **Pix Design > Brand** and comes in your dashboard language, English or Bahasa Indonesia. Without paid Pix Pro the button carries a **Pix Pro** tag and opens the **Devices** page.
 
 ## Check It Worked
 
@@ -158,7 +158,7 @@ The PDF carries your logo from **Pix Design > Brand** and comes in your dashboar
 | An event's booking fee is missing from this month | The fee counts in the month of the event date, and the card says "Counts in" that month | Pick that month, or fix the event date |
 | The Money card says "Add the event date to count this fee" | The event has no date, so the fee counts in no month | Set the event's dates |
 | **Export PDF** is missing | **View** shows one kiosk or event | Choose **All kiosks and events** |
-| **Export PDF** has a **Pix Pro** tag | The account has no paid Pix Pro (an Event Pass or trial does not count) | Add a computer on the **Computers** page |
+| **Export PDF** has a **Pix Pro** tag | The account has no paid Pix Pro (an Event Pass or trial does not count) | Add a computer on the **Devices** page |
 | You can see Finance but every button is missing | Your role has **View finance** only | Ask the owner for **Manage finance** |
 
 ## Related

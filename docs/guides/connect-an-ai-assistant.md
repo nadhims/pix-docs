@@ -21,7 +21,7 @@ The step-by-step setup for Claude, ChatGPT and Claude Code, the setup prompt and
 
 - Install the Pixture Photobooth app or sign in to it. That happens on the booth computer.
 - Upload a logo or design templates and booth screens. Those need the browser.
-- Buy Pix Pro or an Event Pass. Payments stay on the **Computers** page.
+- Buy Pix Pro or an Event Pass. Payments stay on the **Devices** page.
 - See any other Pixture business, or create accounts.
 
 ## Related

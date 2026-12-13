@@ -127,7 +127,7 @@ A computer started this way comes back to the start screen after a restart or po
 
 ## The License on an Event Computer
 
-An Event computer runs on an Event Pass or Pix Pro and never watermarked. The badges, the warnings before a pass ends and the Computers page are the same as on any computer; see [Pix Pro on the Booth](./licence-on-the-booth.md).
+An Event computer runs on an Event Pass or Pix Pro and never watermarked. The badges, the warnings before a pass ends and the Devices page are the same as on any computer; see [Pix Pro on the Booth](./licence-on-the-booth.md).
 
 - **When a pass runs out mid-event**, the next guest who taps start keeps the booth going: the booth puts a free Pix Pro on the computer, or else starts one of your unused Event Passes, with no question asked. When it next sits idle, a notice tells the operator, for example **New Event Pass started** with "Runs until … · 1 left". It does this only at a guest's tap, after checking that templates and the camera are ready, never on the idle screen.
 - **When there is nothing to use**, or the booth is offline, the guest's tap opens the license screen instead ("Use an Event Pass for today?", **Use Pix Pro**, "Start your free trial?" with **Start free 3-day trial** while the trial is unused, or "No Event Passes left" with **Buy Event Passes** and **Recheck**). Its buttons sit behind the menu PIN. From booth 1.2.60 this also happens when the Event Pass or free trial on this computer has ended: an event computer never starts a watermarked, unpaid session. See [On an Event](./licence-on-the-booth.md#on-an-event).
@@ -140,8 +140,8 @@ An Event computer is never stopped by the event's dates: an ended event keeps ru
 | On the dashboard | What the Event computer does |
 |---|---|
 | **Archive event**, or the event deleted | Stops taking new guests, then goes back to the event list, still signed in. **Start Booth** in the menu reads "This event was closed on the dashboard." |
-| **Unlink** on the computer's row on the event page, or in its **Manage** menu on the **Computers** page | Leaves the event and signs out at its next idle moment. Pix Pro or the trial goes back to your account for the next computer you pair |
-| **Remove** on the computer's menu on the **Computers** page | Signs out to the login screen |
+| **Unlink** on the computer's row on the event page, or in its **Manage** menu on the **Devices** page | Leaves the event and signs out at its next idle moment. Pix Pro or the trial goes back to your account for the next computer you pair |
+| **Remove** on the computer's menu on the **Devices** page | Signs out to the login screen |
 
 ## Payment
 

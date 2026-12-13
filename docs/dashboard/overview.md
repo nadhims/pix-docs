@@ -30,7 +30,7 @@ If your account has events, a switcher at the bottom of the sidebar picks a **wo
 | [Marketing Studio](./marketing-studio.md) | Consent photos, audience, Promo, Frame Lab, campaigns and performance. Pix Pro only |
 | [Gallery](./gallery.md) | Browse, download and delete what your booths captured |
 | [Health](./health.md) | Which booths are online, their camera, printer and paper, 60 days of history and incidents |
-| [Computers](./billing.md) | The computers running Pix Pro, your subscription, Event Passes and **Add computer** |
+| [Devices](./billing.md) | The computers running Pix Pro, your subscription, Event Passes and **Add computer** |
 | [Pix Design](./pix-design/overview.md) | Brand, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI (beta) |
 | Help | Opens a chat with Lucy, the dashboard assistant |
 | [Settings](./settings.md) | Organization, preferences, members, payment gateway, profile, billing, security and data |
@@ -76,5 +76,5 @@ The dashboard is available in English and Bahasa Indonesia. Switch from the acco
 - [Pixture Event, Pixture Kiosk and Overview](./views.md)
 - [Dashboard Home](./dashboard-home.md)
 - [Booths](./booth-management.md)
-- [Computers](./billing.md)
+- [Devices](./billing.md)
 - [Settings](./settings.md)

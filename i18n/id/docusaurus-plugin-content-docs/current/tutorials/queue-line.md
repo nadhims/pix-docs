@@ -57,7 +57,7 @@ Pilih **Hybrid** untuk kebanyakan tempat: kalau gak ada yang antre, pelanggan wa
 3. **Take out of line** mengeluarkan booth dari antrean (nomornya tetap terbawa). Booth tanpa huruf gak pernah memanggil siapa pun.
 4. Baca peringatan di atas kartu. Masing-masing punya **Show**, yang nampilin daftar booth-nya:
    - "1 booth needs app 1.2.37 or newer": update booth itu.
-   - "1 booth skips the line (on Starter)": pasang Pix Pro di komputernya lewat halaman **Computers**.
+   - "1 booth skips the line (on Starter)": pasang Pix Pro di komputernya lewat halaman **Perangkat**.
    - "1 booth skips the line (Payment Screen off)": nyalakan lagi layar Payment di **Pix Design > UI Editor**.
 
 Nomor dihitung per booth, per hari: Booth A ngasih A1, A2, A3, dan tiap antrean mulai lagi dari 1 besoknya.
@@ -148,7 +148,7 @@ HP pelanggan lalu nampilin tiket live: nomor mereka, booth-nya, berapa orang di 
 | "That code does not work here" di halaman join | Kodenya milik grup atau akun lain, atau sudah terpakai atau kedaluwarsa | Cek kodenya; jual kode baru di kasir |
 | Pelanggan dapat "Not your turn yet" di booth | Ada orang lain di antrean booth itu yang lebih dulu | Minta mereka nunggu dipanggil, atau **Call now** dari staff page |
 | Nomor pelanggan terlewat | Mereka gak check in dalam 2 menit | Mereka tap **I'm here, put me back** di tiketnya, atau crew pakai **Put back** |
-| Setelan antrean gak ada di tab Queue | Akun di Pix Starter ("The queue line is a Pix Pro feature.") | Ambil Pix Pro di halaman **Computers** |
+| Setelan antrean gak ada di tab Queue | Akun di Pix Starter ("The queue line is a Pix Pro feature.") | Ambil Pix Pro di halaman **Perangkat** |
 
 ## Terkait {#related}
 

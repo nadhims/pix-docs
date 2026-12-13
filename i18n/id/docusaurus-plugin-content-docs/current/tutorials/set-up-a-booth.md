@@ -134,11 +134,11 @@ Kalau **Payment on this booth** nyala, matiin dulu untuk tes, atau bikin voucher
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Kode pairing ditolak | Kode kedaluwarsa setelah 10 menit | Klik **New code** dan masukkan kode barunya |
-| Muncul "All N computers are in use" atau "Pix Starter runs on one computer" alih-alih kode | Semua jatah komputer di langganan kamu aktif, atau ini komputer kedua di Pix Starter | Unlink satu komputer di halaman Computers, tambah komputer, atau pakai Event Pass. Pix Starter cuma untuk satu komputer |
+| Muncul "All N computers are in use" atau "Pix Starter runs on one computer" alih-alih kode | Semua jatah komputer di langganan kamu aktif, atau ini komputer kedua di Pix Starter | Unlink satu komputer di halaman Perangkat, tambah komputer, atau pakai Event Pass. Pix Starter cuma untuk satu komputer |
 | Booth tampil Offline atau Unknown | Gak ada kabar dari komputer dalam 12 menit terakhir | Cek koneksi internet komputer dan pastikan aplikasi Pixture Photobooth jalan |
 | Pelanggan gak lihat template apa pun | Belum ada yang dipasang di tab Templates | Pasang minimal satu template dan klik **Save Templates** |
 | Semua sesi gratis | **Payment on this booth** mati, atau komputernya di Pix Starter | Nyalain switch-nya dan sambungkan gateway. Pix Starter melewati layar Payment |
-| Foto kena watermark Pixture | Komputernya di Pix Starter | Mulai free trial atau beli Pix Pro di halaman Computers |
+| Foto kena watermark Pixture | Komputernya di Pix Starter | Mulai free trial atau beli Pix Pro di halaman Perangkat |
 
 ## Terkait {#related}
 

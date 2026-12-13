@@ -61,7 +61,7 @@ Halaman dan email yang diterima pelanggan kamu diakhiri footer **Powered by Pixt
 
 ![Halaman Brand di akun Pix Pro Yearly dengan kartu Pixture footer dan tombol Show on guest pages ditandai](/img/docs/steps/tutorials-set-up-your-brand--brand-footer.webp)
 
-Di paket lain, switch-nya tetap nyala dan terkunci, dengan "Yearly plan." dan link **Go yearly** ke halaman Computers. Kalau akun kamu gak lagi punya Pix Pro Yearly, footernya muncul lagi sendiri; pilihan kamu tetap tersimpan, jadi footernya sembunyi lagi begitu kamu balik ke paket tahunan.
+Di paket lain, switch-nya tetap nyala dan terkunci, dengan "Yearly plan." dan link **Go yearly** ke halaman Perangkat. Kalau akun kamu gak lagi punya Pix Pro Yearly, footernya muncul lagi sendiri; pilihan kamu tetap tersimpan, jadi footernya sembunyi lagi begitu kamu balik ke paket tahunan.
 
 ## Cek Hasilnya {#check-it-worked}
 

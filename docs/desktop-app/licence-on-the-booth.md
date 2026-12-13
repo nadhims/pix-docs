@@ -7,7 +7,7 @@ tags: [desktop-app, pix-pro, event-pass]
 
 # Pix Pro on the Booth
 
-Pix Pro lives on the computer, not the booth profile, and the booth shows you its state in the operator menu. This page explains each badge value, what a watermarked or blocked computer does, how to use an Event Pass at the venue, the warnings before an Event Pass or trial ends, what happens offline, and what Logout does to Pix Pro. Buying and moving Pix Pro happens on the dashboard's **Computers** page; see [Computers and Pairing](../dashboard/device-management.md).
+Pix Pro lives on the computer, not the booth profile, and the booth shows you its state in the operator menu. This page explains each badge value, what a watermarked or blocked computer does, how to use an Event Pass at the venue, the warnings before an Event Pass or trial ends, what happens offline, and what Logout does to Pix Pro. Buying and moving Pix Pro happens on the dashboard's **Devices** page; see [Computers and Pairing](../dashboard/device-management.md).
 
 ## The Badge
 
@@ -22,7 +22,7 @@ Open the operator menu (two taps on the top-right corner). The footer shows the 
 | **Blocked, all N devices active** | A Pix Pro account whose computer places are all in use. This computer cannot start sessions. |
 | **Pix Pro ended, reconnect to check** | Pix Pro expired while the booth was offline. Watermarked until it can check in. From booth 1.2.60 it names what ended (for example **Free trial ended, reconnect to check**) and shows only when the booth has not checked in lately; otherwise the badge reads **Watermarked**. |
 
-The same states appear as the Plan badge on the dashboard's Booths list and in the Plan column of the Computers page.
+The same states appear as the Plan badge on the dashboard's Booths list and in the Plan column of the Devices page.
 
 ## Watermarked
 
@@ -32,7 +32,7 @@ A watermarked computer keeps working: customers take photos, print and share. Th
 
 On a Pix Pro account, a computer without Pix Pro is blocked rather than watermarked: it refuses to start sessions and shows "Device limit reached". Customers see "Please call the operator." To free it:
 
-1. On the dashboard, open **Computers**.
+1. On the dashboard, open **Devices**.
 2. Either open **Manage** on a computer you no longer use and click **Unlink**, which frees its place, or click **Add a computer to Pix Pro** to buy another place.
 3. The blocked computer picks up Pix Pro on its next check-in.
 
@@ -44,7 +44,7 @@ When the computer is watermarked or blocked, the operator menu shows **Use an Ev
 
 A computer on its free trial does not take an Event Pass: the trial already gives clean output, and your passes wait in your account for the next event.
 
-Event Passes are bought on the Computers page: **Add computer**, then **Event Pass**, or **Buy Event Passes** on the **Event Passes** card.
+Event Passes are bought on the Devices page: **Add computer**, then **Event Pass**, or **Buy Event Passes** on the **Event Passes** card.
 
 ## On an Event
 
@@ -65,9 +65,9 @@ The operator menu has **Pair with a code**. Enter the 6-digit code from the dash
 
 ## Warnings Before It Ends
 
-Sixty minutes and fifteen minutes before an Event Pass or the free trial ends, the booth shows a notice on the idle Home screen. When the time comes, a popup names exactly what ended, for example "Your Event Pass has ended", the free trial, or Pix Pro on this computer. Its **Manage devices** button shows a QR code to your Computers page so you can sort it out from your phone while standing at the booth.
+Sixty minutes and fifteen minutes before an Event Pass or the free trial ends, the booth shows a notice on the idle Home screen. When the time comes, a popup names exactly what ended, for example "Your Event Pass has ended", the free trial, or Pix Pro on this computer. Its **Manage devices** button shows a QR code to your Devices page so you can sort it out from your phone while standing at the booth.
 
-From booth 1.2.60, when the free trial ends on a computer in Kiosk mode and there is nothing to use instead, the operator sees "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial has ended stops starting sessions and asks for an Event Pass; it never runs watermarked. About a day before the trial ends, the account owner also gets one email, "Your free trial ends soon".
+From booth 1.2.60, when the free trial ends on a computer in Kiosk mode and there is nothing to use instead, the operator sees "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Devices page of your dashboard." An event computer whose Event Pass or trial has ended stops starting sessions and asks for an Event Pass; it never runs watermarked. About a day before the trial ends, the account owner also gets one email, "Your free trial ends soon".
 
 Two things never happen mid-session: a running photo session is never downgraded or stopped because Pix Pro changed, and a session that started clean finishes clean.
 
@@ -82,7 +82,7 @@ The booth does not need the internet every day to keep Pix Pro, but it must chec
 - **Pix Pro** and the **free trial** return to your account, so the place is free for the next computer that pairs.
 - **A running Event Pass leaves the computer but keeps running.** It waits in your account with its end time unchanged, and the next [Event mode](./event-mode.md) computer continues it when you press **Start Booth** (instead of spending a new pass). A computer in Kiosk mode cannot pick it up. Its 24 hours keep counting while it waits.
 
-The same rule applies to **Unlink** on the dashboard (the booth's **Computer** tab, the Booths list, the event page or the Computers page), and to a replacement computer pairing with a new code: Pix Pro follows to the new computer. See [Add or Move a Computer](../tutorials/add-or-move-a-computer.md).
+The same rule applies to **Unlink** on the dashboard (the booth's **Computer** tab, the Booths list, the event page or the Devices page), and to a replacement computer pairing with a new code: Pix Pro follows to the new computer. See [Add or Move a Computer](../tutorials/add-or-move-a-computer.md).
 
 :::info
 Say "computer" when talking to support: Pix Pro belongs to the computer, and a booth profile with no computer linked shows a dash instead of a badge.

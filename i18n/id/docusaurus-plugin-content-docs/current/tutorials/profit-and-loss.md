@@ -131,7 +131,7 @@ Kiosk dengan contribution margin yang sehat itu membiayai dirinya sendiri, walau
 
 ![PDF Profit and Loss Statement Oktober 2026, nomor PL-2026-10: omzet, biaya, net profit, profit distribution dan performance by unit](/img/docs/finance-pl-pdf.webp)
 
-PDF-nya pakai logo kamu dari **Pix Design > Brand** dan ikut bahasa dashboard kamu, English atau Bahasa Indonesia. Tanpa Pix Pro berbayar, tombolnya ada tag **Pix Pro** dan membuka halaman **Computers**.
+PDF-nya pakai logo kamu dari **Pix Design > Brand** dan ikut bahasa dashboard kamu, English atau Bahasa Indonesia. Tanpa Pix Pro berbayar, tombolnya ada tag **Pix Pro** dan membuka halaman **Perangkat**.
 
 ## Cek Hasilnya {#check-it-worked}
 
@@ -158,7 +158,7 @@ PDF-nya pakai logo kamu dari **Pix Design > Brand** dan ikut bahasa dashboard ka
 | Booking fee sebuah event gak muncul di bulan ini | Fee dihitung di bulan tanggal event, dan kartunya bilang "Counts in" bulan itu | Pilih bulan itu, atau perbaiki tanggal event |
 | Kartu Money bertuliskan "Add the event date to count this fee" | Event-nya belum punya tanggal, jadi fee-nya gak masuk bulan mana pun | Atur tanggal event |
 | **Export PDF** gak ada | **View** lagi nampilin satu kiosk atau event | Pilih **All kiosks and events** |
-| **Export PDF** ada tag **Pix Pro** | Akun belum punya Pix Pro berbayar (Event Pass atau trial gak dihitung) | Tambah komputer di halaman **Computers** |
+| **Export PDF** ada tag **Pix Pro** | Akun belum punya Pix Pro berbayar (Event Pass atau trial gak dihitung) | Tambah komputer di halaman **Perangkat** |
 | Kamu bisa lihat Finance tapi semua tombolnya gak ada | Role kamu cuma punya **View finance** | Minta owner kasih **Manage finance** |
 
 ## Terkait {#related}

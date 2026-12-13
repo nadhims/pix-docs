@@ -13,7 +13,7 @@ tags: [dashboard, pix-design, brand, booth]
 
 ## Pix Starter and Pix Pro
 
-Saving your brand needs Pix Pro or the free trial: on Pix Starter you can try the page, but saving opens the "Pix Pro keeps your work" window. Your brand is in use while the account has Pix Pro or an Event Pass running. Until then the page reads "Turns on with Pix Pro or an Event Pass." with a **Get Pix Pro** button that opens the Computers page. See [Choose a plan](../../getting-started/choose-plan.md).
+Saving your brand needs Pix Pro or the free trial: on Pix Starter you can try the page, but saving opens the "Pix Pro keeps your work" window. Your brand is in use while the account has Pix Pro or an Event Pass running. Until then the page reads "Turns on with Pix Pro or an Event Pass." with a **Get Pix Pro** button that opens the Devices page. See [Choose a plan](../../getting-started/choose-plan.md).
 
 ## Logo
 
@@ -56,7 +56,7 @@ The pages and emails your customers get end with a **Powered by Pixture** footer
 
 The footer is on by default. It covers the share page and album, the AI photo page, your [Website](./website.md), the shop, the queue pages, Frame Lab, and the photo, order and Frame Lab code emails. Your Website can take up to a minute to show a change.
 
-On every other plan (Pix Pro Monthly, an Event Pass, the free trial or Pix Starter) the switch stays on and is locked, with "Yearly plan." and a **Go yearly** link to the Computers page. If your account stops having Pix Pro Yearly, the footer comes back on its own. Your choice is kept, so it hides again when you go back to yearly.
+On every other plan (Pix Pro Monthly, an Event Pass, the free trial or Pix Starter) the switch stays on and is locked, with "Yearly plan." and a **Go yearly** link to the Devices page. If your account stops having Pix Pro Yearly, the footer comes back on its own. Your choice is kept, so it hides again when you go back to yearly.
 
 :::info
 Want your share links on your own domain too, such as photos.yourbusiness.com? See [Custom Domain](../settings.md#own-domain).

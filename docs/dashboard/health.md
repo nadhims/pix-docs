@@ -145,7 +145,7 @@ Anyone who can open Health can report, add notes and resolve, for the booths the
 
 ## App Version and Updates
 
-The version of the Pixture Photobooth app each computer runs is listed on the [Computers](./billing.md) page, in the Version column. The booth updates itself; see [Software Updates](../desktop-app/software-updates.md).
+The version of the Pixture Photobooth app each computer runs is listed on the [Devices](./billing.md) page, in the Version column. The booth updates itself; see [Software Updates](../desktop-app/software-updates.md).
 
 :::tip Name your booths by place
 Health lists booths by booth name. A name like "Grand Mall L2" makes this page readable at a glance; rename from the chevron menu on the Booths page.

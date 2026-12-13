@@ -18,7 +18,7 @@ Lucy gak perlu disetel apa-apa: dia sudah ada di setiap halaman dashboard. Konek
 - **Sewa photobooth setelah weekend yang ramai.** Minta Lucy bikin 20 voucher sesi gratis buat keluarga pengantin. Dia ngusulin, kamu tap tombolnya, vouchernya jadi.
 - **Studio dengan banyak booth yang lagi nyusun rencana bulanan.** Sambungkan Claude dan minta business review: omzet dibanding periode setara, hari dan jam paling ramai, booth yang ketinggalan, template yang gak pernah dipilih. Dia bisa nyimpen catatan dari kamu ("mall renovasi sampai Maret") untuk review berikutnya.
 
-Bukan untuk keadaan darurat saat event lagi jalan: tap **Chat with our team on WhatsApp** di chat Lucy untuk ngobrol dengan orang. Dan gak ada asisten yang bisa beli Pix Pro atau Event Pass, itu tetap di halaman **Computers**.
+Bukan untuk keadaan darurat saat event lagi jalan: tap **Chat with our team on WhatsApp** di chat Lucy untuk ngobrol dengan orang. Dan gak ada asisten yang bisa beli Pix Pro atau Event Pass, itu tetap di halaman **Perangkat**.
 
 ## Sebelum Mulai {#before-you-start}
 
@@ -90,7 +90,7 @@ Apa yang bisa dilakukan asisten tergantung paket kamu:
 | Business review, kenapa satu booth ketinggalan, catatan yang dia ingat | Gak | Ya |
 | Pasang template, bikin voucher dan promo, impor transaksi lama | Gak | Ya |
 
-Di Pix Starter, tool lainnya cuma jawab satu kalimat: butuh Pix Pro atau Event Pass. Tambahkan salah satunya di halaman **Computers** dan tool-nya jalan dalam beberapa menit, tanpa perlu nyambung ulang.
+Di Pix Starter, tool lainnya cuma jawab satu kalimat: butuh Pix Pro atau Event Pass. Tambahkan salah satunya di halaman **Perangkat** dan tool-nya jalan dalam beberapa menit, tanpa perlu nyambung ulang.
 
 ## Langkah 6: Tambahkan konektor ke asisten kamu {#step-6-add-the-connector-to-your-assistant}
 
@@ -155,7 +155,7 @@ Konektor nyuruh asisten nanya ke kamu dulu sebelum ngubah apa pun (voucher, pasa
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Asisten bilang tool-nya "requires Pix Pro or an Event Pass" | Akunnya masih Pix Starter | Tambahkan Pix Pro atau Event Pass di **Computers**. Tool-nya jalan dalam beberapa menit, gak perlu nyambung ulang |
+| Asisten bilang tool-nya "requires Pix Pro or an Event Pass" | Akunnya masih Pix Starter | Tambahkan Pix Pro atau Event Pass di **Perangkat**. Tool-nya jalan dalam beberapa menit, gak perlu nyambung ulang |
 | Asisten bilang role kamu gak punya izin tertentu | Role kamu gak ngizinin | Minta owner nambahin izinnya di **Settings > Members** |
 | ChatGPT bisa baca tapi gak mau bikin voucher | ChatGPT Pro cuma boleh baca dari server custom | Pakai Claude, atau workspace ChatGPT Business, Enterprise atau Edu |
 | Asisten yang sudah diputus masih sempat jawab | Pemutusan butuh sampai satu menit | Tunggu satu menit dan coba lagi: sekarang dia gak dapat jawaban |

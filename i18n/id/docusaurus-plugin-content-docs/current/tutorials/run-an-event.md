@@ -20,7 +20,7 @@ Bukan untuk booth yang tiap hari jalan di satu tempat buat pelanggan walk-in: it
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Lisensi untuk tiap komputer di event**: Pix Pro, atau **Event Pass**: 24 jam Pix Pro di satu komputer seharga Rp 85.000 ($5), mulai dihitung saat kamu pakai di booth, bukan saat dibeli. Beli pass duluan di halaman **Computers** (**Buy Event Passes**), atau dari halaman event waktu pairing.
+- **Lisensi untuk tiap komputer di event**: Pix Pro, atau **Event Pass**: 24 jam Pix Pro di satu komputer seharga Rp 85.000 ($5), mulai dihitung saat kamu pakai di booth, bukan saat dibeli. Beli pass duluan di halaman **Perangkat** (**Buy Event Passes**), atau dari halaman event waktu pairing.
 - **Template untuk event**, punya kamu sendiri di Pix Design atau salah satu template pack gratis dari Pixture (kalau pack-nya tersedia).
 - **Payment gateway yang sudah tersambung** (**Settings > Payment Gateway**), cuma kalau tamu bayar per sesi foto.
 - **Pixture Photobooth 1.2.1 atau lebih baru** di tiap komputer (1.2.2 atau lebih baru untuk harga per mode, 1.2.29 atau lebih baru untuk Photographer dengan template, atau untuk Mingle, dan 1.2.63 atau lebih baru untuk tampilan Light event, Event Decor dengan stiker, dan konfirmasi foto AI). Booth di bawah 1.2.63 otomatis balik ke Darkroom supaya event live gak pernah terganggu.

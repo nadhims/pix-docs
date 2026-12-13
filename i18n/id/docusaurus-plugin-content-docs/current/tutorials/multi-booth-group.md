@@ -42,7 +42,7 @@ Gak perlu untuk satu booth yang tampilan dan harganya sendiri dan gak pakai antr
 
 ![Jendela Create Booth dengan + New Booth, tab Multi-Booth, Name, How many photo booths? dan Create ditandai](/img/docs/steps/tutorials-multi-booth-group--create-multibooth.webp)
 
-Booth baru mulai di Pix Starter; komputernya kamu upgrade di **Computers**. Untuk memasukkan booth yang sudah ada ke grup, buka grupnya dan klik **+ Add booths**, lalu centang booth-nya. **Rename** mengganti nama grup.
+Booth baru mulai di Pix Starter; komputernya kamu upgrade di **Perangkat**. Untuk memasukkan booth yang sudah ada ke grup, buka grupnya dan klik **+ Add booths**, lalu centang booth-nya. **Rename** mengganti nama grup.
 
 ## Langkah 2: Kenali Isi Grup {#step-2-find-your-way-around-the-group}
 
@@ -85,7 +85,7 @@ Tiap penjualan kasir pusat ngasih kode 8 karakter (tampil sebagai empat karakter
 
 ![Tab Computer booth yang belum punya komputer, dengan tombol Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
-Di tiap komputer, cek paketnya di menu operator: harusnya Pix Pro atau Event Pass. Komputer di luar jatah paket kamu diblokir: tambah komputer di **Computers > Add computer**, atau pakai Event Pass. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md).
+Di tiap komputer, cek paketnya di menu operator: harusnya Pix Pro atau Event Pass. Komputer di luar jatah paket kamu diblokir: tambah komputer di **Perangkat > Add computer**, atau pakai Event Pass. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md).
 
 ## Langkah 6: Tambah Region Kalau Venue-nya Banyak (Opsional) {#step-6-add-regions-when-you-run-many-venues-optional}
 
@@ -117,7 +117,7 @@ Daftar Booths, Dashboard dan Health bisa difilter per region lewat **All Regions
 | Satu booth nampilin harga yang beda | Tab Pricing booth itu diubah setelah harga grup disimpan | Simpan lagi harga grup, atau **Apply pricing to all booths** dari booth yang benar |
 | **+ Add booths** bilang "Every active booth is already in a group" | Semua booth sudah masuk grup | Keluarkan booth dari grup lainnya dulu, atau bikin booth baru |
 | **Delete Multi-Booth** ditolak | Ada komputer booth di grup yang pakai Pix Pro | Unlink atau pindahkan komputer itu dulu, atau pertahankan grupnya |
-| Komputer diblokir setelah pairing | Melebihi jumlah komputer yang ditanggung paket kamu | Tambah komputer di **Computers > Add computer**, atau pakai Event Pass |
+| Komputer diblokir setelah pairing | Melebihi jumlah komputer yang ditanggung paket kamu | Tambah komputer di **Perangkat > Add computer**, atau pakai Event Pass |
 
 ## Terkait {#related}
 

@@ -50,7 +50,7 @@ On an event page, tap **Pair**. **Pair a computer** shows a 6-digit code with a 
 For a self-service booth, open **Booths**, open the booth and tap **Generate Pairing Code**. The code expires in 10 minutes. See [Pair your first booth](../getting-started/pair-your-first-booth.md).
 
 :::note A computer needs a licence
-Each computer needs Pix Pro or an Event Pass to run. Buy them on the website, under [Computers](../dashboard/billing.md).
+Each computer needs Pix Pro or an Event Pass to run. Buy them on the website, under [Devices](../dashboard/billing.md).
 :::
 
 ## Booths
@@ -69,7 +69,7 @@ See [Booths](../dashboard/booth-management.md) and [Booth Pricing](../dashboard/
 
 ## Computers
 
-**Computers** lists each computer with its Pix Pro status and its **Pix AI credits**. **Deactivate this computer** takes Pix Pro off it. Adding computers and buying passes happens on the website. See [Computers](../dashboard/billing.md).
+**Computers** lists each computer with its Pix Pro status and its **Pix AI credits**. **Deactivate this computer** takes Pix Pro off it. Adding computers and buying passes happens on the website. See [Devices](../dashboard/billing.md).
 
 ## Health
 

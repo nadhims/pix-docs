@@ -128,7 +128,7 @@ Press and hold a session for **Open Softfile** (the photo page guests get from t
 | A booth closed for the night shows as offline | The app counts any booth without a recent check-in as offline | Nothing is wrong. The website's **Health** page knows the booth's opening hours |
 | No **Finance** tab | Your role cannot see transactions | Ask the owner to add it to your role |
 | The app shows the wrong business | It opens the organization you last picked on the website | Pick the right one on pixture.io, then reopen the app |
-| Nowhere to buy Pix Pro or Event Passes | The app sells nothing | Buy on the website under **Computers**. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
+| Nowhere to buy Pix Pro or Event Passes | The app sells nothing | Buy on the website under **Devices**. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
 | The pairing code ran out | Codes expire | Tap **Pair** again for a fresh code |
 
 ## Related

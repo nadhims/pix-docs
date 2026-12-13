@@ -9,7 +9,7 @@ tags: [pricing, billing, faq]
 
 ## How do I add a computer?
 
-1. Open **Computers** in the Pixture dashboard.
+1. Open **Devices** in the Pixture dashboard.
 2. Tap **Add computer** and pick **Event Pass** or **Pix Pro**. If your subscription still has places free, a popup first says how many computers are available; tap **Buy more** to go on.
 3. For Pix Pro, pick **Monthly** or **Yearly** and set **How many computers?**. For Event Passes, set how many.
 4. Tap **Pay**. When you add computers to a card subscription you already have, the dashboard shows **Confirm this charge** first.
@@ -18,7 +18,7 @@ A spare subscription attaches itself to the next computer that checks in without
 
 ## How do I move Pix Pro to another computer?
 
-1. On **Computers**, find the computer in the table, open its **Manage** menu and tap **Unlink**. (Or tap **Unlink** on its booth page.)
+1. On **Devices**, find the computer in the table, open its **Manage** menu and tap **Unlink**. (Or tap **Unlink** on its booth page.)
 2. Confirm with **Unlink** (or keep it with **Cancel**). The computer signs out at its next idle moment.
 3. Pair the new computer, or let a computer that is already paired check in. The next computer without Pix Pro takes the free place, usually within a few seconds when it is online.
 
@@ -32,7 +32,7 @@ The Event Pass keeps running. It is set aside with the same end time, and the ne
 
 You are warned first. An Event Pass or the free trial shows a notice on the booth idle screen 60 and 15 minutes before it ends, and the free trial also sends one email, "Your free trial ends soon", about a day before. A subscription that will not renew warns 7 days and 1 day ahead by email and with a banner in the dashboard.
 
-When it ends, the booth shows a popup naming what ended (for example "Your Event Pass has ended", or the free trial, or Pix Pro on this computer), with a **Manage devices** button that shows a QR code to your Computers page. Customers see "Please call the operator."
+When it ends, the booth shows a popup naming what ended (for example "Your Event Pass has ended", or the free trial, or Pix Pro on this computer), with a **Manage devices** button that shows a QR code to your Devices page. Customers see "Please call the operator."
 
 What the computer does next depends on your account:
 
@@ -43,7 +43,7 @@ Nothing is deleted. Templates, screen designs, photos and transactions stay.
 
 ## My payment failed. How long do I have?
 
-You get an email at once and the Computers page shows "Pix Pro, payment failed" in the **Plan** column. The computer keeps running Pix Pro for a 3-day grace period. Update the card under **Settings > Pixture billing > Update card** within those days; after that the computer is blocked until the payment goes through.
+You get an email at once and the Devices page shows "Pix Pro, payment failed" in the **Plan** column. The computer keeps running Pix Pro for a 3-day grace period. Update the card under **Settings > Pixture billing > Update card** within those days; after that the computer is blocked until the payment goes through.
 
 ## How do I cancel?
 
@@ -60,7 +60,7 @@ You get an email at once and the Computers page shows "Pix Pro, payment failed" 
 
 ## Do you take promo codes?
 
-Yes. The Indonesian checkout has a **Promo code** field with **Apply**. Each code works once per account: an applied code shows "Applied. One use per account.", and a code you have used before shows "You've already used this promo code." When a personal offer is live, the **Computers** entry in the sidebar shows a "% OFF" pill. Current promotions are listed on [pixture.io](https://pixture.io).
+Yes. The Indonesian checkout has a **Promo code** field with **Apply**. Each code works once per account: an applied code shows "Applied. One use per account.", and a code you have used before shows "You've already used this promo code." When a personal offer is live, the **Devices** entry in the sidebar shows a "% OFF" pill. Current promotions are listed on [pixture.io](https://pixture.io).
 
 A referral code from a Pixture affiliate takes 10% off your first payment. It applies when you sign up through the affiliate's link, type the code in **Referral code (optional)** at signup, or type it in the **Promo code** box at the Indonesian checkout. If you signed up with the link or the code, the checkout outside Indonesia applies it by itself. The Indonesian checkout shows "**Referral:** 10% off your first purchase". A referral and a promo code never stack: the checkout takes whichever gives more off.
 
@@ -86,11 +86,11 @@ No. Pix Starter runs one computer, and a second computer is refused at the pairi
 
 ## The booth says "Device limit reached". What now?
 
-Every computer on your subscription is already active. On **Computers**, unlink a computer you are not using, or add a computer to your subscription. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu and tap **Use an Event Pass on this computer**.
+Every computer on your subscription is already active. On **Devices**, unlink a computer you are not using, or add a computer to your subscription. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu and tap **Use an Event Pass on this computer**.
 
 ## Can I buy Event Passes ahead of an event?
 
-Yes. Tap **Buy Event Passes** on the **Event Passes** card of the **Computers** page, or pick **Event Pass** under **Add computer**. Buy as many as you need. They wait in your account and the card shows how many are unused. On the day, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?", or open the operator menu on each computer and tap **Use an Event Pass on this computer**. The 24 hours start from that moment.
+Yes. Tap **Buy Event Passes** on the **Event Passes** card of the **Devices** page, or pick **Event Pass** under **Add computer**. Buy as many as you need. They wait in your account and the card shows how many are unused. On the day, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?", or open the operator menu on each computer and tap **Use an Event Pass on this computer**. The 24 hours start from that moment.
 
 ## Does an unused Event Pass expire?
 
@@ -123,6 +123,6 @@ Yes, with the **Custom domain** add-on: $29.99 per month or $249.99 per year for
 ## Related
 
 - [Plans & Pricing](./plans.md)
-- [Computers](../dashboard/billing.md)
+- [Devices](../dashboard/billing.md)
 - [Add or Move a Computer](../tutorials/add-or-move-a-computer.md)
 - [Pix Pro on the Booth](../desktop-app/licence-on-the-booth.md)

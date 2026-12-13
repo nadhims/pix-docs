@@ -77,7 +77,7 @@ Your photo (**Upload Photo**, **Remove Photo**), **Display name** with **Save**,
 
 ![Settings > Pixture billing: subscription state, payment method, invoice history](/img/docs/settings-pixture-billing.webp)
 
-Titled **Billing & Payment**, in three blocks: the subscription state ("Subscription active", "Subscription ends", "Event Pass running" or "No subscription") with **Manage subscription** or **Add computers**; the payment method, **Update card** for card subscriptions or "Paid at checkout with QRIS, bank transfer or a card. Nothing is stored." for rupiah purchases; and **Invoice history** with **View** and **Download**. Cancelling a card subscription happens behind **Manage subscription**. See [Computers](./billing.md).
+Titled **Billing & Payment**, in three blocks: the subscription state ("Subscription active", "Subscription ends", "Event Pass running" or "No subscription") with **Manage subscription** or **Add computers**; the payment method, **Update card** for card subscriptions or "Paid at checkout with QRIS, bank transfer or a card. Nothing is stored." for rupiah purchases; and **Invoice history** with **View** and **Download**. Cancelling a card subscription happens behind **Manage subscription**. See [Devices](./billing.md).
 
 ## Security
 
@@ -96,7 +96,7 @@ Titled **Billing & Payment**, in three blocks: the subscription state ("Subscrip
 
 To put your share links on your own domain, such as photos.yourbusiness.com, use the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 per month or Rp 5.400.000 per year), on your Pix Pro bill. You connect a domain you already own.
 
-1. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page.
+1. On the **Use your own domain** card, click **Use your domain** and pay on the Devices page.
 2. Type the word in front (photos is filled in) and your domain in the two boxes, then click **Continue**.
 3. Add the one DNS record the card shows where your domain is managed, then click **Check my domain**. New records can take up to 30 minutes to show.
 
@@ -130,6 +130,6 @@ Add a second owner or admin so the business is not locked out if one phone or pa
 ## Related
 
 - [Dashboard Overview](./overview.md)
-- [Computers](./billing.md)
+- [Devices](./billing.md)
 - [Payment Gateway Setup](../guides/payment-gateway-setup.md)
 - [Admin Panel on the booth](../desktop-app/admin-panel.md)

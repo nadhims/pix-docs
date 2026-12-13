@@ -43,7 +43,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 ## Langkah 1: Beli Kredit AI {#step-1-buy-ai-credits}
 
-1. Buka **Computers** dan klik **Manage credits** di kartu **Pix AI credits**. Halamannya nampilin **Credits left**, **Cost per image** dan **How you pay**.
+1. Buka **Perangkat** dan klik **Manage credits** di kartu **Pix AI credits**. Halamannya nampilin **Credits left**, **Cost per image** dan **How you pay**.
 
    ![Halaman Pix AI credits dengan Credits left, Buy more, cost per image, How you pay dan paket kredit](/img/docs/steps/tutorials-sell-ai-portraits--licenses-ai-credits.webp)
 
@@ -91,7 +91,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 - **Transactions** nampilin setiap penjualan sebagai baris berlabel **AI portrait** atau **AI portrait + print**, dihitung di Total Revenue dan di export Excel. Baris ini gak terikat ke sesi foto.
 - Kartu pendapatan di **Dashboard** ikut menghitungnya.
-- **Pix Design > Pix AI** nampilin generation terbaru, dan kartu **Pix AI credits** di **Computers** nampilin sisa kredit.
+- **Pix Design > Pix AI** nampilin generation terbaru, dan kartu **Pix AI credits** di **Perangkat** nampilin sisa kredit.
 
 ## Cek Hasilnya {#check-it-worked}
 

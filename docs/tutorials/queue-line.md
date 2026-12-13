@@ -57,7 +57,7 @@ Pick **Hybrid** for most places: when nobody is waiting, a walk-up customer pays
 3. **Take out of line** removes the booth from the queue (its numbers carry over). A booth without a letter never calls anyone.
 4. Read the warnings at the top of the card. Each has **Show**, which lists the booths:
    - "1 booth needs app 1.2.37 or newer": update that booth.
-   - "1 booth skips the line (on Starter)": put its computer on Pix Pro on the **Computers** page.
+   - "1 booth skips the line (on Starter)": put its computer on Pix Pro on the **Devices** page.
    - "1 booth skips the line (Payment Screen off)": turn the Payment screen back on in **Pix Design > UI Editor**.
 
 Numbers count per booth, per day: Booth A hands out A1, A2, A3, and each line starts again at 1 the next day.
@@ -148,7 +148,7 @@ The phone then shows a live ticket: their number, the booth, how many are ahead 
 | "That code does not work here" on the join page | The code belongs to another group or account, or it is used up or expired | Check the code; sell a new one at the counter |
 | A customer says "Not your turn yet" at the booth | Someone else in that booth's line is ahead of them | Let them wait for the call, or **Call now** from the staff page |
 | A customer's number was skipped | They did not check in within 2 minutes | They tap **I'm here, put me back** on their ticket, or staff use **Put back** |
-| Queue settings are missing on the Queue tab | The account is on Pix Starter ("The queue line is a Pix Pro feature.") | Get Pix Pro on the **Computers** page |
+| Queue settings are missing on the Queue tab | The account is on Pix Starter ("The queue line is a Pix Pro feature.") | Get Pix Pro on the **Devices** page |
 
 ## Related
 

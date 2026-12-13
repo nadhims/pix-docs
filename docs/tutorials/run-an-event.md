@@ -20,7 +20,7 @@ Not for a booth that runs every day in one place for walk-in customers: that is 
 
 ## Before You Start
 
-- **A license for every computer on the event**: Pix Pro, or an **Event Pass**: 24 hours of Pix Pro on one computer for $5 (Rp 85.000), starting when you use it at the booth, not when you buy it. Buy passes ahead on the **Computers** page (**Buy Event Passes**), or from the event page when you pair.
+- **A license for every computer on the event**: Pix Pro, or an **Event Pass**: 24 hours of Pix Pro on one computer for $5 (Rp 85.000), starting when you use it at the booth, not when you buy it. Buy passes ahead on the **Devices** page (**Buy Event Passes**), or from the event page when you pair.
 - **Templates for the event**, your own in Pix Design or one of Pixture's free template packs (when packs are available).
 - **A payment gateway connected** (**Settings > Payment Gateway**) only if guests pay per photo session.
 - **Pixture Photobooth 1.2.1 or newer** on each computer (1.2.2 or newer for a price per mode, 1.2.29 or newer for Photographer with a template, or for Mingle, and 1.2.63 or newer for the Light event look, Event Decor with stickers, and AI photo review). Booths running older than 1.2.63 automatically fall back to Darkroom so live events never break.

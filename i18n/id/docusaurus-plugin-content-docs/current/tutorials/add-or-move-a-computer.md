@@ -16,7 +16,7 @@ Di tutorial ini kamu nambah komputer ke langganan biar PC booth kedua jalan deng
 - **Weekend ramai untuk sewa event.** Biasanya kamu jalanin dua booth, tapi Sabtu ini ada empat nikahan. Beli dua Event Pass untuk komputer tambahan, bukan dua bulan Pix Pro lagi.
 - **Studio dengan banyak booth.** Sepuluh komputer atau lebih: beli sekaligus dalam satu checkout, harga per komputernya turun sesuai jumlah.
 
-Gak perlu kalau booth cuma pindah venue dengan komputer yang sama: Pix Pro-nya ikut, dan gak ada yang berubah di halaman **Computers**.
+Gak perlu kalau booth cuma pindah venue dengan komputer yang sama: Pix Pro-nya ikut, dan gak ada yang berubah di halaman **Perangkat**.
 
 ## Sebelum Mulai {#before-you-start}
 
@@ -26,16 +26,16 @@ Gak perlu kalau booth cuma pindah venue dengan komputer yang sama: Pix Pro-nya i
 
 ### Cara kerja komputer {#how-computers-work}
 
-Satu Pix Pro di langganan kamu menanggung satu komputer. Halaman **Computers** menghitungnya: **Computers** "2 of 3" artinya ada tiga tempat, dua sudah terpakai. Komputer yang dapat tempat jalan dengan Pix Pro. Di akun Pix Pro, komputer yang gak kebagian tempat jadi **Blocked**: tetap ter-pairing dan setelannya aman, tapi gak bisa mulai sesi foto sampai kamu unlink komputer lain atau nambah komputer. Komputer event yang gak punya Pix Pro dan gak punya Event Pass bertuliskan **Needs a pass**. Pix Starter gak punya langganan: satu komputer di-pairing dan semuanya pakai watermark.
+Satu Pix Pro di langganan kamu menanggung satu komputer. Halaman **Perangkat** menghitungnya: kartu **Computers** "2 of 3" artinya ada tiga tempat, dua sudah terpakai. Komputer yang dapat tempat jalan dengan Pix Pro. Di akun Pix Pro, komputer yang gak kebagian tempat jadi **Blocked**: tetap ter-pairing dan setelannya aman, tapi gak bisa mulai sesi foto sampai kamu unlink komputer lain atau nambah komputer. Komputer event yang gak punya Pix Pro dan gak punya Event Pass bertuliskan **Needs a pass**. Pix Starter gak punya langganan: satu komputer di-pairing dan semuanya pakai watermark.
 
 Tempat yang kosong nempel sendiri. Komputer berikutnya yang terhubung langsung ngambil tempat itu, jadi kamu gak pernah milih komputer secara manual. Kamu cuma perlu **Unlink** komputer yang mau dikosongkan.
 
 ## Langkah 1: Tambah komputer ke langganan {#step-1-add-a-computer-to-your-subscription}
 
-1. Klik **Computers** di sidebar dan cek kartu **Computers**.
+1. Klik **Perangkat** di sidebar dan cek kartu **Computers**.
 2. Klik **Add computer**. Kalau masih ada tempat kosong, popup ngasih tahu berapa komputer yang masih tersedia; klik **Buy more**. Terus pilih **Pix Pro**. Checkout **Get Pix Pro** bertuliskan "One Pix Pro covers one computer. Pick monthly or yearly, and how many."
 
-![Halaman Computers akun Pix Pro dengan kartu Computers dan tombol Add computer ditandai](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-devices.webp)
+![Halaman Perangkat akun Pix Pro dengan kartu Computers dan tombol Add computer ditandai](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-devices.webp)
 
 ![Checkout Get Pix Pro dengan kartu Monthly dan Yearly, stepper How many computers? dan Order summary](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-add-devices.webp)
 
@@ -55,7 +55,7 @@ Dari Indonesia, checkout yang sama nampilin harga rupiah, prabayar: **Monthly** 
 
 1. Buka **Booths**, klik **Configure** di booth baru, buka tab **Computer** dan klik **Pair a computer**.
 2. Masukkan kode 6 digit di aplikasi Pixture Photobooth di komputer baru dalam 10 menit.
-3. Komputer ngambil tempat kosong saat check-in pertama dan muncul di tabel halaman **Computers** dengan **Pix Pro** di kolom **Plan**.
+3. Komputer ngambil tempat kosong saat check-in pertama dan muncul di tabel halaman **Perangkat** dengan **Pix Pro** di kolom **Plan**.
 
 ![Tab Computer booth sebelum pairing: No computer yet dan Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
@@ -65,7 +65,7 @@ Beli dulu, baru pairing: kalau semua tempat sudah terpakai dan gak ada Event Pas
 
 Kamu mau pensiunin PC booth lama dan mindahin Pix Pro-nya ke pengganti. Gak ada yang dibeli; tempatnya yang pindah.
 
-1. Di **Computers**, cari komputer lama di tabel, buka menu **Manage** dan klik **Unlink**.
+1. Di **Perangkat**, cari komputer lama di tabel, buka menu **Manage** dan klik **Unlink**.
 2. Popup-nya bilang "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." Klik **Unlink**, atau **Cancel** kalau batal.
 
 ![Popup Unlink dengan Cancel dan Unlink](/img/docs/computer-unlink-dialog.webp)
@@ -82,7 +82,7 @@ Kalau ada beberapa komputer Blocked yang online, komputer pertama yang terhubung
 
 Event Pass adalah 24 jam Pix Pro di satu komputer, mulai dari saat kamu memakainya di booth: $5 (Rp 85.000).
 
-1. Di **Computers**, klik **Buy Event Passes** di kartu **Event Passes** (atau **Add computer** terus pilih **Event Pass**), pilih jumlahnya dan bayar. Kartunya nampilin berapa yang belum dipakai.
+1. Di **Perangkat**, klik **Buy Event Passes** di kartu **Event Passes** (atau **Add computer** terus pilih **Event Pass**), pilih jumlahnya dan bayar. Kartunya nampilin berapa yang belum dipakai.
 
 ![Checkout Buy Event Pass: Event Pass $5 sekali bayar, How many computers? dan Pay](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-buy-passes.webp)
 
@@ -109,7 +109,7 @@ Aturan yang cuma berlaku untuk Event Pass:
 
 Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers yet", satu komputer di-pairing, dan setiap foto, cetakan dan GIF pakai watermark Pixture. Komputer kedua ditolak di kode pairing. Untuk jalanin lebih banyak komputer, mulai free trial 3 hari (satu komputer) atau klik **Add computer**.
 
-![Halaman Computers akun Pix Starter: No computers yet, Pix Pro None, Event Passes 0 unused, dan tombol Add computer](/img/docs/licenses-starter.webp)
+![Halaman Perangkat akun Pix Starter: No computers yet, Pix Pro None, Event Passes 0 unused, dan tombol Add computer](/img/docs/licenses-starter.webp)
 
 ## Cek Hasilnya {#check-it-worked}
 
@@ -131,7 +131,7 @@ Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers y
 |---|---|---|
 | Pairing nampilin "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Unlink satu komputer, tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
 | Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Unlink komputer lain atau tambah komputer; atau **Use an Event Pass on this computer** |
-| Unlink sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Computers** |
+| Unlink sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Perangkat** |
 | Event Pass hilang setelah Unlink | Event Pass yang sedang jalan disimpan, nunggu komputer event berikutnya | Mulai booth di komputer event: Event Pass-nya lanjut dengan jam habis yang sama. Komputer mode Kiosk gak bisa ngambil |
 | **Plan** bertuliskan **Pix Pro, payment failed** | Tagihan perpanjangan gagal | Ganti kartu di **Settings > Pixture billing** dalam 3 hari |
 | Badge booth bertuliskan "Pix Pro ended, reconnect to check" | Komputernya offline saat masa langganannya habis | Sambungkan lagi; booth bakal ngecek ulang |
@@ -139,7 +139,7 @@ Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers y
 ## Terkait {#related}
 
 - [Computers and Pairing](../dashboard/device-management.md)
-- [Computers](../dashboard/billing.md)
+- [Devices](../dashboard/billing.md)
 - [Pix Pro on the Booth](../desktop-app/licence-on-the-booth.md)
 - [Plans & Pricing](../pricing/plans.md)
 - [Pantau Laba Rugi](./profit-and-loss.md)

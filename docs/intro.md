@@ -42,7 +42,7 @@ Five steps take a new account to its first photo session. Most operators finish 
 | [Getting Started](./getting-started/overview.md) | Account, plan, install, pairing, the dashboard tour and your first photo session |
 | [Use Cases](./use-cases/overview.md) | How to run a self-service booth, event rentals, a multi-booth studio or a pop-up box with Pixture |
 | [Tutorials](./tutorials/overview.md) | Step-by-step jobs: set up a booth, design a template, accept payments, run an event, and more |
-| [Dashboard](./dashboard/overview.md) | Every page of the Pixture dashboard, from Booths and Pricing to Computers and Settings |
+| [Dashboard](./dashboard/overview.md) | Every page of the Pixture dashboard, from Booths and Pricing to Devices and Settings |
 | [iPhone App](./iphone-app/overview.md) | Pixture Manager, the dashboard app for iPhone and Android |
 | [Everything Pixture Does](./reference/feature-map.md) | Every feature on one page, each linked to its guide |
 | [Coming Soon](./reference/coming-soon.md) | Features on the way that are not available yet |
@@ -57,7 +57,7 @@ Five steps take a new account to its first photo session. Most operators finish 
 - **Pixture Manager for iPhone and Android.** Run your account from your phone: revenue, events, pairing, health alerts, Gallery and the Template Editor. Free on the App Store and Google Play. See [iPhone App](./iphone-app/overview.md).
 - **Studio mode.** A timed session where customers take free shots and then place their favourites into the template slots. Needs Pixture Photobooth 1.1.98 or newer. See [Studio Sessions](./desktop-app/studio-sessions.md).
 - **Events that run themselves.** Give an event its dates and it is ongoing right away, then ends on its own the day after the last date. Guests pick the booth mode on the start screen, from Photo, Video, 360/Slow-mo, Studio and Decor, and each event can start from a free template pack. See [Events](./dashboard/events.md).
-- **Pix Pro per computer.** Pix Pro lives on the computer, not the booth. Buy an Event Pass, 24 hours of Pix Pro for $5, on the Computers page, or claim the free 3-day trial from the popup in the dashboard. See [Plans & Pricing](./pricing/plans.md).
+- **Pix Pro per computer.** Pix Pro lives on the computer, not the booth. Buy an Event Pass, 24 hours of Pix Pro for $5, on the Devices page, or claim the free 3-day trial from the popup in the dashboard. See [Plans & Pricing](./pricing/plans.md).
 - **Online session shop.** Every booth has a link where customers pick a package on their phone, pay, and receive a code the booth accepts even offline. Needs 1.1.101 or newer. See [Sell Sessions Online](./tutorials/sell-sessions-online.md).
 - **AI portraits on the share page.** Customers can buy an AI portrait from their share page, digital or with a print picked up at the booth. Available to beta accounts. See [Pix AI](./dashboard/pix-design/pix-ai.md).
 - **Every currency and country.** Set any timezone and any ISO currency for your organisation, and a different currency per booth if you need it. Needs 1.1.106 or newer.

@@ -1,15 +1,17 @@
 ---
 sidebar_position: 12
-title: Computers
-description: The Computers page, where you see which computers run Pix Pro, add computers, buy Event Passes, and unlink or remove a computer.
-tags: [dashboard, computers, billing, subscription]
+title: Devices
+description: The Devices page, where you see which computers, phones and tablets hold a licence, add computers, buy Event Passes, and unlink or remove a computer.
+tags: [dashboard, devices, computers, billing, subscription]
 ---
 
-# Computers
+# Devices
 
-Pix Pro is per computer. A computer running the Pixture Photobooth app is active while it holds Pix Pro from your subscription, an Event Pass, or the free trial. The **Computers** page shows the computers that are active right now, how many your subscription allows, your unused Event Passes, and the buttons to buy more.
+One licence per device: every computer, phone or tablet that runs your booth uses its own.
 
-![Computers page of a Pix Pro account: Computers 21 of 21, Pix Pro Monthly, Event Passes, Pix AI credits, and the table with Computer, Booth, Last seen, Version, Plan and Manage](/img/docs/licenses-devices.webp)
+Pix Pro is per computer. A computer running the Pixture Photobooth app is active while it holds Pix Pro from your subscription, an Event Pass, or the free trial. The **Devices** page shows the computers that are active right now, the phones and tablets on your account, how many your subscription allows, your unused Event Passes, and the buttons to buy more.
+
+![Devices page of a Pix Pro account: Computers 21 of 21, Pix Pro Monthly, Event Passes, Pix AI credits, and the table with Computer, Booth, Last seen, Version, Plan and Manage](/img/docs/licenses-devices.webp)
 
 ## The Cards
 
@@ -38,7 +40,7 @@ A computer does not need activating by hand. When your subscription has a place 
 
 ## Unlink
 
-![Computers page Manage menu: Rename, Copy computer ID, Ends 7 Jan 2027 and Unlink](/img/docs/computers-manage-menu.webp)
+![Devices page Manage menu: Rename, Copy computer ID, Ends 7 Jan 2027 and Unlink](/img/docs/computers-manage-menu.webp)
 
 **Unlink** (in the **Manage** menu) is the same Unlink as on the booth page. The popup says "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." with **Cancel** and **Unlink**. The computer leaves its booth or event, and the next computer you pair takes the place. An Event Pass on the computer is not lost: it keeps running with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up. Unlink never pauses an Event Pass or puts it back to unused: its 24 hours keep counting.
 
@@ -77,7 +79,7 @@ Whether an event's computers are covered shows on the event itself: its **Comput
 
 ## After You Pay
 
-1. Back on the Computers page, **Verifying payment...** shows ("This usually takes a few seconds.") until your purchase lands. If it takes more than a minute it says **Taking longer than expected**: your money is safe, the purchase shows up by itself within a few minutes, and you can close the window.
+1. Back on the Devices page, **Verifying payment...** shows ("This usually takes a few seconds.") until your purchase lands. If it takes more than a minute it says **Taking longer than expected**: your money is safe, the purchase shows up by itself within a few minutes, and you can close the window.
 2. **Payment successful** then opens with an order summary: **Plan** (for example **Pix Pro Monthly**), **Computers**, and **Renews on** for a card subscription or **Active until** for a rupiah purchase. An Event Pass shows **Passes** and **Starts**: "When you use it on the booth", or "After your free trial" while the trial runs (see [The Free Trial](#the-free-trial)).
 3. Click **Continue**. Lucy opens once with the next step for your account:
    - **No computer paired yet:** install Pixture Photobooth on the booth computer and pair it with a code. Lucy's **Download the app** and **Show my pairing code** buttons take you there.
@@ -106,7 +108,7 @@ An Event Pass bought while the trial runs is saved for your next event: a comput
 
 ## Pix Starter
 
-![Computers page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/licenses-starter.webp)
+![Devices page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/licenses-starter.webp)
 
 With no active computer the account is Pix Starter: the **Computers** card reads "No computers yet" and "Pix Starter runs one computer, watermarked." Every photo and print carries the Pixture watermark, and a second computer is refused at the pairing code. Booths, templates and screen designs are still yours to prepare. See [Plans](../pricing/plans.md).
 

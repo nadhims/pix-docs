@@ -100,7 +100,7 @@ Di paket lain switch-nya tetap nyala dan terkunci, dengan tulisan "Yearly plan."
 Link share pakai alamat Pixture secara bawaan, gratis di semua paket. Alamat sendiri, misalnya foto.bisniskamu.com, adalah add-on **Custom domain**: Rp 650.000 per bulan atau Rp 5.400.000 per tahun untuk satu akun ($29.99 atau $249.99), masuk ke tagihan Pix Pro kamu.
 
 1. Klik **Settings** di sidebar, terus **Custom domain** (di bawah **Advanced**). Kartu **Pixture Address** nampilin alamat yang dipakai link kamu sekarang.
-2. Di kartu **Use your own domain**, klik **Use your domain** dan bayar di halaman Computers. Kalau akun kamu bayar pakai kartu atau invoice, kartunya nampilin **Contact us** dan tim kami yang pasang.
+2. Di kartu **Use your own domain**, klik **Use your domain** dan bayar di halaman Perangkat. Kalau akun kamu bayar pakai kartu atau invoice, kartunya nampilin **Contact us** dan tim kami yang pasang.
 3. Pilih alamatnya, tambahkan satu record DNS yang ditampilkan kartu di tempat domain kamu dikelola, terus klik **Check my domain**.
 
 Panduan lengkapnya, dengan record DNS dan solusi kalau pengecekan gagal, ada di [Pakai Domain Sendiri untuk Link Tamu](./custom-domain.md).

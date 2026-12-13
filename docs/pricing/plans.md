@@ -9,7 +9,7 @@ tags: [pricing, plans, starter, event-pass, pix-pro]
 
 Pixture is priced per computer, not per account. Booths are free profiles: create as many as you like in the Pixture dashboard. What you pay for is Pix Pro on each computer that runs the Pixture Photobooth app.
 
-Your account is **Pix Starter** while no computer has Pix Pro, and **Pix Pro** the moment one does, whether through a subscription, a running Event Pass or the free trial. An Event Pass you have not used yet also opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can prepare. You buy and manage everything on the **Computers** page of the dashboard.
+Your account is **Pix Starter** while no computer has Pix Pro, and **Pix Pro** the moment one does, whether through a subscription, a running Event Pass or the free trial. An Event Pass you have not used yet also opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can prepare. You buy and manage everything on the **Devices** page of the dashboard.
 
 ## Pix Starter (free)
 
@@ -31,7 +31,7 @@ You do not even need an account to try the booth: install the Pixture Photobooth
 **$5 or Rp 85.000.** 24 hours of Pix Pro on one computer. The 24 hours start only when you use the Event Pass at the booth.
 
 - Same features as Pix Pro, except two: publishing a Website needs Pix Pro Monthly or Yearly, and hiding the Pixture footer needs Pix Pro Yearly.
-- Buy any time, in any quantity, at a flat price. Unused Event Passes wait in your account; the **Event Passes** card on the Computers page shows "N unused". An unused Event Pass never expires.
+- Buy any time, in any quantity, at a flat price. Unused Event Passes wait in your account; the **Event Passes** card on the Devices page shows "N unused". An unused Event Pass never expires.
 - An Event Pass you have not used yet opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can set up designs and prices before the event.
 - Use one at the booth: on an event, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?". Any other time, open the operator menu and tap **Use an Event Pass on this computer**. A computer paired while you hold unused Event Passes stays blocked until you use one on it.
 - While it runs, the booth shows a badge "Event Pass until HH:mm".
@@ -58,7 +58,7 @@ Yearly also lets you switch off the **Powered by Pixture** footer on your guest 
 
 ## Several computers at once
 
-Adding several computers in one purchase gives a volume discount on Pix Pro. Open **Computers > Add computer > Pix Pro**, set **How many computers?** and open **Volume pricing** to see the price per computer before you pay.
+Adding several computers in one purchase gives a volume discount on Pix Pro. Open **Devices > Add computer > Pix Pro**, set **How many computers?** and open **Volume pricing** to see the price per computer before you pay.
 
 Running a large fleet? The **Enterprise** tab on [pixture.io/pricing](https://pixture.io/pricing) offers "Many booths, one quote": click **Contact sales**, fill in the form and click **Send to sales**.
 
@@ -79,7 +79,7 @@ Pix Starter runs one computer, so a second booth on Pix Starter does not offer t
 
 ## Pix AI credits
 
-Pix AI is in beta and available to beta accounts. Every generated image costs 1 credit. Credits are shared by every booth in the account and work on any plan. Buy them under **Computers > Pix AI credits > Manage credits**, as packs of 100, 400 or 1000 credits, or as a monthly plan.
+Pix AI is in beta and available to beta accounts. Every generated image costs 1 credit. Credits are shared by every booth in the account and work on any plan. Buy them under **Devices > Pix AI credits > Manage credits**, as packs of 100, 400 or 1000 credits, or as a monthly plan.
 
 ## How you pay
 
@@ -92,5 +92,5 @@ Prices above are list prices. In Indonesia a limited-time sale may show at check
 
 - [Feature Comparison](./feature-comparison.md)
 - [Billing FAQ](./billing-faq.md)
-- [Computers](../dashboard/billing.md)
+- [Devices](../dashboard/billing.md)
 - [Choose Your Plan](../getting-started/choose-plan.md)
