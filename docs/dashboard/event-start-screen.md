@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3.5
 title: Event Start Screen
-description: Pick the modes guests can choose at your event and design the look of every guest screen, with the Light default look, Darkroom, Start layouts, background, text, logo, gallery and lock, colours, countdown and session timer, plus where print settings live.
+description: Pick the modes guests can choose at your event and design the look of every guest screen, with the Light and Dark looks, background, text, logo, gallery and lock, buttons, countdown and session timer, plus where print settings live.
 tags: [dashboard, events, start-screen, booth-modes]
 ---
 
@@ -17,27 +17,23 @@ Events created before the start screen keep working as they are, with one booth 
 
 ## The Editor
 
-**Edit appearance** opens the editor: a live preview of the booth with **Landscape** and **Portrait** switches, and a rail of settings on the side: **Modes**, **Background**, **Text**, **Logo**, **Gallery & lock**, **Colours**, **Countdown**, **Timer** and **Steps**. Click a part of the preview, like the title or the logo, to open its settings. **Preview** at the top tries the whole event full screen with your changes, saved or not. **Save** saves it. Booths pick it up for their next session: a booth waiting on its start screen right away, a booth in the middle of a session when that session ends.
+**Edit appearance** opens the editor: a live preview of the booth with **Landscape** and **Portrait** switches, and a rail of settings on the side: **Modes**, **Background**, **Text**, **Logo**, **Gallery & lock**, **Buttons**, **Countdown**, **Timer** and **Steps**. Click a part of the preview, like the title or the logo, to open its settings. **Preview** at the top tries the whole event full screen with your changes, saved or not. **Save** saves it. Booths pick it up for their next session: a booth waiting on its start screen right away, a booth in the middle of a session when that session ends.
 
 ## The Default Look
 
-New events start on the **Light** look (Pixture Photobooth 1.2.63 or newer): bright studio paper, Outfit type, and sharp corners on photos. With your [Brand](./pix-design/brand.md) set up, a Light event picks up your Brand logo (shown on the Start and Sharing screens only), accent colour, and dark ink automatically.
+New events start on the **Light** look (Pixture Photobooth 1.2.63 or newer): bright studio paper, Outfit type, and sharp corners on photos. With your [Brand](./pix-design/brand.md) set up, a Light or Dark event picks up your Brand logo (shown on the Start and Sharing screens only), main colour, button style and fonts automatically.
 
-Existing events stay on **Darkroom** (a warm red-brown gradient, prints on cream paper, the Bricolage Grotesque and Instrument Sans fonts, and a big number countdown) until you tap **Switch to Light** in **Edit appearance**. Switching is one click, and you can switch back any time by picking **Darkroom** under **Colours**. On Darkroom, an unstyled event with a Brand takes your Brand colours (a dark Brand gets a soft **Gradient** background; a light Brand keeps its light background).
+Every event is **Light** or **Dark**. Events made with an older look (**Darkroom**, **Pixture**, **Forest**, **Ink blue**, **Plum**, **Cream** or their own colours) now show as **Dark**, or as **Light** when the old look was light. They keep their text, logo, modes and settings; the background, colours and fonts take the new look's.
 
-Booths running Pixture Photobooth older than 1.2.63 automatically fall back to Darkroom so live events never break. Booths on 1.2.43 or older show the older event look.
-
-Your first change in **Edit appearance** keeps the rest of the look as it is.
+Booths on Pixture Photobooth older than 1.2.63 show the older Darkroom look until you update them. Booths on 1.2.43 or older show the older event look.
 
 ## Light, Dark or a UI Project
 
 On the event page's **Appearance** tab, pick the event's look:
 
 - **Light**: the bright studio look, the default for new events.
-- **Dark**: the same screens in a dark style (Pixture Photobooth 1.2.66 or newer; older booths show it in Light).
+- **Dark**: the same screens in a dark style (Pixture Photobooth 1.2.66 or newer; 1.2.63 to 1.2.65 show it in Light).
 - **UI project**: the event runs one of your UI projects instead of its start screen. Pick the project in the window that opens. Picking Light or Dark again brings the start screen back.
-
-**Your design** shows when the event has its own look, like a photo background, its own colours or Darkroom.
 
 On Pixture Photobooth 1.2.67 or newer, a Light or Dark event's Pick a frame, Capture, Adjust, Filter, Decor and Sharing are the pages of the event's UI project, with the event's colours, logo and timers on top. On 1.2.68 or newer, so are the Start screen (still showing what you set in **Edit appearance**) and the Mingle, Studio, AI, Video and Slow-mo sessions. Photographer keeps its own screens.
 
@@ -51,24 +47,13 @@ With **AI** on a Light event (as well as on phones and tablets), guests confirm 
 
 **Photo**, **Studio** and **Decor** need at least one template on the event.
 
-In the editor's **Modes** group:
-
-- **Start shows**: **Mode buttons** (the default), a round button per mode, or **Templates**, where guests see the event's templates, filled with a sample photo, and tap **Start**. With two or more modes, guests pick the mode on the same screen.
-- **Hint line** turns the small "Tap a mode to start" line above the buttons on or off.
-- **Button style** sets the pictures on the mode buttons: **Illustration**, **Mono** or **Icon**, on both Start layouts. Click a mode's picture to use your own.
-- **Button names** shows or hides the name under each mode button, on both Start layouts.
-
-**Templates** needs Pixture Photobooth 1.2.44 or newer; an older booth shows the mode buttons.
+In the editor's **Modes** group, each mode shows its picture. Click a picture to use your own.
 
 ## Look
 
 ### Background
 
-Pick **Photo or video** (upload a JPG, PNG or WebP photo, or an MP4 or WebM video), **Colour**, **Gradient**, or **Live view**, where guests see themselves behind the buttons like a mirror.
-
-- **Colour** is one flat colour.
-- **Gradient** is a soft glow from a **Top** colour into a **Bottom** colour. The bottom one is also the Background colour under **Colours**. A booth on 1.2.43 or older shows the bottom colour on its own.
-- With a photo, video or Live view, **Darken** (0 to 80%) keeps the words easy to read, and **Blur** (0 to 100%) softens the picture.
+Pick **Colour** (the Light or Dark page colour) or **Live view**, where guests see themselves behind the buttons like a mirror. With Live view, **Darken** (0 to 80%) keeps the words easy to read, and **Blur** (0 to 100%) softens the picture.
 
 ### Text
 
@@ -85,11 +70,14 @@ Upload a PNG, SVG or WebP; a see-through background looks best. **Position** is 
 - **Gallery button**: guests can reopen photos taken on this booth during this event, to scan or print again.
 - **Lock button**: "Always on". It opens the admin menu on the booth, behind the PIN. Pick its **Corner on the Start screen** and **Opacity** (20 to 100%).
 - **During a session**: where the lock sits while guests take photos. **In the timer** (the default) puts it inside the time-left chip; **In its corner** keeps a separate lock button in its corner. With In the timer, **Timer** places the chip **Top right** or **Top centre**. Needs Pixture Photobooth 1.2.44 or newer.
-- **Tags**: the words under the buttons. Switch **Gallery**, **Filter names** and **Scan QR and Print** off for a picture-only look. Mode names are **Button names** in the **Modes** group.
+- **Tags**: the words under the buttons. Switch **Gallery**, **Filter names** and **Scan QR and Print** off for a picture-only look.
 
-### Colours
+### Buttons
 
-Pick a theme: **Light**, **Your brand** (when your brand is set up), **Pixture**, **Forest**, **Ink blue**, **Plum**, **Cream** or **Darkroom** (which also sets its fonts and Gradient background). Or set your own **Primary**, **Secondary**, **Background** and **Mode circles** colours. Primary buttons can be **Gradient** or **Flat**.
+- **Button style**: **Gradient** (a soft shine) or **Flat**, for the primary buttons on every event screen.
+- **Photo slots**: how empty photo slots look on the frames and while shooting: **Numbered** (coloured blocks with their numbers) or **Transparent** (a see-through checker).
+
+The colours come with the look: pick **Light** or **Dark** on the event page's **Appearance** tab, and set your own colours once in [Brand](./pix-design/brand.md).
 
 ### Countdown
 
@@ -133,7 +121,7 @@ When the event takes payment, guests pay after tapping a mode, and turning payme
 
 ## Booths and Versions
 
-Booths in the event pick up your changes for their next session. A booth needs Pixture Photobooth 1.2.1 or newer to show the start screen as designed, 1.2.2 or newer to charge each mode its own price (an older one sells every mode at the event price), 1.2.44 or newer for the Darkroom look, a Gradient background, the Templates Start and the lock in the timer, and 1.2.63 or newer for the Light look, Light Event Decor with stickers, and AI photo review. Booths running older than 1.2.63 automatically fall back to Darkroom so live events never break. The event page names each booth that needs an update, for example "Booth 1 runs an older Pixture Photobooth. Update it to show this start screen as designed." A booth older than 1.2.0 keeps running Photo strip from the event's default UI project. Update the app on any booth that should show the mode buttons.
+Booths in the event pick up your changes for their next session. A booth needs Pixture Photobooth 1.2.1 or newer to show the start screen as designed, 1.2.2 or newer to charge each mode its own price (an older one sells every mode at the event price), 1.2.44 or newer for the lock in the timer, 1.2.63 or newer for the Light look, Light Event Decor with stickers, and AI photo review, and 1.2.66 or newer for the Dark look. Until you update it, a booth older than 1.2.63 shows the older Darkroom look, and a booth on 1.2.63 to 1.2.65 shows a Dark event in Light. The event page names each booth that needs an update, for example "Booth 1: Needs booth app 1.2.66 or newer. Older booths show Light until you update them." A booth older than 1.2.0 keeps running Photo strip from the event's default UI project. Update the app on any booth that should show the mode buttons.
 
 ## Related
 

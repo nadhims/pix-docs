@@ -21,8 +21,8 @@ The steps below show both, side by side in tabs.
 
 ## Light and Classic
 
-- **Light projects and Light events** (the default look for new projects and new events). Decor is always a step after Filter on both **Photo** and **Studio** modes, never a separate button. On a Light project you turn it on or off with **Enabled in session flow** on the Decor page; on a new Light event, **Event Decor** is on by default in event **Setup** with two choices: **Decorate** (**The print** or **Its own template**) and **Decor goes** (**On the print** or **Soft file only**). The guest's page has three tabs: **Draw** (15 pen colours plus a colour wheel), **Aa** (8 fonts) and **Stickers** (24 stickers they can move, turn and resize). Steps 1 and 2 below are replaced by the short section [Decor on a Light project or event](#decor-on-a-light-project).
-- **Classic projects and Darkroom events** keep the four Decor button choices in Step 2, with the single palette they had before. There are no stickers.
+- **Light projects and Light or Dark events** (the default look for new projects and new events). Decor is always a step after Filter on both **Photo** and **Studio** modes, never a separate button. On a Light project you turn it on or off with **Enabled in session flow** on the Decor page; on a new Light event, **Event Decor** is on by default in event **Setup** with two choices: **Decorate** (**The print** or **Its own template**) and **Decor goes** (**On the print** or **Soft file only**). The guest's page has three tabs: **Draw** (15 pen colours plus a colour wheel), **Aa** (8 fonts) and **Stickers** (24 stickers they can move, turn and resize). Steps 1 and 2 below are replaced by the short section [Decor on a Light project or event](#decor-on-a-light-project).
+- **Classic projects**, and events on booths older than 1.2.63, keep the four Decor button choices in Step 2, with the single palette they had before. There are no stickers.
 
 ## When to Use It
 
@@ -154,7 +154,7 @@ The booth uses the first Decor template on its **Templates** tab, and only when 
 1. On the event's **Setup** tab, click the **Decor** card (or the **Decor** tab).
 2. Under **Decor template**, pick a design. **Default** is "A lined page with their photo on top." Any of your templates can be picked instead. The choice saves at once.
 
-On a Light event, you only need a Decor template when **Decorate** is set to **Its own template**; with **The print**, guests decorate the print itself. On a Darkroom event, the decor is always its own picture, and with a printed choice from Step 2, that picture is what prints.
+On a Light event, you only need a Decor template when **Decorate** is set to **Its own template**; with **The print**, guests decorate the print itself. On a booth older than 1.2.63, the decor is always its own picture, and with a printed choice from Step 2, that picture is what prints.
 
 ![The Decor card and its tab with Decor template and the Text fonts row marked](/img/docs/steps/tutorials-notes-session--event-notes-tab.webp)
 
@@ -249,7 +249,7 @@ The pens are **Pen**, **Marker**, **Pencil** and **Highlighter**, next to the **
 | People write over their photos | The Kiosk template has no **Decor area** | Add one with **+ Add decor area**, or use a **Decor template** |
 | The Kiosk ignores the Decor template | The booth runs an app older than 1.2.45, the template is not on the booth's **Templates** tab, or the booth's design has no Decor | Update the booth, assign the template, and check the design has **Decor** ticked |
 | Nothing prints after a Decor session | **Decor button, not printed** is picked | That choice never prints. Pick a printed choice |
-| No **Stickers** or Light Event Decor on an event booth | The booth runs Pixture Photobooth older than 1.2.63 (older booths fall back to Darkroom automatically) | Update the booth to 1.2.63 or newer |
+| No **Stickers** or Light Event Decor on an event booth | The booth runs Pixture Photobooth older than 1.2.63 (older booths show the older Darkroom look) | Update the booth to 1.2.63 or newer |
 | Your own font does not show | The file is too big or not a font file | Use WOFF2, WOFF, TTF or OTF, up to 4 MB |
 
 ## Related
