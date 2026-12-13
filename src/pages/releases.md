@@ -7,6 +7,17 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.72 (13 December 2026, Mac and Windows)
+
+Events:
+
+- **Light or Dark only**: every event shows the Light or the Dark look. An event made with an older look (Darkroom, a colour theme or its own colours) shows as Dark, or as Light when its old look was light, with its text, logo and settings kept. A booth that saved an event before the update shows it the same way. See [Event Start Screen](/docs/dashboard/event-start-screen).
+
+Phones and iPads (with the next phone app update):
+
+- **iPads use the Light pages**: an iPad on the Default Layout, or at a Light or Dark event, shows the pages of your UI project fitted to the way it is turned, landscape or portrait.
+- **The phone Kiosk is always Light**: phones and tablets running Default Layout always use the Light look. The Darkroom choice is gone.
+
 ## 1.2.71 (13 December 2026, Mac and Windows)
 
 Mac:
