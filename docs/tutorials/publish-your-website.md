@@ -114,7 +114,7 @@ The status changes to **Live** and your page is at `handle.pixture.io`. The hand
 
 | Problem | Why | Fix |
 |---|---|---|
-| The button says **Pix Pro to publish** | The account has no paid Pix Pro (a trial or an Event Pass does not count) | Get Pix Pro, Monthly or Yearly, on the **Computers** page |
+| The button says **Pix Pro to publish** | The account has no paid Pix Pro (a trial or an Event Pass does not count) | Get Pix Pro, Monthly or Yearly, on the **Devices** page |
 | The address box says **Taken** or **Not available** | Another account uses it, or Pixture keeps the word back | Try another handle, for example with your city |
 | "This link can't be added" | The link failed the scam and safety check | Use your own profile link; check it opens in a browser |
 | A button shows **Link blocked** | The site behind it became unsafe in the daily check | Remove it or replace the link |

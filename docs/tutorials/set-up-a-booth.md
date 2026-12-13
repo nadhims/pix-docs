@@ -134,11 +134,11 @@ If **Payment on this booth** is on, either switch it off for the test or create 
 | Problem | Why | Fix |
 |---|---|---|
 | The pairing code is refused | Codes expire after 10 minutes | Click **New code** and enter the new code |
-| "All N computers are in use" or "Pix Starter runs on one computer" instead of a code | Every place on your subscription is active, or this is a second computer on Pix Starter | Unlink a computer on the Computers page, add a computer, or use an Event Pass. Pix Starter runs one computer |
+| "All N computers are in use" or "Pix Starter runs on one computer" instead of a code | Every place on your subscription is active, or this is a second computer on Pix Starter | Unlink a computer on the Devices page, add a computer, or use an Event Pass. Pix Starter runs one computer |
 | The booth shows Offline or Unknown | No contact from the computer in the last 12 minutes | Check the computer's internet connection and that the Pixture Photobooth app is running |
 | Customers see no templates | Nothing is assigned on the Templates tab | Assign at least one template and click **Save Templates** |
 | Every session is free | **Payment on this booth** is off, or the computer is on Pix Starter | Turn the switch on and connect a gateway; Pix Starter skips the Payment screen |
-| Photos carry a Pixture watermark | The computer is on Pix Starter | Start the free trial or buy Pix Pro on the Computers page |
+| Photos carry a Pixture watermark | The computer is on Pix Starter | Start the free trial or buy Pix Pro on the Devices page |
 
 ## Related
 

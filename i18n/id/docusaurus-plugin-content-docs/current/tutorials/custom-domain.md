@@ -41,7 +41,7 @@ Gak perlu kalau kamu cuma mau logo dan warna kamu di halaman: itu gratis. Lihat 
 
 ![Halaman Custom domain dengan kartu penawaran, harga dan tombol Use your domain](/img/docs/steps/tutorials-custom-domain--offer.webp)
 
-Kamu bisa menghentikan add-on kapan saja lewat **Stop** di halaman **Computers**. Add-on tetap jalan sampai akhir periode yang sudah kamu bayar.
+Kamu bisa menghentikan add-on kapan saja lewat **Stop** di halaman **Perangkat**. Add-on tetap jalan sampai akhir periode yang sudah kamu bayar.
 
 ## Langkah 2: Isi alamat kamu {#step-2-enter-your-address}
 

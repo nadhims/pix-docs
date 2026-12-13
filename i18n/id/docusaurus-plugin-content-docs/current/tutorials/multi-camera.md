@@ -82,7 +82,7 @@ Baris bertanda **not connected** artinya kameranya kecabut atau mati. **Prefligh
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Switch **Multi camera** gak ada | Komputer booth masih Pix Starter | Pasang Pix Pro di komputernya: kartunya ada link ke **Computers** |
+| Switch **Multi camera** gak ada | Komputer booth masih Pix Starter | Pasang Pix Pro di komputernya: kartunya ada link ke **Perangkat** |
 | **CAMERA ANGLES** gak muncul di booth | Booth belum ngambil daftarnya, atau ini booth event atau HP | Biarkan booth online dan balik ke Home; cek booth-nya Kiosk di komputer |
 | **Choose your angle** gak pernah muncul | Kurang dari dua angle yang punya kamera tersambung, atau bukan sesi foto biasa | Kasih kamera di tiap baris (Langkah 2), cek gak ada yang **not connected**, dan pakai sesi mode Photo |
 | "That camera is not ready. Pick another." | Booth gak bisa buka kamera itu | Cek kameranya nyala dan bangun; sesi balik ke kamera sebelumnya |

@@ -35,7 +35,7 @@ The sidebar and the pages follow the workspace you are in.
 | Transactions | Everything | Transactions | **Event sales** |
 | Gallery | Everything | Gallery | **Event gallery**, filter by event |
 | Health | Every booth | Health | **Event health** |
-| Marketing Studio, Computers, Pix Design, Settings | Yes | Yes | Yes |
+| Marketing Studio, Devices, Pix Design, Settings | Yes | Yes | Yes |
 
 Opening a page that belongs to one workspace takes you to that workspace. Events always opens in Pixture Event, and Booths and Vouchers always open in Pixture Kiosk. So a link someone sends you still lands on the right page.
 

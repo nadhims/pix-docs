@@ -27,7 +27,7 @@ The screen in Studio mode where the customer places the shots from their pool in
 
 ### Blocked
 
-A computer on a Pix Pro account that has no place on the subscription and no Event Pass. It stays paired but cannot start a session until you unlink another computer on the Computers page, use an Event Pass on it or add a computer.
+A computer on a Pix Pro account that has no place on the subscription and no Event Pass. It stays paired but cannot start a session until you unlink another computer on the Devices page, use an Event Pass on it or add a computer.
 
 ### Bonus Session
 
@@ -59,11 +59,11 @@ The final image of a photo session: the customer's photos placed into the templa
 
 ### Computer
 
-A computer running the Pixture Photobooth app, paired to a booth. Pix Pro is bought per computer. The Computers page lists your computers with their booth, last seen time, app version and plan.
+A computer running the Pixture Photobooth app, paired to a booth. Pix Pro is bought per computer. The Devices page lists your computers with their booth, last seen time, app version and plan.
 
 ### Computers page
 
-The dashboard page where you see every computer on your account, add computers, buy Event Passes, unlink a computer and manage AI credits. It used to be called Devices, and before that Licenses.
+The old name of the **Devices page**.
 
 ### Customer
 
@@ -75,15 +75,15 @@ Pixture's web app at pixture.io, where you set up booths, design with Pix Design
 
 ### Deactivate
 
-The old name of **Unlink** on the Computers page. See **Unlink**.
+The old name of **Unlink** on the Devices page. See **Unlink**.
 
 ### Device
 
-See **Computer**.
+A computer, phone or tablet that runs your booth. One licence per device: each one uses its own. See **Computer**.
 
 ### Devices page
 
-The old name of the **Computers page**.
+The dashboard page where you see every computer, phone and tablet on your account, add computers, buy Event Passes, unlink a computer and manage AI credits. Its old names are Computers and, before that, Licenses.
 
 ### Event
 
@@ -91,7 +91,7 @@ A dated job in **Events** with its own booths, templates, screen design, capture
 
 ### Event Pass
 
-24 hours of Pix Pro on one computer, $5 or Rp 85.000. Buy any number at any time, at a flat price. Unused Event Passes wait in your account, shown as "N unused" on the **Event Passes** card of the Computers page. One starts only when you use it at the booth: tap **Use Event Pass** on the event start screen, or **Use an Event Pass on this computer** in the operator menu. If its computer is unlinked, deactivated, removed or signs out, the running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up.
+24 hours of Pix Pro on one computer, $5 or Rp 85.000. Buy any number at any time, at a flat price. Unused Event Passes wait in your account, shown as "N unused" on the **Event Passes** card of the Devices page. One starts only when you use it at the booth: tap **Use Event Pass** on the event start screen, or **Use an Event Pass on this computer** in the operator menu. If its computer is unlinked, deactivated, removed or signs out, the running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up.
 
 ### Extra prints
 
@@ -211,7 +211,7 @@ The company and its dashboard at pixture.io. The booth app is Pixture Photobooth
 
 ### Pool
 
-Two meanings. On the Computers page, the unused Event Passes and free subscription places waiting for a computer. In Studio mode, the shots a customer has taken before assigning them to slots.
+Two meanings. On the Devices page, the unused Event Passes and free subscription places waiting for a computer. In Studio mode, the shots a customer has taken before assigning them to slots.
 
 ### Print format, sheet
 
@@ -271,7 +271,7 @@ The screen design: every screen a customer touches, from the Start screen to Sha
 
 ### Unlink
 
-Takes a computer off its booth or event, on the booth page, the Booths list, the event page or the Computers page. The computer signs out at its next idle moment, and Pix Pro or the free trial goes back to your account for the next computer you pair. A running Event Pass keeps running and moves on to the next event computer that starts its booth. **Remove** is the other action: it forgets the computer for good.
+Takes a computer off its booth or event, on the booth page, the Booths list, the event page or the Devices page. The computer signs out at its next idle moment, and Pix Pro or the free trial goes back to your account for the next computer you pair. A running Event Pass keeps running and moves on to the next event computer that starts its booth. **Remove** is the other action: it forgets the computer for good.
 
 ### Unpaired mode
 
@@ -289,6 +289,6 @@ A computer with no Pix Pro on an account that has none. It keeps running its boo
 
 
 - [Plans & Pricing](../pricing/plans.md)
-- [Computers](../dashboard/billing.md)
+- [Devices](../dashboard/billing.md)
 - [Public Links](./public-links.md)
 - [How Pixture Works](../getting-started/how-pixture-works.md)

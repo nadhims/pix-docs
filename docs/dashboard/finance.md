@@ -150,7 +150,7 @@ Each PDF has:
 - Your dashboard language, English or Bahasa Indonesia.
 - "Management report, unaudited" at the foot, and "Made with Pixture" unless you switched off the [Pixture footer](./pix-design/brand.md#pixture-footer).
 
-The PDFs are part of paid Pix Pro. Without it, **Export PDF** carries a **Pix Pro** tag and opens the Computers page.
+The PDFs are part of paid Pix Pro. Without it, **Export PDF** carries a **Pix Pro** tag and opens the Devices page.
 
 ## Statements by Email
 
@@ -238,4 +238,4 @@ Owners and admins see Finance. For other members, a role needs **View finance** 
 - [Share Revenue and Profit with Partners](../tutorials/share-revenue-and-profit.md)
 - [Dashboard Home](./dashboard-home.md)
 - [Transactions](./transactions.md)
-- [Computers](./billing.md)
+- [Devices](./billing.md)

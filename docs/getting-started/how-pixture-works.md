@@ -64,7 +64,7 @@ The facts everything else in these docs builds on:
 
 **Payment gateway.** Your own merchant account with a payment gateway (Midtrans, Xendit or DOKU in Indonesia, Stripe in most other countries) that lets customers pay at the booth. Pixture connects to gateways only, never directly to a bank, and never holds the money. See [Create a Payment Gateway](../tutorials/create-a-payment-gateway.md).
 
-**Computers.** The page where you put Pix Pro on your computers. See [Plans & Pricing](../pricing/plans.md).
+**Devices.** The page where you put Pix Pro on your computers. See [Plans & Pricing](../pricing/plans.md).
 
 ## On the Customer's Phone {#on-the-guests-phone}
 
@@ -77,7 +77,7 @@ The facts everything else in these docs builds on:
 | These words | The difference |
 |---|---|
 | Booth, photobooth | The same thing: the machine customers use at your venue. Its settings live on the booth's page in the dashboard |
-| Computer, device | The same thing: the PC inside a booth. The dashboard's Computers page lists them |
+| Computer, device | A computer is the PC inside a booth. A device is any computer, phone or tablet that runs your booth. The dashboard's Devices page lists them |
 | Template, UI project | A **template** is what gets printed; a **UI project** is what the screen shows |
 | Share page, microsite, album | The **share page** is one customer's photos; the **microsite** is how every share page looks; the **album** is every photo of an event |
 | Pixture, Pix | **Pixture** is the company and the dashboard; the booth app is **Pixture Photobooth**; **Pix** names the other products: Pix Design, Pix Pro, Pix Starter, Pix AI |
@@ -91,7 +91,7 @@ The facts everything else in these docs builds on:
 | What the booth screens look like | Dashboard, Pix Design > UI Editor |
 | What the customer's share page looks like | Dashboard, Pix Design > Microsite |
 | Camera exposure, printer, coin or card reader | At the booth, operator menu |
-| Pix Pro on a computer | Dashboard, Computers |
+| Pix Pro on a computer | Dashboard, Devices |
 
 ## Next Steps
 

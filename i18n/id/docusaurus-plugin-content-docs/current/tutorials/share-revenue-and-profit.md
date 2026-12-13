@@ -135,7 +135,7 @@ Di tanggal kirim, tiap partner dapat laporannya sendiri dengan PDF terlampir, da
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Tab bertuliskan "Partners are part of Pix Pro" | Akun belum punya Pix Pro berbayar bulanan atau tahunan | Tambah komputer di halaman **Computers**; Event Pass atau trial gak membuka partner |
+| Tab bertuliskan "Partners are part of Pix Pro" | Akun belum punya Pix Pro berbayar bulanan atau tahunan | Tambah komputer di halaman **Perangkat**; Event Pass atau trial gak membuka partner |
 | "Revenue shares on this scope would total more than 100%" | Bagian di kiosk itu atau di seluruh bisnis kalau dijumlah lebih dari 100% | Turunkan satu rate, atau cek scope tiap term |
 | "Choose this month or an earlier one" | **Changes apply from** gak bisa bulan depan | Ubah saat bulannya datang |
 | Venue gak dapat apa-apa dari event yang diadakan di kiosk-nya | Sesi event dihitung di event, bukan di kiosk | Taruh bagian venue di **Whole business**, atau sepakati jumlah tetap untuk event |

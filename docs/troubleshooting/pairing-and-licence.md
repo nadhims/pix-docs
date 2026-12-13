@@ -7,7 +7,7 @@ tags: [troubleshooting, pairing, pix-pro, event-pass]
 
 # Pairing and Pix Pro Problems
 
-Start here when a computer will not pair to a booth, or pairs but runs watermarked or blocked. Problems are ordered by how often operators report them. In the dashboard, pairing lives on the booth's **Computer** tab (the booth app's help text still calls it the Device tab), and Pix Pro and Event Passes live on the **Computers** page in the sidebar.
+Start here when a computer will not pair to a booth, or pairs but runs watermarked or blocked. Problems are ordered by how often operators report them. In the dashboard, pairing lives on the booth's **Computer** tab (the booth app's help text still calls it the Device tab), and Pix Pro and Event Passes live on the **Devices** page in the sidebar.
 
 ### I cannot get a pairing code
 
@@ -20,8 +20,8 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Fix:**
 1. **Where the code is:** **Booths**, pick the booth, **Configure**, the **Computer** tab, **Pair a computer**. The 6-digit code goes into the pairing screen on the booth computer.
 2. **The booth already has a computer:** one booth holds one computer. On the same tab, click **⋯** > **Pair a different computer**; the old computer is unlinked when the new one enters the code. Replacing a booth's computer this way always works, even on Pix Starter.
-3. **"Pix Starter runs on one computer":** another booth already has your one Pix Starter computer. Unlink it from that booth, or add Pix Pro or an Event Pass on the **Computers** page. A second booth on Pix Starter does not offer the free trial.
-4. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Computers**, open **Manage** on one you no longer use and click **Unlink**, or add a computer to your subscription.
+3. **"Pix Starter runs on one computer":** another booth already has your one Pix Starter computer. Unlink it from that booth, or add Pix Pro or an Event Pass on the **Devices** page. A second booth on Pix Starter does not offer the free trial.
+4. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Devices**, open **Manage** on one you no longer use and click **Unlink**, or add a computer to your subscription.
 5. **On an event, "Get Pix Pro or an Event Pass first":** each event computer needs an Event Pass or Pix Pro. Buy one, then pair from the event's **+ Pair a computer**. Is your free trial running on a booth computer? For an event that runs today, the popup gives a code and names that computer ("Enter it on Studio PC. Its free trial runs this event."): enter it there. See [Events](../dashboard/events.md).
 
 **Still stuck:** Send support the booth name and a screenshot of the Computer tab or the popup.
@@ -88,14 +88,14 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Also described as:** "what does device limit mean", "booth blocked", "tidak bisa mulai sesi".
 
-**Check first:** The **Computers** page: how many places your Pix Pro subscription has and which computers hold them.
+**Check first:** The **Devices** page: how many places your Pix Pro subscription has and which computers hold them.
 
 **Fix:**
-1. **Unlink** a computer you no longer use on **Computers** (its **Manage** menu), or add a computer to your subscription.
+1. **Unlink** a computer you no longer use on **Devices** (its **Manage** menu), or add a computer to your subscription.
 2. The blocked computer picks up Pix Pro on its next check-in, within a few minutes.
 3. For one day, an Event Pass also unblocks it: **Use an Event Pass on this computer** in the operator menu.
 
-**Still stuck:** Send support the booth name and a screenshot of the Computers page.
+**Still stuck:** Send support the booth name and a screenshot of the Devices page.
 
 ### A popup says the Event Pass, trial or Pix Pro has ended
 
@@ -103,12 +103,12 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Also described as:** "event pass habis", "trial ended", "watermark muncul lagi".
 
-**Check first:** The menu badge, and the **Computers** page.
+**Check first:** The menu badge, and the **Devices** page.
 
 **Fix:**
-1. Tap **Manage devices** and scan the QR code to open the Computers page on your phone.
+1. Tap **Manage devices** and scan the QR code to open the Devices page on your phone.
 2. Start another Event Pass with **Use an Event Pass on this computer**, or renew Pix Pro. A session already running finishes clean.
-3. From booth 1.2.60, a computer in Kiosk mode whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Computers page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
+3. From booth 1.2.60, a computer in Kiosk mode whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Devices page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
 
 **Still stuck:** Send support the booth name and the time the popup appeared.
 

@@ -82,7 +82,7 @@ A row marked **not connected** means its camera is unplugged or switched off. Th
 
 | Problem | Why | Fix |
 |---|---|---|
-| The **Multi camera** switch is missing | The booth's computer is on Pix Starter | Put Pix Pro on the computer: the card links to **Computers** |
+| The **Multi camera** switch is missing | The booth's computer is on Pix Starter | Put Pix Pro on the computer: the card links to **Devices** |
 | **CAMERA ANGLES** does not show on the booth | The booth has not picked up the list, or it is an event booth or a phone | Let the booth go online and back to Home; check it is a Kiosk booth on a computer |
 | **Choose your angle** never shows | Fewer than two angles have a connected camera, or it is not a normal photo session | Give every row a camera (Step 2), check none is **not connected**, and use a Photo mode session |
 | "That camera is not ready. Pick another." | The booth could not open that camera | Check the camera is on and awake; the session goes back to the camera before |

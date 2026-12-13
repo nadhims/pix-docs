@@ -43,7 +43,7 @@ The portrait is sold after the session, on the customer's phone. It adds to what
 
 ## Step 1: Buy AI Credits
 
-1. Open **Computers** and click **Manage credits** on the **Pix AI credits** card. The page shows **Credits left**, the **Cost per image** and **How you pay**.
+1. Open **Devices** and click **Manage credits** on the **Pix AI credits** card. The page shows **Credits left**, the **Cost per image** and **How you pay**.
 
    ![Pix AI credits page with Credits left, Buy more, cost per image, How you pay and the credit packs](/img/docs/steps/tutorials-sell-ai-portraits--licenses-ai-credits.webp)
 
@@ -91,7 +91,7 @@ The portrait is sold after the session, on the customer's phone. It adds to what
 
 - **Transactions** lists each sale as a row labelled **AI portrait** or **AI portrait + print**, counted in Total Revenue and in the Excel export. These rows are not tied to a photo session.
 - The **Dashboard** revenue card includes them.
-- **Pix Design > Pix AI** lists the recent generations, and the **Pix AI credits** card on **Computers** shows the credits left.
+- **Pix Design > Pix AI** lists the recent generations, and the **Pix AI credits** card on **Devices** shows the credits left.
 
 ## Check It Worked
 

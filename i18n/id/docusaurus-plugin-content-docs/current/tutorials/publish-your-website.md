@@ -114,7 +114,7 @@ Status berubah jadi **Live** dan halamanmu ada di `handle.pixture.io`. Handle-ny
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Tombolnya bertuliskan **Pix Pro to publish** | Akun gak punya Pix Pro berbayar (trial atau Event Pass gak dihitung) | Ambil Pix Pro, Monthly atau Yearly, di halaman **Computers** |
+| Tombolnya bertuliskan **Pix Pro to publish** | Akun gak punya Pix Pro berbayar (trial atau Event Pass gak dihitung) | Ambil Pix Pro, Monthly atau Yearly, di halaman **Perangkat** |
 | Kotak alamat bilang **Taken** atau **Not available** | Akun lain sudah pakai, atau Pixture menyimpan kata itu | Coba handle lain, misalnya ditambah nama kota |
 | "This link can't be added" | Link-nya gagal cek penipuan dan keamanan | Pakai link profil kamu sendiri; cek link-nya kebuka di browser |
 | Satu tombol tampil **Link blocked** | Situs di baliknya jadi gak aman di cek harian | Hapus atau ganti link-nya |

@@ -37,7 +37,7 @@ The hub is a set of cards. Each opens one editor.
 
 A new account starts with two ready-made 4x6" print templates, Classic Black and Classic White, and one screen design called Default Layout. That is enough to run a booth on day one.
 
-![Pix Design hub on Pix Starter with the banner You are on Pix Starter, its Computers button, and the Brand, Website, Template Editor, UI Editor, Photo Filters, GIF/Video overlay and Microsite cards](/img/docs/pix-design-starter.webp)
+![Pix Design hub on Pix Starter with the banner You are on Pix Starter, its Devices button, and the Brand, Website, Template Editor, UI Editor, Photo Filters, GIF/Video overlay and Microsite cards](/img/docs/pix-design-starter.webp)
 
 On Pix Starter Pix Design is open. In practice:
 

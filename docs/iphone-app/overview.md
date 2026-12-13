@@ -74,7 +74,7 @@ Until your first booth is live, the Dashboard shows a checklist card, **Your pho
 
 A few things live only on [pixture.io](https://pixture.io). The app says so when you reach them.
 
-- **Buying.** Pix Pro, Event Passes and Pix AI credits are bought on the website, under [Computers](../dashboard/billing.md). The app shows what you have but sells nothing.
+- **Buying.** Pix Pro, Event Passes and Pix AI credits are bought on the website, under [Devices](../dashboard/billing.md). The app shows what you have but sells nothing.
 - **Creating or editing UI projects.** The app can assign a UI project to a booth. Design it in the [UI Editor](../dashboard/pix-design/ui-editor.md) on the website.
 - **Creating or editing promos.** The app lists them.
 - **Connecting a payment gateway.** The app lists gateway transactions. Set the gateway up under **Settings** on the website; see [Create a payment gateway](../tutorials/create-a-payment-gateway.md).

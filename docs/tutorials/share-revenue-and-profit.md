@@ -135,7 +135,7 @@ On the send date, each partner gets their own statement with the PDF attached, a
 
 | Problem | Why | Fix |
 |---|---|---|
-| The tab reads "Partners are part of Pix Pro" | The account has no paid monthly or yearly Pix Pro | Add a computer on the **Computers** page; an Event Pass or the trial does not unlock partners |
+| The tab reads "Partners are part of Pix Pro" | The account has no paid monthly or yearly Pix Pro | Add a computer on the **Devices** page; an Event Pass or the trial does not unlock partners |
 | "Revenue shares on this scope would total more than 100%" | The shares on that kiosk or on the whole business add up to more than 100% | Lower a rate, or check the scope of each term |
 | "Choose this month or an earlier one" | **Changes apply from** cannot be a future month | Make the change when that month comes |
 | A venue gets nothing from an event held at its kiosk | Event sessions count under the event, not the kiosk | Put the venue's share on the **Whole business**, or agree a fixed amount for events |

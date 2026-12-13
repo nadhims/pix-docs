@@ -16,7 +16,7 @@ In this tutorial you will add a computer to your subscription so a second booth 
 - **A busy weekend for an event rental.** You run two booths every day, but on Saturday you have four weddings. Buy two Event Passes for the extra computers instead of two more months of Pix Pro.
 - **A multi-booth studio.** Ten computers or more: buy them in one checkout, the price per computer drops with the quantity.
 
-Not needed when a booth only moves to a new venue with the same computer: its Pix Pro goes with it, and nothing changes on the **Computers** page.
+Not needed when a booth only moves to a new venue with the same computer: its Pix Pro goes with it, and nothing changes on the **Devices** page.
 
 ## Before You Start
 
@@ -26,16 +26,16 @@ Not needed when a booth only moves to a new venue with the same computer: its Pi
 
 ### How computers work
 
-One Pix Pro on your subscription covers one computer. The **Computers** page counts them: **Computers** "2 of 3" means three places, two in use. A computer with a place runs Pix Pro. On a Pix Pro account, a computer without a place is **Blocked**: it stays paired and keeps its settings, but will not start a photo session until you unlink another computer or add a computer. An event computer with no Pix Pro and no Event Pass reads **Needs a pass**. Pix Starter has no subscription: one computer is paired and everything is watermarked.
+One Pix Pro on your subscription covers one computer. The **Devices** page counts them: the **Computers** card "2 of 3" means three places, two in use. A computer with a place runs Pix Pro. On a Pix Pro account, a computer without a place is **Blocked**: it stays paired and keeps its settings, but will not start a photo session until you unlink another computer or add a computer. An event computer with no Pix Pro and no Event Pass reads **Needs a pass**. Pix Starter has no subscription: one computer is paired and everything is watermarked.
 
 A spare place attaches itself. The next computer that connects takes it, so you never assign a computer by hand; you only **Unlink** the one you want to free.
 
 ## Step 1: Add a computer to your subscription
 
-1. Click **Computers** in the sidebar and check the **Computers** card.
+1. Click **Devices** in the sidebar and check the **Computers** card.
 2. Click **Add computer**. If places are still free, a popup says how many computers are available; click **Buy more**. Then pick **Pix Pro**. The **Get Pix Pro** checkout reads "One Pix Pro covers one computer. Pick monthly or yearly, and how many."
 
-![Computers page of a Pix Pro account with the Computers card and the Add computer button marked](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-devices.webp)
+![Devices page of a Pix Pro account with the Computers card and the Add computer button marked](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-devices.webp)
 
 ![Get Pix Pro checkout with the Monthly and Yearly cards, the How many computers? stepper and the Order summary](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-add-devices.webp)
 
@@ -55,7 +55,7 @@ From Indonesia the same checkout shows rupiah prices, prepaid: **Monthly** Rp 85
 
 1. Open **Booths**, click **Configure** on the new booth, open the **Computer** tab and click **Pair a computer**.
 2. Enter the 6-digit code in the Pixture Photobooth app on the new computer within 10 minutes.
-3. The computer takes the free place on its first check-in and appears in the table on the **Computers** page with **Pix Pro** in the **Plan** column.
+3. The computer takes the free place on its first check-in and appears in the table on the **Devices** page with **Pix Pro** in the **Plan** column.
 
 ![A booth Computer tab before pairing: No computer yet and Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
@@ -65,7 +65,7 @@ Buy first, then pair: when every place is taken and there are no unused Event Pa
 
 You are retiring a booth PC and want its Pix Pro on the replacement. Nothing is bought; the place moves.
 
-1. On **Computers**, find the old computer in the table, open its **Manage** menu and click **Unlink**.
+1. On **Devices**, find the old computer in the table, open its **Manage** menu and click **Unlink**.
 2. The popup says "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." Click **Unlink**, or **Cancel** to back out.
 
 ![Unlink popup with Cancel and Unlink](/img/docs/computer-unlink-dialog.webp)
@@ -82,7 +82,7 @@ If several Blocked computers are online, the first one to connect after you unli
 
 An Event Pass is 24 hours of Pix Pro on one computer, starting from the moment you use it at the booth: $5 (Rp 85.000).
 
-1. On **Computers**, click **Buy Event Passes** on the **Event Passes** card (or **Add computer** and pick **Event Pass**), choose how many and pay. The card shows how many are unused.
+1. On **Devices**, click **Buy Event Passes** on the **Event Passes** card (or **Add computer** and pick **Event Pass**), choose how many and pay. The card shows how many are unused.
 
 ![Buy Event Pass checkout: Event Pass $5 one-time, How many computers? and Pay](/img/docs/steps/tutorials-add-or-move-a-computer--licenses-buy-passes.webp)
 
@@ -109,7 +109,7 @@ Rules that only apply to Event Passes:
 
 Pix Starter has no subscription. The **Computers** card reads "No computers yet", one computer is paired, and every photo, print and GIF carries the Pixture watermark. A second computer is refused at the pairing code. To run more computers, start the 3-day free trial (one computer) or click **Add computer**.
 
-![Computers page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/licenses-starter.webp)
+![Devices page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/licenses-starter.webp)
 
 ## Check It Worked
 
@@ -131,7 +131,7 @@ Pix Starter has no subscription. The **Computers** card reads "No computers yet"
 |---|---|---|
 | Pairing shows "All N computers are in use" or "Pix Starter runs on one computer" | Every place is taken and there is no unused Event Pass, or this is a second computer on Pix Starter | Unlink a computer, add a computer or buy an Event Pass. Pix Starter runs one computer |
 | The new computer is paired but Blocked, or reads **Needs a pass** | No free place, or you hold unused Event Passes and none is used on it yet | Unlink another computer or add a computer; or **Use an Event Pass on this computer** |
-| Unlink freed a place but the new computer is still Blocked | It has not checked in yet, or another computer took the place | Make sure the Pixture Photobooth app is running and online; check the table on the **Computers** page |
+| Unlink freed a place but the new computer is still Blocked | It has not checked in yet, or another computer took the place | Make sure the Pixture Photobooth app is running and online; check the table on the **Devices** page |
 | An Event Pass disappeared after Unlink | The running Event Pass was set aside, waiting for the next event computer | Start the booth on an event computer: it continues the Event Pass with the same end time. A Kiosk-mode computer cannot pick it up |
 | **Plan** reads **Pix Pro, payment failed** | The renewal charge failed | Update the card under **Settings > Pixture billing** within 3 days |
 | Booth badge reads "Pix Pro ended, reconnect to check" | The computer was offline when its period ended | Reconnect it; the booth checks again |
@@ -139,7 +139,7 @@ Pix Starter has no subscription. The **Computers** card reads "No computers yet"
 ## Related
 
 - [Computers and Pairing](../dashboard/device-management.md)
-- [Computers](../dashboard/billing.md)
+- [Devices](../dashboard/billing.md)
 - [Pix Pro on the Booth](../desktop-app/licence-on-the-booth.md)
 - [Plans & Pricing](../pricing/plans.md)
 - [Track Profit and Loss](./profit-and-loss.md)

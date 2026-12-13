@@ -41,7 +41,7 @@ Not needed if you only want your logo and colours on the page: that is free. See
 
 ![The Custom domain page with the offer card, the price and the Use your domain button](/img/docs/steps/tutorials-custom-domain--offer.webp)
 
-You can stop the add-on any time with **Stop** on the **Computers** page. It keeps working until the end of what you paid.
+You can stop the add-on any time with **Stop** on the **Devices** page. It keeps working until the end of what you paid.
 
 ## Step 2: Enter your address
 

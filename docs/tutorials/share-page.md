@@ -100,7 +100,7 @@ On any other plan the switch stays on and locked, with "Yearly plan." and a **Go
 Share links use the Pixture address by default, free on every plan. Your own address, such as photos.yourbusiness.com, is the **Custom domain** add-on: $29.99 per month or $249.99 per year for the account (Rp 650.000 or Rp 5.400.000), on your Pix Pro bill.
 
 1. Click **Settings** in the sidebar, then **Custom domain** (under **Advanced**). The **Pixture Address** card shows the address your links use today.
-2. On the **Use your own domain** card, click **Use your domain** and pay on the Computers page. If your account pays by card or invoice, the card shows **Contact us** and our team adds it.
+2. On the **Use your own domain** card, click **Use your domain** and pay on the Devices page. If your account pays by card or invoice, the card shows **Contact us** and our team adds it.
 3. Choose your address, add the one DNS record the card shows where your domain is managed, then click **Check my domain**.
 
 The full walk-through, with the DNS record and fixes for a failed check, is in [Put Your Own Domain on Guest Links](./custom-domain.md).

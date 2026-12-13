@@ -18,7 +18,7 @@ Lucy needs nothing set up: she is already on every dashboard page. The connector
 - **An event rental after a busy weekend.** Ask Lucy for 20 free-session vouchers for the bride's family. She proposes them, you tap the button, they exist.
 - **A multi-booth studio planning the month.** Connect Claude and ask for a business review: like-for-like revenue, the busiest days and hours, booths that fall behind, templates nobody picks. It can remember notes you give it ("mall renovation until March") for the next review.
 
-Not for emergencies at a live event: tap **Chat with our team on WhatsApp** in Lucy's chat to reach a person. And no assistant can buy Pix Pro or Event Passes; that stays on the **Computers** page.
+Not for emergencies at a live event: tap **Chat with our team on WhatsApp** in Lucy's chat to reach a person. And no assistant can buy Pix Pro or Event Passes; that stays on the **Devices** page.
 
 ## Before You Start
 
@@ -90,7 +90,7 @@ What an assistant can do depends on your plan:
 | Business review, why one booth is behind, notes it remembers | No | Yes |
 | Assign templates, create vouchers and promotions, import old transactions | No | Yes |
 
-On Pix Starter the other tools answer with one sentence: they need Pix Pro or an Event Pass. Add one on the **Computers** page and they start working within a few minutes, without connecting again.
+On Pix Starter the other tools answer with one sentence: they need Pix Pro or an Event Pass. Add one on the **Devices** page and they start working within a few minutes, without connecting again.
 
 ## Step 6: Add the connector to your assistant
 
@@ -155,7 +155,7 @@ The connector tells the assistant to check with you before any change (vouchers,
 
 | Problem | Why | Fix |
 |---|---|---|
-| The assistant says a tool "requires Pix Pro or an Event Pass" | The account is on Pix Starter | Add Pix Pro or an Event Pass on **Computers**. The tools work within a few minutes, no need to connect again |
+| The assistant says a tool "requires Pix Pro or an Event Pass" | The account is on Pix Starter | Add Pix Pro or an Event Pass on **Devices**. The tools work within a few minutes, no need to connect again |
 | The assistant says your role does not include a permission | Your role does not allow it | Ask the owner to add the permission under **Settings > Members** |
 | ChatGPT reads but will not create vouchers | ChatGPT Pro only allows reading from custom servers | Use Claude, or a ChatGPT Business, Enterprise or Edu workspace |
 | A disconnected assistant still answered | Disconnecting takes up to a minute | Wait a minute and try again: it now gets no answer |

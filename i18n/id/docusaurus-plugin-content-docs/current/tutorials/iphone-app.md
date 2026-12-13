@@ -128,7 +128,7 @@ Tekan lama satu sesi untuk **Open Softfile** (halaman foto yang tamu dapat dari 
 | Booth yang tutup malam ini kelihatan offline | Aplikasi nganggap booth tanpa check-in terbaru sebagai offline | Gak ada yang salah. Halaman **Health** di website tahu jam buka booth |
 | Gak ada tab **Finance** | Role kamu gak bisa lihat transaksi | Minta owner nambahin ke role kamu |
 | Aplikasi nampilin bisnis yang salah | Aplikasi membuka organisasi yang terakhir kamu pilih di website | Pilih yang benar di pixture.io, terus buka ulang aplikasinya |
-| Gak ada tempat beli Pix Pro atau Event Pass | Aplikasinya gak jualan apa-apa | Beli di website, di **Computers**. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
+| Gak ada tempat beli Pix Pro atau Event Pass | Aplikasinya gak jualan apa-apa | Beli di website, di **Perangkat**. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
 | Kode pairing habis waktunya | Kodenya ada masa berlaku | Tap **Pair** lagi untuk kode baru |
 
 ## Terkait {#related}

@@ -7,7 +7,7 @@ tags: [getting-started, plans, pricing]
 
 # Choose Your Plan
 
-By the end of this page you know what Pix Starter gives you for free, what Pix Pro adds, and how to put Pix Pro on a computer from the Computers page. You do not have to decide on day one: the app is free to install, and a computer activates the moment you buy something for it.
+By the end of this page you know what Pix Starter gives you for free, what Pix Pro adds, and how to put Pix Pro on a computer from the Devices page. You do not have to decide on day one: the app is free to install, and a computer activates the moment you buy something for it.
 
 ## The Plans
 
@@ -52,11 +52,11 @@ The trial starts when the booth computer connects. If the booth already has a co
 
 ## Activate a Computer
 
-Buying is done on the **Computers** page. A computer that is paired and waiting picks Pix Pro up on its own the next time it connects.
+Buying is done on the **Devices** page. A computer that is paired and waiting picks Pix Pro up on its own the next time it connects.
 
-1. Open **Computers** in the sidebar. On a Pix Starter account the **Computers** card says "No computers yet", and the **Event Passes** card shows 0 unused with a **Buy Event Passes** button.
+1. Open **Devices** in the sidebar. On a Pix Starter account the **Computers** card says "No computers yet", and the **Event Passes** card shows 0 unused with a **Buy Event Passes** button.
 
-   ![Computers page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/steps/getting-started-choose-plan--licenses-starter.webp)
+   ![Devices page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/steps/getting-started-choose-plan--licenses-starter.webp)
 
 2. Click **Add computer**, then pick **Pix Pro** (or **Event Pass** for a single event). The **Get Pix Pro** checkout explains: "One Pix Pro covers one computer. Pick monthly or yearly, and how many."
 3. Pick **Monthly** or **Yearly** and set **How many computers?** with the stepper. Open **Volume pricing** to see the price per computer at each quantity.
@@ -72,7 +72,7 @@ What happens next depends on what you bought:
 - **Event Pass:** unused Event Passes wait in your account. Use one at the booth: tap **Use Event Pass** on the event start screen, or open the operator menu and tap **Use an Event Pass on this computer**. It runs for 24 hours. If that computer is unlinked, deactivated or signs out, the Event Pass keeps its end time and the next event computer that starts its booth continues it. Its 24 hours keep counting: a started Event Pass cannot be paused or put back to unused.
 
 :::info
-The rule that matters most: one Pix Pro covers one computer. A computer past your subscription stays paired, but it will not start a session until you unlink another computer or add one. Freeing a place takes one click: **Unlink**, in the computer's **Manage** menu on the Computers page.
+The rule that matters most: one Pix Pro covers one computer. A computer past your subscription stays paired, but it will not start a session until you unlink another computer or add one. Freeing a place takes one click: **Unlink**, in the computer's **Manage** menu on the Devices page.
 :::
 
 ## Which One?

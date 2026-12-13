@@ -42,7 +42,7 @@ Not needed for one booth that has its own look and prices and no queue: a single
 
 ![Create Booth window with + New Booth, the Multi-Booth tab, Name, How many photo booths? and Create marked](/img/docs/steps/tutorials-multi-booth-group--create-multibooth.webp)
 
-New booths start on Pix Starter; you upgrade their computers under **Computers**. To put booths you already have into the group, open it and click **+ Add booths**, then tick them. **Rename** changes the group's name.
+New booths start on Pix Starter; you upgrade their computers under **Devices**. To put booths you already have into the group, open it and click **+ Add booths**, then tick them. **Rename** changes the group's name.
 
 ## Step 2: Find Your Way Around the Group
 
@@ -85,7 +85,7 @@ Each central cashier sale gives an 8-character code (shown as four characters, a
 
 ![A booth Computer tab with no computer yet and the Pair a computer button](/img/docs/booth-computer-card-unpaired.webp)
 
-On each computer, check the plan in the operator menu: it should say Pix Pro or an Event Pass. A computer beyond what your plan covers is blocked: add computers under **Computers > Add computer**, or use an Event Pass on it. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).
+On each computer, check the plan in the operator menu: it should say Pix Pro or an Event Pass. A computer beyond what your plan covers is blocked: add computers under **Devices > Add computer**, or use an Event Pass on it. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).
 
 ## Step 6: Add Regions When You Run Many Venues (Optional)
 
@@ -117,7 +117,7 @@ The Booths list, the Dashboard and Health filter by region with **All Regions**.
 | One booth shows different prices | Its own Pricing tab was changed after the group was saved | Save the group's pricing again, or **Apply pricing to all booths** from the right booth |
 | **+ Add booths** says "Every active booth is already in a group" | Every booth already belongs to a group | Remove the booth from its other group first, or create a new booth |
 | **Delete Multi-Booth** is refused | A booth's computer in the group is on Pix Pro | Unlink or move those computers first, or keep the group |
-| A computer is blocked after pairing | It is past the computers your plan covers | Add a computer under **Computers > Add computer**, or use an Event Pass |
+| A computer is blocked after pairing | It is past the computers your plan covers | Add a computer under **Devices > Add computer**, or use an Event Pass |
 
 ## Related
 
