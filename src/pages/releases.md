@@ -9,6 +9,10 @@ The Pixture Photobooth app updates itself in the background and asks to restart 
 
 ## 1.2.71 (13 December 2026, Mac and Windows)
 
+Mac:
+
+- **Intel Macs**: there is now a version for Intel Macs. Get it from **Intel Mac? Download here** on the download page. Until now the Mac download only opened on Apple Silicon Macs.
+
 Events:
 
 - **The frame on Keep this photo?**: on a Light or Dark event, the column next to the photo now shows the picked frame with the shots in their slots, as on Capture. Tap a photo in the frame to see it again.

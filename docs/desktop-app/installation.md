@@ -18,7 +18,7 @@ By the end of this page the Pixture Photobooth app is installed on your booth PC
 ## Download
 
 1. Open [pixture.io/download](https://pixture.io/download).
-2. Pick the installer for your computer: the **macOS** DMG (one universal build that runs on Apple Silicon and Intel Macs) or the **Windows** installer. On Apple Silicon Macs the app runs natively, including video and GIF encoding, so Rosetta is not needed.
+2. Pick the installer for your computer: **Download for Mac** for an Apple Silicon Mac (M1 or newer), **Intel Mac? Download here** for an Intel Mac, or the **Windows** installer. To check your Mac, open the Apple menu > **About This Mac**: it says **Chip** (Apple M1 or newer) or **Processor** (Intel).
 
 ## Install on macOS
 
@@ -27,6 +27,8 @@ By the end of this page the Pixture Photobooth app is installed on your booth PC
 3. Open Pixture Photobooth from Applications. The first time, macOS may ask you to confirm because the app came from the internet. Click **Open**.
 
 The macOS build is signed and notarised, so Gatekeeper lets it run without extra steps.
+
+If macOS says **"You can't open the application because this application is not supported on this Mac"**, you have the Apple Silicon version on an Intel Mac. Move it to the Trash and install the Intel version from **Intel Mac? Download here** on [pixture.io/download](https://pixture.io/download).
 
 ## Install on Windows
 
