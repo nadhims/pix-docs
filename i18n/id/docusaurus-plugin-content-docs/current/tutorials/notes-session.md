@@ -21,8 +21,8 @@ Langkah di bawah nunjukin keduanya, berdampingan di tab.
 
 ## Light dan Classic {#light-and-classic}
 
-- **Project Light dan event Light** (tampilan bawaan untuk project baru dan event baru). Decor selalu jadi langkah setelah Filter di mode **Photo** maupun **Studio**, bukan tombol sendiri. Di project Light kamu nyalain atau matiin lewat **Enabled in session flow** di halaman Decor. Di event Light baru, **Event Decor** nyala dari awal di tab **Setup** event dengan dua pilihan sederhana: **Decorate** (**The print** atau **Its own template**) dan **Decor goes** (**On the print** atau **Soft file only**). Halaman tamu punya tiga tab: **Draw** (15 warna pena plus roda warna), **Aa** (8 font), dan **Stickers** (24 stiker yang bisa digeser, diputar, dan diubah ukurannya). Langkah 1 dan 2 di bawah diganti bagian singkat [Decor di project atau event Light](#decor-on-a-light-project).
-- **Project Classic dan event Darkroom** tetap punya empat pilihan tombol Decor di Langkah 2, dengan palet tunggal seperti sebelumnya. Tidak ada stiker.
+- **Project Light dan event Light atau Dark** (tampilan bawaan untuk project baru dan event baru). Decor selalu jadi langkah setelah Filter di mode **Photo** maupun **Studio**, bukan tombol sendiri. Di project Light kamu nyalain atau matiin lewat **Enabled in session flow** di halaman Decor. Di event Light baru, **Event Decor** nyala dari awal di tab **Setup** event dengan dua pilihan sederhana: **Decorate** (**The print** atau **Its own template**) dan **Decor goes** (**On the print** atau **Soft file only**). Halaman tamu punya tiga tab: **Draw** (15 warna pena plus roda warna), **Aa** (8 font), dan **Stickers** (24 stiker yang bisa digeser, diputar, dan diubah ukurannya). Langkah 1 dan 2 di bawah diganti bagian singkat [Decor di project atau event Light](#decor-on-a-light-project).
+- **Project Classic**, dan event di booth yang lebih lama dari 1.2.63, tetap punya empat pilihan tombol Decor di Langkah 2, dengan palet tunggal seperti sebelumnya. Tidak ada stiker.
 
 ## Kapan Dipakai {#when-to-use-it}
 
@@ -154,7 +154,7 @@ Booth pakai Decor template pertama di tab **Templates**-nya, dan cuma kalau desa
 1. Di tab **Setup** event, klik kartu **Decor** (atau tab **Decor**).
 2. Di **Decor template**, pilih desain. **Default** itu "A lined page with their photo on top." Template kamu yang mana pun juga bisa dipilih. Pilihannya langsung tersimpan.
 
-Di event Light, kamu cuma perlu Decor template kalau **Decorate** diatur ke **Its own template**; dengan **The print**, tamu mendekorasi langsung di cetakannya. Di event Darkroom, dekorasi selalu jadi gambar sendiri, dan dengan pilihan yang dicetak dari Langkah 2, gambar itulah yang dicetak.
+Di event Light, kamu cuma perlu Decor template kalau **Decorate** diatur ke **Its own template**; dengan **The print**, tamu mendekorasi langsung di cetakannya. Di booth yang lebih lama dari 1.2.63, dekorasi selalu jadi gambar sendiri, dan dengan pilihan yang dicetak dari Langkah 2, gambar itulah yang dicetak.
 
 ![Kartu Decor dan tab-nya dengan Decor template dan baris Text fonts ditandai](/img/docs/steps/tutorials-notes-session--event-notes-tab.webp)
 
@@ -249,7 +249,7 @@ Penanya ada **Pen**, **Marker**, **Pencil** dan **Highlighter**, di samping **Er
 | Orang menulis di atas foto mereka | Template Kiosk gak punya **Decor area** | Tambahkan pakai **+ Add decor area**, atau pakai **Decor template** |
 | Kiosk gak pakai Decor template | Aplikasi booth lebih lama dari 1.2.45, template-nya gak ada di tab **Templates** booth, atau desain booth gak punya Decor | Update booth, pasang template-nya, dan cek desainnya mencentang **Decor** |
 | Gak ada yang dicetak setelah sesi Decor | Pilihan **Decor button, not printed** yang aktif | Pilihan itu memang gak pernah mencetak. Pilih yang dicetak |
-| Gak ada **Stickers** atau Event Decor Light di booth event | Aplikasi booth lebih lama dari 1.2.63 (booth lama otomatis balik ke Darkroom) | Update booth ke 1.2.63 atau lebih baru |
+| Gak ada **Stickers** atau Event Decor Light di booth event | Aplikasi booth lebih lama dari 1.2.63 (booth lama nampilin tampilan Darkroom lama) | Update booth ke 1.2.63 atau lebih baru |
 | Font sendiri gak muncul | File-nya terlalu besar atau bukan file font | Pakai WOFF2, WOFF, TTF atau OTF, maksimal 4 MB |
 
 ## Terkait {#related}

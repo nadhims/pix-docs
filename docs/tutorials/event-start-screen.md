@@ -22,16 +22,15 @@ This screen belongs to one event. For a booth that runs on its own day after day
 
 - **An event** created in **Events**, with its modes picked. See [Run an Event](./run-an-event.md).
 - **Plan:** you can design the start screen on any plan. To run the event, each computer needs Pix Pro or an Event Pass.
-- **Booth app:** Pixture Photobooth 1.2.63 or newer shows the **Light** default look (bright studio paper, Outfit type, sharp corners on photos), Event Decor with stickers, and AI photo review. Booths older than 1.2.63 automatically fall back to Darkroom so live events never break. Booths on 1.2.44 or newer show the Darkroom look, Gradient backgrounds, the **Templates** start and the lock in the timer. The event page names any booth that needs an update.
+- **Booth app:** Pixture Photobooth 1.2.63 or newer shows the **Light** default look (bright studio paper, Outfit type, sharp corners on photos), Event Decor with stickers, and AI photo review. The **Dark** look needs 1.2.66 or newer. Booths older than 1.2.63 show the older Darkroom look until you update them. The event page names any booth that needs an update.
 - **Templates** on the event if you offer **Photo**, **Studio** or **Decor**: their buttons stay hidden until the event has a template.
 
 ## Prepare
 
-- **Background photo or video:** a JPG, PNG or WebP photo, or an MP4 or WebM video, in the shape of the booth screen (landscape or portrait). Pick one with a calm area where the names go. You can darken and blur it in the editor, so a busy photo still works.
 - **The words:** a short lead-in ("Wedding of", "Welcome to"), the title (names or event name) and the date line. Short lines read from across the room.
 - **Logo:** PNG, SVG or WebP with a transparent background.
 - **Fonts** (optional): WOFF2, WOFF, TTF or OTF files, up to 4 MB each.
-- **Your brand:** if you set up [your Brand](./set-up-your-brand.md), a new Light event applies your Brand logo (shown on the Start and Sharing screens only), accent colour, and dark ink automatically, and **Your brand** is one of the themes.
+- **Your brand:** if you set up [your Brand](./set-up-your-brand.md), a new Light event applies your Brand logo (shown on the Start and Sharing screens only), main colour, button style and fonts automatically, on Light and on Dark.
 
 ## Step 1: Open the event's Setup tab
 
@@ -44,29 +43,29 @@ This screen belongs to one event. For a booth that runs on its own day after day
 
 Still on the **Setup** tab, the numbers carry on from Step 1 (they match the marks in the picture). On the **Booth mode** card:
 
-3. Open the **Appearance** tab. It shows the current start screen with "Make it yours: your names, a photo and your colours."
+3. Open the **Appearance** tab. It shows the current start screen with "Make it yours: your names and your logo."
 4. Click **Edit appearance**.
 
 ![Booth mode card with the Appearance tab and Edit appearance marked](/img/docs/steps/tutorials-event-start-screen--edit-appearance.webp)
 
-The editor shows a live preview of the booth, with **Landscape** and **Portrait** switches, and a rail of settings groups: **Modes**, **Background**, **Text**, **Logo**, **Gallery & lock**, **Colours**, **Countdown**, **Timer** and **Steps**. Click a part of the preview, such as the title or the logo, to open its settings.
+The editor shows a live preview of the booth, with **Landscape** and **Portrait** switches, and a rail of settings groups: **Modes**, **Background**, **Text**, **Logo**, **Gallery & lock**, **Buttons**, **Countdown**, **Timer** and **Steps**. Click a part of the preview, such as the title or the logo, to open its settings.
 
 ![Edit appearance editor with the live preview, the Landscape and Portrait switch, the settings rail and Save marked](/img/docs/steps/tutorials-event-start-screen--editor.webp)
 
 ## Step 3: Set the background and the words
 
-1. In **Background**, pick the type: **Photo or video** (upload your file), **Colour**, **Gradient** (a soft glow from a **Top** colour into a **Bottom** colour) or **Live view** (guests see themselves behind the buttons, like a mirror).
-2. With a photo, video or live view, set **Darken** (0 to 80%) until the words are easy to read, and **Blur** (0 to 100%) to soften the picture.
+1. In **Background**, pick **Colour** (the Light or Dark page colour) or **Live view** (guests see themselves behind the buttons, like a mirror).
+2. With Live view, set **Darken** (0 to 80%) until the words are easy to read, and **Blur** (0 to 100%) to soften the picture.
 3. In **Text**, fill in **Subtitle**, **Title** and **Date**. Each line has its own switch, font, size (60% to 200%) and colour. Leave the colour on **Auto** to keep it readable on your background. **Use event date** fills the date for you.
 4. In **Logo**, upload your logo, pick a **Position** (**Above**, **Instead** of the title, **Corner**, **Bottom**, or **Free** to drag it anywhere) and a **Size** (60 to 320 px).
 
-## Step 4: Set the colours and the mode buttons
+## Step 4: Set the look and the buttons
 
-New events start on the **Light** look. Existing events stay on **Darkroom** until you tap **Switch to Light** in **Edit appearance** (one click, and you can switch back to **Darkroom** any time).
+Every event is **Light** or **Dark**: pick it on the event page's **Appearance** tab. New events start on **Light**. Events made with an older look (such as **Darkroom** or their own colours) now show as Dark, or Light when the old look was light, keeping their text, logo and settings.
 
-1. In **Colours**, pick a theme: **Light**, **Your brand** (when your brand is set up), **Pixture**, **Forest**, **Ink blue**, **Plum**, **Cream** or **Darkroom**. Or set your own **Primary**, **Secondary**, **Background** and **Mode circles**. Primary buttons can be **Gradient** or **Flat**.
-2. In **Modes**, choose what **Start shows**: **Mode buttons** (a round button per mode) or **Templates** (guests see the event's templates with a sample photo and tap **Start**).
-3. Set the **Button style** (**Illustration**, **Mono** or **Icon**) and whether **Button names** show under the buttons. Click a mode's picture to use your own.
+1. In **Buttons**, pick the **Button style** (**Gradient** or **Flat**) and how empty **Photo slots** look (**Numbered** or **Transparent**).
+2. In **Modes**, click a mode's picture to use your own.
+3. The colours come with the look. To use your own colours, set up [your Brand](./set-up-your-brand.md).
 4. In **Gallery & lock**, choose whether guests get a **Gallery button** to reopen this event's photos, and where the **Lock button** sits (it opens the operator menu behind the PIN). **During a session**, the lock sits **In the timer** or **In its corner**.
 
 To add or remove a mode, use **Edit modes** on the event page (the editor's **Change modes on the event page** leads there). **Photographer** and **Mingle** never show as buttons: those computers skip the start screen. On Light events, **Event Decor** is on by default and runs after Filter on both **Photo** and **Studio** modes (see [Run a Decor Session](./notes-session.md)).
@@ -95,7 +94,7 @@ Booths on the event pick up the new look for their next session: a booth waiting
 ## Tips
 
 - **Live view sells the booth.** People see themselves from across the room and walk over. Add some **Darken** so the names stay readable.
-- **One look per client, start from your brand.** Set up your Brand once; each new event starts there, and you only change the names, photo and maybe the colours.
+- **One look per client, start from your brand.** Set up your Brand once; each new event starts there, and you only change the names and the logo.
 - **Shorter sessions at busy events.** Switch off **Adjust your photos** and set **Photo review** to 5 seconds. Each guest moves faster and the queue shrinks.
 - **Keep the lock quiet, not hidden.** Lower the **Opacity** of the **Lock button** so it does not draw attention, but keep it where your staff know to tap.
 - **Check portrait and landscape.** If the event uses booths in both shapes, switch the preview and check both before saving.
@@ -105,7 +104,8 @@ Booths on the event pick up the new look for their next session: a booth waiting
 | Problem | Why | Fix |
 |---|---|---|
 | The Photo, Studio or Decor button does not show | The event has no template yet | Add a template on the event's **Template** tab |
-| A Light event shows Darkroom on a booth | The booth runs Pixture Photobooth older than 1.2.63 (it falls back to Darkroom automatically so live events never break) | Update the app on that booth to 1.2.63 or newer |
+| A booth shows Darkroom | The booth runs Pixture Photobooth older than 1.2.63 | Update the app on that booth to 1.2.63 or newer |
+| A Dark event shows Light on a booth | The booth runs Pixture Photobooth 1.2.63 to 1.2.65 | Update the app on that booth to 1.2.66 or newer |
 | A booth shows an older look | The booth runs Pixture Photobooth 1.2.43 or older | Update the app on that booth |
 | The changes do not show on a booth | The booth is in the middle of a session, or the design was not saved | Click **Save**; the booth picks it up when the session ends |
 | The words are hard to read on the photo | The background is too bright or busy | Raise **Darken** and **Blur**, or set the text colour to **Auto** |
