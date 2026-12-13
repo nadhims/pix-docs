@@ -34,7 +34,7 @@ The Pixture Photobooth app is the booth application. It runs on macOS and Window
 For booth use, a touchscreen is strongly recommended. The Pixture Photobooth app is designed as a booth where customers interact directly with the screen.
 :::
 
-Apple Silicon Macs run the app natively from version 1.1.115, which bundles its own video tools for live photos, filters and GIFs. Rosetta is not needed.
+There are two Mac versions on the download page: **Download for Mac** for Apple Silicon and **Intel Mac? Download here** for Intel. Each runs natively on its own kind of Mac, so Rosetta is not needed. The Apple Silicon version does not open on an Intel Mac.
 
 ### Network
 

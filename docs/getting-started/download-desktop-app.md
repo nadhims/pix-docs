@@ -21,7 +21,7 @@ By the end of this page the Pixture Photobooth app, the booth software that runs
 
    ![The dashboard of a new account with the setup banner and its Install the app button](/img/docs/steps/getting-started-download-desktop-app--dashboard-new-account.webp)
 
-2. Pick the installer: the **macOS** disk image (one build for both Apple Silicon and Intel Macs) or the **Windows** installer. On Apple Silicon, version 1.1.115 or newer encodes live photos, filters and GIFs natively, with no Rosetta needed.
+2. Pick the installer: **Download for Mac** for an Apple Silicon Mac (M1 or newer), **Intel Mac? Download here** for an Intel Mac, or the **Windows** installer. Not sure which Mac you have? Apple menu > **About This Mac** shows **Chip** (Apple M1 or newer) or **Processor** (Intel).
 
 ## Install on macOS
 
