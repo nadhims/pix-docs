@@ -47,7 +47,7 @@ The screen is the **Adjust** page of the UI project in Pix Design. It is on by d
 
 ## Auto-advance
 
-Review does not wait forever. With auto-advance on, a countdown runs (15 seconds by default) and the Next button shows the time left, for example "Next (15s)"; when it reaches zero the booth keeps the photo and moves on, exactly as if the customer had tapped Next. With auto-advance off the customer must tap Next or Retake. Both are set under **Review Settings** (**Auto-advance after review** and **Duration**) in the UI Editor.
+Review does not wait forever. With auto-advance on, a countdown runs (15 seconds by default) and the Next button shows the time left, for example "Next (15s)"; when it reaches zero the booth keeps the photo and moves on, exactly as if the customer had tapped Next. With auto-advance off the customer must tap Next or Retake. Both are set under **Review Settings** (**Auto-advance after review** and **Duration**) in the UI Editor. When the camera's own shutter takes the photos, auto-advance is off unless you turn it on, so the photographer chooses each photo (Pixture Photobooth 1.2.73 or newer).
 
 ## Designing the Review Screen
 

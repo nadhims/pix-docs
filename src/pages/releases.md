@@ -7,6 +7,18 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.73 (15 December 2026, Mac and Windows)
+
+Events:
+
+- **Photographer waits for Use photo**: after each shot the booth now waits until the photographer taps **Use photo** or **Retake**. Before, the photo was kept after a few seconds and, with **Auto print** on, printed before anyone chose. See [Events](/docs/dashboard/events).
+
+Every booth:
+
+- **Studio waits for Use This Photo**: when the camera's own shutter takes the photos, the review no longer moves on by itself. Turn on **Auto-advance after review** in Pix Design if you want the countdown back. See [Review and Adjust](/docs/desktop-app/session-flow/review-and-adjust).
+- **Portrait shots upright**: with **CAMERA ROTATION** at 0, a camera you turn by hand for portrait shots now gives upright photos on the screen, not only on the print. See [Camera Settings](/docs/desktop-app/camera-setup/camera-settings).
+- **Test photo follows the camera**: the test photo in Camera Settings now shows the rotation and zoom you set.
+
 ## 1.2.72 (13 December 2026, Mac and Windows)
 
 Events:
