@@ -78,7 +78,7 @@ On the booth:
 - Shots taken while a group is saving or on the Share screen become the next group's first shots.
 - Accepted shots survive a restart. After an app restart the group comes back at the next slot.
 
-Without a template picked, the booth keeps the old single-photo behaviour: each photo is its own session with its own QR.
+Without a template picked, the booth keeps the old single-photo behaviour: each photo is its own session with its own QR. Each photo shows **Retake** and **Use photo** and waits for the tap (Pixture Photobooth 1.2.73 or newer; older versions kept the photo after a few seconds).
 
 ### Mingle
 
