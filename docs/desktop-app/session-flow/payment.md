@@ -19,7 +19,7 @@ The Payment screen is where the customer pays for the photo session before choos
 
 ## The Price Card
 
-Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) when you offer them, and can add **additional sessions** with a stepper. The card shows the prints included, using the **Print format** from Booth Pricing: a 2 inch cut shows two strips per sheet, a triple strip three. That number is what the customer takes home; the printer still prints one sheet per print. **Tax** and **fees** appear as their own lines under the subtotal, either added on top or shown as included, and the tax label follows the currency (IVA for Mexico and Chile, for example). Every currency displays the way the dashboard shows it.
+Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) when you offer them, and can add **additional sessions** with a stepper. The card shows the prints included, using the **Print format** from Booth Pricing: a 2 inch cut shows two strips per sheet, a triple strip three. That number is what the customer takes home; the printer still prints one sheet per print. After each session of a package, the booth shows **Session 2 of 2** (or 3 of 4, and so on) and waits for a tap on **Start**; with no tap in 3 minutes it goes back to the start screen and the rest of the package ends. **Tax** and **fees** appear as their own lines under the subtotal, either added on top or shown as included, and the tax label follows the currency (IVA for Mexico and Chile, for example). Every currency displays the way the dashboard shows it.
 
 ## Choose Your Print and How Many
 

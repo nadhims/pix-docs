@@ -30,6 +30,10 @@ Dye-sublimation printers (DNP, HiTi, Mitsubishi and similar) are the usual choic
 
 The **STATUS** block at the bottom shows **Printer**, **Name** and **Available**. Until a printer is selected it reads "Guest printing is disabled until a printer is selected.", and no session prints.
 
+## Instax Link Printers (Beta)
+
+A Mac or Windows booth can print to a Fujifilm Instax Link printer (mini, square or WIDE) over Bluetooth. Turn the printer on, open the operator menu, tap **Printer Settings**, then **Find Instax printer (Bluetooth, Beta)** and pick it. A booth prints to one Instax printer at a time. Phones and tablets get Instax printing with the next phone app update.
+
 ## Printing During a Photo Session
 
 The print is sent when the customer reaches the Sharing screen. Whether the booth prints at all is the **Print Output** switch on the booth's **Settings** tab in the dashboard (**Booths > booth > Settings > Output Settings**). Copies follow **COPIES PER SESSION** here and the prints included in the package the customer bought under Booth Pricing.
