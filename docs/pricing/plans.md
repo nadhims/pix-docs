@@ -86,6 +86,8 @@ Pix AI is in beta and available to beta accounts. Every generated image costs 1 
 - **Internationally:** checkout in US dollars by card, Apple Pay or PayPal, through Lemon Squeezy. Monthly and Yearly renew on the card; manage it under **Settings > Pixture billing**.
 - **In Indonesia:** DOKU checkout in rupiah with QRIS, virtual account or e-wallet. Nothing is stored, and purchases are prepaid.
 
+One account, one bill: all your computers share one cycle and one renewal date, and new ones join it. See [One Bill](../dashboard/billing.md#one-bill).
+
 Prices above are list prices. In Indonesia a limited-time sale may show at checkout, for example "Limited-time sale: 20% off Pix Pro" with the list price struck through. Promotions running right now are shown on [pixture.io](https://pixture.io). The Indonesian checkout has a **Promo code** field; each code works once per account.
 
 ## Related

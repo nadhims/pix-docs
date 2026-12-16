@@ -49,6 +49,8 @@ A spare place attaches itself. The next computer that connects takes it, so you 
 
 5. Pick **Monthly** ($39.99 per computer per month, cancel anytime) or **Yearly** ($299.99 per computer per year, about $25 per month, marked **Best value**), check the **Order summary** and click **Pay**. If you already pay by card, a **Confirm this charge** step shows the amount and **Add and pay**.
 
+   Once your account pays for Pix Pro, the checkout shows only your cycle: the new computer joins your bill and renews on the same date as the others. See [One Bill](../dashboard/billing.md#one-bill).
+
 From Indonesia the same checkout shows rupiah prices, prepaid: **Monthly** Rp 850.000 and **Yearly** Rp 6.500.000, with a **Promo code** field (one use per account). A limited-time sale may show a lower price with the list price struck through.
 
 ## Step 2: Pair the new computer

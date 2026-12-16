@@ -41,6 +41,15 @@ What the computer does next depends on your account:
 
 Nothing is deleted. Templates, screen designs, photos and transactions stay.
 
+## Can some computers pay monthly and others yearly?
+
+No. An account has one bill: one cycle and one renewal date. Every new computer joins it and renews on the same date. Renewing a computer you already have is never refused. See [One Bill](../dashboard/billing.md#one-bill).
+
+## How do I switch between monthly and yearly?
+
+- **Card:** **Devices > Your bill > Manage billing** opens your Lemon Squeezy subscription page.
+- **Rupiah:** **Switch to yearly** on the **Your bill** card is one payment, with unused days taken off, and every computer renews one year from that day. **Switch to monthly** waits for your yearly renewal; **Keep yearly** undoes it.
+
 ## My payment failed. How long do I have?
 
 You get an email at once and the Devices page shows "Pix Pro, payment failed" in the **Plan** column. The computer keeps running Pix Pro for a 3-day grace period. Update the card under **Settings > Pixture billing > Update card** within those days; after that the computer is blocked until the payment goes through.
