@@ -93,7 +93,7 @@ The same tab sets the booth's **Active Gateway** (**Organization Default** unles
 
 ![Pair a computer popup with the 6-digit code, Waiting... with the countdown, Copy and New code](/img/docs/booth-pair-popup-code.webp)
 
-3. On the booth PC, open the Pixture Photobooth app and enter the code on its pairing screen.
+3. On the booth PC, open the Pixture Photobooth app and enter the code on its **Pair this booth** screen, then tap **Pair**.
 4. Back in the dashboard, the popup says "Pixture Photobooth paired!" and the page reloads.
 
 If the popup shows "All N computers are in use" or "Pix Starter runs on one computer" instead of a code, every place on your subscription is taken. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md).

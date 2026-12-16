@@ -7,6 +7,22 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.75 (16 December 2026, Mac and Windows)
+
+Every booth:
+
+- **A new sign-in screen**: a computer that is not paired yet opens on **Pair this booth**. Type the 6-digit code from **Pair a computer** on the dashboard and tap **Pair**. **Sign in with email instead** switches to your email and password. See [Pair Your First Booth](/docs/getting-started/pair-your-first-booth).
+- **A new app icon**: the computer app now uses the Pixture Photobooth icon, the same as the phone app.
+- **One look for every popup**: the booth's popups, from the staff PIN and pairing code to paper, passes and payment, share one design and follow the booth's Light or Dark look. Prices show with a space, as in **Rp 35.000**.
+- **Exit asks first**: **Exit app** in the operator menu and the close button on the window now ask **Leave the booth?** before the app closes.
+- **Esc closes popups**: a keyboard's Esc key, or a remote clicker key that sends Esc, closes a popup that a tap outside it also closes. It never closes a payment while the guest is paying.
+- **Graphics acceleration on Windows**: with **Graphics acceleration** on **Auto** (Admin Panel, **System**), a Windows PC with its own graphics card now runs with acceleration, so Beautify and the live view are smooth. A PC with built-in graphics stays without it, as before. One graphics crash no longer turns acceleration off for good: the booth tries again after 7 days or the next update.
+- **Beautify without acceleration**: on a computer running without graphics acceleration, the **Beautify** button shows faded and does nothing.
+
+Phones and tablets (with the next phone app update):
+
+- **Dark on the business side**: Profile, Delete account, Language and the Exit question show dark, like the rest of the business side.
+
 ## 1.2.74 (16 December 2026, Mac and Windows)
 
 Every booth:
