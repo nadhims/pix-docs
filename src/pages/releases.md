@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.74 (16 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Session 2 of 2**: after the first session of a Double, a Group or extra sessions, the booth shows a **Session 2 of 2** popup and waits for the guests to tap **Start**. Before, the next session started on its own, so guests who walked away left it to whoever came next. If nobody taps **Start** within 3 minutes, the booth goes back to the start screen and the unused session ends. See [Payment](/docs/desktop-app/session-flow/payment).
+- **Instax Link printers (Beta)**: a Mac or Windows booth can print to a Fujifilm Instax Link printer over Bluetooth. Open the operator menu, tap **Printer Settings**, then **Find Instax printer**. Phones and tablets get it with the next phone app update. See [Printer Setup](/docs/desktop-app/printer-setup).
+
 ## 1.2.73 (15 December 2026, Mac and Windows)
 
 Events:
