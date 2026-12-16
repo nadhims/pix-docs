@@ -39,7 +39,7 @@ By the end of this page the booth PC is linked to a booth in your dashboard, has
 
    Closed the popup by mistake? The code stays open until it expires: the **Computer** tab shows it, and **Pair a computer** opens it again.
 
-4. On the booth PC, type the 6 digits on the app's pairing screen.
+4. On the booth PC, type the 6 digits on the app's **Pair this booth** screen and tap **Pair**. To sign in with your email and password instead, tap **Sign in with email instead**.
 5. The booth downloads its templates, screen design and pricing and shows the start screen. The popup says "Pixture Photobooth paired!" and the page reloads. The booth's status turns **Online** and the **Computer** tab shows the computer's name and its plan.
 
    ![The booth Computer card with a paired computer: its name, Online, the plan, Unlink and the menu with Rename, Pair a different computer, Copy fingerprint and Remove](/img/docs/booth-computer-card-paired.webp)

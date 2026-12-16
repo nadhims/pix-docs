@@ -37,7 +37,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Fix:**
 1. Make sure you typed the newest code. **New code** cancels the previous one. Reopening **Pair a computer** shows the same code until it expires.
 2. Expired or used: click **New code** in the popup and type it within 10 minutes.
-3. Type the code on the booth computer, in Pixture Photobooth's **Pairing Code** tab, not on the computer you use for the dashboard.
+3. Type the code on the booth computer, on Pixture Photobooth's **Pair this booth** screen, not on the computer you use for the dashboard.
 
 **Still stuck:** If a fresh code still fails, send support the booth name, the exact message and the time you tried.
 
@@ -48,7 +48,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** How you signed up. An account made with Google or Apple has no password, so the email and password sign-in on the booth cannot work.
 
 **Fix:**
-1. Pair with a code instead: click **Pair a computer** on the booth's **Computer** tab and type the code in Pixture Photobooth's **Pairing Code** tab.
+1. Pair with a code instead: click **Pair a computer** on the booth's **Computer** tab and type the code on Pixture Photobooth's **Pair this booth** screen.
 2. Or set a password: use **Forgot password** on pixture.io, then sign in on the booth with your email and the new password.
 
 ### The old computer is still on the booth after Logout

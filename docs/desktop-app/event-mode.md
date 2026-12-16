@@ -34,7 +34,7 @@ An **Event Pass** is a license, not a setup: 24 hours of Pix Pro on one computer
 ### With an Event's Pairing Code
 
 1. On the dashboard, open the event and click **+ Pair a computer** on the **Setup** tab.
-2. On the computer, enter the 6-digit code on the login screen's **Pairing Code** tab and click **Pair Device**. On a computer that is already running, open the operator menu and use **Pair with a code** instead, so its Pix Pro moves with it.
+2. On the computer, enter the 6-digit code on the **Pair this booth** screen and tap **Pair**. On a computer that is already running, open the operator menu and use **Pair with a code** instead, so its Pix Pro moves with it.
 
 The computer goes into Event mode and opens its event list with that event selected. Pairing does not start the event; you still launch it.
 
