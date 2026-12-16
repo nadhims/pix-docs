@@ -59,7 +59,7 @@ Buying is done on the **Devices** page. A computer that is paired and waiting pi
    ![Devices page of a Pix Starter account: No computers yet, Pix Pro None, Event Passes 0 unused, and the Add computer button](/img/docs/steps/getting-started-choose-plan--licenses-starter.webp)
 
 2. Click **Add computer**, then pick **Pix Pro** (or **Event Pass** for a single event). The **Get Pix Pro** checkout explains: "One Pix Pro covers one computer. Pick monthly or yearly, and how many."
-3. Pick **Monthly** or **Yearly** and set **How many computers?** with the stepper. Open **Volume pricing** to see the price per computer at each quantity.
+3. Pick **Monthly** or **Yearly** and set **How many computers?** with the stepper. This first purchase sets your account's cycle: computers you add later join the same bill and renew on the same date. Open **Volume pricing** to see the price per computer at each quantity.
 4. Check the **Order summary** and **Total today**, then click **Pay**.
 
    ![The Get Pix Pro checkout with Monthly and Yearly, the How many computers? stepper, Volume pricing, and the Order summary with Pay](/img/docs/steps/getting-started-choose-plan--licenses-add-devices.webp)

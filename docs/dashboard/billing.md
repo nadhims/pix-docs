@@ -18,10 +18,27 @@ Pix Pro is per computer. A computer running the Pixture Photobooth app is active
 | Card | What it shows |
 |---|---|
 | **Computers** | Active computers out of the number your subscription allows, for example "21 of 42" with "21 available" or "All in use" |
-| **Pix Pro** | The cycle and computer count, for example "Monthly · 42 computers", the renewal date ("Renews …"), and **Manage billing** on card subscriptions. When computers renew on different days it says "Renewal dates differ. Each computer's is in its Manage menu." |
+| **Your bill** | Your cycle, for example "Your bill · Monthly", the total, the renewal date ("Renews …"), and **Manage billing**. Rupiah accounts also see **Switch to yearly** or **Switch to monthly** here. See [One Bill](#one-bill) |
 | **Event Passes** | Unused Event Passes, for example "3 unused", with **Buy Event Passes**. A running Event Pass adds a line such as "1 running on Mall Kiosk PC 2 until Oct 28, 18:00" |
 
 Beta accounts also see a **Pix AI credits** box under the cards: credits left, with **Manage credits**.
+
+## One Bill
+
+Your account has one bill: one cycle, Monthly or Yearly, and one renewal date. Every computer you add joins that bill and renews on the same date as the others.
+
+- After your first Pix Pro purchase, the **Get Pix Pro** checkout shows only your cycle and asks "Pick how many." In rupiah it adds the date, for example "Monthly · renews with your other devices on 3 Feb 2027".
+- Buying the other cycle for a new computer is refused with "Your account pays yearly. New devices join that bill." Renewing a computer you already have is never refused.
+- Your account keeps paying the way it first paid: by card through Lemon Squeezy, or in rupiah through DOKU, wherever you are.
+- Event Passes are not on the bill. Buy them any time.
+
+### Change Monthly or Yearly
+
+- **Card:** open **Manage billing** on the **Your bill** card. It opens your Lemon Squeezy subscription page, where you change the plan or stop renewal.
+- **Rupiah, monthly to yearly:** click **Switch to yearly** on the **Your bill** card. The popup reads "Switch to yearly for …?" and "Your devices renew on …", then **Pay**. It is one payment. Days you have already paid for and not used are taken off the price, and every computer, and Custom domain if you have it, renews one year from the day you pay.
+- **Rupiah, yearly to monthly:** click **Switch to monthly**. Nothing changes until your yearly renewal: the card says "Switches to monthly on …", and from then on the bill is monthly. You can pay that bill from one month before its date. Changed your mind? Click **Keep yearly**.
+
+While a bill payment is open, the switches, **Keep yearly** and new rupiah purchases wait until it is paid or expires.
 
 ## The Computers Table
 
@@ -56,7 +73,7 @@ A computer does not need activating by hand. When your subscription has a place 
 
 1. Click **Add computer** at the top of the page. If your subscription still has places free, a popup says "N computers available" and "Pair a computer to use one.", with the two ways to pair: **At a booth** and **At an event**. Click **Buy more** to go on, or **Got it** to pair instead.
 2. In the **Add computer** popup, pick **Event Pass** (for an event) or **Pix Pro** (for regular use). Each has its own checkout.
-3. **Pix Pro:** the checkout is titled **Get Pix Pro**. Pick **Monthly** or **Yearly** and set **How many computers?** with the stepper. Several at once earn a volume discount; open **Volume pricing** to see the price per computer at each quantity. If your plan already covers computers, the table ends with "After this purchase your plan covers N computers (X now + Y new)." **Event Pass:** the checkout is titled **Buy Event Pass**; set **How many computers?**. The price is flat; to run longer, extend from the event page. A checkout opened from an event brings you back to it.
+3. **Pix Pro:** the checkout is titled **Get Pix Pro**. Pick **Monthly** or **Yearly** and set **How many computers?** with the stepper. Once your account pays for Pix Pro, only your cycle shows (see [One Bill](#one-bill)). Several at once earn a volume discount; open **Volume pricing** to see the price per computer at each quantity. If your plan already covers computers, the table ends with "After this purchase your plan covers N computers (X now + Y new)." **Event Pass:** the checkout is titled **Buy Event Pass**; set **How many computers?**. The price is flat; to run longer, extend from the event page. A checkout opened from an event brings you back to it.
 4. Check the **Order summary** and **Total today** on the right, then click **Pay**.
 
 | Plan card | Price | Note on the card |
