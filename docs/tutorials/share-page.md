@@ -58,9 +58,16 @@ Each switch is per booth. Leave them all on unless you have a reason: customers 
 1. Open **Pix Design > Microsite**. The tabs across the top are **Page**, **Header**, **Buttons**, **Promo banner** and **Menu links**, with a live preview of the page on the right.
 2. On **Page**, set the **Background**, **Text** and **Details** colours. Optionally pick a **Font**, upload a **Custom font (optional)** or a **Background image**.
 3. Under **Show first**, choose which file the page opens on: **Live Photo** (the default), **Prints**, **GIF** or **Singles**. A session without that file opens on its print.
-4. Watch the preview after each change, then click **Save changes** (Step 4 covers which booths get it).
+4. Under **AR Print**, leave **Show the button** on (the default) to give customers the AR Print button. See [AR Print](#ar-print) below.
+5. Watch the preview after each change, then click **Save changes** (Step 4 covers which booths get it).
 
 ![Microsite page with the Page, Header, Buttons, Promo banner and Menu links tabs, the colours, Show first and Save changes marked](/img/docs/steps/tutorials-share-page--microsite.webp)
+
+### AR Print {#ar-print}
+
+When a session has a live photo, the page shows an **AR Print** button under the downloads. The customer taps it, allows the camera and points their phone at the printed strip: the live photo plays on the print and follows the paper as they move. They tap the round button to record a clip (tap again to stop, or hold it down), then save or share it. It runs in Safari on iPhone and Chrome on Android, with no app to install. The camera screen uses your Microsite button colour and font.
+
+To hide the button, turn off **Show the button** under **AR Print** on the **Page** tab and save. You can also switch it in the Pixture Manager app, under **Pix Design > Microsite > Page**.
 
 On **Header**, set the header's **Background** and **Text** colours. **Header image (optional)** replaces your logo just on this page, with an **Image size** slider; **Header banner (optional)** adds the wide strip, and **Header banner link (optional)** makes it tappable. On **Buttons**, set the **Fill**, **Text** and **Outline** colours, the **Corner radius** and a **Drop shadow**.
 
@@ -117,12 +124,14 @@ The full walk-through, with the DNS record and fixes for a failed check, is in [
 - The buttons match what you turned on in Step 1, and **Download All** names the number of files.
 - Under the photos the page says until when the photos are available: 60 days after the session.
 - Your menu links and promo banner show, and the footer reads as you set it.
+- On a session with a live photo, **AR Print** plays the clip on the print when you point your phone at it.
 
 ## Tips
 
 - **Tell customers about the 60 days.** Photos are deleted 60 days after the session, and the page counts down the days in its last two weeks. Put "Download your photos within 60 days" on your Sharing screen design or at the counter.
 - **Put the QR on the print too.** In the template editor, **+ Add QR code** prints the session's own link on the strip, so customers can find their photos again weeks later. See [Design a Print Template](./design-a-print-template.md).
 - **Live Photo first sells the booth.** A moving clip is what people post. Keep **Show first** on **Live Photo** unless your brand is all about the print.
+- **Show AR Print at the counter.** Point your own phone at a fresh print in front of the customer. It is the moment they show their friends, and it sends them to the share page.
 - **Use the promo to bring customers back**, with a link to your online session shop or your Website.
 - **One design per venue.** Because the design is per booth, a venue partner can have its own colours and links while your other booths keep yours.
 
@@ -133,6 +142,9 @@ The full walk-through, with the DNS record and fixes for a failed check, is in [
 | The page still has the plain Pixture look | The design was not saved to this booth | Click **Save changes** and tick this booth |
 | The photos carry a Pixture watermark | The booth's computer is on Pix Starter, or its Pix Pro ran out | Put the computer on Pix Pro or an Event Pass. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
 | No GIF, Live Photo or Singles button | The switch is off in **Output Settings**, or the computer is on Pix Starter | Turn it on in Step 1 (needs Pix Pro) |
+| No **AR Print** button | The session has no live photo, or **Show the button** under **AR Print** is off | Turn on **Live Photo Upload** (Step 1) and the AR Print switch (Step 2) |
+| AR Print does not find the print | Glare from a lamp, low light, or the phone is too close or at a steep angle | Hold the phone 20 to 30 cm above the strip, square to it, out of direct lamp light |
+| AR Print says **Allow the camera** | The customer tapped Don't Allow | Allow the camera for the page in the browser settings, then tap **Try again** |
 | The QR opens but the photos are missing | The booth is offline or still uploading | The page fills in by itself once the booth is back online. See [Keep the Booth Running Offline](./keep-running-offline.md) |
 | "This photo is no longer available" | The session is more than 60 days old; its files were deleted | Nothing to restore. Remind customers to download in time |
 | **Show on guest pages** is locked | The account is not on Pix Pro Yearly | Switch to yearly with **Go yearly** |
