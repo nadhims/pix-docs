@@ -39,6 +39,7 @@ Pixture is photobooth software in two parts: the **Pixture Photobooth** app runs
 - **AI Portraits (beta).** Customers turn a photo into an AI portrait in a style you chose. See [Pix AI](../dashboard/pix-design/pix-ai.md). Tutorial: [Sell AI Portraits From the Share Page (Beta)](../tutorials/sell-ai-portraits.md).
 - **Frame Lab.** Customers design their own frame on their phone and use it at the booth. See [Frame Lab](../tutorials/frame-lab.md).
 - **QR Share Page.** Every session gets its own page with the print, the singles, the GIF and the live photo, in your branding. Photos stay for 60 days. See [Sharing](../desktop-app/session-flow/sharing.md) and [Microsite](../dashboard/pix-design/microsite.md). Tutorial: [Set Up the Share Page](../tutorials/share-page.md).
+- **AR Print.** Customers point their phone at the printed strip and the live photo plays on the print, then record a clip to share. No app to install, on by default. See [Microsite](../dashboard/pix-design/microsite.md). Tutorial: [Set Up the Share Page](../tutorials/share-page.md#ar-print).
 - **Email Delivery.** Customers send the photos to their own email from the booth. See [Email My Photos](../desktop-app/session-flow/email-my-photos.md). Tutorial: [Let Customers Email Their Photos](../tutorials/email-my-photos.md).
 - **Event Albums & Slideshow.** One online album per event, with download, embed and a slideshow for a venue screen. See [Events](../dashboard/events.md). Tutorial: [Share an Event Album and Slideshow](../tutorials/event-album-and-slideshow.md).
 

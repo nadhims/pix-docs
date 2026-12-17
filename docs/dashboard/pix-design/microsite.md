@@ -17,6 +17,7 @@ The link looks like `pixture.io/s/…` and is unique per session. It shows:
 
 - The composite (the print layout with the customer's photos), the single photos, the GIF and the live photo, as far as the booth's [Output Settings](../booth-management.md) allow. A Decor session with a note template adds a **Note** button for the customer's note, and **Download All** includes it.
 - Your logo from **Pix Design > Brand** (see [Brand](./brand.md)), and the header, colours, buttons and links you set here.
+- **AR Print**, when the session has a live photo: the customer points their phone at the printed strip and the live photo plays on the print. They can record a clip and share it. See [AR Print](../../tutorials/share-page.md#ar-print).
 - The promo popup, if you turned it on.
 - On beta accounts with an AI portrait price set, a banner that leads to the AI portrait shop. See [Pix AI (Beta)](./pix-ai.md).
 
@@ -28,7 +29,7 @@ Open **Pix Design > Microsite**. The settings are grouped in five sections, with
 
 | Section | What it controls |
 |---|---|
-| **Page** | The page's background and text colours, with a **Background image** to replace the flat colour, and **Show first**: which file the page opens on (**Live Photo** by default, **Prints**, **GIF** or **Singles**). A session without that file opens on **Prints**; a video session always opens on its video |
+| **Page** | The page's background and text colours, with a **Background image** to replace the flat colour, and **Show first**: which file the page opens on (**Live Photo** by default, **Prints**, **GIF** or **Singles**). A session without that file opens on **Prints**; a video session always opens on its video. **AR Print** has a **Show the button** switch for the AR Print button (on by default) |
 | **Header** | The banner at the top of the page, with an optional link |
 | **Buttons** | The look of the download buttons customers tap |
 | **Promo banner** | An image popup shown when the page opens, with an optional link |

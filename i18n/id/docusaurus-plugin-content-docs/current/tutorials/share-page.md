@@ -58,9 +58,16 @@ Setiap switch berlaku per booth. Nyalakan semuanya kecuali ada alasan khusus: pe
 1. Buka **Pix Design > Microsite**. Tab di atas: **Page**, **Header**, **Buttons**, **Promo banner** dan **Menu links**, dengan preview langsung halamannya di kanan.
 2. Di **Page**, atur warna **Background**, **Text** dan **Details**. Kalau mau, pilih **Font**, upload **Custom font (optional)** atau **Background image**.
 3. Di **Show first**, pilih file yang tampil pertama saat halaman dibuka: **Live Photo** (bawaan), **Prints**, **GIF** atau **Singles**. Sesi yang gak punya file itu terbuka di hasil cetaknya.
-4. Lihat preview setiap kali ngubah sesuatu, terus klik **Save changes** (booth mana yang kebagian dibahas di Langkah 4).
+4. Di **AR Print**, biarkan **Show the button** nyala (bawaan) supaya customer dapat tombol AR Print. Lihat [AR Print](#ar-print) di bawah.
+5. Lihat preview setiap kali ngubah sesuatu, terus klik **Save changes** (booth mana yang kebagian dibahas di Langkah 4).
 
 ![Halaman Microsite dengan tab Page, Header, Buttons, Promo banner dan Menu links, warna, Show first dan Save changes ditandai](/img/docs/steps/tutorials-share-page--microsite.webp)
+
+### AR Print {#ar-print}
+
+Kalau sesinya punya live photo, halaman share menampilkan tombol **AR Print** di bawah tombol download. Customer tap tombolnya, izinkan kamera, lalu arahkan HP ke hasil cetaknya: live photo diputar di atas cetakan dan ikut bergerak bersama kertasnya. Tap tombol bulat untuk merekam klip (tap lagi untuk berhenti, atau tahan tombolnya), lalu simpan atau bagikan. Jalan di Safari di iPhone dan Chrome di Android, tanpa install aplikasi. Layar kameranya pakai warna tombol dan font Microsite kamu.
+
+Untuk menyembunyikan tombolnya, matikan **Show the button** di **AR Print** pada tab **Page** lalu simpan. Bisa juga diatur dari aplikasi Pixture Manager, di **Pix Design > Microsite > Page**.
 
 Di **Header**, atur warna **Background** dan **Text** header. **Header image (optional)** menggantikan logo kamu khusus di halaman ini, dengan slider **Image size**. **Header banner (optional)** nambahin strip lebar, dan **Header banner link (optional)** bikin banner itu bisa di-tap. Di **Buttons**, atur warna **Fill**, **Text** dan **Outline**, **Corner radius** dan **Drop shadow**.
 
@@ -132,6 +139,8 @@ Panduan lengkapnya, dengan record DNS dan solusi kalau pengecekan gagal, ada di 
 |---|---|---|
 | Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini | Klik **Save changes** dan centang booth ini |
 | Foto kena watermark Pixture | Komputer booth pakai Pix Starter, atau Pix Pro-nya sudah habis | Pasang Pix Pro atau Event Pass di komputernya. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
+| Gak ada tombol **AR Print** | Sesinya gak punya live photo, atau **Show the button** di **AR Print** mati | Nyalakan **Live Photo Upload** (Langkah 1) dan switch AR Print (Langkah 2) |
+| AR Print gak menemukan cetakannya | Silau lampu, cahaya kurang, atau HP terlalu dekat atau terlalu miring | Pegang HP 20 sampai 30 cm di atas cetakan, lurus, jauh dari sorot lampu langsung |
 | Gak ada tombol GIF, Live Photo atau Singles | Switch-nya mati di **Output Settings**, atau komputernya pakai Pix Starter | Nyalakan di Langkah 1 (butuh Pix Pro) |
 | QR-nya kebuka tapi fotonya belum ada | Booth lagi offline atau masih upload | Halamannya keisi sendiri begitu booth online lagi. Lihat [Booth Tetap Jalan Saat Offline](./keep-running-offline.md) |
 | "This photo is no longer available" | Sesinya sudah lebih dari 60 hari, file-nya sudah dihapus | Gak bisa dikembalikan. Ingatkan pelanggan untuk download tepat waktu |
