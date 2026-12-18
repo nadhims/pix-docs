@@ -1,13 +1,13 @@
 ---
 sidebar_position: 11
 title: Biarkan Pelanggan Desain Frame Sendiri (Frame Lab)
-description: Nyalakan Frame Lab, bagikan link pelanggan, dan ikuti pelanggan dari mendesain frame di HP sampai bayar, dapat voucher dan memakainya di booth.
-tags: [tutorials, frame-lab, marketing-studio, vouchers]
+description: Nyalakan Frame Lab di Pix Design, bagikan link pelanggan, dan ikuti pelanggan dari mendesain frame di HP sampai bayar, dapat voucher dan memakainya di booth.
+tags: [tutorials, frame-lab, pix-design, vouchers]
 ---
 
 # Biarkan Pelanggan Desain Frame Sendiri (Frame Lab)
 
-Di tutorial ini kamu nyalakan Frame Lab untuk satu booth, atur harganya, bagikan link pelanggan, lalu ikuti pelanggan dari mendesain frame di HP sampai bayar, dapat kode voucher dan memakainya di booth. Siapkan sekitar 20 menit. Frame Lab butuh Pix Pro di komputer booth.
+Di tutorial ini kamu nyalakan Frame Lab untuk satu booth, atur harganya, bagikan link pelanggan, lalu ikuti pelanggan dari mendesain frame di HP sampai bayar, dapat kode voucher dan memakainya di booth. Siapkan sekitar 20 menit. Frame Lab butuh Pix Pro atau Event Pass di komputer booth.
 
 Frame Lab adalah halaman yang dibuka pelanggan di HP. Mereka bikin frame di studio kecil (tata letak, latar, stiker, teks dan gambar tangan) atau upload PNG siap cetak, bayar, lalu dapat kode voucher sekali pakai. Di booth mereka ketik kodenya di layar Payment, booth memuat frame mereka sebagai satu-satunya template, dan sesinya dicetak dan dibagikan dengan desain mereka sendiri.
 
@@ -22,14 +22,14 @@ Bukan untuk event penuh di mana kamu yang desain template untuk klien: bikin sen
 
 ## Sebelum Mulai {#before-you-start}
 
-- Pix Pro di komputer booth. Di Pix Starter, switch-nya terkunci dengan badge **Pix Pro**.
+- Pix Pro atau Event Pass di komputer booth. Di Pix Starter, switch-nya terkunci dengan badge **Pix Pro**.
 - Payment gateway yang tersambung dan **Active** di **Settings > Payment Gateway**. Frame Lab menagih pelanggan lewat pembayaran QR dari gateway kamu (QRIS di Indonesia), dan gateway harus bisa narik mata uang booth. Dengan Stripe, QR-nya membuka halaman bayar Stripe tempat pelanggan bayar pakai kartu atau wallet di HP. Lihat [Terima Pembayaran di Booth](./accept-payments.md).
-- Minimal satu template cetak terpasang di booth. Frame pelanggan dibuat dengan ukuran cetak template itu.
+- Minimal satu template cetak terpasang di booth. Frame pelanggan dibuat dengan ukuran cetak dan kertas template itu.
 - Harga sesi di booth dan **Payment on this booth** nyala. Voucher dipakai di layar Payment booth, jadi booth yang jalan gratis gak bisa nerima voucher ini.
 
 ## Persiapan {#prepare}
 
-- **Pasang template dengan ukuran cetak yang kamu mau buat pelanggan.** Booth strip 2x6 dapat frame 2x6; booth 4x6 dapat 4x6. Frame pelanggan selalu ngikutin ukuran template yang terpasang di booth.
+- **Pasang template dengan kertas yang kamu mau buat pelanggan.** Booth strip 2x6 dapat frame 2x6, booth 4x6 dapat 4x6, dan booth dengan kertas perforasi atau 2-inch cut dapat frame yang dibuat khusus untuk kertas itu (lihat [Langkah 2](#step-2-check-the-paper-and-add-studio-assets)).
 - **Kasih tahu pelanggan yang upload desain sendiri cara bikinnya**, di papan info atau postingan media sosial kamu:
   - **PNG** dengan ukuran cetak booth (drop zone nampilin ukurannya), maksimal 15 MB.
   - Area foto bisa **transparan** (dihapus, jadi PNG tembus pandang di situ) atau diisi **satu warna solid yang mencolok** yang gak dipakai di bagian lain desain, misalnya hijau terang. Warna solid bisa diubah jadi area foto cukup dengan sekali tap **Pick color** dan **Same color**.
@@ -39,30 +39,42 @@ Bukan untuk event penuh di mana kamu yang desain template untuk klien: bikin sen
 
 ## Langkah 1: Nyalakan Frame Lab dan Atur Harganya {#step-1-switch-frame-lab-on-and-set-the-price}
 
-1. Buka **Marketing Studio** dan klik tab **Frame Lab**.
-2. Pilih booth di pilihan **Booth** di atas.
-3. Nyalakan switch **Frame Lab** di kartu "Per this booth".
+1. Buka **Pix Design** dan klik kartu **Frame Lab**.
+2. Klik tab **Selling**.
+3. Klik **Choose booths**, centang booth yang jualan frame, lalu klik **Save**. Booth yang belum bisa jualan terkunci dengan alasannya: **No template** atau **Needs Pix Pro or an Event Pass**.
 4. Isi **Price** yang dibayar pelanggan per frame, dalam mata uang booth.
-5. Biarkan **Canvas (px)** apa adanya. Frame pelanggan ngambil ukuran dari template yang terpasang di booth; nilai ini cuma dipakai kalau booth belum punya template.
-6. Atur **Voucher expiry** dalam jam (1 sampai 168). Hitungannya mulai waktu pelanggan bayar.
-7. Klik **Save changes**. Untuk menyalin setelan yang sama ke semua booth, klik **Apply to all booths**.
+5. Pilih berapa lama frame bisa dipakai setelah dibayar di **Frame works for**: dari **6 hours** sampai **7 days**.
+6. Mau harga lain di beberapa booth, misalnya cabang mall? Klik **+ Another price for some booths**, centang booth-booth itu dan isi harganya.
 
-![Tab Frame Lab di Marketing Studio: pilihan booth, switch Frame Lab, Price, Canvas dan Voucher expiry](/img/docs/steps/tutorials-frame-lab--marketing-frame-lab.webp)
+Semua perubahan tersimpan sendiri. Tag di sebelah judul lalu nampilin, misalnya, **On at 3 of 21 booths**.
 
-Switch-nya nolak nyala sebelum booth punya template ("Assign at least one active template to this booth before enabling Frame Lab."). Setelan yang sama juga ada di halaman booth: klik sel **Frame Lab** di grid properti booth.
+![Tab Selling Frame Lab: switch Frame Lab dengan Choose booths, Price dan Frame works for](/img/docs/framelab-page-selling.webp)
 
-## Langkah 2: Tambah Tekstur dan Grafis untuk Studio (Opsional) {#step-2-add-textures-and-graphics-for-the-studio-optional}
+**Marketing Studio > Frame Lab** membuka tab yang sama ini, dan halaman setiap booth tetap punya setelan **Frame Lab** sendiri di grid properti, dengan **Open Frame Lab** untuk pindah ke sini.
 
-Di **Studio assets** di tab yang sama, pilih **Texture** atau **Graphic** lalu klik **Upload asset** (PNG, JPG atau WebP, maksimal 5 MB, maksimal 60 aset per akun). Tekstur muncul sebagai pola latar di studio pelanggan; grafis muncul sebagai stiker yang bisa ditaruh, diubah ukurannya dan diputar. Aset ini dipakai bareng semua booth, dan gak berpengaruh ke pelanggan yang upload PNG jadi sendiri.
+## Langkah 2: Cek Kertasnya dan Tambah Aset Studio {#step-2-check-the-paper-and-add-studio-assets}
 
-## Langkah 3: Bagikan Link Pelanggan {#step-3-share-the-customer-link}
+Klik tab **Studio**. **Paper** nampilin kertas yang dipakai booth kamu, misalnya **4x6 · Photo paper** atau **4x6 · Perforated**. Kertasnya diambil dari template yang terpasang di tiap booth, jadi gak diatur di sini, dan studionya otomatis ngikutin:
 
-1. Masih di tab Frame Lab, scroll ke **Guest upload page**. Ini satu halaman bersama, sama untuk semua booth. Link-nya berbentuk `pixture.io/m/your-organisation?booth=…`; ujungnya cuma nyebut booth yang kamu pilih, biar halamannya tahu format cetak booth itu.
-2. Klik **Open link** untuk tes di HP kamu sendiri, atau cetak QR-nya dan taruh di booth.
+- **Kertas perforasi.** Pelanggan lihat garis sobek di layar (garisnya gak ikut dicetak). Foto diatur di sekitar garis itu, dan apa pun yang melewati garis berubah merah dengan "Ini melewati garis sobek".
+- **4x6 dengan 2-inch cut.** Pelanggan desain satu strip 2x6. Booth nyetak strip itu dua kali di satu lembar, lalu printer memotongnya jadi dua strip.
+- **Kertas foto 4x6 biasa.** Frame 4x6 penuh. Kalau printer booth bisa motong strip 2 inci, nyalakan **Guests can pick 2-inch cut**: pelanggan lalu bisa pilih **Satu 4x6** atau **Dua strip**.
+- **Ukuran lain.** Studio gak tersedia; pelanggan upload desain jadi.
 
-![Halaman Frame Lab booth dengan link pelanggan, Download QR dan kartu konfigurasi](/img/docs/booth-frame-lab.webp)
+![Tab Studio Frame Lab: Paper, Guests can pick 2-inch cut, Backgrounds dan Graphics](/img/docs/framelab-page-studio.webp)
 
-Halaman Frame Lab milik booth punya link yang sama dengan **Download QR**. Pelanggan juga nemu link **Frame Lab** di share page setiap sesi foto dari booth itu selama Frame Lab nyala.
+Di **Backgrounds** dan **Graphics**, klik **+** untuk nambah tekstur dan stiker kamu sendiri (PNG, JPG atau WebP, maksimal 5 MB per file, maksimal 60 per akun). Background muncul sebagai pola di studio; graphics muncul sebagai stiker yang bisa ditaruh, diubah ukurannya dan diputar pelanggan. Aset ini dipakai bareng semua booth.
+
+## Langkah 3: Atur Layar Pembuka dan Bagikan Link-nya {#step-3-set-the-start-screen-and-share-the-link}
+
+1. Klik tab **Home**. Pilih **Picture** (**Lucy**, **Logo**, **Yours** atau **None**), **Layout**, dan ganti **Words** kalau mau. Biarkan kosong untuk tetap pakai "Make your own frame" dan "Start Crafting". Warnanya ngikutin Website atau Brand kamu.
+2. Opsional: tambah **Upload page banner**, yang tampil di atas halaman untuk pelanggan yang upload desain sendiri.
+3. Di atas halaman, klik **Copy link** atau **QR code**. Satu link untuk seluruh akun, `pixture.io/m/handle-kamu`. Kalau lebih dari satu booth jualan frame, halamannya nanya dulu ke pelanggan "Kamu lagi di booth mana?".
+4. Buka link-nya di HP kamu sendiri untuk tes, lalu cetak QR-nya untuk booth.
+
+![Tab Home Frame Lab: Picture, Layout, Words dan upload page banner, dengan preview HP](/img/docs/framelab-page-home.webp)
+
+Pelanggan juga nemu link **Frame Lab** di share page setiap sesi foto dari booth yang jualan frame.
 
 ## Langkah 4: Yang Dilakukan Pelanggan, Bikin Frame di Studio {#step-4-what-the-customer-does-building-a-frame-in-the-studio}
 
@@ -77,12 +89,15 @@ Di studio, pelanggan pakai alat-alat di bagian bawah layar. Tur singkat Lucy men
 
 | Alat | Yang bisa dilakukan pelanggan |
 |---|---|
-| **Layout** | Pilih tata letak untuk ukuran cetak booth, tambah atau kurangi foto (**Fewer**, **More**), dan atur **Outline** foto (**Off**, **Thin**, **Medium** atau **Bold**). Tap foto di preview untuk memilihnya, lalu ubah ukuran atau bentuknya. |
+| **Layout** | Pilih tata letak untuk kertas booth (dan **Satu 4x6** atau **Dua strip** kalau booth-nya ngizinin), tambah atau kurangi foto (**Fewer**, **More**), dan atur **Outline** foto (**Off**, **Thin**, **Medium** atau **Bold**). Tap foto di preview untuk memilihnya, lalu ubah ukuran atau bentuknya. |
 | **Background** | Warna **Paper**, **Texture** (bawaan dan tekstur yang kamu upload) dan **Line** aksen, atau foto sebagai latar. |
 | **Add** | **Text** (caption dan tanggal), **Graphic** (stiker bawaan dan grafis yang kamu upload) atau **Image** milik mereka sendiri. Semuanya bisa digeser, diubah ukurannya dan diputar. |
 | **Draw** | Gambar tangan langsung di frame. |
 
-<!-- SHOT-NEEDED: phone: the Frame Lab studio on a phone with the Layout, Background, Add and Draw tools, on a made-up design -->
+<div className="phone-row">
+  <figure><img src="/img/docs/framelab-paper-studio-perforated-layout.webp" alt="Studio di booth kertas perforasi: frame 4x6 empat foto dengan garis sobek putus-putus di antara foto 2 dan 3" /><figcaption>Di kertas perforasi, garis sobek tampil di layar.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-paper-studio-plain-twostrips.webp" alt="Studio dengan Dua strip terpilih: desain satu strip 2x6" /><figcaption>Dengan Dua strip pelanggan desain satu strip; booth nyetaknya dua kali.</figcaption></figure>
+</div>
 
 Kalau frame-nya sudah jadi, pelanggan tap **Use →**:
 
@@ -103,13 +118,18 @@ Pelanggan yang sudah punya desain pilih **Upload your own**.
   <figure><img src="/img/docs/framelab-upload-voucher.webp" alt="Your voucher is ready setelah desain di-upload, dengan kode dan Save voucher" /><figcaption>Layar voucher yang sama setelah bayar.</figcaption></figure>
 </div>
 
-1. Pelanggan tap **Pick a design** dan pilih **PNG** maksimal 15 MB dengan ukuran cetak booth. File dengan ukuran lain ditolak dengan "This booth prints" dan ukuran yang dibutuhkan.
-2. **Your frame** nampilin desainnya dan menghitung area foto yang ditemukan. Area transparan otomatis jadi area foto.
-3. Area foto yang dicat satu warna solid (misalnya kotak hijau) juga bisa: pelanggan tap **Pick color**, lalu tap setiap area foto (**This spot**, atau **Same color** untuk ngambil semua area warna itu sekaligus), geser slider **Exact** ke **Loose** kalau tepinya halus, lalu tap **Done**. **Undo** membatalkan tap terakhir.
-4. Mereka geser area foto untuk mengatur urutan yang diisi booth, ketik email di **Email for your code**, lalu tap **Yes, use this · pay**. **Swap** memilih file lain.
-5. Layar **Scan to pay** dan **Your voucher is ready** yang sama menyusul.
+1. Kalau booth-nya ngizinin, pelanggan pilih dulu **Satu 4x6** atau **Dua strip**; dengan **Dua strip** mereka upload satu strip 2x6 (atau satu lembar penuh) dan booth nyetaknya dua kali. Di kertas perforasi, drop zone nampilin garis sobeknya.
+2. Pelanggan tap **Pick a design** dan pilih **PNG** maksimal 15 MB dengan ukuran cetak booth. File dengan ukuran lain ditolak dengan "This booth prints" dan ukuran yang dibutuhkan.
+3. **Your frame** nampilin desainnya dan menghitung area foto yang ditemukan. Area transparan otomatis jadi area foto.
+4. Area foto yang dicat satu warna solid (misalnya kotak hijau) juga bisa: pelanggan tap **Pick color**, lalu tap setiap area foto (**This spot**, atau **Same color** untuk ngambil semua area warna itu sekaligus), geser slider **Exact** ke **Loose** kalau tepinya halus, lalu tap **Done**. **Undo** membatalkan tap terakhir.
+5. Mereka geser area foto untuk mengatur urutan yang diisi booth, ketik email di **Email for your code**, lalu tap **Yes, use this · pay**. **Swap** memilih file lain.
+6. Layar **Scan to pay** dan **Your voucher is ready** yang sama menyusul.
 
 <!-- SHOT-NEEDED: phone: the Your frame screen after an upload, with the photo spot count, Pick color, Email for your code and the pay button -->
+
+<div className="phone-row">
+  <figure><img src="/img/docs/framelab-paper-upload-plain.webp" alt="Upload your own dengan One 4x6 dan Two strips, Two strips terpilih, dan drop zone 2x6" /><figcaption>Dengan Dua strip, drop zone nerima strip 2x6.</figcaption></figure>
+</div>
 
 ## Langkah 6: Pakai Kode di Booth {#step-6-redeem-the-code-at-the-booth}
 
@@ -123,16 +143,14 @@ Setelah layar Sharing, kodenya terpakai dan frame-nya dihapus dari booth, jadi p
 
 Aturan yang perlu diketahui crew:
 
-- Kode cuma berlaku di booth tempat dibeli, sekali, sampai waktu **Valid until**. Kalau gak, booth bilang "This voucher is not valid for this booth.", "This voucher has been fully redeemed." atau "This voucher has expired."
+- Kode berlaku sekali, sampai waktu **Valid until**, di booth tempat dibeli. Di [Multi-Booth Group](./multi-booth-group.md) kode juga berlaku di booth lain dalam grup itu, kecuali frame-nya untuk kertas khusus (perforasi atau 2-inch cut) yang gak dipakai sebagian booth di grup. Kalau gak, booth bilang "This voucher is not valid for this booth.", "This voucher has been fully redeemed." atau "This voucher has expired."
 - Ngecek kode butuh internet di booth. Kode Frame Lab bukan kode offline, jadi booth yang lagi putus koneksi menjawab "Failed to validate voucher. Please try again."
 - Kode harus dimasukkan saat sesi single standar yang terpilih. Kalau pelanggan nambah cetak atau sesi tambahan dulu, booth menagih tambahan itu dan gak memuat frame-nya.
 - Booth yang pembayarannya mati gak bisa nerima kode, karena layar Payment-nya gak pernah tampil.
 
 ## Langkah 7: Lihat Pesanannya {#step-7-see-the-orders}
 
-![Recent Frame Lab uploads di tab Frame Lab Marketing Studio dengan tanggal, booth, kode voucher, harga, email dan status](/img/docs/marketing-frame-lab-uploads.webp)
-
-- **Marketing Studio > Frame Lab > Recent Frame Lab uploads** nampilin 20 pesanan terakhir di semua booth dengan tanggal, booth, kode voucher, harga, email dan status: **Awaiting payment**, **Paid**, **Redeemed**, **Completed** atau **Expired**.
+- **Pix Design > Frame Lab > Orders** nampilin setiap frame yang terjual dengan frame-nya, kode dan tanggal, email dan booth pelanggan, harga dan status: **Waiting for payment**, **Paid**, **Printed** atau **Expired**. Di atasnya: jumlah frame terjual, pendapatan dan frame yang dicetak dalam 30 hari terakhir.
 - **Transactions** nampilin setiap pesanan yang dibayar sebagai baris sendiri dengan badge **CT** (export dan tampilan HP menulis "Frame Lab"), dan subjudul Total Revenue memisahkan pendapatan sesi dari pendapatan Frame Lab. Sesi booth yang memakai kode itu sendiri tercatat nol.
 - **Vouchers** nampilin kodenya bareng kode sekali pakai lain di akun.
 
@@ -143,30 +161,37 @@ Aturan yang perlu diketahui crew:
 - Buka link pelanggan di HP kamu: halaman pembuka nampilin nama booth dan **Start Crafting**, bukan "Not available".
 - Bikin frame, bayar, dan lihat **Your voucher is ready** dengan kodenya.
 - Ketik kodenya di layar Payment booth: sesi lanjut tanpa pembayaran QR dan layar Templates cuma nampilin frame kamu.
-- Pesanannya muncul di **Recent Frame Lab uploads** sebagai **Paid**, lalu **Redeemed**, dan sebagai baris **CT** di **Transactions**.
+- Pesanannya muncul di tab **Orders** sebagai **Paid**, lalu **Printed**, dan sebagai baris **CT** di **Transactions**.
 
 ## Tips {#tips}
 
 - **Penjualan online selalu masuk ke gateway Active di akun.** Booth yang milih gateway sendiri di tab **Settings** tetap ngirim penjualan Frame Lab ke gateway yang bertanda **Active**. Venue yang harus nerima penjualan ini langsung butuh akun Pixture sendiri. Lihat [Bikin Payment Gateway](./create-a-payment-gateway.md).
 - **Taruh QR di tempat orang nunggu,** di booth dan di awal antrean: desain frame butuh beberapa menit, jadi waktu nunggu berubah jadi waktu desain.
 - **Pajang dua atau tiga contoh frame** yang dibuat dengan tekstur kamu di sebelah QR. Orang niru apa yang mereka lihat.
-- **Atur Voucher expiry cukup panjang** sesuai cara orang pakai: 24 sampai 48 jam untuk pelanggan yang lewat, sampai 168 jam (7 hari) kalau tuan rumah desain frame sebelum pesta.
-- **Cek Recent Frame Lab uploads sebelum hari ramai.** Pesanan **Paid** yang belum **Redeemed** artinya ada pelanggan yang lagi di jalan.
+- **Atur Frame works for cukup panjang** sesuai cara orang pakai: 24 sampai 48 jam untuk pelanggan yang lewat, sampai 7 hari kalau tuan rumah desain frame sebelum pesta.
+- **Cek Orders sebelum hari ramai.** Pesanan **Paid** yang belum **Printed** artinya ada pelanggan yang lagi di jalan.
+- **Nyalakan Guests can pick 2-inch cut cuma di booth yang printernya beneran bisa motong.** Di printer yang gak bisa motong, dua strip pelanggan kecetak berdampingan di satu lembar.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Halaman pelanggan bilang "Not available" | Frame Lab mati untuk booth itu, atau harganya kosong atau 0 | Nyalakan switch dan isi harga di **Marketing Studio > Frame Lab** |
-| Switch-nya gak mau nyala | Booth belum punya template, atau komputernya bukan Pix Pro | Pasang template di tab Templates booth; pasang Pix Pro di komputernya |
+| Halaman pelanggan bilang "Not available" | Frame Lab mati untuk booth itu, atau harganya kosong atau 0 | Nyalakan dan isi harga di **Pix Design > Frame Lab > Selling** |
+| Booth terkunci di **Choose booths** | **No template**, atau **Needs Pix Pro or an Event Pass** | Pasang template di tab Templates booth; pasang Pix Pro atau Event Pass di komputernya |
 | "This booth has no payment method set up yet" di langkah bayar | Gak ada gateway aktif, atau gateway gak bisa narik mata uang booth | Sambungkan dan aktifkan gateway di **Settings > Payment Gateway**; pakai mata uang booth yang bisa ditarik gateway |
+| "This booth's paper changed after you uploaded." waktu bayar | Template booth (jadi kertasnya juga) berubah antara upload dan bayar | Pelanggan bikin frame-nya lagi untuk kertas yang baru |
+| "This image is too big." waktu upload | Gambarnya jauh lebih besar dari yang dibutuhkan untuk cetak | Export desain dengan ukuran cetak yang tampil di drop zone |
 | "This booth prints ..." waktu upload | PNG-nya gak sesuai ukuran cetak booth | Export desain dengan ukuran yang tampil di drop zone (misalnya 2:3 untuk cetak 4x6) |
 | "File must be a PNG image." atau "File is too large (max 15MB)." | File JPG, atau file terlalu besar | Export sebagai PNG dan jaga di bawah 15 MB |
 | Upload gak nemu area foto | Area fotonya dicat, bukan transparan | Tap **Pick color** lalu tap setiap area foto (atau **Same color**), atau hapus area foto dan export sebagai PNG transparan |
-| Booth bilang kodenya gak valid | Salah ketik, booth lain, kedaluwarsa, atau sudah dipakai | Cek kodenya di **Recent Frame Lab uploads**; satu kode terikat ke satu booth dan satu sesi |
+| Booth bilang kodenya gak valid | Salah ketik, booth lain, kedaluwarsa, atau sudah dipakai | Cek kodenya di tab **Orders**; satu kode terikat ke satu booth (atau grupnya) dan satu sesi |
 | Kode diterima tapi frame-nya gak muncul | Cetak atau sesi tambahan dipilih sebelum kodenya | Mulai lagi dan masukkan kode saat sesi standar yang terpilih |
 
 ## Pertanyaan Umum {#common-questions}
+
+### Bisakah pelanggan desain untuk kertas perforasi atau 2-inch cut? {#can-customers-design-for-perforated-paper-or-2-inch-cut}
+
+Bisa. Studio ngikutin kertas dari template yang terpasang di booth. Di kertas perforasi, pelanggan lihat garis sobek waktu desain. Di booth 2-inch cut, mereka desain satu strip yang dicetak dua kali lalu dipotong. Di kertas foto 4x6 biasa, mereka bisa pilih **Dua strip** kalau kamu nyalakan **Guests can pick 2-inch cut** untuk booth yang printernya bisa motong.
 
 ### Bisakah satu booth nawarin template saya dan Frame Lab sekaligus? {#can-a-booth-offer-my-own-templates-and-frame-lab-together}
 
@@ -178,10 +203,11 @@ Frame Lab selalu dibayar online, di HP pelanggan, sebelum mereka sampai di booth
 
 ### Bisakah saya pasang harga Frame Lab berbeda untuk tiap format cetak? {#can-i-set-a-different-frame-lab-price-for-each-print-format}
 
-Gak bisa. Setiap booth punya satu **Price** Frame Lab, apa pun ukuran cetak yang dipilih pelanggan. Booth yang berbeda bisa punya harga berbeda.
+Gak bisa. Setiap booth punya satu **Price** Frame Lab, apa pun yang dipilih pelanggan. Booth yang berbeda bisa punya harga berbeda: pakai **+ Another price for some booths** di tab **Selling**.
 
 ## Terkait {#related}
 
+- [Frame Lab di Pix Design](../dashboard/pix-design/frame-lab.md)
 - [Marketing Studio](../dashboard/marketing-studio.md)
 - [Terima Pembayaran di Booth](./accept-payments.md)
 - [Booth Pricing](../dashboard/booth-pricing.md)

@@ -53,7 +53,9 @@ Where it comes from: the **Sell online** button on any row of the **Booths** lis
 
 A page where customers design and pay for their own frame before their session, then use the code at the booth.
 
-Where it comes from: **Marketing Studio > Frame Lab** shows the shared **Guest upload page** QR and lets you set the **Page banner**, and each booth's Frame Lab settings have **Share with your customers** with the link and **Download QR**. Frame Lab needs Pix Pro.
+Address: `pixture.io/m/your-handle`, one link for the whole account; with more than one booth selling, the page asks which booth the customer is at.
+
+Where it comes from: **Copy link** and **QR code** at the top of **Pix Design > Frame Lab**, and each booth's Frame Lab settings have **Share with your customers** with the link and **Download QR**. Frame Lab needs Pix Pro or an Event Pass on the booth computer.
 
 ## Pages for you
 
