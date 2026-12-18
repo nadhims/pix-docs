@@ -90,9 +90,9 @@ Satu desain layar bisa dipakai beberapa booth. **Enabled in session flow** yang 
 
 ## Langkah 5: Pakai Gateway Lain di Satu Booth (Opsional) {#step-5-use-a-different-gateway-on-one-booth-optional}
 
-1. Di tab **Settings** booth, cari **Payment Gateway** dan atur **Active Gateway** ke **Organization Default** atau gateway tertentu, lalu klik **Save**. Tab yang sama memegang **Currency** booth; gateway harus bisa narik mata uang itu.
+1. Di tab **Settings** booth, di bagian **Payments**, atur **Payment gateway** ke **Same as organization** atau gateway tertentu, lalu klik **Save changes** di bar bawah. Tab yang sama memegang **Currency** booth (di **Booth**); gateway harus bisa narik mata uang itu.
 
-   ![Tab Settings booth dengan Output Settings, Payment Gateway, Booth Info, Currency dan Menu PIN](/img/docs/steps/tutorials-accept-payments--booth-settings-tab.webp)
+   ![Tab Settings booth, bagian Payments: Payment gateway dan Payment PIN](/img/docs/steps/tutorials-accept-payments--booth-settings-tab.webp)
 
 ## Langkah 6: Yang Dilihat Pelanggan {#step-6-what-the-customer-sees}
 

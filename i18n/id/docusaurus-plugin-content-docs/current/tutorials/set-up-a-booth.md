@@ -79,12 +79,12 @@ Untuk terima pembayaran di booth, kamu butuh payment gateway di **Settings > Pay
 ## Langkah 6: Cek output dan PIN operator {#step-6-check-outputs-and-the-operator-pin}
 
 1. Buka tab **Settings**.
-2. Di **Output Settings**, nyalain apa saja yang harus dihasilkan booth: **Singles Upload**, **GIF Upload**, **Live Photo Upload** dan **Print Output**. Klik **Save Output Settings**.
-3. Di **Menu PIN**, isi PIN 4 sampai 8 digit dan klik **Set PIN**, biar pelanggan gak bisa buka menu operator di booth. Kalau mau satu PIN untuk semua booth, isi di **Settings > Security**: lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
+2. Di **Photos & sharing**, nyalain apa saja yang harus dibuat booth: **Single photos**, **GIF**, **Live Photo** dan **Print**. Bar muncul di bawah; klik **Save changes**.
+3. Di **Booth lock > Menu PIN**, isi PIN 4 sampai 8 digit dan klik **Set PIN**, biar pelanggan gak bisa buka menu operator di booth. Kalau mau satu PIN untuk semua booth, isi di **Settings > Security**: lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 
-![Tab Settings booth dengan switch Output Settings, Payment Gateway, Booth Info, Currency dan Menu PIN](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
+![Tab Settings booth: link bagian, bagian Booth dan Photos & sharing, dan bar Save](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
 
-Di tab yang sama kamu juga ngatur **Active Gateway** booth (**Organization Default**, kecuali booth ini butuh gateway lain), **Region** dan **Currency**.
+Di tab yang sama kamu juga ngatur **Region**, **Currency** dan **Time zone** booth (di **Booth**) dan **Payment gateway**-nya (di **Payments**, **Same as organization** kecuali booth ini butuh gateway lain). Semua perubahan di sana disimpan lewat satu bar **Save changes**.
 
 ## Langkah 7: Pairing komputer {#step-7-pair-the-computer}
 

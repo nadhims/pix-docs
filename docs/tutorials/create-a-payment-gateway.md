@@ -104,7 +104,7 @@ Stripe shows a secret key only once. If yours is gone, click **Create secret key
 
 ## Step 5: Activate It
 
-When no gateway on the account is active, a new live gateway is switched on as soon as you save it. Otherwise it is saved switched off, with "Saved. Click Activate to take payments with this gateway." Booths on **Organization Default**, your online shop and Frame Lab charge through the gateway marked **Active**.
+When no gateway on the account is active, a new live gateway is switched on as soon as you save it. Otherwise it is saved switched off, with "Saved. Click Activate to take payments with this gateway." Booths on **Same as organization**, your online shop and Frame Lab charge through the gateway marked **Active**.
 
 1. If the new card has no **Active** badge, click **Activate**. A gateway in test (sandbox) mode always waits for you to click it.
 2. Only one gateway is active at a time: activating one switches the other off. A booth or an event that picks a gateway by name charges through it whether or not it is active (Step 9).
@@ -140,16 +140,16 @@ More on readers, coin boxes and cash in [Take Card, Coin and Cash Payments](./co
 
 ## Step 9: Decide Which Booths Use It
 
-- **Every booth:** nothing to do. Each booth's **Active Gateway** reads **Organization Default**, which is the gateway marked **Active**.
-- **One booth on a different gateway** (a venue or client that must receive the money directly): open **Booths**, click **Configure** on the booth, then the **Settings** tab. Under **Payment Gateway**, set **Active Gateway** and click **Save**. The same tab holds the booth's **Currency**; the gateway must be able to charge in it.
+- **Every booth:** nothing to do. Each booth's **Payment gateway** reads **Same as organization**, which is the gateway marked **Active**.
+- **One booth on a different gateway** (a venue or client that must receive the money directly): open **Booths**, click **Configure** on the booth, then the **Settings** tab. Under **Payments**, set **Payment gateway** and click **Save changes**. The same tab holds the booth's **Currency** (under **Booth**); the gateway must be able to charge in it.
 
-![Booth Settings tab with Output Settings, Payment Gateway, Booth Info, Currency and Menu PIN](/img/docs/booth-settings-tab.webp)
+![Booth Settings tab: the section links, the Booth and Photos & sharing sections, and the Save bar](/img/docs/booth-settings-tab.webp)
 
 - **One event on a different gateway** (a client who must receive the event's money): in **Events**, open the event, click **Edit**, and pick the gateway under **Payment gateway**. It does not need to be **Active**: leave your usual gateway active for your other booths.
 
 - **Online shop and Frame Lab:** sales on your online shop link and in Frame Lab always charge the account's **Active** gateway, whatever a booth picks on its **Settings** tab. A venue that must receive its online sales directly needs its own Pixture account.
 
-Keep one gateway **Active** at all times: booths on **Organization Default**, your online shop and Frame Lab all charge through it.
+Keep one gateway **Active** at all times: booths on **Same as organization**, your online shop and Frame Lab all charge through it.
 
 The gateway only decides where the money goes. What a session costs is set per booth on the **Pricing** tab; see [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
 
@@ -170,7 +170,7 @@ The gateway only decides where the money goes. What a session costs is set per b
 
 | Problem | Why | Fix |
 |---|---|---|
-| The booth says "Payment isn't available right now. Please ask the booth staff for help." | The booth uses **Organization Default** and no gateway on the account is marked **Active** (it was connected but never activated) | Click **Activate** on the gateway card (Step 5), or pick a gateway for this booth on its **Settings** tab (Step 9) |
+| The booth says "Payment isn't available right now. Please ask the booth staff for help." | The booth uses **Same as organization** and no gateway on the account is marked **Active** (it was connected but never activated) | Click **Activate** on the gateway card (Step 5), or pick a gateway for this booth on its **Settings** tab (Step 9) |
 | "Connection failed" with HTTP 401 or 403 | A key is wrong, or from the other mode | Re-copy each key from the provider's dashboard and match **Sandbox Mode** to the keys you pasted |
 | Stripe refuses the key when you save | You pasted a publishable key (`pk_`), an API key ID (`mk_`) or a cut-off key | Create a new secret key in Stripe and paste the whole `sk_live_...` string |
 | The DOKU test says the signature is invalid | The public key in the DOKU Dashboard does not match the private key in Pixture | Click **Generate for me** again, paste the new public key into **Edit Merchant Public Key**, save both sides, and test |

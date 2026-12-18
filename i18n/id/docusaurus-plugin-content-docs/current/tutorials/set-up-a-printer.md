@@ -147,7 +147,7 @@ Setiap lembar yang dicetak ngurangin satu dari hitungan. Booth tetap ngitung saa
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Sesi selesai tapi gak ada yang kecetak | Printer belum dipilih, atau **Print Output** booth mati | Pilih printer (Langkah 2); cek **Booths > booth > Settings > Print Output** di dashboard |
+| Sesi selesai tapi gak ada yang kecetak | Printer belum dipilih, atau **Print** booth mati | Pilih printer (Langkah 2); cek **Booths > booth > Settings > Photos & sharing > Print** di dashboard |
 | **STATUS** di sebelah **Printer** nampilin **Not Found** | Printer mati, kecabut, atau namanya berubah | Nyalakan, colok, tap **↻**, dan pilih lagi |
 | Printer gak ada di **PRINTER DEVICE** | Driver belum terpasang | Install driver dan cetak test page dari komputer (Langkah 1) |
 | Hasil cetak kecil dengan pinggiran putih | **MEDIA SIZE** atau template gak cocok dengan kertasnya | Samakan kertas, **MEDIA SIZE** dan ukuran cetak template |

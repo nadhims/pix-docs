@@ -139,7 +139,7 @@ The Pix Pro tools in the dashboard that turn a photo session into a repeat custo
 
 ### Menu PIN
 
-A 4 to 8 digit PIN that locks the booth's operator menu. Set on the booth's Settings tab (**Menu PIN**) or for the account under **Settings > Security > Menu Access PIN**.
+A 4 to 8 digit PIN that locks the booth's operator menu. Set on the booth's Settings tab (**Booth lock > Menu PIN**) or for the account under **Settings > Security > Menu Access PIN**.
 
 ### Microsite
 
@@ -223,7 +223,7 @@ Indonesia's national QR payment standard. Customers pay by scanning the booth's 
 
 ### Region
 
-A label on a booth (booth **Settings > Booth Info > Region**) used to filter the Booths list, the Dashboard and Health by location.
+A label on a booth (booth **Settings > Booth > Region**) used to filter the Booths list, the Dashboard and Health by location.
 
 ### Session trigger
 

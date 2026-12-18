@@ -31,7 +31,7 @@ Kurang cocok untuk booth pesta yang ramai dan antre: foto bebas makan waktu lebi
 - **Tentukan lama sesi dari paket kamu.** Paket 5 menit butuh **Session length** 300 detik. Pelanggan juga butuh waktu untuk ngecek tiap foto, jadi sesi yang terlalu pendek bakal terasa buru-buru.
 - **Pilih template dengan 2 sampai 4 slot.** Slot yang sedikit bikin proses milih cepat. Dengan 8 slot, pelanggan lebih lama di layar Assign photos daripada fotonya.
 - **Tentukan siapa yang mencet shutter.** Pelanggan sendirian tinggal tap layar. Fotografer pakai remote clicker, atau tombol shutter kamera Canon.
-- **Cek Output Settings booth.** Nyalakan **Singles Upload** di **Booths > booth > Settings > Output Settings** dan klik **Save Output Settings**. Kalau gak, pelanggan gak dapat semua foto yang mereka simpan.
+- **Cek apa yang dikirim booth.** Nyalakan **Single photos** di **Booths > booth > Settings > Photos & sharing** dan klik **Save changes**. Kalau gak, pelanggan gak dapat semua foto yang mereka simpan.
 
 ## Langkah 1: Bikin UI project Studio {#step-1-create-a-studio-ui-project}
 
@@ -120,7 +120,7 @@ Setelah semua slot terisi, tap foto yang sudah ditaruh untuk zoom, **Mirror** at
 | Sesi tetap jalan padahal waktu sudah habis | Foto belum cukup untuk semua slot | Ambil foto yang kurang, sesi selesai begitu sudah cukup |
 | **Take more** gak ngapa-ngapain | Waktu sudah habis, atau **Max photos** atau batas 40 foto sudah tercapai | Taruh foto yang ada dan tap **Next** |
 | Remote clicker gak jalan | Tombolnya belum dicentang sebagai session trigger | Centang **Space, S, Page Up, Page Down Keys** atau **F13** di halaman Start dan simpan |
-| Halaman share cuma ada cetakan | **Singles Upload** mati di booth itu | Nyalakan di **Settings > Output Settings** booth |
+| Halaman share cuma ada cetakan | **Single photos** mati di booth itu | Nyalakan di **Settings > Photos & sharing** booth |
 
 ## Terkait {#related}
 

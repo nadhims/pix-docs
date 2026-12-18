@@ -57,7 +57,7 @@ Some rows carry a type label:
 
 ## Imported Transactions
 
-Takings from before Pixture, or from a booth that ran on a different system, can sit in the same reports. On the booth's **Settings** tab, under **Import Transactions**, click **Download CSV Template**, fill it in, drop the .csv or .xlsx file (10 MB, up to 10,000 rows) and click **Confirm Import**. Imported rows carry the Imported label and count in the Dashboard totals. **Delete All Imported Data** removes them again.
+Takings from before Pixture, or from a booth that ran on a different system, can sit in the same reports. On the booth's **Settings** tab, under **Data > Import transactions**, click **Import file**, then **Download CSV Template**, fill it in, drop the .csv or .xlsx file (10 MB, up to 10,000 rows) and click **Confirm Import**. Imported rows carry the Imported label and count in the Dashboard totals. **Delete All Imported Data** removes them again.
 
 ## Currencies
 

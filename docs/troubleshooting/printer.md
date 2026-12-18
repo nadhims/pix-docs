@@ -85,11 +85,11 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "tidak mau print", "no print after session".
 
-**Check first:** Printer Settings **STATUS**, and the booth's **Print Output** switch.
+**Check first:** Printer Settings **STATUS**, and the booth's **Print** switch.
 
 **Fix:**
 1. No printer selected: pick one under **PRINTER DEVICE**.
-2. Printer selected: turn on **Print Output** under **Booths > booth > Settings > Output Settings**.
+2. Printer selected: turn on **Print** under **Booths > booth > Settings > Photos & sharing**, then click **Save changes**.
 3. Then run a test print from Printer Settings.
 
 **Still stuck:** Send support the booth name and the printer model.

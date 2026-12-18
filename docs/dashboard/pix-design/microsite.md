@@ -15,7 +15,7 @@ Every photo session gets its own page on pixture.io. The customer scans the QR c
 
 The link looks like `pixture.io/s/…` and is unique per session. It shows:
 
-- The composite (the print layout with the customer's photos), the single photos, the GIF and the live photo, as far as the booth's [Output Settings](../booth-management.md) allow. A Decor session with a note template adds a **Note** button for the customer's note, and **Download All** includes it.
+- The composite (the print layout with the customer's photos), the single photos, the GIF and the live photo, as far as the booth's [Photos & sharing settings](../booth-management.md#settings) allow. A Decor session with a note template adds a **Note** button for the customer's note, and **Download All** includes it.
 - Your logo from **Pix Design > Brand** (see [Brand](./brand.md)), and the header, colours, buttons and links you set here.
 - **AR Print**, when the session has a live photo: the customer points their phone at the printed strip and the live photo plays on the print. They can record a clip and share it. See [AR Print](../../tutorials/share-page.md#ar-print).
 - The promo popup, if you turned it on.

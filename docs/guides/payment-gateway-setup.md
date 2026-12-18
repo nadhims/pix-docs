@@ -74,7 +74,7 @@ Run the test charge again after any change to keys or mode.
 
 The gateway under Settings is the **Organization Default**. Two places can override it, useful when a venue or client must receive the money directly.
 
-- **Booth:** open the booth, go to **Settings > Payment Gateway**, choose the gateway under **Active Gateway**, then **Save**.
+- **Booth:** open the booth, go to **Settings > Payments**, choose the gateway under **Payment gateway**, then **Save changes**.
 - **Event:** in **Events**, open the event and tap **Edit**. Under **Payment gateway**, pick the gateway instead of "Organization default", then **Save Changes**. Sessions captured during the event charge through it.
 
 ## Currencies
@@ -90,7 +90,7 @@ Each gateway charges only certain currencies:
 | HitPay | MYR, SGD |
 | Stripe | Any other currency |
 
-The booth's currency picks the QR, so a Xendit booth priced in PHP shows QR Ph. The dashboard refuses the combination when you set a booth's currency (booth **Settings > Booth Info > Currency**), assign a gateway or change the organization's default currency.
+The booth's currency picks the QR, so a Xendit booth priced in PHP shows QR Ph. The dashboard refuses the combination when you set a booth's currency (booth **Settings > Booth > Currency**), assign a gateway or change the organization's default currency.
 
 ## Stripe: QR payment or a card reader
 

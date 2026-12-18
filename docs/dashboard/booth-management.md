@@ -44,7 +44,7 @@ The **Multi-Booth** tab creates a group instead: a **Name** and **How many photo
 
 ![Booth page of a paired Pix Pro booth: Online status, Pix Pro until, property grid and tabs](/img/docs/booth-overview.webp)
 
-The header shows the status pill (**Online** when the computer has checked in within the last 12 minutes, **Offline** when it has not, **No computer** when no computer is paired), the plan badge ("Pix Pro until", "Event Pass until", "Trial until", Watermarked, Blocked, or a dash), "Last seen", and a menu with **Rename Booth**. The property grid below jumps to each part of the setup: Templates, Filters, UI Project, Frame Lab, Session Price, Payment Gateway, Computer, Kiosk Settings and Output Settings.
+The header shows the status pill (**Online** when the computer has checked in within the last 12 minutes, **Offline** when it has not, **No computer** when no computer is paired), the plan badge ("Pix Pro until", "Event Pass until", "Trial until", Watermarked, Blocked, or a dash), "Last seen", and a menu with **Rename Booth**. The property grid below jumps to each part of the setup: Templates, Filters, UI Project, Frame Lab, Session Price, Payment Gateway, Computer, Booth lock and Photos & sharing.
 
 ### Templates
 
@@ -82,18 +82,19 @@ Pair, rename, unlink or remove the computer, all from one card. See [Computers a
 
 ### Settings
 
-![Booth Settings tab, full page: Output Settings, Payment Gateway, Booth Info, Currency, Menu PIN, Import Transactions, Danger Zone](/img/docs/booth-settings-tab.webp)
+![Booth Settings tab: the section links on the left, the Booth and Photos & sharing sections, and the Save bar](/img/docs/booth-settings-tab.webp)
+
+The links at the top (on a wide screen, on the left) jump to each section. Change anything in Booth, Photos & sharing, Cameras or Payments and a bar appears at the bottom with the number of changes: click **Save changes** to save them all at once, or **Discard** to put everything back. There are no Save buttons inside the sections. If one section cannot be saved, the bar stops there and shows why in that section; the sections before it are already saved. The PINs, the import and Deactivate have their own buttons, because they act straight away.
 
 | Section | Controls |
 |---|---|
-| **Output Settings** | **Singles Upload**, **GIF Upload**, **Live Photo Upload**, **Print Output**, then **Save Output Settings**; a **GIF overlay** picker with its own **Save**. Marked Pix Pro on Starter |
-| **Multi camera** | A switch that lets the customer choose the camera before every photo on a booth with two or more cameras, and the list of cameras (name, picture, order), then **Save**. Pix Pro. See [Multi Camera](../desktop-app/camera-setup/multi-camera.md) |
-| **Payment Gateway** | **Active Gateway**: Organization Default or one gateway from Settings, then **Save** |
-| **Booth Info** | Booth Name with **Rename**; Region (**No Region**, or **+ New** to create one), then **Save Changes** |
-| **Currency** | **Same as organization** or **Different for this booth**, then **Save Currency**. See [Booth Pricing](./booth-pricing.md#currency) |
-| **Menu PIN** | 4 to 8 digits that lock the booth's operator menu: **Set PIN**, **Change**, **Disable** |
-| **Import Transactions** | **Download CSV Template**, drop a .csv or .xlsx (10 MB, 10,000 rows), **Confirm Import**. **Delete All Imported Data** undoes it |
-| **Danger Zone** | **Deactivate Booth**, the same two-step delete as the list |
+| **Booth** | **Name**; **Region** (**No region**, or **+ New** to create one); **Currency** (**Same as organization**, or another currency for this booth, see [Booth Pricing](./booth-pricing.md#currency)); **Time zone** (**Same as organization**, or another zone; promo schedules run on this booth's clock) |
+| **Photos & sharing** | What each session makes and sends to the guest's share page: **Single photos**, **GIF** with its **GIF overlay**, **Live Photo** and **Print**. Marked Pix Pro on Starter |
+| **Cameras** | **Multi camera**: a switch that lets the guest choose the camera before every photo on a booth with two or more cameras, the list of cameras (name, picture, order) and the steps to finish on the booth. Pix Pro. See [Multi Camera](../desktop-app/camera-setup/multi-camera.md) |
+| **Payments** | **Payment gateway**: **Same as organization**, or one gateway from Settings; **Payment PIN** (4 to 8 digits staff enter to mark a session paid): **Set PIN**, **Change**, **Remove** |
+| **Booth lock** | **Menu PIN**, 4 to 8 digits asked before the booth's operator menu opens: **Set PIN**, **Change**, **Disable** |
+| **Data** | **Import transactions**: add sales from before Pixture. **Import file** opens **Download CSV Template**, drop a .csv or .xlsx (10 MB, 10,000 rows), **Confirm Import**. **Delete All Imported Data** undoes it |
+| **Danger zone** | **Deactivate**: takes the booth off your active booths, the same two-step delete as the list. Sales history stays |
 
 ## Frame Lab
 

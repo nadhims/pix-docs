@@ -36,7 +36,7 @@ A Mac or Windows booth can print to a Fujifilm Instax Link printer (mini, square
 
 ## Printing During a Photo Session
 
-The print is sent when the customer reaches the Sharing screen. Whether the booth prints at all is the **Print Output** switch on the booth's **Settings** tab in the dashboard (**Booths > booth > Settings > Output Settings**). Copies follow **COPIES PER SESSION** here and the prints included in the package the customer bought under Booth Pricing.
+The print is sent when the customer reaches the Sharing screen. Whether the booth prints at all is the **Print** switch on the booth's **Settings** tab in the dashboard (**Booths > booth > Settings > Photos & sharing**). Copies follow **COPIES PER SESSION** here and the prints included in the package the customer bought under Booth Pricing.
 
 If the printer does not accept the job, the booth retries up to 3 times, 5 seconds apart. A job that is stuck in the Windows print queue is not retried, because the operating system has already accepted it. When every attempt fails the customer sees "Print issue — photo saved. Staff: reprint from Admin Panel → Print History", and the photo is still uploaded and shared as normal.
 

@@ -79,12 +79,12 @@ Taking payments at the booth needs a payment gateway under **Settings > Payment 
 ## Step 6: Check outputs and the operator PIN
 
 1. Open the **Settings** tab.
-2. Under **Output Settings**, switch on what the booth should produce: **Singles Upload**, **GIF Upload**, **Live Photo Upload** and **Print Output**. Click **Save Output Settings**.
-3. Under **Menu PIN**, enter a PIN of 4 to 8 digits and click **Set PIN**, so customers cannot open the operator menu on the booth. One PIN for every booth goes in **Settings > Security** instead: see [Lock the Booth and Use the Operator Menu](./operator-menu.md).
+2. Under **Photos & sharing**, switch on what the booth should make: **Single photos**, **GIF**, **Live Photo** and **Print**. A bar appears at the bottom; click **Save changes**.
+3. Under **Booth lock > Menu PIN**, enter a PIN of 4 to 8 digits and click **Set PIN**, so customers cannot open the operator menu on the booth. One PIN for every booth goes in **Settings > Security** instead: see [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 
-![Booth Settings tab with Output Settings switches, Payment Gateway, Booth Info, Currency and Menu PIN](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
+![Booth Settings tab: the section links, the Booth and Photos & sharing sections, and the Save bar](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
 
-The same tab sets the booth's **Active Gateway** (**Organization Default** unless this booth needs a different one), its **Region** and its **Currency**.
+The same tab sets the booth's **Region**, **Currency** and **Time zone** (under **Booth**) and its **Payment gateway** (under **Payments**, **Same as organization** unless this booth needs a different one). Every change there is saved with the one **Save changes** bar.
 
 ## Step 7: Pair the computer
 
