@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.76 (18 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Frame names off**: with **Names** turned off on the Pick a frame cards in Pix Design, the frame cards keep their size and no longer pile on top of each other. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
+- **Carousel follows Photo slots**: frame cards in the **Carousel** style now show empty photo slots the way you picked under **Photo slots** (numbered colours or transparent), the same as the grid.
+
 ## 1.2.75 (16 December 2026, Mac and Windows)
 
 Every booth:
