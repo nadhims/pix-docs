@@ -60,6 +60,7 @@ Both pages open on Pix Starter. Uploading your own .cube filter needs Pix Pro. T
 
 ## Related
 
+- [Color grades](./color-grades.md): one color look for every photo of a booth or event, applied before the guest's Filter
 - [UI Editor](./ui-editor.md)
 - [Booth Management](../booth-management.md)
 - [Filters on the booth](../../desktop-app/session-flow/filters.md)
