@@ -97,7 +97,9 @@ Pair, rename, unlink or remove the computer, all from one card. See [Computers a
 
 ## Frame Lab
 
-Click the **Frame Lab** cell in the property grid. The page explains the customer flow (Upload, Pay, Get Voucher, Use at Booth, See Result), has the enable switch (Pix Pro), the customer link with **Download QR**, page branding with a live preview, and the configuration: **Price**, **Canvas size** and **Voucher expiry** in hours, then **Save changes**. Recent uploads are listed below. The same settings for every booth at once live in [Marketing Studio](./marketing-studio.md).
+Click the **Frame Lab** cell in the property grid. The page explains the customer flow (Upload, Pay, Get Voucher, Use at Booth, See Result), has the enable switch (Pix Pro), the customer link with **Download QR**, page branding with a live preview, and the configuration: **Price**, **Canvas size** and **Voucher expiry** in hours, then **Save changes**. Recent uploads are listed below. **Canvas size** is only used when the booth has no template; the paper and size of a customer's frame come from the booth's template.
+
+To choose several booths at once, set a price for a group of booths, or see the orders, click **Open Frame Lab** to go to **Pix Design > Frame Lab**. See [Frame Lab](./pix-design/frame-lab.md).
 
 ![Booth Frame Lab page: How Frame Lab Works, share link and QR, configuration](/img/docs/booth-frame-lab.webp)
 

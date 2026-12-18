@@ -35,7 +35,7 @@ The sections on the left:
 | **Links** | The buttons on your page. Tap the dots on a button for **Edit**, **Share**, **Hide** or **Archive** |
 | **Header** | Your profile: layout (**Classic**, **Hero** or **Banner**), profile image (your logo by default), **Title**, **Bio** and your social icons |
 | **Booths** | The booths you sell from: a picture and a location for each, plus **Details** |
-| **Frame Lab** | The look of the Frame Lab start screen |
+| **Frame Lab** | A link to the Frame Lab page, where the start screen look now lives |
 | **Theme** | Colours, wallpaper, button style and font |
 
 ### Links
@@ -111,9 +111,7 @@ The prices come from the booth's **Pricing** tab, and the money goes to the gate
 
 ## Frame Lab
 
-**Design your own frame** opens [Frame Lab](../../tutorials/frame-lab.md) in your colours. Customers build a frame on their phone, pay, and use the code at the booth. In the **Frame Lab** section of the editor you set the picture (**Poster**, **Logo**, **Yours** or **None**), the layout (**Side**, **On top** or **Full photo**), the **Headline**, the line under it and the **Button** text.
-
-Frame Lab prices and settings stay in **Marketing Studio > Frame Lab**.
+**Design your own frame** opens [Frame Lab](../../tutorials/frame-lab.md) in your colours. Customers build a frame on their phone, pay, and use the code at the booth. The start screen look (picture, layout and words), the booths that sell, the prices and the orders are all on its own page, **Pix Design > Frame Lab**; the **Frame Lab** tab of this editor opens it. See [Frame Lab](./frame-lab.md).
 
 ## Get my photos
 

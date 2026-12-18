@@ -9,9 +9,9 @@ tags: [dashboard, pix-design, templates, booth]
 
 **Pix Design** is the design area of the Pixture dashboard. Everything a customer sees or takes home from a photo session comes from here: your brand's logo, colours and fonts, the print template their photos land in, every screen on the booth, the colour filters they can pick, the frame drawn on animated GIFs and event videos, the share page they open on their phone, and (for beta accounts) the AI looks they can choose. Open it from **Pix Design** in the sidebar.
 
-![Pix Design hub with the Brand, Website, Queue display, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI cards](/img/docs/pix-design-hub.webp)
+![Pix Design hub with the Brand, Frame Lab, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI cards](/img/docs/pix-design-hub.webp)
 
-## The Seven Areas
+## The Areas
 
 The hub is a set of cards. Each opens one editor.
 
@@ -27,11 +27,13 @@ The hub is a set of cards. Each opens one editor.
 
 **Microsite.** Brand the customer photo page: colors, buttons, header banner, promo popup, and menu links. This is the page customers open from the QR code on the Sharing screen. See [Microsite (Share Page)](./microsite.md).
 
+**Frame Lab.** Customers design their own frame on their phone, pay for it and print their session on it at the booth. Set the start screen, the booths that sell, the prices and see the orders. See [Frame Lab](./frame-lab.md).
+
 **Pix AI (Beta).** Manage AI styles for your booths. Customers choose a style and get AI-transformed photos. Available to beta accounts; the card appears once Pix AI is on for your account. See [Pix AI (Beta)](./pix-ai.md).
 
 **Queue display.** On a Pix Pro account with a Multi-Booth group, a card for the TV screen that calls queue numbers. See [Queue Display](./queue-display.md).
 
-**Website.** On a Pix Pro account, your own page at `handle.pixture.io` with your booths, a shop, Frame Lab and photo lookup. See [Website](./website.md).
+**Website.** On a Pix Pro account, your own page at `handle.pixture.io` with your booths, a shop, a Frame Lab link and photo lookup. See [Website](./website.md).
 
 ## Pix Starter and Pix Pro
 
