@@ -55,7 +55,7 @@ Lewati overlay kalau GIF-nya harus bersih, misalnya klien galeri seni yang gak m
 
 ![Tab Settings booth, bagian Photos & sharing dengan menu GIF overlay di bawah GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
 
-Setiap GIF sesi dari booth ini sekarang bawa frame-nya. Pilih **None** dan **Save** untuk melepasnya.
+Setiap GIF sesi dari booth ini sekarang bawa frame-nya. Pilih **None** lalu klik **Save changes** untuk melepasnya.
 
 ## Langkah 3: Pasang ke event (opsional) {#step-3-put-it-on-an-event-optional}
 

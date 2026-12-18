@@ -43,7 +43,7 @@ Every booth on the account now asks for this PIN. A booth that is online checks 
 
 1. Click **Booths** in the sidebar and open the booth.
 2. Open the **Settings** tab.
-3. Under **Menu PIN** ("Lock the operator menu on the kiosk."), type 4 to 8 digits.
+3. In the **Booth lock** section, under **Menu PIN** ("Asked before the operator menu opens"), type 4 to 8 digits.
 4. Click **Set PIN**. When a PIN already applies to the booth (yours or the account's), the button reads **Change**.
 
 ![Booth Settings tab with Booths, the Settings tab, the Menu PIN field and Set PIN marked](/img/docs/steps/tutorials-operator-menu--booth-settings-menu-pin.webp)

@@ -55,7 +55,7 @@ Skip the overlay when the GIF should stay clean, for example an art-gallery clie
 
 ![Booth Settings tab, Photos & sharing section with the GIF overlay menu under GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
 
-Every session GIF from this booth now carries the frame. Pick **None** and **Save** to take it off.
+Every session GIF from this booth now carries the frame. Pick **None** and click **Save changes** to take it off.
 
 ## Step 3: Put it on an event (optional)
 

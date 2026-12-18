@@ -43,7 +43,7 @@ Sekarang setiap booth di akun ini minta PIN tersebut. Booth yang online langsung
 
 1. Klik **Booths** di sidebar dan buka booth-nya.
 2. Buka tab **Settings**.
-3. Di **Menu PIN** ("Lock the operator menu on the kiosk."), ketik 4 sampai 8 digit.
+3. Di bagian **Booth lock**, di **Menu PIN** ("Asked before the operator menu opens"), ketik 4 sampai 8 digit.
 4. Klik **Set PIN**. Kalau booth sudah kena PIN (punya booth sendiri atau punya akun), tombolnya bertuliskan **Change**.
 
 ![Tab Settings booth dengan Booths, tab Settings, kolom Menu PIN dan Set PIN ditandai](/img/docs/steps/tutorials-operator-menu--booth-settings-menu-pin.webp)

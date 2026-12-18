@@ -44,7 +44,7 @@ One session makes up to four outputs. Which ones are made is set per booth under
 
 | Output | Switch | What it is |
 |---|---|---|
-| Composite | **Print** (print) and always shared | The photos laid into the template, printed and shared |
+| Composite | **Print** and always shared | The photos laid into the template, printed and shared |
 | Singles | **Single photos** | Each shot as its own photo on the share page |
 | GIF | **GIF** | An animation that cycles through the shots, with the event's GIF overlay when one is set |
 | Live photo | **Live Photo** | A short clip built from the live view around each shot, laid into the template |
