@@ -34,10 +34,10 @@ Bukan untuk event: Multi camera cuma jalan di booth Kiosk. Kalau kamu cuma mau k
 ## Langkah 1: Nyalakan Multi camera di dashboard {#step-1-switch-on-multi-camera-in-the-dashboard}
 
 1. Klik **Booths** di sidebar dan buka booth-nya.
-2. Buka tab **Settings**.
+2. Buka tab **Settings** dan masuk ke bagian **Cameras**.
 3. Di kartu **Multi camera** ("Guests pick a camera before every shot."), nyalakan switch-nya. Dua kamera muncul: **Cam A** dan **Cam B**.
 4. Ganti namanya jadi yang dibaca pelanggan, misalnya "Front" dan "High angle". Klik kotak gambar di satu baris untuk nambah gambarnya. Pakai **+ Add camera** untuk nambah (maksimal 6), panah untuk ngatur urutan, dan switch di tiap baris untuk nyembunyiin sementara.
-5. Klik **Save**. Kartu ini butuh minimal dua kamera yang nyala; kalau kurang, muncul "Add at least two cameras."
+5. Klik **Save changes** di bar bawah halaman. Kartu ini butuh minimal dua kamera yang nyala; kalau kurang, muncul "Add at least two cameras."
 
 ![Tab Settings booth dengan Booths, tab Settings, switch Multi camera dan Save ditandai](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
 
@@ -67,6 +67,7 @@ Baris bertanda **not connected** artinya kameranya kecabut atau mati. **Prefligh
 ## Cek Hasilnya {#check-it-worked}
 
 - **Camera Settings > CAMERA ANGLES** nampilin semua baris dengan kamera, dan gak ada yang **not connected**.
+- Kartu **Multi camera** di dashboard nampilin **Connected** di samping tiap kamera. Lihat [Check It From the Dashboard](../desktop-app/camera-setup/multi-camera.md#check-it-from-the-dashboard).
 - **Choose your angle** muncul sebelum setiap foto, dengan nama dan gambar kamu.
 - Tiap kartu mindahin live view ke kamera yang benar.
 
