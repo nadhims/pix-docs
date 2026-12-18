@@ -40,14 +40,14 @@ After each shot the booth shows the photo with **Next** and **Retake**. This is 
 
 ## What a Session Produces
 
-One session makes up to four outputs. Which ones are made is set per booth under **Booths > booth > Settings > Output Settings**:
+One session makes up to four outputs. Which ones are made is set per booth under **Booths > booth > Settings > Photos & sharing**:
 
 | Output | Switch | What it is |
 |---|---|---|
-| Composite | **Print Output** (print) and always shared | The photos laid into the template, printed and shared |
-| Singles | **Singles Upload** | Each shot as its own photo on the share page |
-| GIF | **GIF Upload** | An animation that cycles through the shots, with the event's GIF overlay when one is set |
-| Live photo | **Live Photo Upload** | A short clip built from the live view around each shot, laid into the template |
+| Composite | **Print** (print) and always shared | The photos laid into the template, printed and shared |
+| Singles | **Single photos** | Each shot as its own photo on the share page |
+| GIF | **GIF** | An animation that cycles through the shots, with the event's GIF overlay when one is set |
+| Live photo | **Live Photo** | A short clip built from the live view around each shot, laid into the template |
 
 The number of shots is the template's slot count, minus any slot set to **Copy of** another slot: a 2-up strip with 6 slots and 3 copies takes 3 shots. The chosen filter is applied to the composite, the GIF and the live photo alike, and any per-photo adjust (zoom, pan, mirror) carries into all of them, so every output matches the print.
 

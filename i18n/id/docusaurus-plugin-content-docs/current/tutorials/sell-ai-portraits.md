@@ -31,7 +31,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 ## Sebelum Mulai {#before-you-start}
 
 - **Akun beta** dengan Pix AI nyala.
-- **Pix Pro di komputer booth**, dengan **Singles Upload** nyala di **Booths > [booth] > Settings > Output Settings**. Toko bekerja dari foto single pelanggan.
+- **Pix Pro di komputer booth**, dengan **Single photos** nyala di **Booths > [booth] > Settings > Photos & sharing**. Toko bekerja dari foto single pelanggan.
 - **Payment gateway yang tersambung dan Active**, yang bisa narik mata uang booth (**Settings > Payment Gateway**).
 - **Pixture Photobooth 1.1.110 atau lebih baru** di booth kalau kamu mau menawarkan cetak.
 
@@ -74,10 +74,10 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 ## Langkah 4: Cek Gateway dan Switch Pembayaran {#step-4-check-the-gateway-and-the-payment-switch}
 
-1. Di tab **Settings** booth, cek **Currency** dan **Active Gateway** booth. Akun butuh gateway **Active** yang bisa narik mata uang itu, kalau gak toko gak bisa nerima pembayaran.
+1. Di tab **Settings** booth, cek **Currency** booth (di **Booth**) dan **Payment gateway**-nya (di **Payments**). Akun butuh gateway **Active** yang bisa narik mata uang itu, kalau gak toko gak bisa nerima pembayaran.
 2. Biarkan **Payment on this booth** nyala di atas tab Pricing. Kode ambil diketik di layar Payment, jadi booth dengan pembayaran mati gak bisa ngasih cetakan.
 
-![Tab Settings booth dengan Payment Gateway dan Active Gateway, Booth Info dan Currency](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
+![Tab Settings booth, bagian Payments: Payment gateway dan Payment PIN](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
 
 ## Langkah 5: Coba sebagai Pelanggan {#step-5-try-it-as-a-customer}
 
@@ -110,7 +110,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Gak ada banner di share page | Ada yang kurang: Pix AI belum nyala untuk akun, kredit habis, gak ada preset yang dipasang ke booth itu, switch di kartu Pricing mati atau tanpa harga, gak ada gateway Active untuk mata uang booth, atau **Singles Upload** mati | Cek Langkah 1 sampai 4 untuk booth itu |
+| Gak ada banner di share page | Ada yang kurang: Pix AI belum nyala untuk akun, kredit habis, gak ada preset yang dipasang ke booth itu, switch di kartu Pricing mati atau tanpa harga, gak ada gateway Active untuk mata uang booth, atau **Single photos** mati | Cek Langkah 1 sampai 4 untuk booth itu |
 | Toko cuma nawarin digital | **Offer a print at this booth** mati, atau booth offline | Nyalakan cetak; cetak cuma ditawarkan selama booth melapor dalam 12 menit terakhir |
 | Booth nolak kode ambil | Kodenya milik booth lain, sudah dipakai, atau potretnya belum siap. Booth dengan **Payment on this booth** mati gak punya kotak voucher sama sekali | Cek kode dan booth-nya; nyalakan pembayaran |
 | Pelanggan sudah bayar tapi potretnya gak pernah datang | Pembuatan dicoba ulang; kalau terus gagal, gak ada kredit yang terpakai | Refund pelanggan dari dashboard gateway kamu |

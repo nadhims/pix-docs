@@ -89,8 +89,9 @@ Di tiap komputer, cek paketnya di menu operator: harusnya Pix Pro atau Event Pas
 
 ## Langkah 6: Tambah Region Kalau Venue-nya Banyak (Opsional) {#step-6-add-regions-when-you-run-many-venues-optional}
 
-1. Buka satu booth dan masuk ke **Settings > Booth Info**.
-2. Di **Region**, klik **+ New**, beri nama di **Create Region**, lalu **Save Changes**.
+1. Buka satu booth dan masuk ke **Settings > Booth**.
+2. Di samping **Region**, klik **+ New**, beri nama di **Create Region** dan klik **Create Region**.
+3. Pilih region itu di **Region**, lalu klik **Save changes**.
 
 Daftar Booths, Dashboard dan Health bisa difilter per region lewat **All Regions**.
 

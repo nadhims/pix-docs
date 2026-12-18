@@ -24,7 +24,7 @@ Halaman share itu satu halaman per sesi. Kalau mau satu halaman berisi semua fot
 
 - **Paket apa saja untuk halaman share-nya.** Setiap sesi di booth yang sudah di-pairing dapat satu.
 - **Paket apa saja untuk mendesainnya.** Di Pix Starter kamu bisa desain halaman ini di **Pix Design > Microsite** dan menyimpannya ke booth kamu.
-- **Pix Pro di komputer booth untuk file bersih dan output tambahan.** Di Pix Starter foto di halaman share kena watermark Pixture, dan switch **Singles Upload**, **GIF Upload** dan **Live Photo Upload** gak bisa diklik.
+- **Pix Pro di komputer booth untuk file bersih dan output tambahan.** Di Pix Starter foto di halaman share kena watermark Pixture, dan switch **Single photos**, **GIF** dan **Live Photo** gak bisa diklik.
 - **Pix Pro Yearly** cuma kalau kamu mau nyembunyiin footer **Powered by Pixture** (Langkah 5).
 
 ## Persiapan {#prepare}
@@ -46,10 +46,10 @@ Pelanggan buka halaman ini di HP, sering di luar ruangan. Pilih warna tombol yan
 
 1. Di dashboard, klik **Booths** dan buka booth-nya.
 2. Buka tab **Settings**.
-3. Di **Output Settings**, nyalakan yang perlu di-upload booth: **Singles Upload** (tiap foto sendiri-sendiri), **GIF Upload** (animasi dari foto-fotonya) dan **Live Photo Upload** (klip gerak pendek tiap foto). Hasil cetaknya sendiri selalu ada di halaman.
-4. Klik **Save Output Settings**.
+3. Di **Photos & sharing**, nyalakan yang perlu di-upload booth: **Single photos** (tiap foto sendiri-sendiri), **GIF** (animasi dari foto-fotonya) dan **Live Photo** (klip gerak pendek tiap foto). Hasil cetaknya sendiri selalu ada di halaman.
+4. Klik **Save changes** di bar bawah.
 
-![Tab Settings booth dengan Booths, tab Settings, switch Singles, GIF dan Live Photo Upload, dan Save Output Settings ditandai](/img/docs/steps/tutorials-share-page--booth-output-settings.webp)
+![Tab Settings booth, bagian Photos & sharing: switch Single photos, GIF, Live Photo dan Print](/img/docs/steps/tutorials-share-page--booth-output-settings.webp)
 
 Setiap switch berlaku per booth. Nyalakan semuanya kecuali ada alasan khusus: pelanggan jauh lebih sering share GIF dan live photo daripada hasil cetak.
 
@@ -139,9 +139,9 @@ Panduan lengkapnya, dengan record DNS dan solusi kalau pengecekan gagal, ada di 
 |---|---|---|
 | Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini | Klik **Save changes** dan centang booth ini |
 | Foto kena watermark Pixture | Komputer booth pakai Pix Starter, atau Pix Pro-nya sudah habis | Pasang Pix Pro atau Event Pass di komputernya. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
-| Gak ada tombol **AR Print** | Sesinya gak punya live photo, atau **Show the button** di **AR Print** mati | Nyalakan **Live Photo Upload** (Langkah 1) dan switch AR Print (Langkah 2) |
+| Gak ada tombol **AR Print** | Sesinya gak punya live photo, atau **Show the button** di **AR Print** mati | Nyalakan **Live Photo** (Langkah 1) dan switch AR Print (Langkah 2) |
 | AR Print gak menemukan cetakannya | Silau lampu, cahaya kurang, atau HP terlalu dekat atau terlalu miring | Pegang HP 20 sampai 30 cm di atas cetakan, lurus, jauh dari sorot lampu langsung |
-| Gak ada tombol GIF, Live Photo atau Singles | Switch-nya mati di **Output Settings**, atau komputernya pakai Pix Starter | Nyalakan di Langkah 1 (butuh Pix Pro) |
+| Gak ada tombol GIF, Live Photo atau Singles | Switch-nya mati di **Photos & sharing**, atau komputernya pakai Pix Starter | Nyalakan di Langkah 1 (butuh Pix Pro) |
 | QR-nya kebuka tapi fotonya belum ada | Booth lagi offline atau masih upload | Halamannya keisi sendiri begitu booth online lagi. Lihat [Booth Tetap Jalan Saat Offline](./keep-running-offline.md) |
 | "This photo is no longer available" | Sesinya sudah lebih dari 60 hari, file-nya sudah dihapus | Gak bisa dikembalikan. Ingatkan pelanggan untuk download tepat waktu |
 | **Show on guest pages** terkunci | Akunnya gak pakai Pix Pro Yearly | Pindah ke paket tahunan lewat **Go yearly** |

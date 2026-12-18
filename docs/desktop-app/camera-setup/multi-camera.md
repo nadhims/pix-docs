@@ -19,7 +19,7 @@ One camera is awake at a time. When the customer chooses another camera, the boo
 
 ## Step 1: Switch It On in the Dashboard
 
-1. Open **Booths**, pick the booth, and go to its **Settings** tab and open the **Cameras** section.
+1. Open **Booths**, pick the booth, go to its **Settings** tab and open the **Cameras** section.
 2. On the **Multi camera** card, turn the switch on. Two cameras appear: **Cam A** and **Cam B**.
 3. Rename them to what the customer should read, such as "Front" and "High angle".
 4. Optional: give each camera a **Picture** (PNG, JPG or WebP, up to 5 MB) that shows the customer what the angle looks like. A camera without a picture shows its letter (A, B, C).
@@ -49,7 +49,7 @@ Two bodies of the same model, such as two Canon EOS R50s, show the same name in 
 
 ## Check It From the Dashboard
 
-With Multi camera on and two or more cameras saved, the **Multi camera** card shows **Finish on the booth** and "1 of 3 done". The **Cameras** section in the list shows how many steps are left.
+With Multi camera on and two or more cameras saved, the **Multi camera** card shows **Finish on the booth** and "1 of 3 done". The **Cameras** link at the top of the Settings tab shows how many steps are left.
 
 1. **Name your cameras.** This is done when you save the list in Step 1.
 2. **Choose a camera for each name, on the booth.** The card repeats the taps from Step 2 and lists each camera with one of these:

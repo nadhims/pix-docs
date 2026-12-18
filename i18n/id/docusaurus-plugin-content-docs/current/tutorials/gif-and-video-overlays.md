@@ -23,7 +23,7 @@ Lewati overlay kalau GIF-nya harus bersih, misalnya klien galeri seni yang gak m
 ## Sebelum Mulai {#before-you-start}
 
 - **Paket:** menambah overlay di Pix Design butuh Pix Pro atau free trial. Di event, setiap komputer memang butuh Pix Pro atau Event Pass.
-- **GIF dinyalakan:** untuk booth, **GIF Upload** di tab **Settings** bagian **Output Settings**; untuk event, GIF dicentang di **Output** event.
+- **GIF dinyalakan:** untuk booth, **GIF** di tab **Settings** bagian **Photos & sharing**; untuk event, GIF dicentang di **Output** event.
 - **Aplikasi desain** yang bisa export PNG transparan.
 
 ## Persiapan {#prepare}
@@ -50,10 +50,10 @@ Lewati overlay kalau GIF-nya harus bersih, misalnya klien galeri seni yang gak m
 
 1. Di sidebar, klik **Booths** dan buka booth-nya.
 2. Buka tab **Settings**.
-3. Di **GIF overlay**, pilih overlay kamu ("Transparent frame burned into this booth's session GIFs.").
-4. Klik **Save** di sampingnya.
+3. Di **Photos & sharing > GIF overlay**, pilih overlay kamu.
+4. Klik **Save changes** di bar bawah.
 
-![Tab Settings booth dengan Booths, tab Settings, menu GIF overlay dan tombol Save-nya ditandai](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
+![Tab Settings booth, bagian Photos & sharing dengan menu GIF overlay di bawah GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
 
 Setiap GIF sesi dari booth ini sekarang bawa frame-nya. Pilih **None** dan **Save** untuk melepasnya.
 

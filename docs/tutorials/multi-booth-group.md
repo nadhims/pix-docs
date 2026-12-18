@@ -89,8 +89,9 @@ On each computer, check the plan in the operator menu: it should say Pix Pro or 
 
 ## Step 6: Add Regions When You Run Many Venues (Optional)
 
-1. Open a booth and go to **Settings > Booth Info**.
-2. Under **Region**, click **+ New**, name it in **Create Region**, then **Save Changes**.
+1. Open a booth and go to **Settings > Booth**.
+2. Next to **Region**, click **+ New**, name it in **Create Region** and click **Create Region**.
+3. Pick the region under **Region**, then click **Save changes**.
 
 The Booths list, the Dashboard and Health filter by region with **All Regions**.
 

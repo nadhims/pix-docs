@@ -30,8 +30,9 @@ On the **Cashier** tab, **How guests pay** has two options.
 
 If you run booths in several places, give each booth a region so you can filter by it.
 
-1. Open the booth and go to **Settings > Booth Info**.
-2. Under **Region**, tap **+ New**, name it in **Create Region**, then **Save Changes**.
+1. Open the booth and go to **Settings > Booth**.
+2. Next to **Region**, tap **+ New**, name it in **Create Region** and tap **Create Region**.
+3. Pick the region under **Region**, then tap **Save changes**.
 
 The Booths list, the Dashboard and Health pages filter by region with **All Regions**.
 

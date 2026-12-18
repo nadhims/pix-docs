@@ -31,7 +31,7 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 - **Pick the session length from your package.** A 5-minute package needs a **Session length** of 300 seconds. Customers also spend time checking each shot, so a very short session feels rushed.
 - **Pick a template with 2 to 4 slots.** A small number of slots keeps the choosing quick. With 8 slots, customers spend more time on the Assign photos screen than shooting.
 - **Plan who presses the shutter.** Customers on their own tap the screen. A photographer uses a remote clicker, or a Canon camera's own shutter button.
-- **Check the booth's Output Settings.** Turn on **Singles Upload** under **Booths > booth > Settings > Output Settings** and click **Save Output Settings**, or customers do not get every shot they kept.
+- **Check what the booth sends.** Turn on **Single photos** under **Booths > booth > Settings > Photos & sharing** and click **Save changes**, or customers do not get every shot they kept.
 
 ## Step 1: Create a Studio UI project
 
@@ -120,7 +120,7 @@ Once every slot is filled, tap a placed photo to zoom it, **Mirror** it or **Rep
 | The session keeps going after the time ran out | Not enough photos for every slot yet | Take the missing shots; the session ends as soon as there are enough |
 | **Take more** does nothing | The time is up, or **Max photos** or the 40-shot limit is reached | Place the photos you have and tap **Next** |
 | The remote clicker does nothing | Its key is not ticked as a session trigger | Tick **Space, S, Page Up, Page Down Keys** or **F13** on the Start page and save |
-| The share page has only the print | **Singles Upload** is off for the booth | Turn it on under **Settings > Output Settings** on the booth |
+| The share page has only the print | **Single photos** is off for the booth | Turn it on under **Settings > Photos & sharing** on the booth |
 
 ## Related
 

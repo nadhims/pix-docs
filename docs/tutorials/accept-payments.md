@@ -90,9 +90,9 @@ A screen design can be used by several booths. **Enabled in session flow** off m
 
 ## Step 5: Use a Different Gateway on One Booth (Optional)
 
-1. On the booth's **Settings** tab, find **Payment Gateway** and set **Active Gateway** to **Organization Default** or a specific gateway, then click **Save**. The same tab holds the booth's **Currency**; the gateway must be able to charge in it.
+1. On the booth's **Settings** tab, under **Payments**, set **Payment gateway** to **Same as organization** or a specific gateway, then click **Save changes** in the bar at the bottom. The same tab holds the booth's **Currency** (under **Booth**); the gateway must be able to charge in it.
 
-   ![Booth Settings tab with Output Settings, Payment Gateway, Booth Info, Currency and Menu PIN](/img/docs/steps/tutorials-accept-payments--booth-settings-tab.webp)
+   ![Booth Settings tab, Payments section: Payment gateway and Payment PIN](/img/docs/steps/tutorials-accept-payments--booth-settings-tab.webp)
 
 ## Step 6: What the Customer Sees
 

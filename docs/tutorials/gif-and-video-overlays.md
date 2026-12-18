@@ -23,7 +23,7 @@ Skip the overlay when the GIF should stay clean, for example an art-gallery clie
 ## Before You Start
 
 - **Plan:** adding an overlay in Pix Design needs Pix Pro or the free trial. On an event, every computer needs Pix Pro or an Event Pass anyway.
-- **GIFs switched on:** for a booth, **GIF Upload** on its **Settings** tab under **Output Settings**; for an event, GIF ticked in the event's **Output**.
+- **GIFs switched on:** for a booth, **GIF** on its **Settings** tab under **Photos & sharing**; for an event, GIF ticked in the event's **Output**.
 - **A design tool** that exports PNG with transparency.
 
 ## Prepare
@@ -50,10 +50,10 @@ Skip the overlay when the GIF should stay clean, for example an art-gallery clie
 
 1. In the sidebar, click **Booths** and open the booth.
 2. Open the **Settings** tab.
-3. Under **GIF overlay**, pick your overlay ("Transparent frame burned into this booth's session GIFs.").
-4. Click **Save** next to it.
+3. Under **Photos & sharing > GIF overlay**, pick your overlay.
+4. Click **Save changes** in the bar at the bottom.
 
-![Booth Settings tab with Booths, the Settings tab, the GIF overlay menu and its Save button marked](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
+![Booth Settings tab, Photos & sharing section with the GIF overlay menu under GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
 
 Every session GIF from this booth now carries the frame. Pick **None** and **Save** to take it off.
 

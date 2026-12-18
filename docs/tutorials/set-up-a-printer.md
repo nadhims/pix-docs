@@ -147,7 +147,7 @@ Every printed sheet takes one off the count. The booth keeps counting offline, r
 
 | Problem | Why | Fix |
 |---|---|---|
-| Sessions finish but nothing prints | No printer picked, or **Print Output** is off for the booth | Pick the printer (Step 2); check **Booths > booth > Settings > Print Output** in the dashboard |
+| Sessions finish but nothing prints | No printer picked, or **Print** is off for the booth | Pick the printer (Step 2); check **Booths > booth > Settings > Photos & sharing > Print** in the dashboard |
 | **STATUS** next to **Printer** reads **Not Found** | The printer is off, unplugged, or was renamed | Turn it on, plug it in, tap **↻**, and pick it again |
 | The printer is not in **PRINTER DEVICE** | The driver is not installed | Install the driver and print a test page from the computer (Step 1) |
 | Prints are small with white edges | **MEDIA SIZE** or the template does not match the paper | Match the paper, **MEDIA SIZE** and the template's print size |

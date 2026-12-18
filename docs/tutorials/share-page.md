@@ -24,7 +24,7 @@ The share page is one page per session. For one page with every photo of an even
 
 - **Any plan for the share page itself.** Every session on a paired booth gets one.
 - **Any plan to design it.** Pix Starter can design the page in **Pix Design > Microsite** and save it to its booth.
-- **Pix Pro on the booth's computer for clean files and extra outputs.** On Pix Starter the photos on the page carry the Pixture watermark, and the **Singles Upload**, **GIF Upload** and **Live Photo Upload** switches are greyed out.
+- **Pix Pro on the booth's computer for clean files and extra outputs.** On Pix Starter the photos on the page carry the Pixture watermark, and the **Single photos**, **GIF** and **Live Photo** switches are greyed out.
 - **Pix Pro Yearly** only if you want to hide the **Powered by Pixture** footer (Step 5).
 
 ## Prepare
@@ -46,10 +46,10 @@ Customers open the page on a phone, often outdoors. Pick a button colour that st
 
 1. In the dashboard, click **Booths** and open the booth.
 2. Open the **Settings** tab.
-3. Under **Output Settings**, turn on what the booth should upload: **Singles Upload** (each photo on its own), **GIF Upload** (an animation of the shots) and **Live Photo Upload** (a short moving clip of each shot). The print itself is always on the page.
-4. Click **Save Output Settings**.
+3. Under **Photos & sharing**, turn on what the booth should upload: **Single photos** (each photo on its own), **GIF** (an animation of the shots) and **Live Photo** (a short moving clip of each shot). The print itself is always on the page.
+4. Click **Save changes** in the bar at the bottom.
 
-![Booth Settings tab with Booths, the Settings tab, the Singles, GIF and Live Photo Upload switches and Save Output Settings marked](/img/docs/steps/tutorials-share-page--booth-output-settings.webp)
+![Booth Settings tab, Photos & sharing section: Single photos, GIF, Live Photo and Print switches](/img/docs/steps/tutorials-share-page--booth-output-settings.webp)
 
 Each switch is per booth. Leave them all on unless you have a reason: customers share GIFs and live photos far more than the print.
 
@@ -141,8 +141,8 @@ The full walk-through, with the DNS record and fixes for a failed check, is in [
 |---|---|---|
 | The page still has the plain Pixture look | The design was not saved to this booth | Click **Save changes** and tick this booth |
 | The photos carry a Pixture watermark | The booth's computer is on Pix Starter, or its Pix Pro ran out | Put the computer on Pix Pro or an Event Pass. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
-| No GIF, Live Photo or Singles button | The switch is off in **Output Settings**, or the computer is on Pix Starter | Turn it on in Step 1 (needs Pix Pro) |
-| No **AR Print** button | The session has no live photo, or **Show the button** under **AR Print** is off | Turn on **Live Photo Upload** (Step 1) and the AR Print switch (Step 2) |
+| No GIF, Live Photo or Singles button | The switch is off in **Photos & sharing**, or the computer is on Pix Starter | Turn it on in Step 1 (needs Pix Pro) |
+| No **AR Print** button | The session has no live photo, or **Show the button** under **AR Print** is off | Turn on **Live Photo** (Step 1) and the AR Print switch (Step 2) |
 | AR Print does not find the print | Glare from a lamp, low light, or the phone is too close or at a steep angle | Hold the phone 20 to 30 cm above the strip, square to it, out of direct lamp light |
 | AR Print says **Allow the camera** | The customer tapped Don't Allow | Allow the camera for the page in the browser settings, then tap **Try again** |
 | The QR opens but the photos are missing | The booth is offline or still uploading | The page fills in by itself once the booth is back online. See [Keep the Booth Running Offline](./keep-running-offline.md) |

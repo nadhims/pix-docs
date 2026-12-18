@@ -104,7 +104,7 @@ Stripe cuma nampilin secret key sekali. Kalau sudah hilang, klik **Create secret
 
 ## Langkah 5: Aktifkan {#step-5-activate-it}
 
-Kalau belum ada gateway yang aktif di akun, gateway live yang baru langsung nyala begitu kamu simpan. Kalau sudah ada, gateway baru disimpan dalam keadaan mati, dengan pesan "Saved. Click Activate to take payments with this gateway." Booth yang pakai **Organization Default**, online shop dan Frame Lab narik bayaran lewat gateway yang bertanda **Active**.
+Kalau belum ada gateway yang aktif di akun, gateway live yang baru langsung nyala begitu kamu simpan. Kalau sudah ada, gateway baru disimpan dalam keadaan mati, dengan pesan "Saved. Click Activate to take payments with this gateway." Booth yang pakai **Same as organization**, online shop dan Frame Lab narik bayaran lewat gateway yang bertanda **Active**.
 
 1. Kalau kartu yang baru belum punya badge **Active**, klik **Activate**. Gateway mode test (sandbox) selalu nunggu kamu klik sendiri.
 2. Cuma satu gateway yang aktif: mengaktifkan satu otomatis mematikan yang lain. Booth atau event yang milih gateway langsung tetap narik bayaran lewat gateway itu, aktif atau gak (Langkah 9).
@@ -140,16 +140,16 @@ Selengkapnya soal reader, kotak koin dan uang tunai ada di [Terima Bayaran Kartu
 
 ## Langkah 9: Tentukan Booth Mana yang Pakai {#step-9-decide-which-booths-use-it}
 
-- **Semua booth:** gak perlu ngapa-ngapain. **Active Gateway** setiap booth bertuliskan **Organization Default**, yaitu gateway yang bertanda **Active**.
-- **Satu booth di gateway lain** (venue atau klien yang harus nerima uang langsung): buka **Booths**, klik **Configure** di booth itu, lalu tab **Settings**. Di **Payment Gateway**, atur **Active Gateway** dan klik **Save**. Tab yang sama memegang **Currency** booth; gateway harus bisa narik mata uang itu.
+- **Semua booth:** gak perlu ngapa-ngapain. **Payment gateway** setiap booth bertuliskan **Same as organization**, yaitu gateway yang bertanda **Active**.
+- **Satu booth di gateway lain** (venue atau klien yang harus nerima uang langsung): buka **Booths**, klik **Configure** di booth itu, lalu tab **Settings**. Di **Payments**, atur **Payment gateway** dan klik **Save changes**. Tab yang sama memegang **Currency** booth (di **Booth**); gateway harus bisa narik mata uang itu.
 
-![Tab Settings booth dengan Output Settings, Payment Gateway, Booth Info, Currency dan Menu PIN](/img/docs/booth-settings-tab.webp)
+![Tab Settings booth: link bagian, bagian Booth dan Photos & sharing, dan bar Save](/img/docs/booth-settings-tab.webp)
 
 - **Satu event di gateway lain** (klien yang harus nerima uang event-nya langsung): di **Events**, buka event-nya, klik **Edit**, dan pilih gateway di **Payment gateway**. Gateway itu gak perlu **Active**: biarkan gateway yang biasa kamu pakai tetap aktif untuk booth lain.
 
 - **Online shop dan Frame Lab:** penjualan lewat link online shop dan di Frame Lab selalu narik bayaran ke gateway **Active** di akun, apa pun gateway yang dipilih booth di tab **Settings**. Venue yang harus nerima penjualan online-nya langsung butuh akun Pixture sendiri.
 
-Selalu biarkan satu gateway **Active**: booth yang pakai **Organization Default**, online shop dan Frame Lab semuanya narik bayaran lewat gateway itu.
+Selalu biarkan satu gateway **Active**: booth yang pakai **Same as organization**, online shop dan Frame Lab semuanya narik bayaran lewat gateway itu.
 
 Gateway cuma nentuin uangnya masuk ke mana. Harga sesi diatur per booth di tab **Pricing**; lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
 
@@ -170,7 +170,7 @@ Gateway cuma nentuin uangnya masuk ke mana. Harga sesi diatur per booth di tab *
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Booth bilang "Payment isn't available right now. Please ask the booth staff for help." | Booth pakai **Organization Default** dan gak ada gateway di akun yang bertanda **Active** (sudah disambung tapi belum diaktifkan) | Klik **Activate** di kartu gateway (Langkah 5), atau pilih gateway untuk booth ini di tab **Settings**-nya (Langkah 9) |
+| Booth bilang "Payment isn't available right now. Please ask the booth staff for help." | Booth pakai **Same as organization** dan gak ada gateway di akun yang bertanda **Active** (sudah disambung tapi belum diaktifkan) | Klik **Activate** di kartu gateway (Langkah 5), atau pilih gateway untuk booth ini di tab **Settings**-nya (Langkah 9) |
 | "Connection failed" dengan HTTP 401 atau 403 | Ada key yang salah, atau dari mode lain | Salin ulang setiap key dari dashboard penyedia dan cocokkan **Sandbox Mode** dengan key yang kamu tempel |
 | Stripe nolak key waktu disimpan | Yang ketempel publishable key (`pk_`), API key ID (`mk_`) atau key yang kepotong | Bikin secret key baru di Stripe dan tempel string `sk_live_...` lengkap |
 | Tes DOKU bilang signature gak valid | Public key di DOKU Dashboard gak cocok dengan private key di Pixture | Klik **Generate for me** lagi, tempel public key baru di **Edit Merchant Public Key**, simpan di dua sisi, lalu tes |
