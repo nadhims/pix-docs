@@ -82,7 +82,7 @@ Pair, rename, unlink or remove the computer, all from one card. See [Computers a
 
 ### Settings
 
-![Booth Settings tab: the section links on the left, the Booth and Photos & sharing sections, and the Save bar](/img/docs/booth-settings-tab.webp)
+![Booth Settings tab: the section links on the left and the Booth, Photos & sharing, Multi camera, Payments, Booth lock, Import transactions and Deactivate booth sections](/img/docs/booth-settings-tab.webp)
 
 The links at the top (on a wide screen, on the left) jump to each section. Change anything in Booth, Photos & sharing, Cameras or Payments and a bar appears at the bottom with the number of changes: click **Save changes** to save them all at once, or **Discard** to put everything back. There are no Save buttons inside the sections. If one section cannot be saved, the bar stops there and shows why in that section; the sections before it are already saved. The PINs, the import and Deactivate have their own buttons, because they act straight away.
 

@@ -82,7 +82,7 @@ Untuk terima pembayaran di booth, kamu butuh payment gateway di **Settings > Pay
 2. Di **Photos & sharing**, nyalain apa saja yang harus dibuat booth: **Single photos**, **GIF**, **Live Photo** dan **Print**. Bar muncul di bawah; klik **Save changes**.
 3. Di **Booth lock > Menu PIN**, isi PIN 4 sampai 8 digit dan klik **Set PIN**, biar pelanggan gak bisa buka menu operator di booth. Kalau mau satu PIN untuk semua booth, isi di **Settings > Security**: lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 
-![Tab Settings booth: link bagian, bagian Booth dan Photos & sharing, dan bar Save](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
+![Tab Settings booth dengan satu switch diubah di Photos & sharing dan bar Save di bawah: You changed 1 setting, Discard, Save changes](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
 
 Di tab yang sama kamu juga ngatur **Region**, **Currency** dan **Time zone** booth (di **Booth**) dan **Payment gateway**-nya (di **Payments**, **Same as organization** kecuali booth ini butuh gateway lain). Semua perubahan di sana disimpan lewat satu bar **Save changes**.
 

@@ -143,7 +143,7 @@ More on readers, coin boxes and cash in [Take Card, Coin and Cash Payments](./co
 - **Every booth:** nothing to do. Each booth's **Payment gateway** reads **Same as organization**, which is the gateway marked **Active**.
 - **One booth on a different gateway** (a venue or client that must receive the money directly): open **Booths**, click **Configure** on the booth, then the **Settings** tab. Under **Payments**, set **Payment gateway** and click **Save changes**. The same tab holds the booth's **Currency** (under **Booth**); the gateway must be able to charge in it.
 
-![Booth Settings tab: the section links, the Booth and Photos & sharing sections, and the Save bar](/img/docs/booth-settings-tab.webp)
+![Booth Settings tab: the section links on the left and the Booth, Photos & sharing, Multi camera, Payments, Booth lock, Import transactions and Deactivate booth sections](/img/docs/booth-settings-tab.webp)
 
 - **One event on a different gateway** (a client who must receive the event's money): in **Events**, open the event, click **Edit**, and pick the gateway under **Payment gateway**. It does not need to be **Active**: leave your usual gateway active for your other booths.
 
