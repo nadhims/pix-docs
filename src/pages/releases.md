@@ -11,7 +11,7 @@ The Pixture Photobooth app updates itself in the background and asks to restart 
 
 Every booth:
 
-- **Cameras in the dashboard**: the dashboard shows each Multi camera camera and whether it is connected. See [Multi Camera](/docs/desktop-app/camera-setup/multi-camera).
+- **Cameras in the dashboard**: the dashboard shows each camera of a Multi camera booth and whether it is connected. See [Multi Camera](/docs/desktop-app/camera-setup/multi-camera).
 
 ## 1.2.77 (18 December 2026, Mac and Windows)
 
