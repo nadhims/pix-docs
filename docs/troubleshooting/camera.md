@@ -108,7 +108,7 @@ Start here when the booth cannot see, control or fire the camera. Problems are o
 
 **Also described as:** "kamera putus sendiri", "camera disconnects after a while", "booth says temporarily unavailable", "it worked this morning".
 
-**Check first:** **Camera Settings > STATUS** and the **CAMERA LOG** under **Show Diagnostics**. The booth retries the camera by itself several times before it shows "Booth Temporarily Unavailable"; from there it needs you.
+**Check first:** **Camera Settings > STATUS** and the **CAMERA LOG** under **Show Diagnostics**. The booth retries the camera by itself several times before it shows "Booth Temporarily Unavailable". From there it needs you. Before Pixture Photobooth 1.2.77 the booth reconnected a camera by itself only once per app start, so a second hiccup later in the day went straight to this message.
 
 **Fix:**
 1. Check the camera is awake and powered. Turn off auto power-off on the body and run it from the mains, not a battery.
