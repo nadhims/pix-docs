@@ -127,9 +127,9 @@ A booth that is offline keeps using the last grade it knew. Saving a grade from 
 
 ## Pix Pro and Event Pass
 
-- Making and changing grades, and giving one to a booth, needs **Pix Pro**. On Pix Starter the page opens with an upgrade prompt.
-- An event can use a grade when the event has an **Event Pass** or the account is on Pix Pro.
-- If Pix Pro ends, booths stop using grades. Your grades and picks are kept, and come back when you are on Pix Pro again.
+- Color grades work on **Pix Pro**, and with an **Event Pass** for 30 days after you buy it. That covers making and changing grades, giving one to a booth or an event, and the booths using them.
+- On Pix Starter you can open the page and try the editor. Saving opens the upgrade prompt.
+- If Pix Pro ends, or the Event Pass time is over, booths stop using grades. Your grades and picks are kept, and come back when you are on Pix Pro or buy an Event Pass again.
 
 ## Good to know
 
