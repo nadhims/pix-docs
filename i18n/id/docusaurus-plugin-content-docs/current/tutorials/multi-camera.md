@@ -39,7 +39,7 @@ Bukan untuk event: Multi camera cuma jalan di booth Kiosk. Kalau kamu cuma mau k
 4. Ganti namanya jadi yang dibaca pelanggan, misalnya "Front" dan "High angle". Klik kotak gambar di satu baris untuk nambah gambarnya. Pakai **+ Add camera** untuk nambah (maksimal 6), panah untuk ngatur urutan, dan switch di tiap baris untuk nyembunyiin sementara.
 5. Klik **Save changes** di bar bawah halaman. Kartu ini butuh minimal dua kamera yang nyala; kalau kurang, muncul "Add at least two cameras."
 
-![Tab Settings booth dengan Booths, tab Settings, switch Multi camera dan Save ditandai](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
+![Tab Settings booth dengan switch Multi camera di bagian Cameras](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
 
 Kamera pertama di daftar jadi kamera utama booth: kamera yang nyala di layar Home dan di awal setiap sesi. Kalau nanti switch utama dimatikan, daftarnya tetap tersimpan.
 

@@ -39,7 +39,7 @@ Not for events: Multi camera runs on Kiosk booths only. If you only want the cam
 4. Rename each one to what customers should read, such as "Front" and "High angle". Click the picture square on a row to add its picture. Use **+ Add camera** for more (up to 6), the arrows to change the order, and the switch on a row to hide one for now.
 5. Click **Save changes** in the bar at the bottom of the page. The card needs at least two cameras switched on: otherwise it says "Add at least two cameras."
 
-![Booth Settings tab with Booths, the Settings tab, the Multi camera switch and Save marked](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
+![Booth Settings tab with the Multi camera switch in the Cameras section](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
 
 The first camera in the list is the booth's default camera: the one that is on at the Home screen and at the start of every session. Turning the main switch off later keeps your list.
 

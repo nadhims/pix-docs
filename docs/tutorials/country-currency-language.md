@@ -72,13 +72,12 @@ Bahasa Indonesia covers the sidebar, the top bar and account menu, the Dashboard
 
 ## Step 5: Give one booth its own currency and time zone
 
-1. Click **Booths** in the sidebar, open the booth and open its **Settings** tab.
-2. Under **Currency**, choose **Different for this booth** and pick the currency.
-3. Click **Save Currency**. The page says "Currency set to" the code, and that existing prices were not converted.
-4. Under **Time zone**, pick the booth's zone instead of **Same as organization**.
-5. Click **Save Time Zone**.
+1. Click **Booths** in the sidebar, open the booth and open its **Settings** tab. Currency and time zone are in the **Booth** section.
+2. Under **Currency**, pick the booth's currency instead of **Same as organization**. Existing prices are not converted.
+3. Under **Time zone**, pick the booth's zone instead of **Same as organization**.
+4. Click **Save changes** in the bar at the bottom of the page.
 
-![Booth Settings tab with Settings, Different for this booth, Save Currency, Time zone and Save Time Zone marked](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
+![Booth section of the booth Settings tab with Currency and Time zone](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
 
 Now open the booth's **Pricing** tab and set its prices in the new currency. Until you do, the booth shows "This booth is in" the currency "but has no" price in it yet, and sessions run free.
 

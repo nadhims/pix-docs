@@ -72,13 +72,12 @@ Bahasa Indonesia mencakup sidebar, bar atas dan menu akun, halaman utama Dashboa
 
 ## Langkah 5: Kasih satu booth mata uang dan zona waktu sendiri {#step-5-give-one-booth-its-own-currency-and-time-zone}
 
-1. Klik **Booths** di sidebar, buka booth-nya dan buka tab **Settings**.
-2. Di **Currency**, pilih **Different for this booth** dan pilih mata uangnya.
-3. Klik **Save Currency**. Halamannya bilang "Currency set to" diikuti kodenya, dan harga yang ada gak dikonversi.
-4. Di **Time zone**, pilih zona booth itu sebagai ganti **Same as organization**.
-5. Klik **Save Time Zone**.
+1. Klik **Booths** di sidebar, buka booth-nya dan buka tab **Settings**. Currency dan Time zone ada di bagian **Booth**.
+2. Di **Currency**, pilih mata uang booth itu sebagai ganti **Same as organization**. Harga yang ada gak dikonversi.
+3. Di **Time zone**, pilih zona booth itu sebagai ganti **Same as organization**.
+4. Klik **Save changes** di bar bawah halaman.
 
-![Tab Settings booth dengan Settings, Different for this booth, Save Currency, Time zone dan Save Time Zone ditandai](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
+![Bagian Booth di tab Settings booth dengan Currency dan Time zone](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
 
 Sekarang buka tab **Pricing** booth itu dan pasang harganya dalam mata uang baru. Selama belum, booth nampilin "This booth is in" mata uang itu "but has no" harga dalam mata uang itu, dan sesinya jalan gratis.
 
