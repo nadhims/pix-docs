@@ -19,12 +19,12 @@ One camera is awake at a time. When the customer chooses another camera, the boo
 
 ## Step 1: Switch It On in the Dashboard
 
-1. Open **Booths**, pick the booth, and go to its **Settings** tab.
+1. Open **Booths**, pick the booth, and go to its **Settings** tab and open the **Cameras** section.
 2. On the **Multi camera** card, turn the switch on. Two cameras appear: **Cam A** and **Cam B**.
 3. Rename them to what the customer should read, such as "Front" and "High angle".
 4. Optional: give each camera a **Picture** (PNG, JPG or WebP, up to 5 MB) that shows the customer what the angle looks like. A camera without a picture shows its letter (A, B, C).
 5. Use **+ Add camera** for more (up to 6), the arrows to change the order, and the switch on a row to hide a camera without removing it.
-6. Click **Save**. The card needs at least two cameras.
+6. Click **Save changes** in the bar at the bottom of the page. The card needs at least two cameras.
 
 Turning the main switch off keeps your list, so you can turn it back on later.
 
@@ -46,6 +46,26 @@ Two bodies of the same model, such as two Canon EOS R50s, show the same name in 
 
 - Tap each row and check the preview shows the right body.
 - Keep each camera on its own USB port. Swapping the cables swaps the angles, so label the cables or the ports.
+
+## Check It From the Dashboard
+
+With Multi camera on and two or more cameras saved, the **Multi camera** card shows **Finish on the booth** and "1 of 3 done". The **Cameras** section in the list shows how many steps are left.
+
+1. **Name your cameras.** This is done when you save the list in Step 1.
+2. **Choose a camera for each name, on the booth.** The card repeats the taps from Step 2 and lists each camera with one of these:
+   - **Connected**: the booth has this camera chosen and it is plugged in and on.
+   - **Not connected**: a camera is chosen, but it is unplugged or switched off.
+   - **Not linked yet**: no camera is chosen for this name. Choose one on the booth.
+
+   Under the list, "Booth last checked in" tells you when the booth last sent this.
+3. **Try one session.** This ticks by itself after a session that took photos on two or more cameras.
+
+Two notices can show instead of the list:
+
+- **Update the booth app to 1.2.78 to see each camera here.** The booth app is older than 1.2.78. Cameras still work on the booth; the dashboard just cannot show them.
+- **Waiting for the booth.** The booth has not checked in yet. It checks in every few minutes while it is on.
+
+If you switch Multi camera off and on again, the checklist starts again.
 
 ## What the Customer Sees
 

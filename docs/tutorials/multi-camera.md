@@ -34,10 +34,10 @@ Not for events: Multi camera runs on Kiosk booths only. If you only want the cam
 ## Step 1: Switch on Multi camera in the dashboard
 
 1. Click **Booths** in the sidebar and open the booth.
-2. Open the **Settings** tab.
+2. Open the **Settings** tab and go to the **Cameras** section.
 3. On the **Multi camera** card ("Guests pick a camera before every shot."), turn the switch on. Two cameras appear: **Cam A** and **Cam B**.
 4. Rename each one to what customers should read, such as "Front" and "High angle". Click the picture square on a row to add its picture. Use **+ Add camera** for more (up to 6), the arrows to change the order, and the switch on a row to hide one for now.
-5. Click **Save**. The card needs at least two cameras switched on: otherwise it says "Add at least two cameras."
+5. Click **Save changes** in the bar at the bottom of the page. The card needs at least two cameras switched on: otherwise it says "Add at least two cameras."
 
 ![Booth Settings tab with Booths, the Settings tab, the Multi camera switch and Save marked](/img/docs/steps/tutorials-multi-camera--dashboard-switch.webp)
 
@@ -67,6 +67,7 @@ A row marked **not connected** means its camera is unplugged or switched off. Th
 ## Check It Worked
 
 - **Camera Settings > CAMERA ANGLES** shows every row with a camera and none marked **not connected**.
+- The **Multi camera** card on the dashboard shows **Connected** next to every camera. See [Check It From the Dashboard](../desktop-app/camera-setup/multi-camera.md#check-it-from-the-dashboard).
 - **Choose your angle** appears before every photo, with your names and pictures.
 - Each card switches the live view to the right camera.
 
