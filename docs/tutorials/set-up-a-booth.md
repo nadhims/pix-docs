@@ -82,7 +82,7 @@ Taking payments at the booth needs a payment gateway under **Settings > Payment 
 2. Under **Photos & sharing**, switch on what the booth should make: **Single photos**, **GIF**, **Live Photo** and **Print**. A bar appears at the bottom; click **Save changes**.
 3. Under **Booth lock > Menu PIN**, enter a PIN of 4 to 8 digits and click **Set PIN**, so customers cannot open the operator menu on the booth. One PIN for every booth goes in **Settings > Security** instead: see [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 
-![Booth Settings tab: the section links, the Booth and Photos & sharing sections, and the Save bar](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
+![Booth Settings tab with one switch changed under Photos & sharing and the Save bar at the bottom: You changed 1 setting, Discard, Save changes](/img/docs/steps/tutorials-set-up-a-booth--booth-settings-tab.webp)
 
 The same tab sets the booth's **Region**, **Currency** and **Time zone** (under **Booth**) and its **Payment gateway** (under **Payments**, **Same as organization** unless this booth needs a different one). Every change there is saved with the one **Save changes** bar.
 

@@ -143,7 +143,7 @@ Selengkapnya soal reader, kotak koin dan uang tunai ada di [Terima Bayaran Kartu
 - **Semua booth:** gak perlu ngapa-ngapain. **Payment gateway** setiap booth bertuliskan **Same as organization**, yaitu gateway yang bertanda **Active**.
 - **Satu booth di gateway lain** (venue atau klien yang harus nerima uang langsung): buka **Booths**, klik **Configure** di booth itu, lalu tab **Settings**. Di **Payments**, atur **Payment gateway** dan klik **Save changes**. Tab yang sama memegang **Currency** booth (di **Booth**); gateway harus bisa narik mata uang itu.
 
-![Tab Settings booth: link bagian, bagian Booth dan Photos & sharing, dan bar Save](/img/docs/booth-settings-tab.webp)
+![Tab Settings booth: link bagian di kiri dan bagian Booth, Photos & sharing, Multi camera, Payments, Booth lock, Import transactions dan Deactivate booth](/img/docs/booth-settings-tab.webp)
 
 - **Satu event di gateway lain** (klien yang harus nerima uang event-nya langsung): di **Events**, buka event-nya, klik **Edit**, dan pilih gateway di **Payment gateway**. Gateway itu gak perlu **Active**: biarkan gateway yang biasa kamu pakai tetap aktif untuk booth lain.
 
