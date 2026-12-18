@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.77 (18 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Canon cameras with External Flash**: with **EXTERNAL FLASH** on, the live view no longer switches back on for a split second after each photo before the photo review. Older Canon cameras, such as the EOS 700D, answered "busy" to that and the booth stopped to reconnect the camera mid-session. See [Camera Settings](/docs/desktop-app/camera-setup/camera-settings).
+- **The booth recovers by itself**: after the booth reconnects a camera that stopped answering, the next time the camera stops answering it reconnects again instead of showing **Booth Temporarily Unavailable** until the app restarts. See [Camera troubleshooting](/docs/troubleshooting/camera).
+- **One camera reconnect at a time**: a camera reconnect no longer starts a second one on top of it, so the camera comes back in about 20 seconds instead of dropping out again.
+
 ## 1.2.76 (18 December 2026, Mac and Windows)
 
 Every booth:
