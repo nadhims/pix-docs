@@ -74,3 +74,4 @@ Tap **Back to Menu** to leave the page. Camera settings only cover the camera it
 - [Multi Camera](./multi-camera.md)
 - [Capture Modes](../session-flow/capture-modes.md)
 - [Troubleshooting](../troubleshooting.md)
+- [Color grades](../../dashboard/pix-design/color-grades.md): one color look for every photo, with a Color grade card and test shot here

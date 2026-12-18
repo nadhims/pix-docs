@@ -179,6 +179,7 @@ const sidebars: SidebarsConfig = {
             'dashboard/pix-design/assigning-templates',
             'dashboard/pix-design/ui-editor',
             'dashboard/pix-design/filters-and-overlays',
+            'dashboard/pix-design/color-grades',
             'dashboard/pix-design/microsite',
             'dashboard/pix-design/queue-display',
             'dashboard/pix-design/pix-ai',

@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.79 (DATE TBD, Mac and Windows)
+
+Every booth:
+
+- **Color grades**: pick a color grade for a booth or an event in the dashboard and every photo comes out with the same look, with the guest's Filter on top. Needs Pix Pro, or an Event Pass for an event. See [Color grades](/docs/dashboard/pix-design/color-grades).
+- **Color grade in Camera Settings**: a **Color grade** card shows the grade in use and has **Edit color grade**. A test shot now shows with the grade, and **Use for Color grades** sends it to the editor.
+- **Color grades on the Menu**: **Menu > Color grades** opens the editor on the booth, with this booth's own test shots and last sessions. Grain, vignette and sharpening need graphics acceleration, and the operator checklist says so when it is off.
+
 ## 1.2.78 (18 December 2026, Mac and Windows)
 
 Every booth:
