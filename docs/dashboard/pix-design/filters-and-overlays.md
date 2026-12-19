@@ -49,8 +49,18 @@ An overlay is a transparent PNG drawn over every frame of a session's animated G
 
 ### Choose where it is used
 
-- **Per booth:** **Booths > booth > Settings**, pick the overlay under **GIF overlay** and click **Save**. Every session GIF from that booth carries it.
-- **Per event:** on the event's **Setup** tab, pick the **Image overlay**. The event's GIFs and videos carry it while the event runs. Free template packs from Pixture bring a matching overlay of their own.
+- **On booths, from here:** **+ Add to booth** on an overlay opens a list of your booths. Tick the booths and click **Save**. A booth that already has its most GIF templates shows **3 of 3** (or **Pix Pro** on Pix Starter) and is skipped.
+- **On one booth:** **Booths > booth > Settings > Photos & sharing**, under **GIF templates**, click **+ Add GIF template** and pick the overlay. The trash button takes one off.
+- **On an event:** on the event's **Setup** tab, open **GIF template** and tick up to 3. The event's GIFs carry them while the event runs, instead of the booth's own. For videos, see [Event Video Modes](../../desktop-app/event-video-modes.md). Free template packs from Pixture bring a matching overlay of their own.
+
+### GIF templates on the photo page
+
+The booth uploads each GIF without a frame. On the guest's photo page, under the GIF, **Pick a frame** shows **Original** and each GIF template. The guest taps one to see it, and the download (and **Download All**) gives the GIF with that frame. With no GIF templates, the page shows the GIF as it is.
+
+- **Pix Pro and Event Pass:** up to 3 GIF templates per booth or event.
+- **Pix Starter:** 1. A booth that drops to Pix Starter keeps its list; guests see only the first one, and the others are marked **Pix Pro**.
+- Only frames with the same shape as the GIF are offered: a portrait GIF does not get landscape frames.
+- Sessions taken before a booth runs Pixture Photobooth 1.2.80 keep the frame they were made with, and have no **Pick a frame**.
 
 Match the orientation to the booth's camera framing: a landscape booth needs a landscape overlay.
 

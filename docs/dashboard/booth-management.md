@@ -89,7 +89,7 @@ The links at the top (on a wide screen, on the left) jump to each section. Chang
 | Section | Controls |
 |---|---|
 | **Booth** | **Name**; **Region** (**No region**, or **+ New** to create one); **Currency** (**Same as organization**, or another currency for this booth, see [Booth Pricing](./booth-pricing.md#currency)); **Time zone** (**Same as organization**, or another zone; promo schedules run on this booth's clock) |
-| **Photos & sharing** | What each session makes and sends to the guest's share page: **Single photos**, **GIF** with its **GIF overlay**, **Live Photo** and **Print**. Marked Pix Pro on Starter |
+| **Photos & sharing** | What each session makes and sends to the guest's share page: **Single photos**, **GIF** with its **GIF templates** (up to 3 frames guests pick from on their photo page, 1 on Pix Starter; see [GIF templates on the photo page](./pix-design/filters-and-overlays.md#gif-templates-on-the-photo-page)), **Live Photo** and **Print**. Marked Pix Pro on Starter |
 | **Cameras** | **Multi camera**: a switch that lets the guest choose the camera before every photo on a booth with two or more cameras, the list of cameras (name, picture, order) and the steps to finish on the booth. Pix Pro. See [Multi Camera](../desktop-app/camera-setup/multi-camera.md) |
 | **Payments** | **Payment gateway**: **Same as organization**, or one gateway from Settings; **Payment PIN** (4 to 8 digits staff enter to mark a session paid): **Set PIN**, **Change**, **Remove** |
 | **Booth lock** | **Menu PIN**, 4 to 8 digits asked before the booth's operator menu opens: **Set PIN**, **Change**, **Disable** |
