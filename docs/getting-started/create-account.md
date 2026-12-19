@@ -7,6 +7,8 @@ tags: [getting-started, account, signup]
 
 # Create Your Account
 
+**Prefer video?** Watch Pixture Academy [Lesson 1: Sign Up and Set Up Pixture in 1 Minute](https://www.youtube.com/watch?v=5oF8WI48XNI&list=PLZTf3mqbG8po).
+
 By the end of this page you have a Pixture account, an organisation named after your business, your first booth, and a dashboard that is waiting for the Pixture Photobooth app to be installed. Signing up takes about five minutes and asks for no card.
 
 ## Before You Start

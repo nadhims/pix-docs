@@ -7,6 +7,8 @@ tags: [tutorials, sharing, share page, microsite, branding]
 
 # Set Up the Share Page
 
+**Prefer video?** Watch Pixture Academy [Lesson 7: Set Up Your Photo Booth Share Page (QR Photo Page and AR Print)](https://www.youtube.com/watch?v=Ie89qhtJYwY&list=PLZTf3mqbG8po).
+
 In this tutorial you will choose which files every session puts on its share page, brand that page with your colours, links and a promo banner, save the design to your booths and check it on your own phone. Allow about 20 minutes.
 
 Every photo session gets its own page on the web. The customer scans the QR code on the booth's Sharing screen, the page opens on their phone, and there they download the print, the single photos, the GIF and the live photo. The look of that page is called the **Microsite** in Pix Design.

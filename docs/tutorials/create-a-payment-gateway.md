@@ -7,6 +7,8 @@ tags: [tutorials, payments, payment-gateway, doku, stripe, qris]
 
 # Create a Payment Gateway
 
+**Prefer video?** Watch Pixture Academy [Lesson 13: Take Payments at Your Photo Booth (Connect a Stripe Payment Gateway)](https://www.youtube.com/watch?v=5NT_9E4i02E&list=PLZTf3mqbG8po).
+
 A payment gateway is the service that sits between your booth and your bank. It shows the QR code or card request, checks that the customer actually paid, tells the booth to unlock the photo session, and settles the money into your business account a day or three later. Pixture never holds the money: it goes from the customer to your own gateway account, and Pixture only asks the gateway whether the payment went through.
 
 In this tutorial you will open a merchant account, collect the keys Pixture needs, connect and activate the gateway, run the test charge and, for Stripe, add the optional webhook and card readers. The Pixture side takes about 30 minutes. The provider's own business check takes anywhere from a day to two weeks, so start with that.

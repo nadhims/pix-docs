@@ -7,6 +7,8 @@ tags: [tutorials, pix-design, filters, lut, booth]
 
 # Add Filters to Your Booth
 
+**Prefer video?** Watch Pixture Academy [Lesson 9: Add Filters to Your Photo Booth (Built-in and Your Own .cube LUT)](https://www.youtube.com/watch?v=Uu3rCfQV1ww&list=PLZTf3mqbG8po).
+
 In this tutorial you will pick the colour filters a booth offers on its Filter screen, upload your own look as a .cube file, and check it before customers see it. Allow about 15 minutes.
 
 A filter is a colour grade the customer picks after the photos are taken. It changes everything they take home: the print, the GIF and the live photo get the same look.

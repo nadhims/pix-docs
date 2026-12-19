@@ -7,6 +7,8 @@ tags: [getting-started, booths, pairing, device]
 
 # Pair Your First Booth
 
+**Prefer video?** Watch Pixture Academy [Lesson 2: Pair Your Photo Booth Computer](https://www.youtube.com/watch?v=yvqoJ7akfyc&list=PLZTf3mqbG8po).
+
 By the end of this page the booth PC is linked to a booth in your dashboard, has downloaded that booth's templates and screen design, and is showing its start screen. The dashboard shows the booth as Online with the computer's name. Pairing takes two minutes.
 
 ## Before You Start
