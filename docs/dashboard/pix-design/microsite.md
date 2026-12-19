@@ -20,7 +20,7 @@ The link looks like `pixture.io/s/…` and is unique per session. It shows:
 - **AR Print**, when the session has a live photo: the customer points their phone at the printed strip and the live photo plays on the print. They can record a clip and share it. See [AR Print](../../tutorials/share-page.md#ar-print).
 - The promo popup, if you turned it on.
 - **Canvas**, when the booth offers [Pix AI](./pix-ai/index.md): one entry above the photos that lists the Pix AI products on that booth. A Pix AI picture shows next to the original, and a [Wiggle](./pix-ai/wiggle.md) shows as a video.
-- The **Motion** video, when **Enable Motion** is on in the booth's [Photos & sharing settings](../booth-management.md#settings).
+- The **Motion** video, when **Motion** is on in the booth's [Photos & sharing settings](../booth-management.md#settings).
 
 If the booth loses its connection mid-session, the QR code still shows and the booth tells the customer their photos will appear at the link once the booth reconnects. The page fills in as the uploads land. See [Public links](../../reference/public-links.md) for the full list of customer-facing links.
 
