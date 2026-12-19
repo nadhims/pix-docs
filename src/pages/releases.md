@@ -7,7 +7,7 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
-## 1.2.80 (Mac and Windows)
+## 1.2.80 (19 December 2026, Mac and Windows)
 
 Every booth:
 
