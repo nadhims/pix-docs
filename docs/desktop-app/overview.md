@@ -30,7 +30,7 @@ The booth app updates itself. The main changes since 1.1.82:
 - **Pix Pro per computer and "Try it without an account".** Pix Pro now lives on the computer, the operator menu shows a plan badge, and a fresh install can run watermarked with built-in frames before it is paired. See [Pix Pro on the Booth](./licence-on-the-booth.md).
 - **Every currency.** Prices show the way the dashboard shows them, in any currency, with a tax label that follows the currency.
 - **An upload queue that survives bad venue internet.** Network failures retry on a short schedule and never count against a photo. See [Offline Mode](./offline-mode.md).
-- **AI portrait print pickup.** A customer who bought an AI portrait on their phone types a pickup code into the booth and takes the print from the tray (available to beta accounts).
+- **Pix AI.** After the photos, the **Make it more** screen sells Pix AI products. A guest with a pickup code types it into the booth and takes the AI print from the tray. See [Pix AI](../dashboard/pix-design/pix-ai/index.md).
 - **Native FFmpeg on Apple Silicon.** Live photo, filter and GIF encoding run natively on Apple Silicon Macs; Rosetta is no longer needed.
 
 ## Requirements

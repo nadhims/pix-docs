@@ -19,7 +19,8 @@ The link looks like `pixture.io/s/…` and is unique per session. It shows:
 - Your logo from **Pix Design > Brand** (see [Brand](./brand.md)), and the header, colours, buttons and links you set here.
 - **AR Print**, when the session has a live photo: the customer points their phone at the printed strip and the live photo plays on the print. They can record a clip and share it. See [AR Print](../../tutorials/share-page.md#ar-print).
 - The promo popup, if you turned it on.
-- On beta accounts with an AI portrait price set, a banner that leads to the AI portrait shop. See [Pix AI (Beta)](./pix-ai.md).
+- **Canvas**, when the booth offers [Pix AI](./pix-ai/index.md): one entry above the photos that lists the Pix AI products on that booth. A Pix AI picture shows next to the original, and a [Wiggle](./pix-ai/wiggle.md) shows as a video.
+- The **Motion** video, when **Enable Motion** is on in the booth's [Photos & sharing settings](../booth-management.md#settings).
 
 If the booth loses its connection mid-session, the QR code still shows and the booth tells the customer their photos will appear at the link once the booth reconnects. The page fills in as the uploads land. See [Public links](../../reference/public-links.md) for the full list of customer-facing links.
 
@@ -68,4 +69,4 @@ Microsite visits are counted in **Marketing Studio > Performance**, and the prom
 - [Sharing on the booth](../../desktop-app/session-flow/sharing.md)
 - [Branding your booth](../../guides/branding-your-booth.md)
 - [Marketing Studio](../marketing-studio.md)
-- [Pix AI (Beta)](./pix-ai.md)
+- [Pix AI](./pix-ai/index.md)

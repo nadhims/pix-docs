@@ -59,7 +59,7 @@ Five steps take a new account to its first photo session. Most operators finish 
 - **Events that run themselves.** Give an event its dates and it is ongoing right away, then ends on its own the day after the last date. Guests pick the booth mode on the start screen, from Photo, Video, 360/Slow-mo, Studio and Decor, and each event can start from a free template pack. See [Events](./dashboard/events.md).
 - **Pix Pro per computer.** Pix Pro lives on the computer, not the booth. Buy an Event Pass, 24 hours of Pix Pro for $5, on the Devices page, or claim the free 3-day trial from the popup in the dashboard. See [Plans & Pricing](./pricing/plans.md).
 - **Online session shop.** Every booth has a link where customers pick a package on their phone, pay, and receive a code the booth accepts even offline. Needs 1.1.101 or newer. See [Sell Sessions Online](./tutorials/sell-sessions-online.md).
-- **AI portraits on the share page.** Customers can buy an AI portrait from their share page, digital or with a print picked up at the booth. Available to beta accounts. See [Pix AI](./dashboard/pix-design/pix-ai.md).
+- **Pix AI.** Paid AI upgrades for your guests' prints: Makeover, Restyle, Relight, Mini Me, Background and Wiggle. Sold on the booth and on the share page, paid by you or the guest. See [Pix AI](./dashboard/pix-design/pix-ai/index.md).
 - **Every currency and country.** Set any timezone and any ISO currency for your organisation, and a different currency per booth if you need it. Needs 1.1.106 or newer.
 
 ## Related

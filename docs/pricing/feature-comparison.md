@@ -37,7 +37,7 @@ Pix Pro is per computer. A computer on an Event Pass has the same features as on
 | **Team members and roles** | Yes | Yes |
 | **Finance Partners and Statements** | No | Yes |
 | **AI connector** | Setup and basic tools | Every tool, including actions |
-| **Pix AI** | Beta accounts, credits, any plan | Beta accounts, credits, any plan |
+| **Pix AI** | Credits, any plan | Credits, any plan |
 
 ## Event Pass or Pix Pro?
 

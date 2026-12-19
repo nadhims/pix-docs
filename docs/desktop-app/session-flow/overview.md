@@ -25,13 +25,15 @@ A photo session is the customer's whole journey through the booth, from the Star
 
 7. **Adjust your photos.** Photo and Decor sessions, when the UI project's Adjust page is on (on by default in new projects). The customer moves, zooms and swaps their photos and taps **Mirror** to flip them all. See [Review and Adjust](./review-and-adjust.md).
 
-8. **AI.** Only on accounts with Pix AI (available to beta accounts). The customer picks an AI style for a portrait.
+8. **AI.** The old AI mode, on booths without a Pix AI product. The customer picks an AI style for a portrait. On a booth with Pix AI, the AI tile runs a normal photo session and the guest picks on **Make it more** instead.
 
 9. **Filter.** Optional. A strip of filter previews; the chosen look goes onto the print, the GIF and the live photo. Turn it on with **Enabled in session flow** on the Filter page. See [Filters](./filters.md).
 
 10. **Decor.** Decor sessions, and after Photo or Studio on a Light project. The customer decorates their print before sharing: draws, types or, on a Light project, adds stickers (24 to pick from, which they can move, turn and resize). On Light, the page has three tabs, **Draw**, **Aa** and **Stickers**, and the Decor page can be switched off. The pens draw. **Aa** is for typing: the customer taps the print, types on the booth's on-screen keyboard (a phone or tablet shows its own keyboard) and picks a font from the row above the note. The colours and the size slider work on the text too. Dragging a text moves it, tapping it again edits it, and its cross removes it. One text holds up to 80 characters on 3 lines, and a note can have several. Which fonts are offered is set in the UI Editor's [Text fonts](../../dashboard/pix-design/ui-editor.md#text-fonts); on an event, in the event's [Decor tab](../../dashboard/events.md#decor). Typing needs Pixture Photobooth 1.2.39 or newer.
 
-11. **Sharing.** The QR code to the share page, the print, the GIF and live photo previews, and extra prints. **Done** or the page timer returns the booth to Home. See [Sharing](./sharing.md).
+11. **Make it more.** On booths with a [Pix AI](../../dashboard/pix-design/pix-ai/index.md) product on. One card per product and **Skip**. The guest picks a product and a look, pays if needed, and sees **Before** and **After**.
+
+12. **Sharing.** The QR code to the share page, the print, the GIF and live photo previews, and extra prints. **Done** or the page timer returns the booth to Home. See [Sharing](./sharing.md).
 
 There is no separate "Thank you" screen. Sharing is the last screen.
 

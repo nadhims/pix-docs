@@ -96,7 +96,7 @@ See [Plans & Pricing](../pricing/plans.md).
 - [Frame Lab](../dashboard/marketing-studio.md): customers design their own frame in the browser and pay per use, at a price you set.
 - Extra prints, print types with their own prices, packages and price per mode. See [Booth Pricing](../dashboard/booth-pricing.md).
 - Promo: discounts and Pay 1 get 1. Online session shop.
-- [Pix AI](../dashboard/pix-design/pix-ai.md) (beta): customers buy an AI portrait of their photo from the share page.
+- [Pix AI](../dashboard/pix-design/pix-ai/index.md): paid AI upgrades for guests' prints (Makeover, Restyle, Relight, Mini Me, Background, Wiggle), on the booth and on the share page.
 
 **Finance**
 - [Profit & Loss](../dashboard/finance.md), costs, paper per sheet, tax and booking fees, free on every plan.

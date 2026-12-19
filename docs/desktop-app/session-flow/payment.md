@@ -64,9 +64,9 @@ The screen starts on the methods you have designed, then moves to a sub-step:
 - **Card.** Waits for a card reader or cash system to report the payment. Outside Indonesia, Stripe Terminal card readers are the usual choice. Packages need a reader that can charge a variable amount.
 - **Payment Success.** Every paid route ends here, including a voucher that covered everything. It dwells 3 seconds by default, and the customer can tap any empty area to continue sooner. A free session skips it.
 
-## AI Portrait Pickup
+## Pix AI Pickup
 
-On accounts with the AI portrait shop (available to beta accounts), a customer who bought a print on the share page gets a 7-character pickup code. They type it into the voucher box on this screen. The booth shows "Printing your portrait. Take it from the tray.", prints the portrait, and returns to Start after about 6 seconds.
+A guest with a Pix AI pickup code types it into the voucher box on this screen. The booth prints the AI picture and returns to Start. The code works on any booth in the account and prints once. See [Pix AI](../../dashboard/pix-design/pix-ai/index.md#print-timing).
 
 ## Timers
 

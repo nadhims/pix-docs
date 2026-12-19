@@ -31,7 +31,7 @@ If your account has events, a switcher at the bottom of the sidebar picks a **wo
 | [Gallery](./gallery.md) | Browse, download and delete what your booths captured |
 | [Health](./health.md) | Which booths are online, their camera, printer and paper, 60 days of history and incidents |
 | [Devices](./billing.md) | The computers running Pix Pro, your subscription, Event Passes and **Add computer** |
-| [Pix Design](./pix-design/overview.md) | Brand, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI (beta) |
+| [Pix Design](./pix-design/overview.md) | Brand, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI |
 | Help | Opens a chat with Lucy, the dashboard assistant |
 | [Settings](./settings.md) | Organization, preferences, members, payment gateway, profile, billing, security and data |
 
