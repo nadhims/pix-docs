@@ -20,6 +20,12 @@ Ada di **Pix Design > Pix AI > Makeover**. Pengaturan per booth sama dengan semu
 
 Maksimal 6 orang per look. **+ Relight** menambahkan [Relight](./relight.md) di gambar yang sama. Default-nya mati, karena di wajah yang kena flash, Relight bisa mengubah warna kulit dan bikin kelihatan lebih tua.
 
+Tamu juga bisa bikin Makeover nanti di share page, lewat **Canvas**.
+
+## Cara setel {#set-it-up}
+
+Di **Looks**, look dikelompokkan per tab. Klik **Choose booths** di setiap look yang mau dijual.
+
 <!-- screenshot: booth Makeover screen with face pictures, tabs and Make my look -->
 
 ## Perlu diketahui {#good-to-know}

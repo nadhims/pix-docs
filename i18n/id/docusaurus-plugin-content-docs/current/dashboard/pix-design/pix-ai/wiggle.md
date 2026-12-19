@@ -18,7 +18,7 @@ Ada di **Pix Design > Pix AI > Wiggle**. Wiggle gak punya look.
 - **Included:** setiap sesi di booth itu dapat Wiggle dengan sendirinya, selama kredit kamu masih ada. Tamu gak perlu ngapa-ngapain.
 - **Guest pays:** tamu membelinya di layar **Make it more** (**Bikin lebih seru**) booth atau di share page. Selalu **Pay first**.
 
-Selama dibuat, share page bilang ke tamu "Your Wiggle will appear with your photos." ("Wiggle kamu akan muncul bersama foto-fotomu.")
+Setelah beli, booth dan Canvas bilang "Your Wiggle will appear with your photos." ("Wiggle kamu akan muncul bersama foto-fotomu.") Selama dibuat, share page nampilin **Making your Wiggle** (**Wiggle sedang dibuat**).
 
 ## Terkait {#related}
 

@@ -60,7 +60,7 @@ Open a booth's row on the product page, change the settings and click **Save**.
 | **Payment** | With **Guest pays**: **Pay first** or **Preview, then pay** (see below). Wiggle and Background are always **Pay first** |
 | **Price** | What the guest pays, in the booth's currency. It can't be 0 |
 | **Also sell it in a package** | The product also shows as an add-on on the booth's payment screen, paid together with the session |
-| **Apply to every print** | Relight and Background only. Every print gets the **Look** you pick here, with no guest choice |
+| **Apply to every print** | Relight and Background only. Every print gets the **Look** you pick here, from the looks this booth offers (see **Choose booths**), with no guest choice |
 | **Print** | **Wait and print with AI** or **Print the original now, AI later**. One choice for every Pix AI product on this booth |
 
 Phone booths offer Pix AI as **Included** only. A booth on an app too old for Pix AI shows "Needs booth app ... or later."
@@ -89,10 +89,10 @@ Every preview costs you 1 credit, bought or not. Use **Preview, then pay** where
 
 Set per booth, under **Print** on any product page.
 
-- **Wait and print with AI.** After payment, the booth waits up to about 60 seconds for the AI print. If it is not ready by then, the booth prints the original and the AI version goes to the share page.
+- **Wait and print with AI.** Once the picture is paid for or Included, the booth waits up to about 60 seconds for the AI print. If it is not ready by then, the booth prints the original and the AI version goes to the share page.
 - **Print the original now, AI later.** The original prints right away. The guest gets a pickup code and prints the AI picture later, at any booth in your account.
 
-The share page always shows both, the original and the AI version.
+The share page always shows both, the original and the AI version. On the share page, the guest can ask for a booth print only when the booth is set to **Print the original now, AI later**.
 
 ## Credits
 

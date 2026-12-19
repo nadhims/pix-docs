@@ -23,7 +23,7 @@ Find it under **Pix Design > Pix AI > Relight**.
 
 | Setting | What it does |
 |---|---|
-| **Look** | The light to copy. Try a few with **Try it** first |
+| **Choose booths** (under **Looks**) | The lights guests pick from. Try a few with **Try it** first |
 | **Background darker** | Darkens the backdrop behind the people. Free, no extra credit |
 | **Subject brighter** | Brightens the people. Free, no extra credit |
 | **Apply to every print** | Every print at this booth gets the **Look** you pick, with no guest choice. Works with **Included** too |

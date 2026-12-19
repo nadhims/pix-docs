@@ -23,7 +23,7 @@ Ada di **Pix Design > Pix AI > Relight**.
 
 | Pengaturan | Fungsinya |
 |---|---|
-| **Look** | Cahaya yang ditiru. Coba beberapa dengan **Try it** dulu |
+| **Choose booths** (di **Looks**) | Cahaya yang bisa dipilih tamu. Coba beberapa dengan **Try it** dulu |
 | **Background darker** | Menggelapkan latar di belakang orangnya. Gratis, gak pakai kredit tambahan |
 | **Subject brighter** | Menerangkan orangnya. Gratis, gak pakai kredit tambahan |
 | **Apply to every print** | Setiap cetakan di booth ini dapat **Look** yang kamu pilih, tanpa tamu memilih. Bisa juga dengan **Included** |

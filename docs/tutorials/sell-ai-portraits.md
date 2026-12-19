@@ -70,7 +70,7 @@ Phone booths offer Pix AI as **Included** only.
 
 In the same row, under **Print** (one choice for all Pix AI products on the booth):
 
-- **Wait and print with AI**: after payment, the booth waits up to about 60 seconds for the AI print. If it is not ready, the booth prints the original and the AI version goes to the share page.
+- **Wait and print with AI**: once the picture is paid for or Included, the booth waits up to about 60 seconds for the AI print. If it is not ready, the booth prints the original and the AI version goes to the share page.
 - **Print the original now, AI later**: the original prints right away and the guest gets a pickup code for the AI print.
 
 Click **Save**.

@@ -20,6 +20,12 @@ Find it under **Pix Design > Pix AI > Makeover**. The settings for each booth ar
 
 Up to 6 people per look. **+ Relight** adds [Relight](./relight.md) in the same picture. It is off by default, because on flash-lit faces it can change skin tone and look older.
 
+Guests can also make a Makeover later on the share page, under **Canvas**.
+
+## Set it up
+
+Under **Looks**, the looks are grouped by tab. Click **Choose booths** on each look you want to sell.
+
 <!-- screenshot: booth Makeover screen with face pictures, tabs and Make my look -->
 
 ## Good to know

@@ -70,7 +70,7 @@ Booth HP cuma nawarin Pix AI sebagai **Included**.
 
 Di baris yang sama, di **Print** (satu pilihan untuk semua produk Pix AI di booth itu):
 
-- **Wait and print with AI**: setelah bayar, booth nunggu cetakan AI sampai sekitar 60 detik. Kalau belum siap, booth nyetak yang asli dan versi AI masuk ke share page.
+- **Wait and print with AI**: setelah dibayar atau kalau Included, booth nunggu cetakan AI sampai sekitar 60 detik. Kalau belum siap, booth nyetak yang asli dan versi AI masuk ke share page.
 - **Print the original now, AI later**: yang asli langsung dicetak dan tamu dapat kode ambil untuk cetakan AI.
 
 Klik **Save**.

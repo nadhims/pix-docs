@@ -18,7 +18,7 @@ Find it under **Pix Design > Pix AI > Wiggle**. Wiggle has no looks.
 - **Included:** every session at the booth gets a Wiggle on its own, while you have credits. The guest does nothing.
 - **Guest pays:** the guest buys it on the booth's **Make it more** screen or on the share page. It is always **Pay first**.
 
-The share page tells the guest "Your Wiggle will appear with your photos" while it is being made.
+After buying, the booth and Canvas say "Your Wiggle will appear with your photos." While it is being made, the share page shows **Making your Wiggle**.
 
 ## Related
 

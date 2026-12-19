@@ -60,7 +60,7 @@ Buka baris booth di halaman produk, ubah pengaturannya lalu klik **Save**.
 | **Payment** | Dengan **Guest pays**: **Pay first** atau **Preview, then pay** (lihat di bawah). Wiggle dan Background selalu **Pay first** |
 | **Price** | Yang dibayar tamu, dalam mata uang booth. Gak boleh 0 |
 | **Also sell it in a package** | Produknya juga muncul sebagai tambahan di layar pembayaran booth, dibayar bareng sesi |
-| **Apply to every print** | Khusus Relight dan Background. Setiap cetakan dapat **Look** yang kamu pilih di sini, tanpa tamu memilih |
+| **Apply to every print** | Khusus Relight dan Background. Setiap cetakan dapat **Look** yang kamu pilih di sini, dari look yang ditawarkan booth ini (lihat **Choose booths**), tanpa tamu memilih |
 | **Print** | **Wait and print with AI** atau **Print the original now, AI later**. Satu pilihan untuk semua produk Pix AI di booth ini |
 
 Booth HP cuma nawarin Pix AI sebagai **Included**. Booth dengan aplikasi yang terlalu lama untuk Pix AI nampilin "Needs booth app ... or later."
@@ -89,10 +89,10 @@ Setiap preview pakai 1 kredit kamu, dibeli atau tidak. Pakai **Preview, then pay
 
 Diatur per booth, di **Print** di halaman produk mana saja.
 
-- **Wait and print with AI.** Setelah bayar, booth nunggu cetakan AI sampai sekitar 60 detik. Kalau belum siap, booth nyetak yang asli dan versi AI masuk ke share page.
+- **Wait and print with AI.** Setelah dibayar atau kalau Included, booth nunggu cetakan AI sampai sekitar 60 detik. Kalau belum siap, booth nyetak yang asli dan versi AI masuk ke share page.
 - **Print the original now, AI later.** Yang asli langsung dicetak. Tamu dapat kode ambil dan nyetak gambar AI-nya nanti, di booth mana saja di akun kamu.
 
-Share page selalu nampilin dua-duanya, yang asli dan versi AI.
+Share page selalu nampilin dua-duanya, yang asli dan versi AI. Di share page, tamu cuma bisa minta cetak di booth kalau booth diatur ke **Print the original now, AI later**.
 
 ## Kredit {#credits}
 
