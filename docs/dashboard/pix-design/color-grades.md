@@ -7,6 +7,8 @@ tags: [dashboard, pix-design, color-grades, pix-pro]
 
 # Color grades
 
+**Prefer video?** Watch Pixture Academy [Lesson 12: Color Grade Your Photo Booth Photos (One Look on Every Photo)](https://www.youtube.com/watch?v=3QcKln_LxNQ&list=PLZTf3mqbG8po).
+
 A color grade is one color look for your photos, like warm skin tones or a soft film feel. You make it once on a real photo from your own camera. After that, every photo the booth takes comes out with the same look, with no touch-up by hand.
 
 The grade goes on each photo's original, as soon as it is taken. Singles, strips, prints, GIFs, the gallery and the share page all carry it. The guest's **Filter** still works and goes on top of the grade. Your frames, stickers and text are never graded.

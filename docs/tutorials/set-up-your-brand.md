@@ -7,6 +7,8 @@ tags: [tutorials, pix-design, brand, white label]
 
 # Set Up Your Brand
 
+**Prefer video?** Watch Pixture Academy [Lesson 6: Set Up Your Photo Booth Brand: Logo, Colors and Fonts](https://www.youtube.com/watch?v=wKYcXBosL5w&list=PLZTf3mqbG8po).
+
 In this tutorial you will set your business's look once in **Pix Design > Brand**: your logo, three colours, a button style and two fonts. After that, new event screens, your booth screen designs and the pages customers open on their phone start in your look. On Pix Pro Yearly you can also switch off the Powered by Pixture footer. Allow about 10 minutes.
 
 ## When to Use It

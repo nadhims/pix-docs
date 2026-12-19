@@ -7,6 +7,8 @@ tags: [dashboard, pix-design, templates, printing]
 
 # Template Editor
 
+**Prefer video?** Watch Pixture Academy [Lesson 5: Fix White Photo Spots in Your Photo Booth Frame](https://www.youtube.com/watch?v=H4S7Yr8-pXw&list=PLZTf3mqbG8po) and [Lesson 11: Photo Booth Templates: Photo Order, Slot Size and Categories](https://www.youtube.com/watch?v=UkAy5UMBkTQ&list=PLZTf3mqbG8po).
+
 A print template is the layout a customer's photos land in: the 4x6" print, the 2x6" strip, the sticker sheet. In Pix Design you build one from a single PNG. Wherever the PNG is transparent, the editor places a photo slot; everything opaque (frames, logos, text) prints on top of the photos. By the end of this page you will have a template project saved and assigned to at least one booth.
 
 ## Before You Start

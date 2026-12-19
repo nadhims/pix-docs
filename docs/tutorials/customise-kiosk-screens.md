@@ -7,6 +7,8 @@ tags: [tutorials, pix-design, ui-editor, booth]
 
 # Customise the Booth Screens
 
+**Prefer video?** Watch Pixture Academy [Lesson 8: Design Your Photo Booth Screens with the Pixture UI Editor](https://www.youtube.com/watch?v=1c1mb_lEsbA&list=PLZTf3mqbG8po).
+
 In this tutorial you will create a UI project in Pix Design, design the Start, Payment, Templates, Capture, Review, Filter and Sharing screens, preview and save the design, and assign it to a booth. Allow about 45 minutes for a first design.
 
 This is for a booth's own screen design (a Kiosk booth). Screens for an event are designed on the event page instead: see [Design an Event Start Screen](./event-start-screen.md).
