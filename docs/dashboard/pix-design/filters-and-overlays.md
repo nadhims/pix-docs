@@ -49,7 +49,7 @@ An overlay is a transparent PNG drawn over every frame of a session's animated G
 
 ### Choose where it is used
 
-- **On booths, from here:** **+ Add to booth** on an overlay opens a list of your booths. Tick the booths and click **Save**. A booth that already has its most GIF templates shows **3 of 3** (or **Pix Pro** on Pix Starter) and is skipped.
+- **On booths, from here:** **+ Add to booth** on an overlay opens a list of your booths. Tick the booths and click **Save**. A booth that already has 3 GIF templates shows **3 of 3** and is skipped. A booth on Pix Starter has one, so ticking it swaps that one.
 - **On one booth:** **Booths > booth > Settings > Photos & sharing**, under **GIF templates**, click **+ Add GIF template** and pick the overlay. The trash button takes one off.
 - **On an event:** on the event's **Setup** tab, open **GIF template** and tick up to 3. The event's GIFs carry them while the event runs, instead of the booth's own. For videos, see [Event Video Modes](../../desktop-app/event-video-modes.md). Free template packs from Pixture bring a matching overlay of their own.
 
