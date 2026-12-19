@@ -10,6 +10,7 @@ const sidebars: SidebarsConfig = {
       label: 'Getting Started',
       link: {type: 'doc', id: 'getting-started/overview'},
       items: [
+        'getting-started/pixture-academy',
         'getting-started/how-pixture-works',
         'getting-started/create-account',
         'getting-started/choose-plan',
@@ -17,7 +18,6 @@ const sidebars: SidebarsConfig = {
         'getting-started/pair-your-first-booth',
         'getting-started/access-dashboard',
         'getting-started/your-first-session',
-        'getting-started/video-walkthrough',
       ],
     },
     {

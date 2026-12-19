@@ -20,7 +20,7 @@ New to words like booth, template, UI project or microsite? Read [How Pixture Wo
 5. [Know your way around the dashboard](./access-dashboard.md). A short tour of the sidebar, so you know where prices, templates, health and devices live.
 6. [Run your first photo session](./your-first-session.md). Walk through the customer flow once, then find the photos in the Gallery.
 
-Prefer to watch? The [video walkthrough](./video-walkthrough.md) covers the same ground in about fifteen minutes, with chapter links.
+Prefer to watch? [Pixture Academy](./pixture-academy.md) is a free video course: short lessons that show each step in the real dashboard and booth app.
 
 ## What You Need
 

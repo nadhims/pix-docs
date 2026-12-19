@@ -7,6 +7,8 @@ tags: [tutorials, pix-design, templates, print]
 
 # Design a Print Template
 
+**Prefer video?** Watch Pixture Academy [Lesson 4: Upload Your Own Photo Booth Frame](https://www.youtube.com/watch?v=gR9yL03DGMM&list=PLZTf3mqbG8po).
+
 In this tutorial you will prepare a template PNG in your own design tool, turn it into a template project in Pix Design, check the photo slots the editor finds, and put the template on a booth. You will also learn the one trick that saves the most time: a loud green photo box that **Remove BG** clears in a single click. Allow about 20 minutes, plus your design time.
 
 ## When to Use It

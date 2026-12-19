@@ -7,6 +7,8 @@ tags: [tutorials, dashboard, revenue, kiosk, event, overview]
 
 # Read Your Dashboard
 
+**Prefer video?** Watch Pixture Academy [Lesson 3: Explore a Sample Photo Booth Business](https://www.youtube.com/watch?v=jz54lDqZn9I&list=PLZTf3mqbG8po).
+
 In this tutorial you will pick the workspace that shows the money you care about, set the period, and read every card on the **Dashboard**: revenue, sessions, completion, the busiest day, prints, vouchers, your most used templates and your best booths. Allow about 10 minutes.
 
 **Dashboard** is the first page after you log in at pixture.io. It counts what your paired booths upload, so it fills up as photo sessions arrive.

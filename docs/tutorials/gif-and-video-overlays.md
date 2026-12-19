@@ -7,6 +7,8 @@ tags: [tutorials, pix-design, overlays, gif, video]
 
 # Add GIF and Video Overlays
 
+**Prefer video?** Watch Pixture Academy [Lesson 10: Add Your Logo to Photo Booth GIFs (GIF Templates)](https://www.youtube.com/watch?v=ZEyZMPnuHbY&list=PLZTf3mqbG8po).
+
 In this tutorial you will design a transparent frame (an overlay), add it to Pix Design, and put it on the animated GIFs of a booth, or on the GIFs, videos and 360/Slow-mo clips of an event. Allow about 15 minutes, plus your design time.
 
 An overlay is a see-through PNG drawn over every frame of the GIF or video. Use it for a logo in the corner, the event name and date, or a decorative border. The print has its own design: see [Design a Print Template](./design-a-print-template.md).
