@@ -25,7 +25,7 @@ Guests buy Pix AI in two places:
 - **On the booth**, on the **Make it more** screen after the photos, right before Sharing.
 - **On the share page**, through **Canvas**, an entry above the guest's photos that lists the products on that booth.
 
-Pix AI replaces the old AI styles and the AI portrait shop. Your old AI styles are now Restyle looks, and a booth's AI portrait price carries over as its Restyle price. Booths on an older app keep the old AI portrait shop until they update.
+Pix AI replaces the old AI styles and the AI portrait shop. Your old AI styles are now Restyle looks, and a booth's AI portrait price carries over as its Restyle price. A booth that had AI styles but no portrait price starts with Restyle as **Included**: you pay 1 credit per picture. Check it under **Pix AI > Restyle**. Booths on an older app keep the old AI portrait shop until they update.
 
 :::note Motion is not Pix AI
 Motion, a free clip with stars around the people, is a booth setting and uses no credits. See [Booth settings](../../booth-management.md#settings).
@@ -69,7 +69,7 @@ Phone booths offer Pix AI as **Included** only. A booth on an app too old for Pi
 
 ### Included
 
-The guest still chooses: a look, or **Skip**. They pay nothing, and you pay 1 credit per picture. With **Apply to every print**, Relight and Background go on every print with no choice. Wiggle as Included is made for every session on its own.
+The guest still chooses: a look, or **Skip**. They pay nothing, and you pay 1 credit per picture. With **Apply to every print**, Relight and Background go on every print with no choice. Wiggle as Included is made for every session on its own, while you have credits.
 
 ### Pay first
 
@@ -79,7 +79,7 @@ The default for **Guest pays**. The guest sees a sample before and after, pays, 
 
 The guest sees their own result first, small and with a watermark. Paying unlocks the same picture in full, for the print and the share page. It is not made a second time.
 
-You pay 1 credit for every preview, also when the guest does not buy. To switch it on, tick **I pay 1 credit for every preview, even when the guest doesn't buy**. On the share page, a session gets up to 3 previews. The product page shows **Previews**, **Bought**, **Credits used** and **Earned** for the last days, so you can see if previews pay off.
+You pay 1 credit for every preview, also when the guest does not buy. To switch it on, tick **I pay 1 credit for every preview, even when the guest doesn't buy**. On the share page, a session gets up to 3 previews. The product page shows **Previews**, **Bought**, **Credits used** and **Earned** for the last 30 days, so you can see if previews pay off.
 
 :::caution Previews use your credits
 Every preview costs you 1 credit, bought or not. Use **Preview, then pay** where guests buy often, and **Pay first** where they mostly look.
@@ -103,8 +103,9 @@ Every product costs you 1 credit per picture, whoever pays:
 - **Try it** on a product page: 1 credit.
 - Wiggle: 1 credit per session.
 - Background with the **Free** or **Green screen** cutout: no credit per print. Making a background costs 1 credit, once.
+- Background with **Precise**: 1 credit per print.
 
-Credits are shared by every booth in your account. Open **Devices** and click **Manage credits** on the **Pix AI credits** card, or click **Buy credits** on a Pix AI page.
+Credits are shared by every booth in your account. Open **Devices** and click **Manage credits** on the **Pix AI credits** card. When you run out, a Pix AI page shows **Buy credits**.
 
 ![Pix AI credits page with Credits left, Buy more, cost per image, How you pay and credit packs](/img/docs/licenses-ai-credits.webp)
 
@@ -123,7 +124,7 @@ Each picture is made once. If a guest does not like the result, Pix AI does not 
 Sometimes the AI can't make a picture. Then:
 
 - Your credit comes back on its own.
-- A guest who paid gets a voucher for the amount they paid, shown on the booth screen or on the share page. They use it at the booth.
+- A guest who paid gets a voucher for the Pix AI price they paid, shown on the booth screen or on the share page. They use it at the booth.
 - If a voucher can't be made, the guest is asked to see the booth staff.
 
 ## Related

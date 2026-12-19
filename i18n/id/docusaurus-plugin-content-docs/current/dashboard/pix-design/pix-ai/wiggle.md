@@ -15,10 +15,10 @@ Ada di **Pix Design > Pix AI > Wiggle**. Wiggle gak punya look.
 
 ## Siapa yang bayar {#who-pays}
 
-- **Included:** setiap sesi di booth itu dapat Wiggle dengan sendirinya. Tamu gak perlu ngapa-ngapain.
-- **Guest pays:** tamu membelinya di layar **Make it more** booth atau di share page. Selalu **Pay first**.
+- **Included:** setiap sesi di booth itu dapat Wiggle dengan sendirinya, selama kredit kamu masih ada. Tamu gak perlu ngapa-ngapain.
+- **Guest pays:** tamu membelinya di layar **Make it more** (**Bikin lebih seru**) booth atau di share page. Selalu **Pay first**.
 
-Selama dibuat, share page bilang ke tamu "Your Wiggle will appear with your photos".
+Selama dibuat, share page bilang ke tamu "Your Wiggle will appear with your photos." ("Wiggle kamu akan muncul bersama foto-fotomu.")
 
 ## Terkait {#related}
 

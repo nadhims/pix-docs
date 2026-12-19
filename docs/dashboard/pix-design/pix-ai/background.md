@@ -34,9 +34,9 @@ The cutout separates the people from the backdrop. Choose it per booth, under **
 |---|---|---|
 | **Free** (default) | Made on the booth | None |
 | **Green screen** | For booths with a green backdrop. The cleanest edges, even on hair. Green clothes turn see-through, so ask guests not to wear green | None |
-| **Precise** | Adds AI depth to the free cutout. Clean on patterned walls and side curtains | 1 credit per photo |
+| **Precise** | Adds AI depth to the free cutout. Clean on patterned walls and side curtains | 1 credit per print |
 
-Click **Preview the cutout** to see it on the booth's recent sessions before you save. A Precise preview costs 1 credit per photo.
+Click **Preview the cutout** to see it on the booth's recent sessions before you save. A Precise preview costs 1 credit per cutout.
 
 ## Good to know
 

@@ -24,7 +24,7 @@ In this tutorial you will buy credits, switch on one Pix AI product for a booth,
 
 ## Before You Start
 
-- **A booth with Pix Pro or an Event Pass.** Booths that print with a watermark don't offer Pix AI.
+- **A booth with Pix Pro, an Event Pass or the free trial.** Booths that print with a watermark don't offer Pix AI.
 - **The newest Pixture Photobooth** on the booth. The product page tells you when a booth's app is too old.
 - **A payment gateway, connected and Active**, that charges in the booth's currency, if guests pay (**Settings > Payment Gateway**). Included products need no gateway.
 - **Payment on this booth** on, if you want guests to collect AI prints with a pickup code.
@@ -84,8 +84,8 @@ Click **Save**.
 
 ## Step 6: See the Sales
 
-- **Transactions** lists each Pix AI sale, and the **Dashboard** revenue includes them.
-- With **Preview, then pay**, the product page shows **Previews**, **Bought**, **Credits used** and **Earned** for the last days.
+- **Transactions** lists each Pix AI sale as its own row; a package sale is part of the session's payment. The **Dashboard** revenue includes them.
+- With **Preview, then pay**, the product page shows **Previews**, **Bought**, **Credits used** and **Earned** for the last 30 days.
 - The **Pix AI credits** card on **Devices** shows the credits left.
 
 ## Check It Worked
@@ -108,7 +108,7 @@ Click **Save**.
 | No **Make it more** screen | The product is off for the booth, no look is on that booth, no credits left, or the booth app is too old | Go through Steps 1 to 3; update the booth app |
 | Makeover is missing for one session | The booth found no face in the photo (backs to the camera, masks, tiny faces) | Nothing to fix. The other products still show |
 | **Try it** says there are no sessions | The booth's sessions come from an app too old for Pix AI | Update the booth app and run a new session |
-| The guest paid but the picture failed | The AI could not make it | Your credit comes back on its own. The guest gets a voucher for the amount they paid, on the booth screen or the share page. If no voucher can be made, they are asked to see the booth staff |
+| The guest paid but the picture failed | The AI could not make it | Your credit comes back on its own. The guest gets a voucher for the Pix AI price they paid, on the booth screen or the share page. If no voucher can be made, they are asked to see the booth staff |
 | The booth refuses the pickup code | The picture is not ready yet, the code was already used, or the booth has **Payment on this booth** off | Wait a minute and try again; switch payment on |
 | A Background from the share page can't be printed | Free and Green screen Backgrounds bought on the share page are download only | Use the **Precise** cutout if guests need a print |
 | The old AI mode tile now runs as a photo session | On a booth with Pix AI, the AI tile runs a normal photo session at the Photo price, then **Make it more** | Nothing to fix. Guests pick their Pix AI product on **Make it more** |

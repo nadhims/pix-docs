@@ -25,7 +25,7 @@ A photo session is the customer's whole journey through the booth, from the Star
 
 7. **Adjust your photos.** Photo and Decor sessions, when the UI project's Adjust page is on (on by default in new projects). The customer moves, zooms and swaps their photos and taps **Mirror** to flip them all. See [Review and Adjust](./review-and-adjust.md).
 
-8. **AI.** The old AI mode, on booths without a Pix AI product. The customer picks an AI style for a portrait. On a booth with Pix AI, the AI tile runs a normal photo session and the guest picks on **Make it more** instead.
+8. **AI.** The old AI mode (beta), on booths without a Pix AI product. The customer picks an AI style for a portrait. On a booth with Pix AI, the AI tile runs a normal photo session and the guest picks on **Make it more** instead.
 
 9. **Filter.** Optional. A strip of filter previews; the chosen look goes onto the print, the GIF and the live photo. Turn it on with **Enabled in session flow** on the Filter page. See [Filters](./filters.md).
 

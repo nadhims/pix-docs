@@ -14,7 +14,7 @@ Ada di **Pix Design > Pix AI > Background**.
 :::tip
 Best with a plain backdrop. A green screen gives the cleanest edges. Patterned walls and curtains can leave bits behind.
 
-Paling bagus dengan latar polos. Green screen memberi tepi paling rapi. Dinding bermotif dan tirai bisa menyisakan bagian kecil.
+Paling bagus dengan latar polos. Green screen memberi tepi paling bersih. Dinding bermotif dan tirai bisa menyisakan potongan.
 :::
 
 Background gak bisa dipakai di booth yang motret dari atas atau nampilin ruangan yang luas. Jangan nyalakan di sana.
@@ -36,9 +36,9 @@ Cutout memisahkan orang dari latarnya. Pilih per booth, di **Cutout** di baris b
 |---|---|---|
 | **Free** (default) | Dibuat di booth | Gak pakai |
 | **Green screen** | Untuk booth dengan latar hijau. Tepi paling bersih, sampai ke rambut. Baju hijau jadi tembus pandang, jadi minta tamu gak pakai baju hijau | Gak pakai |
-| **Precise** | Menambahkan kedalaman AI ke cutout gratis. Bersih di dinding bermotif dan tirai samping | 1 kredit per foto |
+| **Precise** | Menambahkan kedalaman AI ke cutout gratis. Bersih di dinding bermotif dan tirai samping | 1 kredit per cetakan |
 
-Klik **Preview the cutout** untuk lihat hasilnya di sesi terbaru booth itu sebelum disimpan. Preview Precise pakai 1 kredit per foto.
+Klik **Preview the cutout** untuk lihat hasilnya di sesi terbaru booth itu sebelum disimpan. Preview Precise pakai 1 kredit per cutout.
 
 ## Perlu diketahui {#good-to-know}
 

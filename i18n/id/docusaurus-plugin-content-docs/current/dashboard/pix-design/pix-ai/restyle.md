@@ -11,11 +11,11 @@ Restyle menggambar orang-orang di foto tamu dalam gaya seni, misalnya anime atau
 
 Restyle mengubah orangnya. Untuk latar baru, pakai [Background](./background.md).
 
-Ada di **Pix Design > Pix AI > Restyle**. Gaya AI lama kamu ada di sini sebagai look Restyle, dan harga potret AI lama di setiap booth sekarang jadi harga Restyle-nya.
+Ada di **Pix Design > Pix AI > Restyle**. Gaya AI lama kamu ada di sini sebagai look Restyle, dan harga potret AI lama di setiap booth sekarang jadi harga Restyle-nya. Booth yang punya gaya AI tapi belum punya harga potret mulai dengan Restyle sebagai **Included**: kamu bayar 1 kredit per gambar. Cek di **Pix AI > Restyle**.
 
 ## Yang dilakukan tamu {#what-the-guest-does}
 
-1. Di **Make it more**, tamu tap **Restyle**.
+1. Di **Make it more** (**Bikin lebih seru**), tamu tap **Restyle**.
 2. Mereka pilih satu look dari grid.
 3. Mereka bayar, atau lihat preview dulu, tergantung pengaturan **Payment** booth itu. Lalu booth membuat gambarnya.
 

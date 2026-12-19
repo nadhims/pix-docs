@@ -17,14 +17,14 @@ Di tutorial ini kamu beli kredit, nyalakan satu produk Pix AI untuk satu booth, 
 
 ### Yang Dilihat Tamu {#what-the-guest-sees}
 
-- **Di booth.** Setelah foto, layar **Make it more** (**Bikin lebih seru** kalau booth pakai Bahasa Indonesia) nampilin satu kartu per produk di booth itu, plus **Skip**. Tamu pilih produk dan look, bayar kalau perlu, lalu nunggu sekitar semenit selama booth nampilin "Making your picture". Hasilnya nampilin **Before** dan **After**. Lalu booth lanjut ke Sharing.
+- **Di booth.** Setelah foto, layar **Make it more** (**Bikin lebih seru** kalau booth pakai Bahasa Indonesia) nampilin satu kartu per produk di booth itu, plus **Skip**. Tamu pilih produk dan look, bayar kalau perlu, lalu nunggu sekitar semenit selama booth nampilin "Making your picture" ("Sedang membuat fotomu"). Hasilnya nampilin **Before** dan **After**. Lalu booth lanjut ke Sharing.
 - **Di share page.** **Canvas** ada di atas foto tamu, dengan produk yang sama. Tamu bisa beli di sana berjam-jam kemudian, walaupun booth-nya mati.
 
 <!-- SHOT-NEEDED: booth: Make it more screen with the product cards and Skip -->
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Booth dengan Pix Pro atau Event Pass.** Booth yang nyetak dengan watermark gak nawarin Pix AI.
+- **Booth dengan Pix Pro, Event Pass atau free trial.** Booth yang nyetak dengan watermark gak nawarin Pix AI.
 - **Pixture Photobooth versi terbaru** di booth. Halaman produk ngasih tahu kalau aplikasi booth terlalu lama.
 - **Payment gateway yang tersambung dan Active**, yang bisa narik mata uang booth, kalau tamu yang bayar (**Settings > Payment Gateway**). Produk Included gak butuh gateway.
 - **Payment on this booth** nyala, kalau kamu mau tamu ambil cetakan AI pakai kode ambil.
@@ -84,8 +84,8 @@ Klik **Save**.
 
 ## Langkah 6: Lihat Penjualannya {#step-6-see-the-sales}
 
-- **Transactions** nampilin setiap penjualan Pix AI, dan pendapatan di **Dashboard** ikut menghitungnya.
-- Dengan **Preview, then pay**, halaman produk nampilin **Previews**, **Bought**, **Credits used** dan **Earned** untuk beberapa hari terakhir.
+- **Transactions** nampilin setiap penjualan Pix AI sebagai baris sendiri; penjualan lewat paket jadi bagian dari pembayaran sesi. Pendapatan di **Dashboard** ikut menghitungnya.
+- Dengan **Preview, then pay**, halaman produk nampilin **Previews**, **Bought**, **Credits used** dan **Earned** untuk 30 hari terakhir.
 - Kartu **Pix AI credits** di **Perangkat** nampilin sisa kredit.
 
 ## Cek Hasilnya {#check-it-worked}
@@ -108,7 +108,7 @@ Klik **Save**.
 | Gak ada layar **Make it more** | Produknya mati untuk booth itu, gak ada look di booth itu, kredit habis, atau aplikasi booth terlalu lama | Cek Langkah 1 sampai 3; update aplikasi booth |
 | Makeover gak muncul di satu sesi | Booth gak nemu wajah di foto (membelakangi kamera, pakai masker, wajah terlalu kecil) | Gak perlu diapa-apain. Produk lain tetap muncul |
 | **Try it** bilang belum ada sesi | Sesi booth berasal dari aplikasi yang terlalu lama untuk Pix AI | Update aplikasi booth dan jalankan sesi baru |
-| Tamu sudah bayar tapi gambarnya gagal | AI gak bisa membuatnya | Kredit kamu balik sendiri. Tamu dapat voucher senilai yang dibayar, di layar booth atau di share page. Kalau voucher gak bisa dibuat, tamu diminta tanya petugas booth |
+| Tamu sudah bayar tapi gambarnya gagal | AI gak bisa membuatnya | Kredit kamu balik sendiri. Tamu dapat voucher senilai harga Pix AI yang dibayar, di layar booth atau di share page. Kalau voucher gak bisa dibuat, tamu diminta tanya petugas booth |
 | Booth nolak kode ambil | Gambarnya belum siap, kodenya sudah dipakai, atau **Payment on this booth** mati | Tunggu semenit lalu coba lagi; nyalakan pembayaran |
 | Background dari share page gak bisa dicetak | Background dengan cutout Free dan Green screen yang dibeli di share page cuma bisa diunduh | Pakai cutout **Precise** kalau tamu butuh cetakan |
 | Tombol mode AI lama sekarang jadi sesi foto | Di booth dengan Pix AI, tombol AI menjalankan sesi foto biasa dengan harga Photo, lalu **Make it more** | Gak perlu diapa-apain. Tamu pilih produk Pix AI di **Make it more** |

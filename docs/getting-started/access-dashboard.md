@@ -43,7 +43,7 @@ If your account has events, the bottom of the sidebar has a switcher between **P
 
 ## The Small Controls
 
-- **Account menu.** Your avatar initials at the top right of the top bar, next to a **Docs** link and the bell. Click it for your email and role, **Settings**, **Affiliate program**, **Language** and **Log out**. Beta accounts also see their Pix AI credits here.
+- **Account menu.** Your avatar initials at the top right of the top bar, next to a **Docs** link and the bell. Click it for your email and role, **Settings**, **Affiliate program**, **Language** and **Log out**. It also shows your Pix AI credits.
 
   ![The account menu opened from the avatar at the top right, with Settings, Affiliate program, Language and Log out](/img/docs/account-menu.webp)
 

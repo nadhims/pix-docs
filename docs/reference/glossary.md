@@ -13,7 +13,7 @@ Terms used in Pixture, explained for photobooth operators, A to Z. New to Pixtur
 
 An extra photo session a customer adds to a package at the Payment screen, priced under **Additional session price** on the booth's Pricing tab.
 
-### AI portrait pickup code
+### Pickup code (Pix AI)
 
 A code a guest receives to print a Pix AI picture later, after buying it with a print on the share page or at a booth set to **Print the original now, AI later**. Typed into the voucher box on the Payment screen of any booth in the account, it prints the picture once.
 

@@ -47,7 +47,7 @@ A sale is Event money when it belongs to an event or comes from a booth set up f
 
 - a photo session started for an event,
 - anything sold on a booth that is an event booth,
-- an extra print or AI portrait sold for one of those sessions.
+- an extra print, AI portrait or Pix AI sale for one of those sessions.
 
 Everything else is Kiosk money, including sales taken at the counter. Booth revenue on the Kiosk dashboard no longer includes event money. If you ran events on a Kiosk booth before, your Kiosk numbers will look lower than they used to, and the Event dashboard shows the difference.
 

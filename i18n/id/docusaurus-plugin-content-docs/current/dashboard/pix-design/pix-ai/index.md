@@ -23,9 +23,9 @@ Pix AI bekerja di seluruh cetakan, layout apa saja dari 1 sampai 9 foto. Frame, 
 Tamu beli Pix AI di dua tempat:
 
 - **Di booth**, di layar **Make it more** (**Bikin lebih seru** kalau booth pakai Bahasa Indonesia) setelah foto, tepat sebelum Sharing.
-- **Di share page**, lewat **Canvas**, satu pintu masuk di atas foto tamu yang berisi produk di booth itu.
+- **Di share page**, lewat **Canvas**, satu tombol di atas foto tamu yang berisi produk di booth itu.
 
-Pix AI menggantikan gaya AI lama dan toko potret AI. Gaya AI lama kamu sekarang jadi look Restyle, dan harga potret AI di sebuah booth jadi harga Restyle-nya. Booth dengan aplikasi lama tetap pakai toko potret AI lama sampai di-update.
+Pix AI menggantikan gaya AI lama dan toko potret AI. Gaya AI lama kamu sekarang jadi look Restyle, dan harga potret AI di sebuah booth jadi harga Restyle-nya. Booth yang punya gaya AI tapi belum punya harga potret mulai dengan Restyle sebagai **Included**: kamu bayar 1 kredit per gambar. Cek di **Pix AI > Restyle**. Booth dengan aplikasi lama tetap pakai toko potret AI lama sampai di-update.
 
 :::note Motion bukan Pix AI
 Motion, klip gratis dengan bintang di sekitar orang-orangnya, adalah pengaturan booth dan gak pakai kredit. Lihat [pengaturan booth](../../booth-management.md#settings).
@@ -69,7 +69,7 @@ Booth HP cuma nawarin Pix AI sebagai **Included**. Booth dengan aplikasi yang te
 
 ### Included {#included}
 
-Tamu tetap memilih: satu look, atau **Skip**. Mereka gak bayar, dan kamu bayar 1 kredit per gambar. Dengan **Apply to every print**, Relight dan Background dipasang di setiap cetakan tanpa pilihan. Wiggle yang Included dibuat untuk setiap sesi dengan sendirinya.
+Tamu tetap memilih: satu look, atau **Skip**. Mereka gak bayar, dan kamu bayar 1 kredit per gambar. Dengan **Apply to every print**, Relight dan Background dipasang di setiap cetakan tanpa pilihan. Wiggle yang Included dibuat untuk setiap sesi dengan sendirinya, selama kredit kamu masih ada.
 
 ### Pay first {#pay-first}
 
@@ -79,7 +79,7 @@ Default untuk **Guest pays**. Tamu lihat contoh before dan after, bayar, lalu da
 
 Tamu lihat hasilnya sendiri dulu, kecil dan ber-watermark. Setelah bayar, gambar yang sama terbuka penuh, untuk cetakan dan share page. Gambarnya gak dibuat dua kali.
 
-Kamu bayar 1 kredit untuk setiap preview, juga kalau tamu gak beli. Untuk menyalakannya, centang **I pay 1 credit for every preview, even when the guest doesn't buy**. Di share page, satu sesi dapat maksimal 3 preview. Halaman produk nampilin **Previews**, **Bought**, **Credits used** dan **Earned** untuk beberapa hari terakhir, jadi kamu bisa lihat apakah preview-nya menguntungkan.
+Kamu bayar 1 kredit untuk setiap preview, juga kalau tamu gak beli. Untuk menyalakannya, centang **I pay 1 credit for every preview, even when the guest doesn't buy**. Di share page, satu sesi dapat maksimal 3 preview. Halaman produk nampilin **Previews**, **Bought**, **Credits used** dan **Earned** untuk 30 hari terakhir, jadi kamu bisa lihat apakah preview-nya menguntungkan.
 
 :::caution Preview pakai kredit kamu
 Setiap preview pakai 1 kredit kamu, dibeli atau tidak. Pakai **Preview, then pay** di tempat yang tamunya sering beli, dan **Pay first** di tempat yang tamunya kebanyakan cuma lihat.
@@ -103,8 +103,9 @@ Setiap produk pakai 1 kredit kamu per gambar, siapa pun yang bayar:
 - **Try it** di halaman produk: 1 kredit.
 - Wiggle: 1 kredit per sesi.
 - Background dengan cutout **Free** atau **Green screen**: gak pakai kredit per cetakan. Membuat background pakai 1 kredit, sekali saja.
+- Background dengan **Precise**: 1 kredit per cetakan.
 
-Kredit dipakai bareng oleh semua booth di akun kamu. Buka **Perangkat** dan klik **Manage credits** di kartu **Pix AI credits**, atau klik **Buy credits** di halaman Pix AI.
+Kredit dipakai bareng oleh semua booth di akun kamu. Buka **Perangkat** dan klik **Manage credits** di kartu **Pix AI credits**. Kalau kredit habis, halaman Pix AI nampilin **Buy credits**.
 
 ![Halaman Pix AI credits dengan Credits left, Buy more, cost per image, How you pay dan paket kredit](/img/docs/licenses-ai-credits.webp)
 
@@ -123,7 +124,7 @@ Setiap gambar dibuat sekali. Kalau tamu gak suka hasilnya, Pix AI gak membuatnya
 Kadang AI gak bisa membuat gambarnya. Kalau begitu:
 
 - Kredit kamu balik dengan sendirinya.
-- Tamu yang sudah bayar dapat voucher senilai yang dibayar, ditampilkan di layar booth atau di share page. Mereka pakai voucher itu di booth.
+- Tamu yang sudah bayar dapat voucher senilai harga Pix AI yang dibayar, ditampilkan di layar booth atau di share page. Mereka pakai voucher itu di booth.
 - Kalau voucher gak bisa dibuat, tamu diminta tanya petugas booth.
 
 ## Terkait {#related}

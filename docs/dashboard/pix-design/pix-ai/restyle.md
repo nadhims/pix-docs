@@ -11,7 +11,7 @@ Restyle draws the people in the guest's photos in an art style, like anime or a 
 
 Restyle changes the people. For a new backdrop, use [Background](./background.md).
 
-Find it under **Pix Design > Pix AI > Restyle**. Your old AI styles are here as Restyle looks, and each booth's old AI portrait price is now its Restyle price.
+Find it under **Pix Design > Pix AI > Restyle**. Your old AI styles are here as Restyle looks, and each booth's old AI portrait price is now its Restyle price. A booth that had AI styles but no portrait price starts with Restyle as **Included**: you pay 1 credit per picture. Check it under **Pix AI > Restyle**.
 
 ## What the guest does
 

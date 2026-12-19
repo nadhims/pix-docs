@@ -154,7 +154,7 @@ Everything about an event is set on its event page: **Events**, then open the ev
 | 360/Slow-mo settings and overlays | **360/Slow-mo** tab |
 | A photographer who shoots each group | **Photographer** tab |
 | Carrying the booth to guests | **Mingle** tab |
-| AI styles (Pix AI beta) | **AI** tab |
+| AI mode (beta): the Restyle looks guests pick from | **AI** tab |
 | The note template | **Decor** tab |
 | The fonts guests can type their note with | **Decor** tab > **Text fonts** |
 | What guests get: prints, GIF, live photo, singles | **Output** tab > **Change** |
@@ -214,7 +214,7 @@ Everything captured during the event, newest first, with a filter by computer, *
   | **Video**, **360/Slow-mo** | The video settings and each mode's Overlays list. See [Event Video Modes](../desktop-app/event-video-modes.md) |
   | **Photographer** | See [Photographer](#photographer) |
   | **Mingle** | See [Mingle](#mingle) |
-  | **AI** | The AI styles guests pick from (accounts in the Pix AI beta) |
+  | **AI** | The Restyle looks guests pick from in AI mode. AI mode is in beta and shows only for accounts in it. Event booths don't sell the [Pix AI](./pix-design/pix-ai/index.md) products |
   | **Decor** | The **Decor template** guests write on, and the **Text fonts** they can type with (below) |
   | **Output** | The outputs, with **Change** when the event has a photo mode. With **Prints** ticked, the Output window also holds **Auto print**, **Max prints per session** (1 to 99 sheets, 2 by default; booths on app 1.2.37 or older stop at 10), **Show a Print button on Share** and **Price per extra print** (empty = guests stop at the limit; see [Extra prints](./event-start-screen.md#extra-prints)) |
   | **Slideshow** | How the album slideshow looks on a venue screen (while Link Sharing is on). See [Slideshow](#slideshow) |
