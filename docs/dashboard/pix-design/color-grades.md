@@ -69,7 +69,7 @@ The grade is saved in one place and looks the same on the dashboard and on the b
 
 Open **Booths**, pick the booth, go to the **Settings** tab and choose a grade in **Color grade**. Choose **No color grade** to switch it off. One grade is used for every camera of the booth, also on Multi camera booths.
 
-You can also click **Use on booths...** on a grade's card to give it to many booths at once.
+You can also give a grade to many booths at once: click **Use on booths...** on a grade's card, or **Use on booths** in the editor, next to **Save**. Tick the booths and click **Apply**. The booths already using the grade are ticked. The editor shows the button once the grade is saved.
 
 The booth needs app version 1.2.79 or newer. On an older booth, the dashboard says so. The grade is applied to new sessions only. Past sessions are not changed.
 
