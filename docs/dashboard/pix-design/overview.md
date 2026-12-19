@@ -62,7 +62,7 @@ Designing something does not put it on a booth by itself. Each kind of design is
 | Print templates | **Booths > booth > Templates** tab, or **Assign to booths** on the template card |
 | Screen design (UI project) | **Booths > booth > UI Project** tab, or **Assign to booths** on the project card |
 | Photo filters | **Booths > booth > Filters** tab (every filter by default) |
-| GIF/Video overlay | **Booths > booth > Settings > GIF overlay** |
+| GIF/Video overlay | **+ Add to booth** on the GIF/Video overlay page, or **Booths > booth > Settings > GIF templates** |
 | Microsite | **Save to booths** on the Microsite page |
 | Brand | Nothing to attach: it is the default for every event, share page and UI project |
 | AI presets | The booth picker on each saved preset |

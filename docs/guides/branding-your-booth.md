@@ -68,7 +68,7 @@ An overlay is a transparent PNG drawn over every GIF and video the booth makes.
 
 1. Open **Pix Design > GIF/Video overlay** and tap **+ Add overlay**.
 2. Upload the **Transparent PNG**, give it a **Name** and pick the **Orientation** (Landscape 1280 x 720 or Portrait 720 x 1280).
-3. Open the booth's **Settings** tab, choose it under **Photos & sharing > GIF overlay** and tap **Save changes**.
+3. Open the booth's **Settings** tab and, under **Photos & sharing > GIF templates**, click **+ Add GIF template** and pick it. Guests choose it, or Original, on their photo page.
 
 ![Add overlay window with Transparent PNG, Name and Orientation](/img/docs/steps/guides-branding-your-booth--pix-design-add-overlay-modal.webp)
 

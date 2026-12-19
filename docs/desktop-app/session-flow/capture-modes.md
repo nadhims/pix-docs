@@ -46,7 +46,7 @@ One session makes up to four outputs. Which ones are made is set per booth under
 |---|---|---|
 | Composite | **Print** and always shared | The photos laid into the template, printed and shared |
 | Singles | **Single photos** | Each shot as its own photo on the share page |
-| GIF | **GIF** | An animation that cycles through the shots, with the event's GIF overlay when one is set |
+| GIF | **GIF** | An animation that cycles through the shots. Guests pick its frame (GIF template) on their photo page |
 | Live photo | **Live Photo** | A short clip built from the live view around each shot, laid into the template |
 
 The number of shots is the template's slot count, minus any slot set to **Copy of** another slot: a 2-up strip with 6 slots and 3 copies takes 3 shots. The chosen filter is applied to the composite, the GIF and the live photo alike, and any per-photo adjust (zoom, pan, mirror) carries into all of them, so every output matches the print.

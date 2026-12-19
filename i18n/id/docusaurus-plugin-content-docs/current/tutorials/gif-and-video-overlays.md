@@ -50,12 +50,13 @@ Lewati overlay kalau GIF-nya harus bersih, misalnya klien galeri seni yang gak m
 
 1. Di sidebar, klik **Booths** dan buka booth-nya.
 2. Buka tab **Settings**.
-3. Di **Photos & sharing > GIF overlay**, pilih overlay kamu.
-4. Klik **Save changes** di bar bawah.
+3. Di **Photos & sharing > GIF templates**, klik **+ Add GIF template** dan pilih overlay kamu. Bisa sampai 3 (1 di Pix Starter).
 
-![Tab Settings booth, bagian Photos & sharing dengan menu GIF overlay di bawah GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
+![Tab Settings booth, bagian Photos & sharing dengan tiga GIF template dan + Add GIF template](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-templates.webp)
 
-Setiap GIF sesi dari booth ini sekarang bawa frame-nya. Pilih **None** lalu klik **Save changes** untuk melepasnya.
+Tamu sekarang memilih **Original** atau salah satu frame ini di halaman foto mereka. Tombol tempat sampah melepas frame. Untuk memasang satu overlay ke banyak booth sekaligus, klik **+ Add to booth** di overlay itu di Pix Design.
+
+![Halaman foto dengan Pick a frame di bawah GIF: Original dan tiga frame](/img/docs/steps/tutorials-gif-and-video-overlays--guest-pick.webp)
 
 ## Langkah 3: Pasang ke event (opsional) {#step-3-put-it-on-an-event-optional}
 
@@ -63,9 +64,11 @@ Di halaman event, buka tab **Setup** dan cari kartu **Booth mode**.
 
 **Untuk GIF event:**
 
-1. Buka tab **GIF template** ("The frame over every GIF guests get.") dan klik overlay kamu. **No frame** melepasnya. **Add GIF template** menambah frame khusus untuk event ini saja, tanpa lewat Pix Design.
+1. Buka tab **GIF template** ("Pick up to 3. Guests choose one on their photo page.") dan centang sampai 3 overlay. Klik lagi yang sudah dicentang untuk melepasnya. **Add GIF template** menambah frame khusus untuk event ini saja, tanpa lewat Pix Design.
 
-![Kartu Booth mode di event dengan tab GIF template ditandai](/img/docs/steps/tutorials-gif-and-video-overlays--event-gif-template.webp)
+![Kartu Booth mode di event dengan tab GIF template terbuka dan tiga frame dicentang](/img/docs/steps/tutorials-gif-and-video-overlays--event-gif-templates.webp)
+
+Selama event berjalan, tamu memilih dari frame ini, bukan dari frame booth.
 
 Tab-nya nampilin "!" selama GIF jadi output dan belum ada frame yang dipilih.
 
@@ -84,13 +87,14 @@ Kalau ada lebih dari satu overlay di daftar, tamu dapat bergiliran, satu per vid
 
 ## Cek Hasilnya {#check-it-worked}
 
-- Tab **Settings** di booth nampilin overlay kamu di **GIF overlay** setelah halaman dimuat ulang.
-- Di booth, jalankan sesi tes dan scan QR code-nya: GIF di halaman tamu punya frame kamu, tanpa ada bagian penting yang terpotong di tepi.
+- Tab **Settings** di booth nampilin overlay kamu di **GIF templates**.
+- Di booth, jalankan sesi tes dan scan QR code-nya: di bawah GIF, **Pick a frame** nampilin frame kamu. Ketuk, lalu download: GIF-nya punya frame kamu, tanpa ada bagian penting yang terpotong di tepi.
 - Di event, rekam satu video atau klip 360 tes dan cek overlay-nya di halaman tamu sebelum tamu datang.
 
 ## Tips {#tips}
 
 - **Tes dengan orang beneran.** Frame yang kelihatan oke di background kosong bisa nutupin dagu atau topi. Ambil GIF tes dengan seseorang berdiri di posisi tamu.
+- **Kasih tamu pilihan.** Satu frame polos, satu yang seru dan satu dengan nama event sudah cocok untuk kebanyakan selera.
 - **Satu overlay per event, dari salinan.** Simpan file master dengan logo kamu sudah di tempatnya, dan cukup ganti nama dan tanggal untuk setiap event.
 - **Portrait untuk story di HP.** GIF portrait (720 x 1280) memenuhi layar HP waktu tamu nge-post sebagai story. Pakai kalau booth kamu membingkai orang yang berdiri.
 - **Di Pix Starter** watermark Pixture digambar paling atas, termasuk di atas overlay.
@@ -102,8 +106,9 @@ Kalau ada lebih dari satu overlay di daftar, tamu dapat bergiliran, satu per vid
 | "Please choose a transparent PNG." | Filenya bukan PNG (misalnya JPG yang diganti namanya jadi .png) | Export PNG asli dengan transparansi |
 | "File too large. Maximum 10 MB." | PNG-nya lebih dari 10 MB | Export persis 1280 x 720 atau 720 x 1280; frame seukuran itu jauh di bawah batas |
 | Logo atau teks terpotong di tepi GIF | Overlay diperbesar rata sampai menutupi frame (gak pernah ditarik melar), dan kalau bentuk PNG beda dengan frame, sisanya dipotong | Jauhkan teks dan logo dari tepi, atau export ulang PNG di 1280 x 720 atau 720 x 1280 |
-| GIF-nya gak punya frame | Belum ada overlay yang dipilih, atau setelan event atau booth belum disimpan | Pilih di **GIF overlay** dan klik **Save**, atau pilih di tab **GIF template** event |
-| Overlay-nya gak ada di daftar **GIF overlay** booth | Overlay itu ditambahkan di event lewat **Add GIF template**, yang cuma untuk event itu | Tambahkan di **Pix Design > GIF/Video overlay** |
+| Halaman foto gak punya **Pick a frame** | Booth atau event belum punya GIF template, gak ada yang bentuknya sama dengan GIF, atau booth masih versi di bawah 1.2.80 | Tambahkan di **GIF templates** (atau centang di tab **GIF template** event) dengan bentuk yang sama dengan GIF, lalu update booth |
+| GIF yang di-download gak punya frame | Tamu masih memilih **Original** | Ketuk salah satu frame di **Pick a frame** sebelum download |
+| Overlay-nya gak muncul di **+ Add GIF template** booth | Overlay itu ditambahkan di event lewat **Add GIF template**, yang cuma untuk event itu | Tambahkan di **Pix Design > GIF/Video overlay** |
 
 ## Terkait {#related}
 

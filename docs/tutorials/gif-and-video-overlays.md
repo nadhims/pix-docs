@@ -50,12 +50,13 @@ Skip the overlay when the GIF should stay clean, for example an art-gallery clie
 
 1. In the sidebar, click **Booths** and open the booth.
 2. Open the **Settings** tab.
-3. Under **Photos & sharing > GIF overlay**, pick your overlay.
-4. Click **Save changes** in the bar at the bottom.
+3. Under **Photos & sharing > GIF templates**, click **+ Add GIF template** and pick your overlay. Add up to 3 (1 on Pix Starter).
 
-![Booth Settings tab, Photos & sharing section with the GIF overlay menu under GIF](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-overlay.webp)
+![Booth Settings tab, Photos & sharing section with three GIF templates and + Add GIF template](/img/docs/steps/tutorials-gif-and-video-overlays--booth-gif-templates.webp)
 
-Every session GIF from this booth now carries the frame. Pick **None** and click **Save changes** to take it off.
+Guests now pick **Original** or one of these frames on their photo page. The trash button takes a frame off. To put one overlay on many booths at once, click **+ Add to booth** on it in Pix Design.
+
+![Photo page with Pick a frame under the GIF: Original and three frames](/img/docs/steps/tutorials-gif-and-video-overlays--guest-pick.webp)
 
 ## Step 3: Put it on an event (optional)
 
@@ -63,11 +64,11 @@ On the event page, open the **Setup** tab and find the **Booth mode** card.
 
 **For the event's GIFs:**
 
-1. Open the **GIF template** tab ("The frame over every GIF guests get.") and click your overlay. **No frame** takes it off. **Add GIF template** adds a frame for this event only, without going through Pix Design.
+1. Open the **GIF template** tab ("Pick up to 3. Guests choose one on their photo page.") and tick up to 3 overlays. Click a ticked one again to take it off. **Add GIF template** adds a frame for this event only, without going through Pix Design.
 
-![Booth mode card on an event with the GIF template tab marked](/img/docs/steps/tutorials-gif-and-video-overlays--event-gif-template.webp)
+![Booth mode card on an event with the GIF template tab open and three frames ticked](/img/docs/steps/tutorials-gif-and-video-overlays--event-gif-templates.webp)
 
-The tab shows a "!" while GIF is an output and no frame is picked.
+While the event runs, guests pick from these frames instead of the booth's. The tab shows a "!" while GIF is an output and no frame is ticked.
 
 **For Video and 360/Slow-mo clips** (when those modes are on):
 
@@ -84,13 +85,14 @@ With more than one overlay in the list, guests get them in turn, one per video. 
 
 ## Check It Worked
 
-- The booth's **Settings** tab shows your overlay under **GIF overlay** after the page reloads.
-- On the booth, run a test session and scan the QR code: the GIF on the guest page has your frame, with nothing important cut off at the edges.
+- The booth's **Settings** tab lists your overlay under **GIF templates**.
+- On the booth, run a test session and scan the QR code: under the GIF, **Pick a frame** shows your frame. Tap it, then download: the GIF has your frame, with nothing important cut off at the edges.
 - At an event, record one test video or 360 clip and check the overlay on the guest page before guests arrive.
 
 ## Tips
 
 - **Test with a real person.** A frame that looks fine on an empty background can cover a chin or a hat. Shoot a test GIF with someone standing where guests stand.
+- **Give guests a choice.** A clean frame, a fun one and one with the event name cover most tastes.
 - **One overlay per event, made from a copy.** Keep a master file with your logo in place, and change only the names and date for each event.
 - **Portrait for phone stories.** A portrait (720 x 1280) GIF fills a phone screen when guests post it as a story. Use it when your booth frames people standing.
 - **On Pix Starter** the Pixture watermark is drawn on top of everything, overlay included.
@@ -102,8 +104,9 @@ With more than one overlay in the list, guests get them in turn, one per video. 
 | "Please choose a transparent PNG." | The file is not a PNG (for example a JPG renamed to .png) | Export a real PNG with transparency |
 | "File too large. Maximum 10 MB." | The PNG is bigger than 10 MB | Export at exactly 1280 x 720 or 720 x 1280; a frame that size is far below the limit |
 | The logo or text is cut off at the edge of the GIF | The overlay is scaled evenly to cover the frame (never stretched), and when the PNG's shape differs from the frame the extra is cropped | Move text and logos further from the edges, or re-export the PNG at 1280 x 720 or 720 x 1280 |
-| The GIF has no frame | No overlay picked, or the event or booth setting was not saved | Pick it under **GIF overlay** and click **Save**, or pick it on the event's **GIF template** tab |
-| The overlay is not in the booth's **GIF overlay** list | It was added on an event with **Add GIF template**, which is for that event only | Add it in **Pix Design > GIF/Video overlay** |
+| The photo page has no **Pick a frame** | The booth or event has no GIF templates, none matches the GIF's shape, or the booth runs a version older than 1.2.80 | Add one under **GIF templates** (or tick one on the event's **GIF template** tab) in the GIF's shape, and update the booth |
+| The downloaded GIF has no frame | The guest left **Original** picked | Tap a frame under **Pick a frame** before downloading |
+| The overlay is not offered under the booth's **+ Add GIF template** | It was added on an event with **Add GIF template**, which is for that event only | Add it in **Pix Design > GIF/Video overlay** |
 
 ## Related
 

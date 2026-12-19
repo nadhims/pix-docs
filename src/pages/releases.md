@@ -7,6 +7,12 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.80 (Mac and Windows)
+
+Every booth:
+
+- **GIF templates on the photo page**: the booth uploads the GIF without a frame, and guests pick **Original** or one of up to 3 frames on their photo page. Add frames under **Booths > booth > Settings > GIF templates**, from Pix Design with **+ Add to booth**, or on an event's **GIF template** tab. See [GIF/Video overlay](/docs/dashboard/pix-design/filters-and-overlays#gif-templates-on-the-photo-page).
+
 ## 1.2.79 (19 December 2026, Mac and Windows)
 
 Every booth:

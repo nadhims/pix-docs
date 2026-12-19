@@ -19,11 +19,11 @@ After the filter step the booth composes the final image, sends it to the printe
 
 ## What the Screen Shows
 
-The preview block on Sharing can run a **Showcase loop** that cycles the composite, the GIF and the live photo. With the loop off the preview shows the composite, then the live photo once it is ready. The GIF preview plays the real GIF that is uploaded, including the event's GIF overlay when one is set, and letterbox bands around a preview match the true edge colour of the design. The live photo is composed and encoded on the booth in a few seconds, so the tile fills in while the customer is still looking; if encoding fails the tile stops waiting instead of spinning.
+The preview block on Sharing can run a **Showcase loop** that cycles the composite, the GIF and the live photo. With the loop off the preview shows the composite, then the live photo once it is ready. The GIF preview plays the real GIF that is uploaded; GIF templates are not drawn on the booth, guests pick one on their photo page (below). Letterbox bands around a preview match the true edge colour of the design. The live photo is composed and encoded on the booth in a few seconds, so the tile fills in while the customer is still looking; if encoding fails the tile stops waiting instead of spinning.
 
 ## The Share Page
 
-The QR leads to a branded page that you design under **Pix Design > Microsite**: colours, header, buttons, a promo banner and menu links. Customers download their files or share them on from there. The page goes live as soon as the booth has uploaded the session. On accounts with the AI portrait shop (available to beta accounts) the page also offers an AI portrait, with a pickup code the customer types into the booth for a print.
+The QR leads to a branded page that you design under **Pix Design > Microsite**: colours, header, buttons, a promo banner and menu links. Customers download their files or share them on from there. When the booth or event has GIF templates, **Pick a frame** under the GIF lets the customer choose **Original** or a frame before they download; see [GIF templates on the photo page](../../dashboard/pix-design/filters-and-overlays.md#gif-templates-on-the-photo-page). The page goes live as soon as the booth has uploaded the session. On accounts with the AI portrait shop (available to beta accounts) the page also offers an AI portrait, with a pickup code the customer types into the booth for a print.
 
 ## When the Internet Is Down
 
