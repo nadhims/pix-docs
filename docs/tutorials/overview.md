@@ -60,7 +60,7 @@ Each tutorial takes one job from start to finish: when it is worth using, what t
 - [Run a Promo](./run-a-promo.md). Run a happy hour, a launch week or a promo code at your booths, with an amount or percentage off, a promo price or Pay 1 get 1, on the days, hours and booths you choose.
 - [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md). Take money at the booth without a QR code, with a Stripe Terminal card reader, a coin or note acceptor, a Nayax reader or a Transpire QR DuitNow terminal on a CASH-Interface2 board, your own bridge on the local Hardware API, or cash at the counter turned into voucher codes.
 - [Sell Sessions Online](./sell-sessions-online.md). Give customers a phone page where they buy a photo session at your booth's prices and get a code the booth accepts, even offline.
-- [Sell AI Portraits From the Share Page (Beta)](./sell-ai-portraits.md). Let customers buy an AI portrait of their booth photo from their share page, digital or printed at the booth, by setting up credits, presets and a price.
+- [Sell Pix AI](./sell-ai-portraits.md). Sell Makeover, Restyle, Relight, Mini Me, Background and Wiggle on the booth and on the share page: credits, who pays, print timing and refunds by voucher.
 - [Let Customers Design Their Own Frame (Frame Lab)](./frame-lab.md). Switch on Frame Lab, share the customer link, and follow a customer from designing a frame on their phone to paying, receiving a voucher and using it at the booth.
 
 ## Events and Self-Service

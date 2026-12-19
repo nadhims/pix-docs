@@ -51,7 +51,8 @@ Some rows carry a type label:
 | Frame Lab | A customer paid online for their own frame |
 | Orphan Payment | A payment your gateway confirmed that no photo session claimed, for example when the customer paid and walked away before the session started |
 | Imported | A row you uploaded from a spreadsheet |
-| AI portrait, AI portrait + print | A portrait sold from the share page. Beta accounts only |
+| AI portrait, AI portrait + print | An AI portrait sold on the share page of a booth on an older app |
+| Pix AI · [product], Pix AI · [product] + print | A Pix AI product a guest bought after the photos or on the share page. Not tied to the photo session. Sold in a package, it is part of the session's own payment |
 
 **Validate** on a row opens Transaction Validation, where you check the payment against your gateway's own record before deciding what to do with an orphan or a disputed charge.
 

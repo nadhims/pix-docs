@@ -21,7 +21,7 @@ Pix Pro is per computer. A computer running the Pixture Photobooth app is active
 | **Your bill** | Your cycle, for example "Your bill · Monthly", the total, the renewal date ("Renews …"), and **Manage billing**. Rupiah accounts also see **Switch to yearly** or **Switch to monthly** here. See [One Bill](#one-bill) |
 | **Event Passes** | Unused Event Passes, for example "3 unused", with **Buy Event Passes**. A running Event Pass adds a line such as "1 running on Mall Kiosk PC 2 until Oct 28, 18:00" |
 
-Beta accounts also see a **Pix AI credits** box under the cards: credits left, with **Manage credits**.
+A **Pix AI credits** box sits under the cards: credits left, with **Manage credits**.
 
 ## One Bill
 
@@ -131,7 +131,7 @@ With no active computer the account is Pix Starter: the **Computers** card reads
 
 ## Pix AI Credits
 
-Beta accounts have a **Pix AI credits** page: credits left, **Buy more**, the cost per image (1 credit), **How you pay** (a monthly plan or pay as you go) and credit packs of 100, 400 or 1000. Credits are separate from Pix Pro and do not change your computer count.
+Every account has a **Pix AI credits** page: credits left, **Buy more**, the cost per picture (1 credit, see [Pix AI](./pix-design/pix-ai/index.md#credits)), **How you pay** (a monthly plan or pay as you go) and credit packs of 100, 400 or 1000. Credits are separate from Pix Pro and do not change your computer count.
 
 ![Pix AI credits page: Credits left, Buy more, cost per image, How you pay, credit packs](/img/docs/licenses-ai-credits.webp)
 

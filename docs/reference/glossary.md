@@ -13,9 +13,9 @@ Terms used in Pixture, explained for photobooth operators, A to Z. New to Pixtur
 
 An extra photo session a customer adds to a package at the Payment screen, priced under **Additional session price** on the booth's Pricing tab.
 
-### AI portrait pickup code
+### Pickup code (Pix AI)
 
-A 7-character code a customer receives after buying an AI portrait print from their share page. Typed into the voucher box on the booth's Payment screen, it prints the portrait. Available to beta accounts.
+A code a guest receives to print a Pix AI picture later, after buying it with a print on the share page or at a booth set to **Print the original now, AI later**. Typed into the voucher box on the Payment screen of any booth in the account, it prints the picture once.
 
 ### Album
 
@@ -185,9 +185,9 @@ One customer's run through the booth: start, payment, template, capture, filter 
 
 See **Booth**.
 
-### Pix AI preset, credit
+### Pix AI look, credit
 
-A Pix AI preset is a saved look chosen under **Pix Design > Pix AI** and assigned to booths. Each generated image costs one credit; credits are shared by every booth. Available to beta accounts.
+A Pix AI look is one choice inside a Pix AI product (Makeover, Restyle, Relight, Mini Me, Background), turned on per booth under **Pix Design > Pix AI**. Each picture costs one credit; credits are shared by every booth.
 
 ### Pix Design
 

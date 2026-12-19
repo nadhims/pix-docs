@@ -39,7 +39,7 @@ Photos are kept for 60 days. To download a whole event album at once, use **Down
 
 ## Pix Design
 
-The **Pix Design** tab has the same areas as the website, as round buttons along the top: **Brand**, **Website**, **Template Editor**, **UI Editor**, **Photo Filters**, **GIF/Video overlay**, **Microsite** and **Pix AI**. **Website** shows on accounts with a Website, and **Pix AI** on accounts in the beta.
+The **Pix Design** tab has the same areas as the website, as round buttons along the top: **Brand**, **Website**, **Template Editor**, **UI Editor**, **Photo Filters**, **GIF/Video overlay**, **Microsite** and **Pix AI**. **Website** shows on accounts with a Website.
 
 ![Pix Design on iPhone: the area buttons at the top and the Template Editor's templates below](/img/docs/iphone-pix-design.webp)
 

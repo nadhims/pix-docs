@@ -175,6 +175,8 @@ Two popup details apply to every project, Light or not. **Consent** shows **No t
 
 #### AI screens
 
+AI mode is in beta. On a booth with a [Pix AI](./pix-ai/index.md) product on, the AI tile runs a normal photo session at the Photo price and guests pick on **Make it more** instead.
+
 AI projects on the Light look use four screens: **Pick a style**, **Look at the camera**, **Keep this photo?** and **Making your AI portrait**. The guest checks the photo on **Keep this photo?** before the AI portrait is made, with **Retake** and **Looks good**. A retake never costs a second AI portrait. Retake follows the project's Retake setting.
 
 In the Start page settings, the **AI screens** section shows the four screens as previews. **Keep this photo? timer** sets how long the guest has to decide: 5 to 60 seconds, 10 if empty.

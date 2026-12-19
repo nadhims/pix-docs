@@ -37,13 +37,13 @@ If your account has events, the bottom of the sidebar has a switcher between **P
 | **Gallery** | Browse, download and delete the photos your booths produced |
 | **Health** | Live booth status, what each booth reports now, today's sessions, last seen, 60 days of history per booth, and incidents to download |
 | **Devices** | Every computer, phone and tablet on your account, Pix Pro and Event Passes. Adding a computer to Pix Pro and **Unlink** (in each row's **Manage** menu) live here |
-| **Pix Design** | Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI (beta) |
+| **Pix Design** | Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI |
 | **Help** | Opens a chat with Lucy, the in-dashboard assistant |
 | **Settings** | Organisation, preferences, members, payment gateway, profile, Pixture billing, security and data |
 
 ## The Small Controls
 
-- **Account menu.** Your avatar initials at the top right of the top bar, next to a **Docs** link and the bell. Click it for your email and role, **Settings**, **Affiliate program**, **Language** and **Log out**. Beta accounts also see their Pix AI credits here.
+- **Account menu.** Your avatar initials at the top right of the top bar, next to a **Docs** link and the bell. Click it for your email and role, **Settings**, **Affiliate program**, **Language** and **Log out**. It also shows your Pix AI credits.
 
   ![The account menu opened from the avatar at the top right, with Settings, Affiliate program, Language and Log out](/img/docs/account-menu.webp)
 

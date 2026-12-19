@@ -115,7 +115,7 @@ Yes, for Pix Pro, when you add several computers in one purchase. Open **Volume 
 
 ## Do AI credits expire?
 
-Credits bought as a pack never expire. Credits from the monthly plan reset each month. Pix AI is available to beta accounts.
+Credits bought as a pack never expire. Credits from the monthly plan reset each month.
 
 ## Do you take a share of my photo session sales?
 

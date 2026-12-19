@@ -37,7 +37,7 @@ Akun kamu punya tiga workspace. Workspace ngubah uang dan booth mana yang kamu l
 
 ![Switcher workspace terbuka di bawah sidebar dengan tombol switcher, Overview, Pixture Kiosk dan Pixture Event ditandai](/img/docs/steps/tutorials-read-your-dashboard--switcher.webp)
 
-Setiap penjualan dihitung sekali, di satu workspace, jadi **Pixture Kiosk ditambah Pixture Event selalu sama dengan Overview**. Penjualan masuk uang Event kalau sesinya dimulai untuk event, atau diambil di booth yang diatur untuk event (termasuk cetak tambahan atau AI portrait untuk sesi itu). Sisanya uang Kiosk.
+Setiap penjualan dihitung sekali, di satu workspace, jadi **Pixture Kiosk ditambah Pixture Event selalu sama dengan Overview**. Penjualan masuk uang Event kalau sesinya dimulai untuk event, atau diambil di booth yang diatur untuk event (termasuk cetak tambahan, AI portrait atau penjualan Pix AI untuk sesi itu). Sisanya uang Kiosk.
 
 Overview nyembunyiin **Booths**, **Vouchers** dan **Events** dari sidebar, soalnya ketiganya milik satu sisi. Buka **Booths** atau **Vouchers** dan kamu masuk ke Pixture Kiosk. Buka **Events** dan kamu masuk ke Pixture Event. Pilihan kamu diingat di browser ini. Browser yang belum pernah milih mulai di Overview.
 

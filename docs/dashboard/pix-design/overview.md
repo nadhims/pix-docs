@@ -7,7 +7,7 @@ tags: [dashboard, pix-design, templates, booth]
 
 # Pix Design Overview
 
-**Pix Design** is the design area of the Pixture dashboard. Everything a customer sees or takes home from a photo session comes from here: your brand's logo, colours and fonts, the print template their photos land in, every screen on the booth, the colour filters they can pick, the frame drawn on animated GIFs and event videos, the share page they open on their phone, and (for beta accounts) the AI looks they can choose. Open it from **Pix Design** in the sidebar.
+**Pix Design** is the design area of the Pixture dashboard. Everything a customer sees or takes home from a photo session comes from here: your brand's logo, colours and fonts, the print template their photos land in, every screen on the booth, the colour filters they can pick, the frame drawn on animated GIFs and event videos, the share page they open on their phone, and the Pix AI upgrades they can buy. Open it from **Pix Design** in the sidebar.
 
 ![Pix Design hub with the Brand, Frame Lab, Template Editor, UI Editor, Photo Filters, GIF/Video overlay, Microsite and Pix AI cards](/img/docs/pix-design-hub.webp)
 
@@ -29,7 +29,7 @@ The hub is a set of cards. Each opens one editor.
 
 **Frame Lab.** Customers design their own frame on their phone, pay for it and print their session on it at the booth. Set the start screen, the booths that sell, the prices and see the orders. See [Frame Lab](./frame-lab.md).
 
-**Pix AI (Beta).** Manage AI styles for your booths. Customers choose a style and get AI-transformed photos. Available to beta accounts; the card appears once Pix AI is on for your account. See [Pix AI (Beta)](./pix-ai.md).
+**Pix AI.** Makeover, Restyle, Relight, Mini Me, Background and Wiggle: paid AI upgrades for your guests' prints. Switch each one on per booth. See [Pix AI](./pix-ai/index.md).
 
 **Queue display.** On a Pix Pro account with a Multi-Booth group, a card for the TV screen that calls queue numbers. See [Queue Display](./queue-display.md).
 

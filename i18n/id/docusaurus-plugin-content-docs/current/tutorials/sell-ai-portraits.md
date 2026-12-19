@@ -1,123 +1,121 @@
 ---
 sidebar_position: 10
-title: Jual Potret AI dari Share Page (Beta)
-description: Biarkan pelanggan beli potret AI dari foto booth mereka lewat share page, digital atau dicetak di booth, dengan menyiapkan kredit, preset dan harga.
-tags: [tutorials, pix-ai, beta, share-page, payments]
+title: Jual Pix AI
+description: Jual Pix AI (Makeover, Restyle, Relight, Mini Me, Background, Wiggle) di booth dan di share page. Beli kredit, nyalakan produk, pilih siapa yang bayar dan kapan dicetak, dan tahu apa yang terjadi kalau gambarnya gagal.
+tags: [tutorials, pix-ai, share-page, payments]
 ---
 
-# Jual Potret AI dari Share Page (Beta)
+# Jual Pix AI
 
-Di tutorial ini kamu beli kredit Pix AI, pasang preset AI di booth, atur harga potret dan bikin penjualan pertama dari share page pelanggan. Butuh sekitar 20 menit.
-
-:::info Beta
-Pix AI, toko potret AI dan kredit AI cuma terbuka untuk akun beta. Kalau kamu gak lihat kartu **Pix AI** (dengan badge **Beta**) di **Pix Design**, minta Pixture menyalakannya untuk akun kamu lewat tombol **Help**.
-:::
+Di tutorial ini kamu beli kredit, nyalakan satu produk Pix AI untuk satu booth, pilih siapa yang bayar dan kapan cetakan AI keluar, lalu bikin penjualan pertama. Butuh sekitar 20 menit. Semua produk caranya sama, jadi mulai dari satu dulu, misalnya Makeover atau Restyle.
 
 ## Kapan Dipakai {#when-to-use-it}
 
-- **Booth self-service di mall.** Pelanggan sudah scan QR share untuk ambil fotonya. Banner di halaman itu menjual produk kedua tanpa kerja tambahan di booth.
-- **Studio bertema atau pop-up musiman.** Tawarkan look yang cocok dengan musimnya (kartu liburan, poster film) sebagai tambahan dari strip biasa.
-- **Event dengan sponsor.** Potret AI yang dicetak dan diambil di booth jadi kenang-kenangan yang bikin tamu ngobrolin.
+- **Booth self-service di mall.** Tamu nambah Makeover atau Restyle setelah foto, di booth atau nanti di HP mereka.
+- **Event.** Jadikan produk **Included**: tamu pilih look tanpa bayar, kamu yang bayar kreditnya. Atau pasang Relight di setiap cetakan.
+- **Studio bertema.** Background yang cocok dengan temanya, atau video Wiggle di setiap share page.
 
-Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, bukan pengganti harga sesi kamu.
+### Yang Dilihat Tamu {#what-the-guest-sees}
 
-### Yang Dilihat Pelanggan {#what-the-customer-sees}
+- **Di booth.** Setelah foto, layar **Make it more** (**Bikin lebih seru** kalau booth pakai Bahasa Indonesia) nampilin satu kartu per produk di booth itu, plus **Skip**. Tamu pilih produk dan look, bayar kalau perlu, lalu nunggu sekitar semenit selama booth nampilin "Making your picture" ("Sedang membuat fotomu"). Hasilnya nampilin **Before** dan **After**. Lalu booth lanjut ke Sharing.
+- **Di share page.** **Canvas** ada di atas foto tamu, dengan produk yang sama. Tamu bisa beli di sana berjam-jam kemudian, walaupun booth-nya mati.
 
-1. Setelah sesi foto, pelanggan buka share page dan lihat banner di atas foto mereka: "One shot, a new look".
-2. Banner membuka halaman toko. Pelanggan pilih satu foto dan satu look, tap **Generate**, pilih digital atau digital + cetak kalau booth menawarkan cetak, lalu bayar lewat payment gateway kamu (QRIS di Indonesia, kartu di tempat lain).
-3. Potret dibuat, biasanya dalam semenit, dan muncul di share page di bawah "Your AI portrait is ready".
-4. Kalau pakai cetak, pelanggan juga dapat kode ambil 7 karakter. Mereka mulai sesi di booth dan ketik kode itu di kotak voucher di layar **Payment**. Booth nampilin "Printing your portrait. Take it from the tray.", nyetak potretnya lalu balik ke layar Start. Setiap kode cuma bisa nyetak sekali.
+<!-- SHOT-NEEDED: booth: Make it more screen with the product cards and Skip -->
 
 ## Sebelum Mulai {#before-you-start}
 
-- **Akun beta** dengan Pix AI nyala.
-- **Pix Pro di komputer booth**, dengan **Single photos** nyala di **Booths > [booth] > Settings > Photos & sharing**. Toko bekerja dari foto single pelanggan.
-- **Payment gateway yang tersambung dan Active**, yang bisa narik mata uang booth (**Settings > Payment Gateway**).
-- **Pixture Photobooth 1.1.110 atau lebih baru** di booth kalau kamu mau menawarkan cetak.
+- **Booth dengan Pix Pro, Event Pass atau free trial.** Booth yang nyetak dengan watermark gak nawarin Pix AI.
+- **Pixture Photobooth versi terbaru** di booth. Halaman produk ngasih tahu kalau aplikasi booth terlalu lama.
+- **Payment gateway yang tersambung dan Active**, yang bisa narik mata uang booth, kalau tamu yang bayar (**Settings > Payment Gateway**). Produk Included gak butuh gateway.
+- **Payment on this booth** nyala, kalau kamu mau tamu ambil cetakan AI pakai kode ambil.
 
 ## Persiapan {#prepare}
 
-- **Hitung harga potret dari modalnya.** Setiap potret pakai 1 kredit. Cek biaya per gambar di halaman kredit, lalu pasang harga yang masih ninggalin untung jelas, misalnya Rp 25.000 digital dan Rp 40.000 dengan cetak.
-- **Pilih dua sampai empat look**, jangan dua puluh. Daftar pendek lebih laku di layar HP, dan setiap look harus cocok dengan orang yang pakai booth itu.
-- **Tes setiap look di foto contoh** sebelum dijual (Langkah 2): wajah, kacamata dan foto rombongan hasilnya beda-beda per look.
+- **Hitung harga dari modalnya.** Setiap gambar pakai 1 kredit kamu, juga kalau Included. Cek harga kredit di halaman kredit dan sisakan untung yang jelas.
+- **Pilih beberapa look saja**, jangan semua. Dua sampai empat look per produk lebih gampang dipilih tamu.
+- **Coba dulu sebelum dijual.** Pakai **Try it** di sesi kamu sendiri. Wajah, kacamata dan rombongan hasilnya beda-beda per look.
 
-## Langkah 1: Beli Kredit AI {#step-1-buy-ai-credits}
+## Langkah 1: Beli Kredit {#step-1-buy-credits}
 
-1. Buka **Perangkat** dan klik **Manage credits** di kartu **Pix AI credits**. Halamannya nampilin **Credits left**, **Cost per image** dan **How you pay**.
+1. Buka **Perangkat** dan klik **Manage credits** di kartu **Pix AI credits**.
 
    ![Halaman Pix AI credits dengan Credits left, Buy more, cost per image, How you pay dan paket kredit](/img/docs/steps/tutorials-sell-ai-portraits--licenses-ai-credits.webp)
 
-2. Klik **Buy more** lalu pilih paket kredit, atau pilih paket bulanan yang kreditnya di-reset tiap bulan. Paket kredit gak pernah kedaluwarsa, dan semua booth di akun kamu pakai bareng.
+2. Klik **Buy more** lalu pilih paket kredit. Paket gak pernah kedaluwarsa, dan semua booth di akun kamu pakai bareng.
 
-## Langkah 2: Pasang Preset di Booth {#step-2-put-presets-on-the-booth}
+## Langkah 2: Coba Satu Produk {#step-2-try-a-product}
 
-1. Buka **Pix Design > Pix AI**. Halamannya punya **Saved presets**, tombol **Browse catalogue**, panel **Test a preset** dan **Recent generations**.
+1. Buka **Pix Design > Pix AI** dan klik satu produk, misalnya **Makeover**.
+2. Di **Try it**, pilih sesi terbaru dari booth kamu dan satu look.
+3. Klik **Try it**. **Before** dan **After** muncul berdampingan. Satu percobaan pakai 1 kredit.
+4. Di **Looks**, klik **Choose booths** di setiap look yang mau dijual lalu centang booth-nya.
 
-   ![Halaman Pix AI (Beta) sebelum ada preset tersimpan: No presets yet dengan Browse catalogue, dan panel Test a preset](/img/docs/steps/tutorials-sell-ai-portraits--pix-design-ai.webp)
+<!-- SHOT-NEEDED: dashboard: Makeover product page with Try it, Before and After -->
 
-2. Klik **Browse catalogue**, centang look yang mau kamu jual lalu klik **Add**.
+## Langkah 3: Nyalakan untuk Booth {#step-3-switch-it-on-for-the-booth}
 
-   ![Modal Browse AI presets dengan kartu preset yang bisa dicentang dan Add](/img/docs/steps/tutorials-sell-ai-portraits--pix-design-ai-browse-modal.webp)
+1. Di **Booths**, buka baris booth itu dan nyalakan **Offer [produk] on this booth**.
+2. Di **Who pays**, pilih:
+   - **Included**: tamu pilih look, atau skip, dan gak bayar. Kamu bayar 1 kredit per gambar.
+   - **Guest pays**: isi **Price**. Gak boleh 0.
+3. Kalau **Guest pays**, pilih **Payment**:
+   - **Pay first** (default): tamu lihat contoh, bayar, lalu dapat hasilnya.
+   - **Preview, then pay**: tamu lihat hasilnya sendiri dalam ukuran kecil dan ber-watermark, lalu bayar untuk buka versi penuhnya. Kamu bayar 1 kredit untuk setiap preview, juga kalau tamu gak beli. Centang **I pay 1 credit for every preview, even when the guest doesn't buy** untuk menyalakannya.
+4. Untuk menjualnya bareng sesi, centang **Also sell it in a package**. Produknya muncul sebagai tambahan di layar pembayaran booth.
+5. Khusus Relight dan Background: centang **Apply to every print** dan pilih **Look**-nya supaya dipasang di setiap cetakan tanpa tamu memilih.
 
-3. Di setiap preset tersimpan, pilih booth yang boleh menjualnya (atau semua booth). Cuma preset yang dipasang ke booth yang muncul di toko booth itu.
-4. Coba look sebelum dijual: di **Test a preset**, tambah foto atau pakai foto contoh, pilih preset lalu klik **Generate**. Satu tes pakai 1 kredit.
+Booth HP cuma nawarin Pix AI sebagai **Included**.
 
-## Langkah 3: Atur Harga di Booth {#step-3-set-the-price-on-the-booth}
+## Langkah 4: Pilih Kapan Dicetak {#step-4-choose-when-it-prints}
 
-1. Buka **Booths**, klik **Configure** di booth, lalu tab **Pricing** dan scroll ke bawah. Akun beta melihat kartu **AI portrait on the share page**.
+Di baris yang sama, di **Print** (satu pilihan untuk semua produk Pix AI di booth itu):
 
-   ![Tab Pricing booth dengan kartu AI portrait on the share page, switch Sell AI portraits on the share page dan Offer a print at this booth, dan Save ditandai](/img/docs/steps/tutorials-sell-ai-portraits--booth-pricing-full.webp)
+- **Wait and print with AI**: setelah dibayar atau kalau Included, booth nunggu cetakan AI sampai sekitar 60 detik. Kalau belum siap, booth nyetak yang asli dan versi AI masuk ke share page.
+- **Print the original now, AI later**: yang asli langsung dicetak dan tamu dapat kode ambil untuk cetakan AI.
 
-2. Nyalakan **Sell AI portraits on the share page** dan isi **Price per portrait**.
-3. Untuk jual cetak, nyalakan **Offer a print at this booth** dan isi **Digital + print price** (potret dan cetaknya sekaligus).
-4. Klik **Save** di kartu itu.
+Klik **Save**.
 
-## Langkah 4: Cek Gateway dan Switch Pembayaran {#step-4-check-the-gateway-and-the-payment-switch}
+## Langkah 5: Coba sebagai Tamu {#step-5-try-it-as-a-guest}
 
-1. Di tab **Settings** booth, cek **Currency** booth (di **Booth**) dan **Payment gateway**-nya (di **Payments**). Akun butuh gateway **Active** yang bisa narik mata uang itu, kalau gak toko gak bisa nerima pembayaran.
-2. Biarkan **Payment on this booth** nyala di atas tab Pricing. Kode ambil diketik di layar Payment, jadi booth dengan pembayaran mati gak bisa ngasih cetakan.
-
-![Tab Settings booth, bagian Payments: Payment gateway dan Payment PIN](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
-
-## Langkah 5: Coba sebagai Pelanggan {#step-5-try-it-as-a-customer}
-
-1. Jalankan sesi di booth dan scan QR share pakai HP kamu. Banner-nya ada di atas foto.
-2. Pilih foto dan look, tap **Generate**, bayar, lalu tunggu selama halaman bilang "Warming up" dan "Almost there". Potretnya muncul di share page kamu.
-3. Kalau kamu pilih cetak, bawa kode ambil ke booth, mulai sesi, dan ketik di layar Payment. Booth nyetak potretnya dan balik ke Start.
-
-<!-- SHOT-NEEDED: phone: a made-up customer's share page with the "One shot, a new look" banner, then the look picker -->
+1. Jalankan sesi di booth. Setelah foto, **Make it more** nampilin produk kamu.
+2. Pilih look, bayar, dan tunggu hasilnya. Cek **Before** dan **After**.
+3. Scan QR share pakai HP kamu. Share page nampilin versi asli dan versi AI, dan **Canvas** di atas foto.
+4. Kalau kamu pilih **Print the original now, AI later**, ketik kode ambil di kotak voucher di layar **Payment** booth mana saja di akun kamu. Booth nyetak gambar AI-nya. Setiap kode cuma bisa nyetak sekali.
 
 ## Langkah 6: Lihat Penjualannya {#step-6-see-the-sales}
 
-- **Transactions** nampilin setiap penjualan sebagai baris berlabel **AI portrait** atau **AI portrait + print**, dihitung di Total Revenue dan di export Excel. Baris ini gak terikat ke sesi foto.
-- Kartu pendapatan di **Dashboard** ikut menghitungnya.
-- **Pix Design > Pix AI** nampilin generation terbaru, dan kartu **Pix AI credits** di **Perangkat** nampilin sisa kredit.
+- **Transactions** nampilin setiap penjualan Pix AI sebagai baris sendiri; penjualan lewat paket jadi bagian dari pembayaran sesi. Pendapatan di **Dashboard** ikut menghitungnya.
+- Dengan **Preview, then pay**, halaman produk nampilin **Previews**, **Bought**, **Credits used** dan **Earned** untuk 30 hari terakhir.
+- Kartu **Pix AI credits** di **Perangkat** nampilin sisa kredit.
 
 ## Cek Hasilnya {#check-it-worked}
 
-- Share page dari sesi baru nampilin banner "One shot, a new look".
-- Pembelian tes ngirim potret ke share page dan muncul di **Transactions** sebagai **AI portrait**.
+- Booth nampilin **Make it more** dengan produk kamu setelah foto.
+- Pembelian tes nampilin **Before** dan **After** di booth dan dua versi di share page.
 - **Credits left** berkurang satu.
 
 ## Tips {#tips}
 
-- **Pajang contoh di booth.** Cetakan before-after di sebelah QR share jual lebih banyak potret daripada banner saja.
-- **Cek kredit sebelum akhir pekan yang ramai.** Kalau kredit habis, banner-nya hilang; gak ada pesan error, kamu cuma berhenti jualan.
-- **Jaga booth tetap online** kalau kamu jual cetak. Pilihan cetak cuma muncul selama booth melapor dalam 12 menit terakhir.
-- **Ganti look sesuai musim** dan buang yang gak ada yang beli; **Recent generations** nunjukin look mana yang dipilih orang.
+- **Pajang contoh di booth.** Cetakan before-after di sebelah layar lebih laku daripada kartunya saja.
+- **Cek kredit sebelum akhir pekan yang ramai.** Kalau kredit habis, tamu gak bisa beli Pix AI.
+- **Mulai dengan Pay first.** Pindah ke **Preview, then pay** cuma kalau kebanyakan preview dibeli. Statistik di halaman produk nunjukinnya.
+- **Satu gambar, satu kali.** Setiap gambar dibuat sekali. Pix AI gak bikin ulang hasil yang gak disukai tamu.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Gak ada banner di share page | Ada yang kurang: Pix AI belum nyala untuk akun, kredit habis, gak ada preset yang dipasang ke booth itu, switch di kartu Pricing mati atau tanpa harga, gak ada gateway Active untuk mata uang booth, atau **Single photos** mati | Cek Langkah 1 sampai 4 untuk booth itu |
-| Toko cuma nawarin digital | **Offer a print at this booth** mati, atau booth offline | Nyalakan cetak; cetak cuma ditawarkan selama booth melapor dalam 12 menit terakhir |
-| Booth nolak kode ambil | Kodenya milik booth lain, sudah dipakai, atau potretnya belum siap. Booth dengan **Payment on this booth** mati gak punya kotak voucher sama sekali | Cek kode dan booth-nya; nyalakan pembayaran |
-| Pelanggan sudah bayar tapi potretnya gak pernah datang | Pembuatan dicoba ulang; kalau terus gagal, gak ada kredit yang terpakai | Refund pelanggan dari dashboard gateway kamu |
+| Gak ada layar **Make it more** | Produknya mati untuk booth itu, gak ada look di booth itu, kredit habis, atau aplikasi booth terlalu lama | Cek Langkah 1 sampai 3; update aplikasi booth |
+| Makeover gak muncul di satu sesi | Booth gak nemu wajah di foto (membelakangi kamera, pakai masker, wajah terlalu kecil) | Gak perlu diapa-apain. Produk lain tetap muncul |
+| **Try it** bilang belum ada sesi | Sesi booth berasal dari aplikasi yang terlalu lama untuk Pix AI | Update aplikasi booth dan jalankan sesi baru |
+| Tamu sudah bayar tapi gambarnya gagal | AI gak bisa membuatnya | Kredit kamu balik sendiri. Tamu dapat voucher senilai harga Pix AI yang dibayar, di layar booth atau di share page. Kalau voucher gak bisa dibuat, tamu diminta tanya petugas booth |
+| Booth nolak kode ambil | Gambarnya belum siap, kodenya sudah dipakai, atau **Payment on this booth** mati | Tunggu semenit lalu coba lagi; nyalakan pembayaran |
+| Background dari share page gak bisa dicetak | Background dengan cutout Free dan Green screen yang dibeli di share page cuma bisa diunduh | Pakai cutout **Precise** kalau tamu butuh cetakan |
+| Tombol mode AI lama sekarang jadi sesi foto | Di booth dengan Pix AI, tombol AI menjalankan sesi foto biasa dengan harga Photo, lalu **Make it more** | Gak perlu diapa-apain. Tamu pilih produk Pix AI di **Make it more** |
 
 ## Terkait {#related}
 
-- [Pix AI](../dashboard/pix-design/pix-ai.md)
+- [Pix AI](../dashboard/pix-design/pix-ai/index.md)
 - [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md)
 - [Transactions](../dashboard/transactions.md)
 - [Terima Pembayaran di Booth](./accept-payments.md)

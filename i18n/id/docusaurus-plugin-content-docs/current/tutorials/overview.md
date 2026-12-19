@@ -60,7 +60,7 @@ Tiap tutorial ngerjain satu pekerjaan dari awal sampai selesai: kapan worth dipa
 - [Jalankan Promo](./run-a-promo.md). Jalankan happy hour, minggu pembukaan atau kode promo di booth kamu, dengan potongan nominal atau persen, harga promo atau Pay 1 get 1, di hari, jam dan booth yang kamu pilih.
 - [Terima Bayaran Kartu, Koin dan Tunai](./connect-a-coin-or-card-reader.md). Terima uang di booth tanpa QR code, pakai card reader Stripe Terminal, coin atau bill acceptor, reader Nayax atau terminal DuitNow Transpire QR di board CASH-Interface2, bridge kamu sendiri lewat Hardware API lokal, atau tunai di kasir yang diubah jadi kode voucher.
 - [Jual Sesi Online](./sell-sessions-online.md). Kasih pelanggan halaman di HP untuk beli sesi foto dengan harga booth kamu, lalu dapat kode yang diterima booth, walaupun lagi offline.
-- [Jual Potret AI dari Share Page (Beta)](./sell-ai-portraits.md). Biarkan pelanggan beli potret AI dari foto booth mereka lewat share page, digital atau dicetak di booth, dengan menyiapkan kredit, preset dan harga.
+- [Jual Pix AI](./sell-ai-portraits.md). Jual Makeover, Restyle, Relight, Mini Me, Background dan Wiggle di booth dan di share page: kredit, siapa yang bayar, waktu cetak dan refund lewat voucher.
 - [Biarkan Pelanggan Desain Frame Sendiri (Frame Lab)](./frame-lab.md). Nyalakan Frame Lab, bagikan link pelanggan, dan ikuti pelanggan dari mendesain frame di HP sampai bayar, dapat voucher dan memakainya di booth.
 
 ## Event dan Self-Service

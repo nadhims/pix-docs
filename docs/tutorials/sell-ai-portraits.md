@@ -1,123 +1,121 @@
 ---
 sidebar_position: 10
-title: Sell AI Portraits From the Share Page (Beta)
-description: Let customers buy an AI portrait of their booth photo from their share page, digital or printed at the booth, by setting up credits, presets and a price.
-tags: [tutorials, pix-ai, beta, share-page, payments]
+title: Sell Pix AI
+description: Sell Pix AI (Makeover, Restyle, Relight, Mini Me, Background, Wiggle) on the booth and on the share page. Buy credits, switch a product on, choose who pays and when it prints, and know what happens when a picture fails.
+tags: [tutorials, pix-ai, share-page, payments]
 ---
 
-# Sell AI Portraits From the Share Page (Beta)
+# Sell Pix AI
 
-In this tutorial you will buy Pix AI credits, put AI presets on a booth, set a portrait price and make your first sale from a customer's share page. It takes about 20 minutes.
-
-:::info Beta
-Pix AI, the AI portrait shop and AI credits are open to beta accounts only. If you do not see the **Pix AI** card (with a **Beta** badge) on **Pix Design**, ask Pixture through the **Help** button to turn it on for your account.
-:::
+In this tutorial you will buy credits, switch on one Pix AI product for a booth, choose who pays and when the AI print comes out, and make your first sale. It takes about 20 minutes. Every product works the same way, so start with one, for example Makeover or Restyle.
 
 ## When to Use It
 
-- **A self-service mall booth.** Customers already scan the share QR for their photos. A banner on that page sells a second product with no extra work at the booth.
-- **A themed studio or seasonal pop-up.** Offer looks that match the season (a holiday card, a film poster) as an add-on to the normal strip.
-- **An event with a sponsor.** A printed AI portrait picked up at the booth makes a keepsake guests talk about.
+- **A self-service mall booth.** Guests add a Makeover or a Restyle after their photos, on the booth or later on their phone.
+- **An event.** Make a product **Included**: guests pick a look for free and you pay the credits. Or set Relight to go on every print.
+- **A themed studio.** A Background that matches the theme, or a Wiggle video on every share page.
 
-The portrait is sold after the session, on the customer's phone. It adds to what a session earns, it does not replace your price.
+### What the Guest Sees
 
-### What the Customer Sees
+- **On the booth.** After the photos, the **Make it more** screen shows one card per product on that booth, and **Skip**. The guest picks a product and a look, pays if needed, and waits about a minute while the booth shows "Making your picture". The result shows **Before** and **After**. Then the booth goes on to Sharing.
+- **On the share page.** **Canvas** sits above the guest's photos. It lists the same products. The guest can buy there hours later, even when the booth is off.
 
-1. After a photo session, the customer opens their share page and finds a banner above their photos: "One shot, a new look".
-2. The banner opens the shop page. The customer picks one of their photos and one look, taps **Generate**, chooses digital or digital + print when the booth offers a print, and pays through your payment gateway (QRIS in Indonesia, card elsewhere).
-3. The portrait is generated, usually within a minute, and appears on the share page under "Your AI portrait is ready".
-4. With a print, the customer also gets a 7-character pickup code. They start a session at the booth and type it in the voucher box on the **Payment** screen. The booth shows "Printing your portrait. Take it from the tray.", prints it and returns to the Start screen. Each code prints once.
+<!-- SHOT-NEEDED: booth: Make it more screen with the product cards and Skip -->
 
 ## Before You Start
 
-- **A beta account** with Pix AI turned on.
-- **Pix Pro on the booth computer**, with **Single photos** on under **Booths > [booth] > Settings > Photos & sharing**. The shop works from the customer's single photos.
-- **A payment gateway, connected and Active**, that charges in the booth's currency (**Settings > Payment Gateway**).
-- **Pixture Photobooth 1.1.110 or newer** on the booth if you want to offer prints.
+- **A booth with Pix Pro, an Event Pass or the free trial.** Booths that print with a watermark don't offer Pix AI.
+- **The newest Pixture Photobooth** on the booth. The product page tells you when a booth's app is too old.
+- **A payment gateway, connected and Active**, that charges in the booth's currency, if guests pay (**Settings > Payment Gateway**). Included products need no gateway.
+- **Payment on this booth** on, if you want guests to collect AI prints with a pickup code.
 
 ## Prepare
 
-- **Price the portrait against its cost.** Each portrait uses 1 credit. Check the cost per image on the credits page, then set a price that leaves a clear margin, for example Rp 25.000 digital and Rp 40.000 with a print.
-- **Choose two to four looks**, not twenty. A short list sells better on a phone screen, and every look should suit the people who use that booth.
-- **Test every look on a sample photo** before selling it (Step 2): faces, glasses and group shots behave differently per look.
+- **Price against the cost.** Each picture costs you 1 credit, also when you make it Included. Check the credit price on the credits page and leave a clear margin.
+- **Pick a few looks**, not all of them. Two to four looks per product is easier for guests to choose from.
+- **Try before you sell.** Use **Try it** on your own sessions. Faces, glasses and groups turn out differently per look.
 
-## Step 1: Buy AI Credits
+## Step 1: Buy Credits
 
-1. Open **Devices** and click **Manage credits** on the **Pix AI credits** card. The page shows **Credits left**, the **Cost per image** and **How you pay**.
+1. Open **Devices** and click **Manage credits** on the **Pix AI credits** card.
 
    ![Pix AI credits page with Credits left, Buy more, cost per image, How you pay and the credit packs](/img/docs/steps/tutorials-sell-ai-portraits--licenses-ai-credits.webp)
 
-2. Click **Buy more** and pick a credit pack, or choose a monthly plan whose credits reset each month. Packs never expire, and every booth in your account shares them.
+2. Click **Buy more** and pick a credit pack. Packs never expire, and every booth in your account shares them.
 
-## Step 2: Put Presets on the Booth
+## Step 2: Try a Product
 
-1. Go to **Pix Design > Pix AI**. The page has your **Saved presets**, a **Browse catalogue** button, a **Test a preset** panel and **Recent generations**.
+1. Go to **Pix Design > Pix AI** and click a product, for example **Makeover**.
+2. Under **Try it**, pick a recent session from your booth and a look.
+3. Click **Try it**. **Before** and **After** appear side by side. A try costs 1 credit.
+4. Under **Looks**, click **Choose booths** on each look you want to sell and tick the booth.
 
-   ![Pix AI (Beta) page before any preset is saved: No presets yet with Browse catalogue, and the Test a preset panel](/img/docs/steps/tutorials-sell-ai-portraits--pix-design-ai.webp)
+<!-- SHOT-NEEDED: dashboard: Makeover product page with Try it, Before and After -->
 
-2. Click **Browse catalogue**, tick the looks you want to sell and click **Add**.
+## Step 3: Switch It On for the Booth
 
-   ![Browse AI presets modal with tickable preset cards and Add](/img/docs/steps/tutorials-sell-ai-portraits--pix-design-ai-browse-modal.webp)
+1. Under **Booths**, open the booth's row and turn on **Offer [product] on this booth**.
+2. Under **Who pays**, choose:
+   - **Included**: the guest picks a look, or skips, and pays nothing. You pay 1 credit per picture.
+   - **Guest pays**: enter the **Price**. It can't be 0.
+3. With **Guest pays**, choose the **Payment**:
+   - **Pay first** (default): the guest sees a sample, pays, then gets their result.
+   - **Preview, then pay**: the guest sees their own result small and with a watermark, and pays to unlock it in full. You pay 1 credit for every preview, also when the guest does not buy. Tick **I pay 1 credit for every preview, even when the guest doesn't buy** to switch it on.
+4. To sell it with the session, tick **Also sell it in a package**. The product then shows as an add-on on the booth's payment screen.
+5. For Relight and Background only: tick **Apply to every print** and pick the **Look** to put it on every print with no guest choice.
 
-3. On each saved preset, assign the booths that may sell it (or all booths). Only presets assigned to a booth appear in that booth's shop.
-4. Try a look before selling it: in **Test a preset**, add a photo or use the sample photo, pick the preset and click **Generate**. A test costs 1 credit.
+Phone booths offer Pix AI as **Included** only.
 
-## Step 3: Set the Price on the Booth
+## Step 4: Choose When It Prints
 
-1. Open **Booths**, click **Configure** on the booth, then the **Pricing** tab and scroll down. Beta accounts see a card called **AI portrait on the share page**.
+In the same row, under **Print** (one choice for all Pix AI products on the booth):
 
-   ![Booth Pricing tab with the AI portrait on the share page card, the Sell AI portraits on the share page and Offer a print at this booth switches, and Save marked](/img/docs/steps/tutorials-sell-ai-portraits--booth-pricing-full.webp)
+- **Wait and print with AI**: once the picture is paid for or Included, the booth waits up to about 60 seconds for the AI print. If it is not ready, the booth prints the original and the AI version goes to the share page.
+- **Print the original now, AI later**: the original prints right away and the guest gets a pickup code for the AI print.
 
-2. Turn on **Sell AI portraits on the share page** and enter the **Price per portrait**.
-3. To sell prints, turn on **Offer a print at this booth** and enter the **Digital + print price** (the portrait and the print together).
-4. Click **Save** on the card.
+Click **Save**.
 
-## Step 4: Check the Gateway and the Payment Switch
+## Step 5: Try It as a Guest
 
-1. On the booth's **Settings** tab, check the booth's **Currency** (under **Booth**) and its **Payment gateway** (under **Payments**). The account needs an **Active** gateway that can charge in that currency, or the shop cannot take payment.
-2. Keep **Payment on this booth** on at the top of the Pricing tab. Pickup codes are typed on the Payment screen, so a booth with payment off cannot hand out prints.
-
-![Booth Settings tab, Payments section: Payment gateway and Payment PIN](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
-
-## Step 5: Try It as a Customer
-
-1. Run a session on the booth and scan the share QR with your phone. The banner sits above the photos.
-2. Pick a photo and a look, tap **Generate**, pay, and wait while the page says "Warming up" and "Almost there". The portrait appears on your share page.
-3. If you chose a print, take the pickup code to the booth, start a session, and type it on the Payment screen. The booth prints the portrait and returns to Start.
-
-<!-- SHOT-NEEDED: phone: a made-up customer's share page with the "One shot, a new look" banner, then the look picker -->
+1. Run a session on the booth. After the photos, **Make it more** shows your product.
+2. Pick a look, pay, and wait for the result. Check **Before** and **After**.
+3. Scan the share QR with your phone. The share page shows the original and the AI version, and **Canvas** above the photos.
+4. If you chose **Print the original now, AI later**, type the pickup code in the voucher box on the **Payment** screen of any booth in your account. The booth prints the AI picture. Each code prints once.
 
 ## Step 6: See the Sales
 
-- **Transactions** lists each sale as a row labelled **AI portrait** or **AI portrait + print**, counted in Total Revenue and in the Excel export. These rows are not tied to a photo session.
-- The **Dashboard** revenue card includes them.
-- **Pix Design > Pix AI** lists the recent generations, and the **Pix AI credits** card on **Devices** shows the credits left.
+- **Transactions** lists each Pix AI sale as its own row; a package sale is part of the session's payment. The **Dashboard** revenue includes them.
+- With **Preview, then pay**, the product page shows **Previews**, **Bought**, **Credits used** and **Earned** for the last 30 days.
+- The **Pix AI credits** card on **Devices** shows the credits left.
 
 ## Check It Worked
 
-- The share page of a fresh session shows the "One shot, a new look" banner.
-- A test purchase delivers a portrait to the share page and appears in **Transactions** as **AI portrait**.
+- The booth shows **Make it more** with your product after the photos.
+- A test purchase shows **Before** and **After** on the booth and both versions on the share page.
 - **Credits left** is one lower.
 
 ## Tips
 
-- **Show a sample at the booth.** A printed before-and-after next to the share QR sells more portraits than the banner alone.
-- **Watch your credits before a busy weekend.** With no credits left, the banner disappears; nobody sees an error, you just stop selling.
-- **Keep the booth online** if you sell prints. The print option only shows while the booth has checked in during the last 12 minutes.
-- **Swap looks with the seasons** and remove the ones nobody buys; **Recent generations** shows which looks people pick.
+- **Show a sample at the booth.** A printed before and after next to the screen sells more than the card alone.
+- **Watch your credits before a busy weekend.** With no credits left, guests can't buy Pix AI.
+- **Start with Pay first.** Switch to **Preview, then pay** only if guests buy most previews. The stats on the product page show it.
+- **One picture, one try.** Each picture is made once. Pix AI does not remake a result the guest does not like.
 
 ## Troubleshooting
 
 | Problem | Why | Fix |
 |---|---|---|
-| No banner on the share page | A piece is missing: Pix AI not on for the account, no credits left, no preset assigned to that booth, the Pricing card switch off or without a price, no Active gateway for the booth's currency, or **Single photos** off | Go through Steps 1 to 4 for that booth |
-| The shop offers digital only | **Offer a print at this booth** is off, or the booth is offline | Turn the print on; prints are offered only while the booth checked in during the last 12 minutes |
-| The booth refuses the pickup code | The code belongs to another booth, was already used, or the portrait is not ready yet. A booth with **Payment on this booth** off has no voucher box at all | Check the code and the booth; switch payment on |
-| The customer paid but the portrait never arrived | Generation is retried; if it keeps failing, no credit is used | Refund the customer from your gateway's dashboard |
+| No **Make it more** screen | The product is off for the booth, no look is on that booth, no credits left, or the booth app is too old | Go through Steps 1 to 3; update the booth app |
+| Makeover is missing for one session | The booth found no face in the photo (backs to the camera, masks, tiny faces) | Nothing to fix. The other products still show |
+| **Try it** says there are no sessions | The booth's sessions come from an app too old for Pix AI | Update the booth app and run a new session |
+| The guest paid but the picture failed | The AI could not make it | Your credit comes back on its own. The guest gets a voucher for the Pix AI price they paid, on the booth screen or the share page. If no voucher can be made, they are asked to see the booth staff |
+| The booth refuses the pickup code | The picture is not ready yet, the code was already used, or the booth has **Payment on this booth** off | Wait a minute and try again; switch payment on |
+| A Background from the share page can't be printed | Free and Green screen Backgrounds bought on the share page are download only | Use the **Precise** cutout if guests need a print |
+| The old AI mode tile now runs as a photo session | On a booth with Pix AI, the AI tile runs a normal photo session at the Photo price, then **Make it more** | Nothing to fix. Guests pick their Pix AI product on **Make it more** |
 
 ## Related
 
-- [Pix AI](../dashboard/pix-design/pix-ai.md)
+- [Pix AI](../dashboard/pix-design/pix-ai/index.md)
 - [Set Prices, Packages and Extra Prints](./prices-and-packages.md)
 - [Transactions](../dashboard/transactions.md)
 - [Accept Payments at the Booth](./accept-payments.md)

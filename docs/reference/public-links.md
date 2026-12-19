@@ -23,13 +23,13 @@ Where it comes from: the QR code on the booth's **Sharing** screen, and the QR p
 
 Photos stay available for **60 days** after the session, then they are deleted automatically. The page shows the customer the last day, so they can download in time. Deleting a photo in the dashboard's **Gallery** takes it off the page at once.
 
-## AI portrait shop
+## Canvas (Pix AI)
 
-**`pixture.io/s/{code}/ai`**, available to beta accounts.
+**`pixture.io/s/{code}/ai`**, opened from **Canvas** on the share page.
 
-What the customer sees: a shop on their share page where they buy an AI portrait made from their session photos, as a digital file or as a print picked up at the booth. A print purchase gives a 7-character pickup code that the customer types into the voucher box on the booth's Payment screen (Pixture Photobooth 1.1.110 or newer).
+What the guest sees: the Pix AI products on that booth (Makeover, Restyle, Relight, Mini Me, Background, Wiggle). They buy one for their print, as a download or as a print picked up at the booth with a pickup code typed into the voucher box on the booth's Payment screen.
 
-Where it is turned on: open the booth, go to the **Pricing** tab and, under **AI portrait on the share page**, switch on **Sell AI portraits on the share page** and set the price. **Offer a print at this booth** adds the print option.
+Where it is turned on: **Pix Design > Pix AI**, per product and per booth. See [Pix AI](../dashboard/pix-design/pix-ai/index.md). Booths on an older app keep the old AI portrait shop until they update.
 
 ## Event album
 

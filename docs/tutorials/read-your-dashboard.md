@@ -37,7 +37,7 @@ Your account has three workspaces. They change which money and which booths you 
 
 ![The workspace switcher open at the bottom of the sidebar with the switcher button, Overview, Pixture Kiosk and Pixture Event marked](/img/docs/steps/tutorials-read-your-dashboard--switcher.webp)
 
-Every sale is counted once, in one workspace, so **Pixture Kiosk plus Pixture Event always equals Overview**. A sale is Event money when the session was started for an event, or it was taken on a booth set up for events (an extra print or AI portrait for that session too). Everything else is Kiosk money.
+Every sale is counted once, in one workspace, so **Pixture Kiosk plus Pixture Event always equals Overview**. A sale is Event money when the session was started for an event, or it was taken on a booth set up for events (an extra print, AI portrait or Pix AI sale for that session too). Everything else is Kiosk money.
 
 The Overview hides **Booths**, **Vouchers** and **Events** from the sidebar, since they belong to one side. Open **Booths** or **Vouchers** and you land in Pixture Kiosk; open **Events** and you land in Pixture Event. Your choice is remembered in this browser; a browser that never chose starts on the Overview.
 

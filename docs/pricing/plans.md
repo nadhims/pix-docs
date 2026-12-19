@@ -79,7 +79,7 @@ Pix Starter runs one computer, so a second booth on Pix Starter does not offer t
 
 ## Pix AI credits
 
-Pix AI is in beta and available to beta accounts. Every generated image costs 1 credit. Credits are shared by every booth in the account and work on any plan. Buy them under **Devices > Pix AI credits > Manage credits**, as packs of 100, 400 or 1000 credits, or as a monthly plan.
+Every Pix AI picture costs 1 credit, see [Pix AI](../dashboard/pix-design/pix-ai/index.md#credits). Credits are shared by every booth in the account and work on any plan. Buy them under **Devices > Pix AI credits > Manage credits**, as packs of 100, 400 or 1000 credits, or as a monthly plan.
 
 ## How you pay
 

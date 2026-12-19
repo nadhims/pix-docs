@@ -111,9 +111,9 @@ Any change shows the save bar: "Unsaved changes" with **Cancel** and **Save chan
 
 Prices are in the booth's currency, set under **Settings > Booth > Currency** on the booth page: the organization default, or a different one for this booth. Reports keep each currency apart and never convert. Fixed-amount vouchers work only at booths in their own currency. The gateway must charge that currency: rupiah works with every Indonesian gateway, INR needs Razorpay, EGP needs Kashier, PHP, THB and SGD work with Xendit, and any other currency needs Stripe.
 
-## AI Portraits
+## Pix AI
 
-Beta accounts see one more card, **AI portrait on the share page**: switch on **Sell AI portraits on the share page** with a **Price per portrait**, and optionally **Offer a print at this booth** with a **Digital + print price**, then **Save**. See [Sell AI Portraits](../tutorials/sell-ai-portraits.md).
+Pix AI prices are set per product under **Pix Design > Pix AI**, not on this tab. The booth page has a **Pix AI** card with **Open Pix AI**. See [Pix AI](./pix-design/pix-ai/index.md) and [Sell Pix AI](../tutorials/sell-ai-portraits.md).
 
 :::tip Test with a voucher
 Create a **Staff pass** voucher and run a real photo session to check the payment screen, the print count and the sharing screen before customers do.
