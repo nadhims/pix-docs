@@ -11,7 +11,7 @@ Terms used in Pixture, explained for photobooth operators, A to Z. New to Pixtur
 
 ### Additional session
 
-An extra photo session a customer adds to a package at the Payment screen, priced under **Additional session price** on the booth's Pricing tab.
+An extra photo session a customer adds to a package at the Payment screen, priced as **Extra session** in the booth's prices on Products.
 
 ### AI portrait pickup code
 
@@ -95,7 +95,7 @@ A dated job in **Events** with its own booths, templates, screen design, capture
 
 ### Extra prints
 
-Additional sheets a customer buys on the Sharing screen, priced under **Extra print price** on the booth's Pricing tab.
+Additional sheets a customer buys on the Sharing screen, priced as **Extra prints** under Extras in the booth's prices on Products.
 
 ### Filter
 
@@ -163,7 +163,7 @@ On the [Finance](../dashboard/finance.md) page, what is left for you after partn
 
 ### Package
 
-What a customer buys at the Payment screen: **Single**, **Double** or **Group** (four sessions), each with its prints included, priced on the booth's Pricing tab.
+What a customer buys at the Payment screen: **Single**, **Double** or **Group** (four sessions), each with its prints included, priced in the booth's prices on Products.
 
 ### Pairing code
 
@@ -215,7 +215,7 @@ Two meanings. On the Devices page, the unused Event Passes and free subscription
 
 ### Print format, sheet
 
-Print counts in Booth Pricing are always sheets. **Print format** (Standard, 2 inch cut, Triple strip) only tells the Payment screen how many pieces each sheet becomes.
+Print counts in a booth's prices are always sheets. **Print format** (Standard, 2 inch cut, Triple strip) only tells the Payment screen how many pieces each sheet becomes.
 
 ### QRIS
 

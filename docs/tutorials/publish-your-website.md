@@ -22,7 +22,7 @@ Not needed if you only want customers to buy a session online: the booth's own s
 
 - **Pix Pro paid Monthly or Yearly** to publish. A free trial or an Event Pass does not count: you can build the page, but the button reads **Pix Pro to publish**.
 - **Your Brand set up** (logo, colours, fonts) in **Pix Design > Brand**, if you want the page to match it. See [Set Up Your Brand](./set-up-your-brand.md).
-- **Booth prices and a payment gateway** if you want to sell sessions: the shop takes its prices from each booth's **Pricing** tab and pays into your gateway.
+- **Booth prices and a payment gateway** if you want to sell sessions: the shop takes each booth's prices from **Products** and pays into your gateway.
 - **A phone next to you** to check the page as customers see it.
 
 ## Prepare
@@ -70,7 +70,7 @@ Put **Buy a photo session** first: it is the button that earns money.
 2. Add a picture and a location to each booth.
 3. Click **Details** to add the **Opening hours**, a **Google Maps link** and a **WhatsApp** number for that branch.
 
-Prices are not set here: they come from each booth's **Pricing** tab, so there is nothing to keep in step. Booths in a Multi-Booth group appear together.
+Prices are not set here: they come from each booth's prices on **Products**, so there is nothing to keep in step. Booths in a Multi-Booth group appear together.
 
 ## Step 5: Choose the Look and the Home Poster
 
@@ -98,7 +98,7 @@ The status changes to **Live** and your page is at `handle.pixture.io`. The hand
 ## Check It Worked
 
 - Open `handle.pixture.io` on your phone, outside your Wi-Fi. The home poster (if on), your profile, the buttons and the booth picker appear.
-- Tap **Buy a photo session**, pick a booth and a package: the prices match the booth's **Pricing** tab.
+- Tap **Buy a photo session**, pick a booth and a package: the prices match the booth's prices on **Products**.
 - The page opens in English or Indonesian, following the phone's language.
 
 ## Tips
@@ -118,7 +118,7 @@ The status changes to **Live** and your page is at `handle.pixture.io`. The hand
 | The address box says **Taken** or **Not available** | Another account uses it, or Pixture keeps the word back | Try another handle, for example with your city |
 | "This link can't be added" | The link failed the scam and safety check | Use your own profile link; check it opens in a browser |
 | A button shows **Link blocked** | The site behind it became unsafe in the daily check | Remove it or replace the link |
-| The shop shows a price you did not expect | The shop takes its prices from each booth's **Pricing** tab | Change the price on that booth's **Pricing** tab; nothing to change on the Website |
+| The shop shows a price you did not expect | The shop takes each booth's prices from **Products** | Change that booth's price on **Products**; nothing to change on the Website |
 | "Your page is still online. Renew Pix Pro to edit it." | Your Pix Pro ended | Click **Renew Pix Pro** within 6 months to edit again |
 | The old link stopped working | The address was changed | Share the new address and reprint the QR codes |
 

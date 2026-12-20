@@ -46,7 +46,7 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 **Check first:** The operator menu checklist: **Session price** "No price set, so sessions run free." or **Payments** "No payment gateway is connected, so paid sessions cannot charge." And the menu badge: **Watermarked** means Pix Starter or Pix Pro ended.
 
 **Fix:**
-1. Turn on **Payment on this booth** under **Booths > booth > Configure > Pricing** and set a session price.
+1. Turn on **Payment on this booth** under **Booths > booth > Configure > Payment** and set a Single price on **Products**.
 2. In the booth's UI project, the **Payment Screen** must have **Enabled in session flow** ticked.
 3. A watermarked computer always skips Payment. Put Pix Pro or an Event Pass on it. See [Pairing and Pix Pro Problems](./pairing-and-licence.md).
 4. On an event, the event's **Pay Per Session** switch decides.

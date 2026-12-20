@@ -28,7 +28,7 @@ Photos from customers who agreed appear in the gallery below these settings, so 
 
 ## Audience
 
-The contacts captured at your booths, with **Contact**, **Visits** and **Last seen**, and **Remove** for anyone who asks to be forgotten. Contacts come from Pay 1 get 1: on a booth's **Pricing** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone** (or **Don't ask**), and customers who claim the free session appear here.
+The contacts captured at your booths, with **Contact**, **Visits** and **Last seen**, and **Remove** for anyone who asks to be forgotten. Contacts come from Pay 1 get 1: on a booth's **Payment** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone** (or **Don't ask**), and customers who claim the free session appear here.
 
 ![Marketing Studio Audience tab](/img/docs/marketing-audience.webp)
 
@@ -90,7 +90,7 @@ Of everything here, a Pay 1 get 1 promo is the fastest win: it costs one extra p
 
 ## Related
 
-- [Booth Pricing](./booth-pricing.md)
+- [Booth Prices and Payment](./booth-pricing.md)
 - [Microsite](./pix-design/microsite.md)
 - [Gallery](./gallery.md)
 - [Branding Your Booth](../guides/branding-your-booth.md)

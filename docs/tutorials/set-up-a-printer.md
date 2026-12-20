@@ -110,7 +110,7 @@ Tap **ADVANCED SETTINGS > Open Printer Properties** on **Printer Settings**. The
 
 **Design the template for the cut.** The cutter splits the 4x6 sheet down the middle, so the design must hold two identical 2x6 strips side by side. The number of photos a customer takes still follows the photo slots: for two identical strips of 3 photos, put the same 3 slots in each half. A printer without a cutter prints the sheet whole.
 
-Last, in the dashboard, open the booth's **Pricing** tab and set **Print format** to **2 inch cut** (2 prints per sheet), so the Payment screen tells the customer they get 2 strips per print. It only changes the numbers customers read; printing is unchanged.
+Last, in the dashboard, open **Products**, edit the booth and set **Print format** to **2 inch cut** (2 prints per sheet), so the Payment screen tells the customer they get 2 strips per print. It only changes the numbers customers read; printing is unchanged.
 
 ## Step 5: Start the paper counter
 
@@ -165,5 +165,5 @@ More cases: [Printer Problems](../troubleshooting/printer.md).
 - [Supported Printers](../reference/supported-printers.md)
 - [Share One Printer Between Booths](./share-a-printer.md)
 - [Design a Print Template](./design-a-print-template.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Health](../dashboard/health.md)

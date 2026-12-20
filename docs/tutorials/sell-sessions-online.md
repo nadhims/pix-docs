@@ -24,7 +24,7 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 
 - **Pix Pro on the booth computer.** Codes are typed on the Payment screen, which a Pix Starter computer never shows.
 - **A payment gateway, connected and Active** (**Settings > Payment Gateway**), that charges in the booth's currency.
-- **Prices saved on the booth's Pricing tab**, with **Payment on this booth** on. The shop sells exactly what the booth sells. See [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
+- **Prices saved for the booth on Products**, with **Payment on this booth** on. The shop sells exactly what the booth sells. See [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
 - **Pixture Photobooth 1.1.101 or newer** on the booth. Older versions can only take a code for a single session, so the shop sells singles only for them.
 
 ## Prepare
@@ -34,9 +34,9 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 
 ## Step 1: Find the Link and QR Code
 
-1. Open **Booths**, click **Configure** on the booth, then the **Pricing** tab. The **Sell sessions online** card at the top shows the booth's link with **Copy**, **Open** and a QR code.
+1. Open **Booths**, click **Configure** on the booth, then the **Payment** tab. The **Sell online** card shows the booth's link with **Copy link**, **Open page**, a QR code and **Download QR**.
 
-   ![Booth Pricing tab, top, with the Sell sessions online card, its link, Copy, Open and QR](/img/docs/steps/tutorials-sell-sessions-online--booth-pricing-tab.webp)
+   ![Booth Payment tab with the Sell online card, its link, Copy link, Open page and QR](/img/docs/booth-payment-tab.webp)
 
 2. For one link to all your booths, open **Vouchers** and click **Online shop link**. It copies the link; the button reads **Copied!**.
 
@@ -44,11 +44,11 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 
 ## Step 2: Check the Prices the Shop Will Show
 
-1. On the **Price & packages** sub-tab, review the **Session price**, the **Double** and **Group** packages, the **Additional session price**, the **Print format** and the prints included. The shop shows the same choices as the booth's package picker.
+1. The **Prices** list on the Payment tab shows what the shop sells. To change it, click **Edit on Products** and review **Single**, **Double**, **Group**, **Extra session**, the **Print format** and the prints. The shop shows the same choices as the booth's package picker.
 
-   ![Pricing card with Payment on this booth on and the Price & packages sub-tab: Session price $8.00, Print format, Double $14.00, Group $20.00 and Additional session price](/img/docs/steps/tutorials-sell-sessions-online--booth-pricing-packages.webp)
+   ![Products page with a booth picked: the kiosk preview, Packages and Extras](/img/docs/products-booth.webp)
 
-2. Tax and fees from the **Tax & fees** sub-tab apply to the shop too. Click **Save changes** if you edited anything.
+2. Tax and fees under **Checkout** on the Payment tab apply to the shop too. Click **Save changes** if you edited anything.
 
 ## Step 3: Print or Share the QR Code
 
@@ -91,7 +91,7 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 | Problem | Why | Fix |
 |---|---|---|
 | The shop offers only a single session, no packages | The booth's app is older than 1.1.101 | Update the booth app from the operator menu |
-| The account link says "Nothing for sale here yet", or a booth is missing from its list | Only booths with a saved price and **Payment on this booth** on are listed | Save a price on that booth's Pricing tab and switch payment on |
+| The account link says "Nothing for sale here yet", or a booth is missing from its list | Only booths with a saved price and **Payment on this booth** on are listed | Save a price for that booth on **Products** and switch payment on |
 | The pay step fails with a gateway message | No gateway is Active, or the gateway cannot charge in the booth's currency | Activate a gateway that charges the booth's currency |
 | "Enter a valid email so we can send your code." | The email field is empty or mistyped | Type a working email |
 | The customer paid but sees no code | The page has not noticed the payment yet | Tap **I have paid, check again**, or check the email |
@@ -102,6 +102,6 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 - [Sell and Give Vouchers](./vouchers.md)
 - [Set Prices, Packages and Extra Prints](./prices-and-packages.md)
 - [Accept Payments at the Booth](./accept-payments.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Vouchers](../dashboard/vouchers.md)
 - [Offline mode](../desktop-app/offline-mode.md)

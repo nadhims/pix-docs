@@ -88,6 +88,6 @@ Before a launch, make a **Staff pass** with one redemption and run the whole flo
 
 ## Related
 
-- [Booth Pricing](./booth-pricing.md)
+- [Booth Prices and Payment](./booth-pricing.md)
 - [Sell Sessions Online](../tutorials/sell-sessions-online.md)
 - [Payment screen on the booth](../desktop-app/session-flow/payment.md)

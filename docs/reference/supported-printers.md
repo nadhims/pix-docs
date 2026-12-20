@@ -89,7 +89,7 @@ Print size is set per template in Pix Design when you create the template projec
 | **6x8"** | Larger format on 6x8"-capable dye-subs |
 | **A-sizes** | Newspaper photobooth format; needs an A3+ inkjet, not the dye-sub printers above |
 
-On the booth, choose the loaded paper under **Printer Settings > MEDIA SIZE (LOADED PAPER)** and set **ORIENTATION** to match. Booth Pricing's **Print format** (Standard, 2 inch cut, Triple strip) only changes how many pieces the Payment screen says a sheet becomes; print counts in Booth Pricing are always sheets.
+On the booth, choose the loaded paper under **Printer Settings > MEDIA SIZE (LOADED PAPER)** and set **ORIENTATION** to match. The booth's **Print format** on Products (Standard, 2 inch cut, Triple strip) only changes how many pieces the Payment screen says a sheet becomes; print counts in the booth's prices are always sheets.
 
 ## Setup tips
 
@@ -116,4 +116,4 @@ On the booth, choose the loaded paper under **Printer Settings > MEDIA SIZE (LOA
 
 - [Printer Setup](../desktop-app/printer-setup.md)
 - [Sharing One Printer Between Booths](../guides/shared-printer.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)

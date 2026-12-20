@@ -15,7 +15,7 @@ A photo session is the customer's whole journey through the booth, from the Star
 
 2. **Tutorial.** Optional. A short how-it-works screen with Next and Skip. Turn it on with the **Enabled in session flow** checkbox on the tutorial page in the UI Editor.
 
-3. **Payment.** Shown when **Payment on this booth** is on under Booth Pricing. It is skipped when the booth confirms the session is free, and always skipped on a Pix Starter (watermarked) computer. Sub-steps: QR/QRIS, Voucher, Coin, Card, Payment Success. See [Payment](./payment.md).
+3. **Payment.** Shown when **Payment on this booth** is on (the booth's Payment tab). It is skipped when the booth confirms the session is free, and always skipped on a Pix Starter (watermarked) computer. Sub-steps: QR/QRIS, Voucher, Coin, Card, Payment Success. See [Payment](./payment.md).
 
 4. **Template Selection.** The customer picks a print design from the templates assigned to the booth. While an event pins Video or 360 Slow-mo, this screen is replaced by Video Capture followed by Video Done, and Done returns to Home. See [Template Selection](./template-selection.md) and [Event Video Modes](../event-video-modes.md).
 
@@ -41,7 +41,7 @@ There is no separate "Thank you" screen. Sharing is the last screen.
 |---|---|---|
 | Home | Always on | UI Editor, **Start** page |
 | Tutorial | **Enabled in session flow** on the page | UI Editor, **Custom** page |
-| Payment | **Payment on this booth** (Booth Pricing) | UI Editor, **Payment** page and its sub-screens |
+| Payment | **Payment on this booth** (the booth's Payment tab) | UI Editor, **Payment** page and its sub-screens |
 | Template Selection | Always on for photo sessions | UI Editor, **Templates** page |
 | Capture and Review | Always on | UI Editor, **Capture** and **Review** pages |
 | Pool Assignment | Studio mode UI project | UI Editor, **Assign photos** page |

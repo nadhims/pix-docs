@@ -153,7 +153,7 @@ More on readers, coin boxes and cash in [Take Card, Coin and Cash Payments](./co
 
 Keep one gateway **Active** at all times: booths on **Same as organization**, your online shop and Frame Lab all charge through it.
 
-The gateway only decides where the money goes. What a session costs is set per booth on the **Pricing** tab; see [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
+The gateway only decides where the money goes. What a session costs is set per booth on **Products**; see [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
 
 ## Check It Worked
 

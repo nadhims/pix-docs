@@ -44,7 +44,7 @@ All dashboard dates show in this time zone, and the Day, Week and Month on your 
 Every booth uses this currency unless it has its own (Step 5).
 
 :::caution Prices keep their numbers
-Switching currency never converts anything. A price of 35,000 in IDR becomes 35,000 in USD. Right after a switch, open each booth's **Pricing** tab and retype your prices, packages and voucher amounts. Past sessions keep the currency they were earned in and stay visible under it.
+Switching currency never converts anything. A price of 35,000 in IDR becomes 35,000 in USD. Right after a switch, open **Products** and retype each booth's prices, packages and voucher amounts. Past sessions keep the currency they were earned in and stay visible under it.
 :::
 
 Pixture refuses the switch when it would break something, and says why: your payment gateway cannot charge the new currency, or you have a running or upcoming event that charges money ("Finish or edit your events before changing the currency."), or a booth runs an app too old for the new currency.
@@ -79,7 +79,7 @@ Bahasa Indonesia covers the sidebar, the top bar and account menu, the Dashboard
 
 ![Booth section of the booth Settings tab with Currency and Time zone](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
 
-Now open the booth's **Pricing** tab and set its prices in the new currency. Until you do, the booth shows "This booth is in" the currency "but has no" price in it yet, and sessions run free.
+Now open **Products**, edit the booth and set its prices in the new currency. Until you do, the booth shows "This booth is in" the currency "but has no" price in it yet, and sessions run free.
 
 The booth's time zone runs its own clock for promo schedules and the queue line. To undo, choose **Same as organization** and save.
 
@@ -88,7 +88,7 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 - **Settings > Preferences** shows your time zone, currency and booth language after a reload.
 - The Dashboard's dates and today's numbers match your local day.
 - After the booth's next sync, run a test session: the consent question and other built-in prompts appear in the booth language.
-- A booth with its own currency shows prices in that currency on its **Pricing** tab, and its sessions appear under that currency in reports.
+- A booth with its own currency shows prices in that currency on **Products**, and its sessions appear under that currency in reports.
 
 ## Tips
 
@@ -102,11 +102,11 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 | Problem | Why | Fix |
 |---|---|---|
 | Today's sessions show under yesterday | The time zone is wrong | Set the right **Timezone** in **Settings > Preferences** (Step 1) |
-| After a currency switch, a Rp 35.000 price reads $35,000 | Amounts are never converted | Retype the prices on each booth's **Pricing** tab |
+| After a currency switch, a Rp 35.000 price reads $35,000 | Amounts are never converted | Retype each booth's prices on **Products** |
 | "Finish or edit your events before changing the currency." | An event that charges money is running or coming up | Wait until it ends, or edit its payment settings, then switch |
 | "Your active payment gateway (...) charges ... only." or "Stripe can't charge ..." | Your gateway cannot take that currency | Pick another currency, or give the booths a gateway that charges it |
 | A booth refuses its own currency and names an event | That booth is on a running or upcoming event, whose prices are in the account currency | Switch after the event |
-| "This booth is in ... but has no ... price yet" | The booth changed currency and has no price in it | Set prices on the booth's **Pricing** tab |
+| "This booth is in ... but has no ... price yet" | The booth changed currency and has no price in it | Set the booth's prices on **Products** |
 | The booth still shows English prompts | The booth has not synced since you saved | Wait for its next sync, or restart the Pixture Photobooth app |
 | The dashboard went back to English | The language is kept per browser | Pick it again on this browser |
 | No **Save** buttons on Preferences | Your role has no **Manage settings** | Ask the owner |

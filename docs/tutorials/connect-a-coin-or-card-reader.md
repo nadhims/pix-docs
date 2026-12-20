@@ -24,7 +24,7 @@ Customers who pay with a phone app already work with the QR code from your gatew
 
 - **Pix Pro on the booth computer.** On Pix Starter the booth skips the Payment screen, so nothing can be charged.
 - **Pixture Photobooth 1.1.87 or newer**, so that hardware payments are recorded as revenue.
-- **The booth's Pricing tab set:** **Payment on this booth** on and a **Session price** (see [Booth Pricing](../dashboard/booth-pricing.md)). A cash system that starts the session records it at this price.
+- **The booth's prices set:** **Payment on this booth** on and a **Single** price on **Products** (see [Booth Prices and Payment](../dashboard/booth-pricing.md)). A cash system that starts the session records it at this price.
 - **The hardware wired to the booth computer and configured on its own side:** coin values, the price, pulse or keystroke output. The CASH-Interface2 board needs its own 12 V supply; always unplug it before you connect an acceptor.
 - **A Stripe gateway** if you use a Stripe Terminal reader; see [Create a Payment Gateway](./create-a-payment-gateway.md).
 
@@ -154,10 +154,10 @@ The customer picks a package on the booth's Payment screen and pays on the reade
 4. Test: start a session, pick a package, tap the card or coin method and pay. The popup closes on the F13 and the booth continues to the templates.
 
 :::caution Packages need a reader that charges a variable amount
-Pulse and keystroke setups are often one fixed price. The booth trusts the amount it showed, so a fixed-price reader plus a package reports more revenue than it collected. Confirm variable pricing on your own reader first; with a fixed price, keep packages off and sell the session price only. The **Price & packages** tab says the same.
+Pulse and keystroke setups are often one fixed price. The booth trusts the amount it showed, so a fixed-price reader plus a package reports more revenue than it collected. Confirm variable pricing on your own reader first; with a fixed price, keep packages off and sell the Single price only. The **Packages** card on Products says the same.
 :::
 
-![Pricing sub-tab Price & packages with Session price, Print format and the package toggles](/img/docs/booth-pricing-packages.webp)
+![Products page with a booth picked: Packages with Single, Double, Group and Extra session, and the card reader note under them](/img/docs/products-booth.webp)
 
 #### Setup B3: Coins by keystroke (no F13)
 
@@ -215,7 +215,7 @@ Transpire QR (transpire.com.my) is a Malaysian company that builds these termina
 | Hardware API page | Treat F13 as the cash system's paid signal | **On** | Off |
 | | Keyboard coin input | Off | **On**, **Value per keystroke** = credit per pulse |
 
-1. Set the booth's currency to **MYR** and its **Session price** on the Pricing tab (see [Booth Pricing](../dashboard/booth-pricing.md)).
+1. Set the booth's currency to **MYR** and its **Single** price on **Products** (see [Booth Prices and Payment](../dashboard/booth-pricing.md)).
 2. Have Transpire set the terminal's price and pulse value to match the table. The terminal's pulse settings are on Transpire's side, not in Pixture.
 3. Follow **B1** above for a single price: receiver `Pix - START`, **F13** as the only session trigger, and **Treat F13 as the cash system's paid signal** on.
 4. Or follow **B3** to let the booth count: set the CI2 board to type one key per pulse, turn on **Debit/Credit Card** in the UI Editor, and on the Hardware API page turn on **Enable keyboard coin input** with **Value per keystroke** equal to one pulse. The Tap to Pay popup shows the amount received so far against the price, and continues once the price is covered.
@@ -308,5 +308,5 @@ Keep **QR Pay** on as well, so customers who would rather pay on their phone sti
 - [Create a Payment Gateway](./create-a-payment-gateway.md)
 - [Hardware Payments](../desktop-app/hardware-payments.md)
 - [Payment](../desktop-app/session-flow/payment.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Vouchers](../dashboard/vouchers.md)

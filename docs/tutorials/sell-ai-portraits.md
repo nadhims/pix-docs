@@ -64,18 +64,18 @@ The portrait is sold after the session, on the customer's phone. It adds to what
 
 ## Step 3: Set the Price on the Booth
 
-1. Open **Booths**, click **Configure** on the booth, then the **Pricing** tab and scroll down. Beta accounts see a card called **AI portrait on the share page**.
+1. Click **Products** in the sidebar, then **Edit** on the booth's row. Accounts with Pix AI see **AI portrait** under **Extras**.
 
-   ![Booth Pricing tab with the AI portrait on the share page card, the Sell AI portraits on the share page and Offer a print at this booth switches, and Save marked](/img/docs/steps/tutorials-sell-ai-portraits--booth-pricing-full.webp)
+   ![Products page with a booth picked, with AI portrait under Extras](/img/docs/products-booth.webp)
 
-2. Turn on **Sell AI portraits on the share page** and enter the **Price per portrait**.
-3. To sell prints, turn on **Offer a print at this booth** and enter the **Digital + print price** (the portrait and the print together).
-4. Click **Save** on the card.
+2. Turn on **AI portrait** and enter its price, for one portrait.
+3. To sell prints, turn on **AI portrait + print** and enter its price (the portrait and the print together).
+4. Click **Save AI portrait**.
 
 ## Step 4: Check the Gateway and the Payment Switch
 
 1. On the booth's **Settings** tab, check the booth's **Currency** (under **Booth**) and its **Payment gateway** (under **Payments**). The account needs an **Active** gateway that can charge in that currency, or the shop cannot take payment.
-2. Keep **Payment on this booth** on at the top of the Pricing tab. Pickup codes are typed on the Payment screen, so a booth with payment off cannot hand out prints.
+2. Keep **Payment on this booth** on, at the top of the booth's **Payment** tab. Pickup codes are typed on the Payment screen, so a booth with payment off cannot hand out prints.
 
 ![Booth Settings tab, Payments section: Payment gateway and Payment PIN](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
 
@@ -110,7 +110,7 @@ The portrait is sold after the session, on the customer's phone. It adds to what
 
 | Problem | Why | Fix |
 |---|---|---|
-| No banner on the share page | A piece is missing: Pix AI not on for the account, no credits left, no preset assigned to that booth, the Pricing card switch off or without a price, no Active gateway for the booth's currency, or **Single photos** off | Go through Steps 1 to 4 for that booth |
+| No banner on the share page | A piece is missing: Pix AI not on for the account, no credits left, no preset assigned to that booth, the AI portrait switch on Products off or without a price, no Active gateway for the booth's currency, or **Single photos** off | Go through Steps 1 to 4 for that booth |
 | The shop offers digital only | **Offer a print at this booth** is off, or the booth is offline | Turn the print on; prints are offered only while the booth checked in during the last 12 minutes |
 | The booth refuses the pickup code | The code belongs to another booth, was already used, or the portrait is not ready yet. A booth with **Payment on this booth** off has no voucher box at all | Check the code and the booth; switch payment on |
 | The customer paid but the portrait never arrived | Generation is retried; if it keeps failing, no credit is used | Refund the customer from your gateway's dashboard |

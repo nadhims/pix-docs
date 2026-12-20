@@ -36,7 +36,7 @@ A Mac or Windows booth can print to a Fujifilm Instax Link printer (mini, square
 
 ## Printing During a Photo Session
 
-The print is sent when the customer reaches the Sharing screen. Whether the booth prints at all is the **Print** switch on the booth's **Settings** tab in the dashboard (**Booths > booth > Settings > Photos & sharing**). Copies follow **COPIES PER SESSION** here and the prints included in the package the customer bought under Booth Pricing.
+The print is sent when the customer reaches the Sharing screen. Whether the booth prints at all is the **Print** switch on the booth's **Settings** tab in the dashboard (**Booths > booth > Settings > Photos & sharing**). Copies follow **COPIES PER SESSION** here and the prints included in the package the customer bought, set in the booth's prices on Products.
 
 If the printer does not accept the job, the booth retries up to 3 times, 5 seconds apart. A job that is stuck in the Windows print queue is not retried, because the operating system has already accepted it. When every attempt fails the customer sees "Print issue — photo saved. Staff: reprint from Admin Panel → Print History", and the photo is still uploaded and shared as normal.
 
@@ -65,7 +65,7 @@ Every print, one per sheet, takes one off the count. The booth remembers the siz
 
 ## Print Counts Are Sheets
 
-Everything the booth counts, and everything Booth Pricing prices, is a sheet of paper. If Booth Pricing's **Print format** is set to **2 inch cut** (2 per sheet) or **Triple strip** (3 per sheet), the Payment screen shows the number of strips the customer takes home, but the printer still receives one sheet per print. Set **COPIES PER SESSION** in sheets. See [Booth Pricing](../dashboard/booth-pricing.md).
+Everything the booth counts, and everything the booth's prices count, is a sheet of paper. If the booth's **Print format** on Products is set to **2 inch cut** (2 per sheet) or **Triple strip** (3 per sheet), the Payment screen shows the number of strips the customer takes home, but the printer still receives one sheet per print. Set **COPIES PER SESSION** in sheets. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
 :::caution
 Keep spare media and ribbon at the booth. A dye-sub printer can run out at any point in the day, and a partly used ribbon roll cannot be resumed.
@@ -75,6 +75,6 @@ Keep spare media and ribbon at the booth. A dye-sub printer can run out at any p
 
 - [Supported Printers](../reference/supported-printers.md)
 - [Shared Printer](../guides/shared-printer.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Operator Menu](./admin-panel.md)
 - [Health](../dashboard/health.md)

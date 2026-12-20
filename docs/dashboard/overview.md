@@ -55,7 +55,7 @@ A new account sees a banner on every page until setup is done: "Your photobooth 
 
 ## Currency Switcher
 
-If your booths trade in more than one currency, the money pages (Dashboard, Transactions, Vouchers and Marketing Studio > Performance) show a row of "Showing" pills, one per currency. Pick one to see its totals. Totals are never combined across currencies, and nothing is converted. Each booth's currency is set on its **Settings** tab; see [Booth Pricing](./booth-pricing.md).
+If your booths trade in more than one currency, the money pages (Dashboard, Transactions, Vouchers and Marketing Studio > Performance) show a row of "Showing" pills, one per currency. Pick one to see its totals. Totals are never combined across currencies, and nothing is converted. Each booth's currency is set on its **Settings** tab; see [Booth Prices and Payment](./booth-pricing.md).
 
 ## Roles and Permissions
 

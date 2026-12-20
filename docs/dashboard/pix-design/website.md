@@ -64,7 +64,7 @@ In **Header**, tap **Add a social icon** to add Instagram, TikTok, YouTube, Face
 
 The **Booths** section lists the booths you sell from. Add a picture and a location for each one. Tap **Details** to add **Opening hours**, a **Google Maps link** and a **WhatsApp** number for that branch.
 
-Prices are not set here. They come from each booth's **Pricing** tab.
+Prices are not set here. They come from each booth's prices on **Products**.
 
 ### Theme
 
@@ -107,7 +107,7 @@ An **event album** on the page appears as a cover card with a link to the album.
 
 After payment the customer sees a code to type at the booth, and gets the same code by email. If your [queue line](../../guides/queue-line.md) is on, the order also gets a place in line, and the customer can tap **See your place in line**.
 
-The prices come from the booth's **Pricing** tab, and the money goes to the gateway you set up. See [Sell Sessions Online](../../tutorials/sell-sessions-online.md). The shop on your Website does not replace the booth's own shop link and QR code; those keep working.
+The prices come from the booth's prices on **Products**, and the money goes to the gateway you set up. See [Sell Sessions Online](../../tutorials/sell-sessions-online.md). The shop on your Website does not replace the booth's own shop link and QR code; those keep working.
 
 ## Frame Lab
 

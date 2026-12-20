@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Set Prices, Packages and Extra Prints
-description: Set what a session costs at one booth, sell Double and Group packages and extra sessions, charge for extra prints, price each mode, and add tax and fees, with the preview showing what customers will see.
+description: On Products, set what a session costs at one booth, sell Double and Group packages and extra sessions, charge for extra prints, price each mode, and add tax and fees, with the preview showing what customers will see.
 tags: [tutorials, payments, pricing, packages, tax]
 ---
 
@@ -12,7 +12,7 @@ In this tutorial you will set a booth's session price, add packages for couples 
 ## When to Use It
 
 - **A self-service mall booth.** One clear price per session, plus a **Double** and a **Group** package so friends who come together spend more in one go.
-- **A multi-booth studio.** Each booth has its own Pricing tab, so the themed booth can cost more than the plain one. A Multi-Booth group has the same tab on its group page, applied to every booth in the group.
+- **A multi-booth studio.** Each booth has its own prices on **Products**, so the themed booth can cost more than the plain one. A Multi-Booth group has its own prices on its group page, applied to every booth in the group.
 - **A pop-up box at a festival.** Sell **Extra prints** on the Sharing screen: customers who love the strip pay for copies for their friends, right there.
 - **A business that must show tax.** Add the tax rate and label, and choose whether it is added on top or already in the price.
 
@@ -32,38 +32,36 @@ Not needed for an event that the client pays as a flat fee: switch **Payment on 
 - **Know your paper cost** before you price **Extra prints**: one extra print is one more sheet, so the price should cover the sheet and leave a margin.
 - **Coin box or pulse card reader?** Every price must be a whole number of pulses (see [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md)), and fixed-price readers cannot charge packages.
 
-## Step 1: Open the Booth's Pricing Tab
+## Step 1: Open the Booth's Prices
 
-1. Click **Booths** in the sidebar, then **Configure** on the booth.
-2. Click the **Pricing** tab. The left side is a live preview of the booth's payment screen; the right side holds the settings.
+1. Click **Products** in the sidebar. The **Prices** tab lists every booth with its prices.
+2. Click **Edit** on the booth's row, or pick it in the **Booth** menu. The left side is a live preview of the booth's payment screen; the right side holds **Packages** and **Extras**.
 
-![Booth page with Booths in the sidebar and the Pricing tab marked](/img/docs/steps/tutorials-prices-and-packages--pricing-tab.webp)
+![Products page, Prices tab: one row per booth with its prices and an Edit link](/img/docs/products-prices.webp)
 
 ## Step 2: Set the Price and the Packages
 
 1. **Payment on this booth**: on. Off means every session is free and the booth skips the Payment screen; your prices are kept for later.
-2. Open the **Price & packages** sub-tab.
-3. **Session price**: what one session costs. It must be more than 0.
-4. **Print format**: **Standard** (1 print per sheet), **2 inch cut** (2 prints per sheet) or **Triple strip** (3 prints per sheet). It only changes the print counts customers read; printing itself is the same.
-5. **Prints included · Single**: how many sheets a Single session prints, 1 to 20. Leave it empty to keep the printer's default copies.
-6. **Double session price**: switch it on and enter the price for 2 full sessions. Its **Prints included** is the total for both sessions, at least 2.
-7. **Group session price**: switch it on for 4 full sessions. Its **Prints included** is at least 4.
-8. **Additional session price**: switch it on to show an **Additional sessions** stepper, so customers can add more sessions at this price each.
-9. Click **Save changes**.
+2. **Print format**: **Standard, 1 per sheet**, **2 inch cut, 2 per sheet** or **Triple strip, 3 per sheet**. It only changes the print counts customers read; printing itself is the same.
+3. **Single**: type its **Price**, what one session costs. It must be more than 0. **Prints** is how many sheets a Single session prints, 1 to 20; leave it on **Default** to keep the printer's default copies. Single is always on.
+4. **Double**: switch it on and enter the price for 2 full sessions. Its **Prints** is the total for both sessions, at least 2.
+5. **Group**: switch it on for 4 full sessions. Its **Prints** is at least 4.
+6. **Extra session**: switch it on to show a **+** button, so customers can add more sessions at this price each.
+7. Click **Save changes**.
 
-![Pricing tab with Payment on this booth, the Price & packages sub-tab, Session price, Print format, Prints included, Double, Group, Additional session price and Save changes marked](/img/docs/steps/tutorials-prices-and-packages--packages.webp)
+![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
 
-As soon as a package is on, a blue note reminds you that packages need a reader that can charge a variable amount. That only matters for coin boxes and pulse card readers; QR and Stripe charge any amount.
+The **Sessions** column shows how many photo rounds each package gives; hover the info icon next to it for a reminder. Under the table, **Card reader booth? Check it can charge different amounts.** reminds you that packages need a reader that can charge a variable amount. That only matters for coin boxes and pulse card readers; QR and Stripe charge any amount.
 
 ## Step 3: Price Each Mode (Optional)
 
-When the booth's Pix Design screen design offers two or more modes (Photo and AI, for example), a **Price per mode** grid appears under the packages on **Price & packages**.
+When the booth's Pix Design screen design offers two or more modes (Photo and AI, for example), a **Price per mode** grid appears under **Packages**.
 
 1. Type a **Single** (and, where the mode sells them, **Double** and **Group**) price for each mode. Some modes are **Single only**.
 2. Leave a box empty to use the booth's own price for that package.
 3. Click **Save changes**.
 
-![Price per mode grid on Price & packages for a booth whose design has four modes, with Save changes marked](/img/docs/steps/tutorials-prices-and-packages--price-per-mode.webp)
+![Price per mode grid under Packages for a booth whose design has four modes, with Save changes marked](/img/docs/steps/tutorials-prices-and-packages--price-per-mode.webp)
 
 ## Step 3b: Price Each Print Type (Optional)
 
@@ -75,47 +73,43 @@ When the booth's templates make two or more kinds of print (Photo 4R and Photo s
 
 <!-- SHOT-NEEDED: Print types card with Photo strips On at Rp 40.000 and copy prices Rp 15.000, Rp 13.000, Rp 12.000 -->
 
-Guests then go from Start to **Pay with**, **Choose your print**, **How many?** and payment, and Templates shows only that print. This order needs app 1.2.63 or later with the Light or Dark designs and the phone app's built-in booth screens; older apps and Classic designs ask **Pay with** last. Booths on app 1.2.55 or older keep charging the booth price. More in [Booth Pricing](../dashboard/booth-pricing.md#print-types).
+Guests then go from Start to **Pay with**, **Choose your print**, **How many?** and payment, and Templates shows only that print. This order needs app 1.2.63 or later with the Light or Dark designs and the phone app's built-in booth screens; older apps and Classic designs ask **Pay with** last. Booths on app 1.2.55 or older keep charging the booth price. More in [Booth Prices and Payment](../dashboard/booth-pricing.md#print-types).
 
-## Step 4: Set How Long Customers Have to Pay
+## Step 4: Sell Extra Prints
 
-1. Open the **Time** sub-tab.
-2. Set **Payment timeout**, from 30 to 1800 seconds: how long the booth waits for an unpaid session before it cancels it. 300 seconds (5 minutes) suits most QR payments.
-
-![Pricing tab on the Time sub-tab with Time and Payment timeout marked](/img/docs/steps/tutorials-prices-and-packages--time.webp)
-
-## Step 5: Sell Extra Prints
-
-1. Open the **Extra prints** sub-tab.
-2. Switch on **Extra print price (sharing screen)**.
-3. Enter the price per copy. Click **Save changes**.
-
-![Pricing tab on the Extra prints sub-tab with Extra prints, the switch and the price marked](/img/docs/steps/tutorials-prices-and-packages--extra-prints.webp)
+1. Under **Extras** on the same page, switch on **Extra prints**.
+2. Enter the price per copy. Click **Save changes**.
 
 After the photos, the Sharing screen shows an **Extra prints** button. The customer picks how many, pays by QR through your gateway, and the printer runs the copies. The button only appears while a gateway is active and payment is on for the booth.
 
+## Step 5: Set How Long Customers Have to Pay
+
+1. Open the booth's **Payment** tab: **Booths**, **Configure** on the booth, then **Payment**.
+2. Under **Checkout**, set **Time to pay**, from 30 to 1800 seconds: how long the booth waits for an unpaid session before it cancels it. 300 seconds (5 minutes) suits most QR payments.
+
+![Booth Payment tab with Payment on this booth, the Prices list, Checkout and Sell online](/img/docs/booth-payment-tab.webp)
+
 ## Step 6: Add Tax and Fees (Optional)
 
-1. Open the **Tax & fees** sub-tab.
-2. **Tax**: the rate in percent (0 to 100) and the label customers see on the tax line, up to 20 characters. Leave the rate empty for no tax.
-3. **Charge to**: **Guest** (the tax is added on top of the prices), or **Included in the prices** (the line shows as incl.).
-4. **+ Add fee** for a service fee: a name, **Amount** or **% of subtotal**, and the value. Up to 5 fees; each shows as its own line, and fees are taxed together with the subtotal. Click **Save changes**.
+Still under **Checkout** on the Payment tab:
 
-![Pricing tab on the Tax & fees sub-tab with Tax & fees, the tax rate and label, Charge to and + Add fee marked](/img/docs/steps/tutorials-prices-and-packages--tax-fees.webp)
+1. **Tax**: the rate in percent (0 to 100) and the label customers see on the tax line, up to 20 characters. Leave the rate empty for no tax.
+2. Choose **On top** (the tax is added to the prices) or **Included** (the line shows as incl.).
+3. **+ Add fee** for a service fee: a name, **Amount** or **% of subtotal**, and the value. Up to 5 fees; each shows as its own line, and fees are taxed together with the subtotal. Click **Save changes**.
 
 ## Check It Worked
 
-- The preview on the left shows your package cards, the subtotal, tax and fees, and the total.
+- On Products, the preview on the left shows your package cards and the total.
 - The save bar reads **All changes saved**.
 - Start a session on the booth: the Payment screen shows the same cards and total. The booth reads the price at the start of every session, so the next customer already sees a change.
 
 ## Tips
 
-- **Three choices are plenty.** Single, Double and Group, or Single plus Additional sessions. More cards slow customers down at the booth.
+- **Three choices are plenty.** Single, Double and Group, or Single plus Extra session. More cards slow customers down at the booth.
 - **Anchor with the Group price.** Showing a Group card at a lower price per session makes the Double look like the sensible choice.
 - **Discounts are Promos, not prices.** For a happy hour or a launch week, keep these prices and add a promo in **Marketing Studio > Promo** (see [Run a Promo](./run-a-promo.md)).
 - **Free for a day?** Switch **Payment on this booth** off and back on later; your prices are kept.
-- **Same prices on many booths?** Put them in a Multi-Booth group and set them once on the group's Pricing tab.
+- **Same prices on many booths?** Put them in a Multi-Booth group and set them once on the group's **Cashier** tab.
 
 ## Troubleshooting
 
@@ -123,9 +117,9 @@ After the photos, the Sharing screen shows an **Extra prints** button. The custo
 |---|---|---|
 | "Enter a price, or switch payment off above." | The session price is 0 or empty | Enter a price above 0, or switch **Payment on this booth** off for free sessions |
 | "A price must be more than 0. Leave it empty to use the booth's price." | A box in **Price per mode** has 0 | Empty the box, or type a real price |
-| A yellow banner says "This booth is in MYR but has no MYR price yet" (or another currency) and sessions run free | The booth's currency is not the account's currency, and the account-wide price does not carry over | Set a price on this booth's Pricing tab in its own currency |
-| The booth prints twice as many sheets as expected | **Prints included** was set to prints, not sheets, with **2 inch cut** | Set the count in sheets (1 sheet = 2 strips) |
-| No **Extra prints** button on the Sharing screen | **Extra print price** is off, payment is off on the booth, or no gateway is active | Switch them on, and activate a gateway |
+| A yellow banner says "This booth is in MYR but has no MYR price yet" (or another currency) and sessions run free | The booth's currency is not the account's currency, and the account-wide price does not carry over | Set a price for this booth on **Products** in its own currency |
+| The booth prints twice as many sheets as expected | **Prints** was set to prints, not sheets, with **2 inch cut** | Set the count in sheets (1 sheet = 2 strips) |
+| No **Extra prints** button on the Sharing screen | **Extra prints** is off, payment is off on the booth, or no gateway is active | Switch them on, and activate a gateway |
 | Packages appear on the booth but a coin box only charges the single price | Pulse and keystroke readers are usually fixed price | Keep packages off on that booth, or use a reader that charges a variable amount |
 | "Couldn't save changes. Check your connection and try again." | The save did not reach Pixture | Check your connection and click **Retry** |
 
@@ -135,4 +129,5 @@ After the photos, the Sharing screen shows an **Extra prints** button. The custo
 - [Run a Promo](./run-a-promo.md)
 - [Sell Sessions Online](./sell-sessions-online.md)
 - [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md)
-- [Booth Pricing reference](../dashboard/booth-pricing.md)
+- [Products](../dashboard/products.md)
+- [Booth Prices and Payment reference](../dashboard/booth-pricing.md)

@@ -68,7 +68,7 @@ The screen design this booth runs, grouped by **Several modes**, **Photobooth mo
 
 ### Pricing
 
-Session price, packages, print format, timeout, extra prints, tax and fees, and the **Payment on this booth** switch. See [Booth Pricing](./booth-pricing.md).
+The **Payment on this booth** switch, the booth's prices in short with **Edit on Products**, time to pay, tax and fees, the online shop and the Pay 1 get 1 contact question. Packages, extra prints and the other prices are set on [Products](./products.md). See [Booth Prices and Payment](./booth-pricing.md).
 
 ### Activity Log
 
@@ -88,7 +88,7 @@ The links at the top (on a wide screen, on the left) jump to each section. Chang
 
 | Section | Controls |
 |---|---|
-| **Booth** | **Name**; **Region** (**No region**, or **+ New** to create one); **Currency** (**Same as organization**, or another currency for this booth, see [Booth Pricing](./booth-pricing.md#currency)); **Time zone** (**Same as organization**, or another zone; promo schedules run on this booth's clock) |
+| **Booth** | **Name**; **Region** (**No region**, or **+ New** to create one); **Currency** (**Same as organization**, or another currency for this booth, see [Booth Prices and Payment](./booth-pricing.md#currency)); **Time zone** (**Same as organization**, or another zone; promo schedules run on this booth's clock) |
 | **Photos & sharing** | What each session makes and sends to the guest's share page: **Single photos**, **GIF** with its **GIF templates** (up to 3 frames guests pick from on their photo page, 1 on Pix Starter; see [GIF templates on the photo page](./pix-design/filters-and-overlays.md#gif-templates-on-the-photo-page)), **Live Photo** and **Print**. Marked Pix Pro on Starter |
 | **Cameras** | **Multi camera**: a switch that lets the guest choose the camera before every photo on a booth with two or more cameras, the list of cameras (name, picture, order) and the steps to finish on the booth. Pix Pro. See [Multi Camera](../desktop-app/camera-setup/multi-camera.md) |
 | **Payments** | **Payment gateway**: **Same as organization**, or one gateway from Settings; **Payment PIN** (4 to 8 digits staff enter to mark a session paid): **Set PIN**, **Change**, **Remove** |
@@ -106,7 +106,7 @@ To choose several booths at once, set a price for a group of booths, or see the 
 
 ## Related
 
-- [Booth Pricing](./booth-pricing.md)
+- [Booth Prices and Payment](./booth-pricing.md)
 - [Computers and Pairing](./device-management.md)
 - [Set Up a Booth](../tutorials/set-up-a-booth.md)
 - [Multi-Booth Setup](../guides/multi-booth-setup.md)

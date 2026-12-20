@@ -24,7 +24,7 @@ Want to give sessions away completely (tests, staff, VIPs)? Use a staff pass in 
 
 - **Pix Pro on each booth computer** the promo should run on. Promos never run on Pix Starter booths; the Promo page tells you when some of your booths are on Starter.
 - **Pixture Photobooth 1.2.30 or newer** on the booths. Update from the operator menu.
-- **Prices on the booth's Pricing tab**, with **Payment on this booth** on. A promo lowers a price, so a free booth has nothing to lower. See [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
+- **Prices for the booth on Products**, with **Payment on this booth** on. A promo lowers a price, so a free booth has nothing to lower. See [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
 - An **Active** payment gateway, for the customers who still pay something.
 
 ## Prepare
@@ -77,7 +77,7 @@ Customers type a promo code in the same voucher box on the Payment screen as any
 
 With a Pay 1 get 1 promo, the booth can ask the customer for an email or phone number before the free session starts, so you can send them offers later.
 
-1. Open **Booths**, click **Configure** on the booth, then the **Pricing** tab.
+1. Open **Booths**, click **Configure** on the booth, then the **Payment** tab.
 2. Under **Ask for contact after Pay 1 get 1**, choose **Email**, **Phone** or **Email + phone** (or **Don't ask**). It saves at once.
 
 Contacts go to **Marketing Studio > Audience**.

@@ -210,5 +210,5 @@ No. Each booth has one Frame Lab **Price**, whatever the customer picks. Differe
 - [Frame Lab in Pix Design](../dashboard/pix-design/frame-lab.md)
 - [Marketing Studio](../dashboard/marketing-studio.md)
 - [Accept Payments at the Booth](./accept-payments.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Public Links](../reference/public-links.md)

@@ -67,14 +67,16 @@ Pixture ships 14 built-in filters. **Pix Design > Photo Filters** lets you uploa
 
 ## Step 5: Set the price, or make sessions free
 
-1. Open the **Pricing** tab.
+1. Click **Products** in the sidebar, then **Edit** on the booth's row.
 2. Set the **Payment on this booth** switch. On, customers pay the prices below at the booth. Off, every session is free and your prices are kept for later. The booth then skips the Payment screen. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download).
-3. On **Price & packages**, enter the **Session price**. Pick the **Print format** that matches your paper (Standard, 2 inch cut or Triple strip), and turn on **Double session price**, **Group session price** or **Additional session price** if you offer packages.
+3. Under **Packages**, enter the **Single** price. Pick the **Print format** that matches your paper (Standard, 2 inch cut or Triple strip), and turn on **Double**, **Group** or **Extra session** if you offer packages.
 4. Click **Save changes** in the save bar.
 
-![Booth Pricing tab with the Sell sessions online card, the Payment on this booth switch, the live booth preview and the Price & packages form](/img/docs/steps/tutorials-set-up-a-booth--booth-pricing-full.webp)
+![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
 
-Taking payments at the booth needs a payment gateway under **Settings > Payment Gateway**, or a coin or card reader (see [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md)). On Pix Starter the booth skips the Payment screen, so sessions stay free until the computer runs Pix Pro. The other sub-tabs set the **Payment timeout** (**Time**), an **Extra print price** for the sharing screen (**Extra prints**) and **Tax & fees**. See [Booth Pricing](../dashboard/booth-pricing.md).
+Time to pay, tax and fees are on the booth's **Payment** tab. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
+
+Taking payments at the booth needs a payment gateway under **Settings > Payment Gateway**, or a coin or card reader (see [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md)). On Pix Starter the booth skips the Payment screen, so sessions stay free until the computer runs Pix Pro. The booth's **Payment** tab sets **Time to pay**, tax and fees, and **Extras** on Products sets **Extra prints** for the sharing screen. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
 ## Step 6: Check outputs and the operator PIN
 
@@ -143,6 +145,6 @@ If **Payment on this booth** is on, either switch it off for the test or create 
 ## Related
 
 - [Booth Management](../dashboard/booth-management.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Your First Photo Session](../getting-started/your-first-session.md)
 - [Pair Your First Booth](../getting-started/pair-your-first-booth.md)
