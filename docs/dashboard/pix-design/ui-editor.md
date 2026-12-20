@@ -198,7 +198,7 @@ Where customers pay before choosing a template. Prices come from the booth's [Pr
 - **Timeout**: after 120 s idle on Payment the booth returns to Start (0 = never); on the voucher, coin or card step it returns to the methods after 60 s; the success screen dwells 3 s (0 = wait for a tap), and tapping any empty area continues.
 - Every paid route ends on the success screen, including a voucher that covers the whole price. A free session skips Payment entirely.
 
-On a Pix Starter computer the Payment screen is forced off. Turning **Payment on this booth** off on the Pricing tab skips it too, whatever payment methods the page has. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download).
+On a Pix Starter computer the Payment screen is forced off. Turning **Payment on this booth** off on the booth's Payment tab skips it too, whatever payment methods the page has. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download).
 
 ### Templates
 
@@ -296,7 +296,7 @@ The last screen: QR code, print, and back to Start.
 - The **QR Code** block links to the customer's share page. See [Microsite (Share Page)](./microsite.md).
 - The **Share buttons (QR, AirDrop, Print)** block puts round buttons on the screen: **Scan QR** (opens a big QR code, or tick **Show the QR code** to show it right on the screen), **AirDrop or Share** (AirDrop on a Mac booth, the share sheet on a phone or tablet, left out on Windows), **Email** and **Print**, which reads **Extra print** when the page prints by itself. The **Email** switch is on by default and shows next to **Scan QR**. The Email button only shows on a Pix Pro booth, on a booth that can share soft files, when email sharing is switched on for your account, and never on a phone. Turn **Email** off to hide the button. **Free extra prints** sets how many extra prints are free per session.
 - **Finish** ends the session; the page timer returns to Start if the customer walks away.
-- Extra prints are sold here when **Extra print price (sharing screen)** is on in Booth Pricing; the print mockup follows the booth's print format.
+- Extra prints are sold here when **Extra prints** is on for the booth on Products; the print mockup follows the booth's print format.
 - The GIF and live photo previews show the real files once encoded.
 
 ## Working With Blocks
@@ -328,5 +328,5 @@ Three places:
 
 - [Customise booth screens](../../tutorials/customise-kiosk-screens.md)
 - [Session flow on the booth](../../desktop-app/session-flow/overview.md)
-- [Booth Pricing](../booth-pricing.md)
+- [Booth Prices and Payment](../booth-pricing.md)
 - [Photo Filters and Overlays](./filters-and-overlays.md)

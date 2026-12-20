@@ -25,7 +25,7 @@ Starting with Pixture Photobooth 1.2.63, new events open in the **Light** look: 
 | Set up from | A booth's pairing code on the **Booths** page, or email sign-in and a booth from the list | An event's **Pair a computer** code, or email sign-in and **Event mode** |
 | Runs | Its one booth | Whichever event you launch, one at a time |
 | Without a license | Watermarked, or blocked on a Pix Pro account | Does not start sessions. There is no watermarked mode |
-| Prices | The booth's **Pricing** tab | The event's **Pay Per Session** setting |
+| Prices | The booth's prices on **Products** | The event's **Pay Per Session** setting |
 
 An **Event Pass** is a license, not a setup: 24 hours of Pix Pro on one computer. It works on a Kiosk and on an Event computer alike. Buying one does not put a computer in Event mode.
 

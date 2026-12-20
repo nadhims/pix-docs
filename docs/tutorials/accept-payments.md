@@ -59,23 +59,21 @@ No merchant account yet, or unsure where each key lives on the provider's dashbo
 
 ## Step 3: Set Prices on the Booth
 
-1. Open **Booths**, click **Configure** on the booth, then the **Pricing** tab. Turn **Payment on this booth** on. The preview on the left shows the booth's payment screen as you edit.
+1. Click **Products** in the sidebar, then **Edit** on the booth's row. Turn **Payment on this booth** on. The preview on the left shows the booth's payment screen as you edit.
 
-   ![Booth Pricing tab, full page, with the Payment on this booth switch, live preview and Price & packages](/img/docs/steps/tutorials-accept-payments--booth-pricing-full.webp)
+   ![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
 
-2. On **Price & packages**, enter the **Session price** (it must be above 0) and pick the **Print format** that matches your paper. Add **Double**, **Group** and **Additional session** packages if you sell them.
+2. Under **Packages**, enter the **Single** price (it must be above 0) and pick the **Print format** that matches your paper. Add **Double**, **Group** and **Extra session** if you sell them. Under **Extras**, set **Extra prints** if customers may buy copies. Click **Save changes**.
 
-   ![Pricing card with Payment on this booth on and the Price & packages sub-tab: Session price $8.00, Print format, Double $14.00, Group $20.00 and Additional session price](/img/docs/steps/tutorials-accept-payments--booth-pricing-packages.webp)
+3. On the booth's **Payment** tab (**Booths**, **Configure**, **Payment**), set **Time to pay**, and tax or fees under **Checkout** if you need them, then click **Save changes**.
 
-3. Set the **Payment timeout** on **Time**, the **Extra print price** on **Extra prints**, and tax or fees on **Tax & fees** if you need them, then click **Save changes**.
-
-   ![Pricing card on the Tax & fees sub-tab: a 10% Sales tax, Charge to Guest, Fees and + Add fee](/img/docs/steps/tutorials-accept-payments--booth-pricing-tax-fees.webp)
+   ![Booth Payment tab with Payment on this booth, the Prices list, Checkout and Sell online](/img/docs/booth-payment-tab.webp)
 
 Every field, with the know-how for packages, print counts and tax, is in [Set Prices, Packages and Extra Prints](./prices-and-packages.md).
 
 ## Step 4: Choose What the Payment Screen Offers
 
-What the customer can tap on the Payment screen comes from the booth's screen design in the UI Editor, not from the Pricing tab.
+What the customer can tap on the Payment screen comes from the booth's screen design in the UI Editor, not from its prices.
 
 1. Open **Pix Design**, open the booth's screen design in the UI Editor, and click **Payment** in the page list.
 2. Under **Payment Methods**, keep **QR Pay** (your gateway) and **Voucher** on. Turn on **Debit/Credit Card** only with a card reader and **Coin Acceptor** only with a coin or note box (see [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md)). The last method that is on cannot be turned off.
@@ -133,7 +131,7 @@ More on codes in [Sell and Give Vouchers](./vouchers.md).
 
 - **Do one real, small payment yourself before opening.** It proves the keys, the gateway's QR channel, the booth's internet and **Transactions** in one go.
 - **Keep Voucher on** next to QR Pay. A customer whose wallet app fails can still buy a code on your online shop or from staff.
-- **Set the Payment timeout to what a real customer needs.** Too short and people lose the QR while they open their banking app; too long and an abandoned payment blocks the booth.
+- **Set Time to pay to what a real customer needs.** Too short and people lose the QR while they open their banking app; too long and an abandoned payment blocks the booth.
 - **Check the gateway's currency when you change a booth's currency.** A gateway can only charge the currencies it supports.
 
 ## Troubleshooting
@@ -142,11 +140,11 @@ More on codes in [Sell and Give Vouchers](./vouchers.md).
 |---|---|---|
 | The booth never shows a Payment screen | The computer is on Pix Starter, **Payment on this booth** is off, or **Enabled in session flow** is off on the design's Payment Screen | Put Pix Pro on the computer, switch payment on, or turn the Payment Screen back on in the UI Editor |
 | A free booth (payment off) asks the first customer for a voucher or a payment | Pixture Photobooth before 1.2.21 asked a free booth for a voucher whenever its Payment Screen had the Voucher method on, which every default design has. A booth that has lost internet also cannot check that it is free, so it may show the Payment screen until the connection is back | Update the booth app from the operator menu. For a booth that should never charge, also open its design in **Pix Design > UI Editor**, click **Payment Screen**, turn **Enabled in session flow** off and click **Save** (only on a design that no paid booth uses) |
-| "Enter a price, or switch payment off above." when saving | The session price is 0 | Free sessions are the switch at the top of the Pricing tab, never a price of 0 |
+| "Enter a price, or switch payment off above." when saving | The session price is 0 | Free sessions are the **Payment on this booth** switch, never a price of 0 |
 | "Payment isn't available right now. Please ask the booth staff for help." | No gateway on the account is marked **Active** | Click **Activate** on the gateway card in **Settings > Payment Gateway** |
 | Stripe charges succeed but nothing pays out | The saved key is an `sk_test_` key | Paste the live `sk_live_` key, save, and run the test charge again |
 | The QR tile stays blank while the countdown runs | The booth could not download the QR image | Check the booth's internet connection and start the payment again |
-| The customer's wallet says the merchant was not found ("Merchant tidak ditemukan") | The message comes from the customer's wallet: weak mobile data, or a QR that expired (it lasts as long as the **Payment timeout**) | Cancel and start a fresh payment |
+| The customer's wallet says the merchant was not found ("Merchant tidak ditemukan") | The message comes from the customer's wallet: weak mobile data, or a QR that expired (it lasts as long as **Time to pay**) | Cancel and start a fresh payment |
 | A payment reached the gateway but the session shows no revenue | The confirmation did not reach Pixture | Run **Sync with payment gateway** on the Transactions page for that date |
 
 ## Related
@@ -156,6 +154,6 @@ More on codes in [Sell and Give Vouchers](./vouchers.md).
 - [Sell and Give Vouchers](./vouchers.md)
 - [Payment Setups by Use Case](./payment-setups-by-use-case.md)
 - [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Transactions](../dashboard/transactions.md)
 - [The Payment screen on the booth](../desktop-app/session-flow/payment.md)

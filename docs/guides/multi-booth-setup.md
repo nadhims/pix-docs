@@ -45,6 +45,6 @@ The Booths list, the Dashboard and Health pages filter by region with **All Regi
 ## Related
 
 - [Booth Management](../dashboard/booth-management.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Sharing One Printer Between Booths](./shared-printer.md)
 - [Add or Move a Computer](../tutorials/add-or-move-a-computer.md)

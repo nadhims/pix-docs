@@ -115,7 +115,7 @@ The Booths list, the Dashboard and Health filter by region with **All Regions**.
 |---|---|---|
 | A cashier code is refused at the booth | The booth runs an app older than 1.1.102, or the code is from another group, or it expired | Update the app; check the code was sold for this group and has not expired |
 | "Session codes from this counter need Pixture Photobooth 1.1.102 or newer" on the Cashier tab | No booth in the group runs a new enough app yet | Update the booths; physical items can be sold now |
-| One booth shows different prices | Its own Pricing tab was changed after the group was saved | Save the group's pricing again, or **Apply pricing to all booths** from the right booth |
+| One booth shows different prices | Its own prices were changed on Products after the group was saved | Save the group's pricing again, or **Apply pricing to all booths** from the right booth |
 | **+ Add booths** says "Every active booth is already in a group" | Every booth already belongs to a group | Remove the booth from its other group first, or create a new booth |
 | **Delete Multi-Booth** is refused | A booth's computer in the group is on Pix Pro | Unlink or move those computers first, or keep the group |
 | A computer is blocked after pairing | It is past the computers your plan covers | Add a computer under **Devices > Add computer**, or use an Event Pass |

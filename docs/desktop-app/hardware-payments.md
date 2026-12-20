@@ -71,12 +71,12 @@ The page lists the endpoints:
 | A bridge, PLC or terminal that can call a URL | The local Hardware API |
 
 :::caution What the reader charges is up to the reader
-Pixture Photobooth records what the hardware reports. It cannot tell a card reader to charge a particular package; set the price on the reader to match Booth Pricing, and offer packages only with a reader that can charge a variable amount.
+Pixture Photobooth records what the hardware reports. It cannot tell a card reader to charge a particular package; set the price on the reader to match the booth's prices on Products, and offer packages only with a reader that can charge a variable amount.
 :::
 
 ## Related
 
 - [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md)
 - [Payment](./session-flow/payment.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Operator Menu](./admin-panel.md)

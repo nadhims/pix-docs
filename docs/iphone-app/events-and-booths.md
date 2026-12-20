@@ -65,7 +65,7 @@ Each computer needs Pix Pro or an Event Pass to run. Buy them on the website, un
 - **Computer logs**: **Request computer logs** asks the booth computer to send its logs, handy when support asks for them.
 - The computer itself: **Link computer**, **Rename computer** or **Unlink computer**.
 
-See [Booths](../dashboard/booth-management.md) and [Booth Pricing](../dashboard/booth-pricing.md).
+See [Booths](../dashboard/booth-management.md) and [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
 ## Computers
 

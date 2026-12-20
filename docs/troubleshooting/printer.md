@@ -49,14 +49,14 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "cara biar print 2 dalam satu kertas", "2x6 strips", "photo strip cut".
 
-**Check first:** **Booths > booth > Configure > Pricing > Print format**.
+**Check first:** **Products > Edit on the booth > Print format**.
 
 **Fix:**
 1. Set **Print format** to **2 inch cut** (2 prints per sheet) or **Triple strip** (3 per sheet). Use a template designed for the strip layout.
 2. From app 1.2.43, give the template the **Media Type** **2 inch cut (4R)** in Pix Design: a DNP DS620 or DS-RX1 (Windows and Mac) or a Kodak 305 (Windows) then cuts that template's prints by itself, and other templates print whole. On other printers, or older app versions, turn on the 2-inch cut in the printer driver as the printer's **default**, so the booth's prints use it. On a DNP DS620 or DS-RX1: on Windows, open the printer's **Printing preferences** and tick **2inch cut**; on a Mac, set **2-INCH CUT** to **On** in the booth's **Printer Settings** (app 1.2.22 or later), or see [My 2-inch cut template prints as one full 4x6](#my-2-inch-cut-template-prints-as-one-full-4x6).
 3. Counts stay in sheets: **COPIES PER SESSION** and every price are per sheet of paper.
 
-**Still stuck:** See [Booth Pricing](../dashboard/booth-pricing.md).
+**Still stuck:** See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
 
 ### My 2-inch cut template prints as one full 4x6
@@ -145,7 +145,7 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "print kebanyakan", "print cuma satu".
 
-**Check first:** **Printer Settings > COPIES PER SESSION**, and the prints included in the customer's package on the booth's **Pricing** tab.
+**Check first:** **Printer Settings > COPIES PER SESSION**, and the prints in the customer's package, in the booth's prices on **Products**.
 
 **Fix:**
 1. Copies are counted in sheets. A 2 inch cut prints two strips on each sheet.

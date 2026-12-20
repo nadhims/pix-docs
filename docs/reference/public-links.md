@@ -29,7 +29,7 @@ Photos stay available for **60 days** after the session, then they are deleted a
 
 What the customer sees: a shop on their share page where they buy an AI portrait made from their session photos, as a digital file or as a print picked up at the booth. A print purchase gives a 7-character pickup code that the customer types into the voucher box on the booth's Payment screen (Pixture Photobooth 1.1.110 or newer).
 
-Where it is turned on: open the booth, go to the **Pricing** tab and, under **AI portrait on the share page**, switch on **Sell AI portraits on the share page** and set the price. **Offer a print at this booth** adds the print option.
+Where it is turned on: on **Products**, edit the booth and, under **Extras**, switch on **AI portrait** and set the price. **AI portrait + print** adds the print option.
 
 ## Event album
 
@@ -45,9 +45,9 @@ Each photo leaves the album 60 days after it was taken, when its files are delet
 
 **`pixture.io/voucher/{slug}?booth=...`**, one per booth.
 
-What the customer sees: the booth's packages (Single, Double, Group, additional sessions) at the prices from its Pricing tab, paid on their phone. They receive a 7-character code that the booth redeems even when it is offline.
+What the customer sees: the booth's packages (Single, Double, Group, additional sessions) at the booth's prices from Products, paid on their phone. They receive a 7-character code that the booth redeems even when it is offline.
 
-Where it comes from: the **Sell online** button on any row of the **Booths** list (link and a QR PNG), the **Sell sessions online** card on the booth's **Pricing** tab, or **Online shop link** on the **Vouchers** page. Needs Pixture Photobooth 1.1.101 or newer on the booth.
+Where it comes from: the **Sell online** button on any row of the **Booths** list (link and a QR PNG), the **Sell online** card on the booth's **Payment** tab, or **Online shop link** on the **Vouchers** page. Needs Pixture Photobooth 1.1.101 or newer on the booth.
 
 ## Frame Lab guest upload page
 

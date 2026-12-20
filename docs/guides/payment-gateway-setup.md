@@ -13,7 +13,7 @@ A payment gateway lets customers pay for a photo session by scanning a QR code o
 
 - A verified merchant account with one of the providers below.
 - Pix Pro on the booth PC. On Pix Starter the booth skips the Payment screen.
-- A price on the booth's **Pricing** tab, with **Payment on this booth** switched on.
+- A price for the booth on **Products**, with **Payment on this booth** switched on.
 
 ## Providers
 
@@ -107,12 +107,12 @@ Coin acceptors, bill validators and keystroke card readers do not go through a g
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| The booth skips the Payment screen | Payment is off on the booth, or the computer is watermarked | Switch on **Payment on this booth** on the Pricing tab; check the plan badge in the operator menu |
+| The booth skips the Payment screen | Payment is off on the booth, or the computer is watermarked | Switch on **Payment on this booth** on the booth's Payment tab; check the plan badge in the operator menu |
 | Payment unavailable on the booth | No gateway connected, or wrong keys | Re-check **Settings > Payment Gateway**, then run **Test** |
 | QR shown but the payment never confirms | Sandbox and the customer's app do not match, or the webhook is missing | Match **Sandbox Mode** to the app the customer paid with; paste the webhook URL into the provider's dashboard |
 | Stripe payments succeed but no money arrives | An `sk_test_` key | **Edit** the gateway and paste the live key |
 | Payment confirmed but no session recorded | The booth was offline at that moment | Wait a few minutes, then check **Transactions**; **Sync with payment gateway** pulls missing payments for a date range |
-| Amount differs from the package price | Tax or fees applied | See **Tax & fees** on the booth's Pricing tab |
+| Amount differs from the package price | Tax or fees applied | See **Checkout** on the booth's Payment tab |
 
 :::tip Vouchers for testing
 Once live, use a single-use free voucher rather than a real payment to test changes to prices or screen designs.
@@ -121,6 +121,6 @@ Once live, use a single-use free voucher rather than a real payment to test chan
 ## Related
 
 - [Accept Payments](../tutorials/accept-payments.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Hardware Payments](../desktop-app/hardware-payments.md)
 - [Settings](../dashboard/settings.md)

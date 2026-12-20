@@ -69,7 +69,7 @@ Run the same date range on Transactions and in your gateway's own dashboard. If 
 
 ## Related
 
-- [Booth Pricing](./booth-pricing.md)
+- [Booth Prices and Payment](./booth-pricing.md)
 - [Payment Gateway Setup](../guides/payment-gateway-setup.md)
 - [Vouchers](./vouchers.md)
 - [Hardware Payments](../desktop-app/hardware-payments.md)

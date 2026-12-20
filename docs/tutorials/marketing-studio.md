@@ -64,7 +64,7 @@ The title and buttons are fixed and follow the booth's language; your text repla
 The **Audience** tab lists the customers who left an email or a phone number, with **Contact**, **Visits** and **Last seen**.
 
 1. Create a **Pay 1 get 1** promo on the **Promo** tab. See [Run a Promo](./run-a-promo.md).
-2. On each booth's **Pricing** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone** (the default is **Don't ask**).
+2. On each booth's **Payment** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone** (the default is **Don't ask**).
 3. Customers who claim the free session and leave their contact appear on **Audience**. **Remove** deletes a contact who asks to be forgotten.
 
 ![Audience tab with made-up contacts, their Visits and Last seen, and Remove marked](/img/docs/steps/tutorials-marketing-studio--audience.webp)
@@ -112,7 +112,7 @@ When a campaign ends, each booth goes back to exactly how it was before the camp
 | **Marketing Studio** is not in the sidebar | The account is on Pix Starter, or your role has no Marketing Studio area | Get Pix Pro; ask the owner to add a Marketing Studio area to your role in **Settings** |
 | The booth never shows the consent question | **Marketing consent** is off for that booth, or the booth skips the share screen | Switch it on for that booth and **Save changes**; keep the share screen in the booth's design |
 | "No consented photos for this booth yet" | Nobody has said yes yet, or you are looking at another booth | Check the **Booth** picker; wait for a few sessions |
-| **Audience** stays empty | **Ask for contact after Pay 1 get 1** is **Don't ask**, or there is no Pay 1 get 1 promo | Create the promo and set the contact field on the booth's **Pricing** tab |
+| **Audience** stays empty | **Ask for contact after Pay 1 get 1** is **Don't ask**, or there is no Pay 1 get 1 promo | Create the promo and set the contact field on the booth's **Payment** tab |
 | "Name and at least one lever are required." | The campaign has no name, or nothing ticked under **Promos to include** | Fill in the name and tick at least one |
 | A campaign did not switch on at its start | It switches within a few minutes of the start time | Wait a few minutes, or click **Activate now** |
 

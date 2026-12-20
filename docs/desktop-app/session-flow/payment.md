@@ -7,11 +7,11 @@ tags: [desktop-app, photo-session, payment, qris]
 
 # Payment
 
-The Payment screen is where the customer pays for the photo session before choosing a template. This page covers when the screen shows, each of its steps, what the price card contains, which codes the voucher box accepts, and how long the booth waits before giving up. Prices and packages come from [Booth Pricing](../../dashboard/booth-pricing.md); the screen's look comes from the Payment Screen tab of the UI Editor.
+The Payment screen is where the customer pays for the photo session before choosing a template. This page covers when the screen shows, each of its steps, what the price card contains, which codes the voucher box accepts, and how long the booth waits before giving up. Prices and packages come from [Booth Prices and Payment](../../dashboard/booth-pricing.md); the screen's look comes from the Payment Screen tab of the UI Editor.
 
 ## When the Screen Shows
 
-- The screen shows when **Payment on this booth** is on under **Booths > booth > Pricing**. With the switch off, every session is free and the booth skips Payment, whatever payment methods the Payment page has. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download). Do not price a session at 0 to make it free: 0 is not a price, and the booth refuses it.
+- The screen shows when **Payment on this booth** is on under **Booths > booth > Payment**. With the switch off, every session is free and the booth skips Payment, whatever payment methods the Payment page has. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download). Do not price a session at 0 to make it free: 0 is not a price, and the booth refuses it.
 - A Pix Starter (watermarked) computer always skips Payment.
 - Before skipping, the booth confirms the session really is free with a fresh price check of up to 1.5 seconds, so an old cached price never lets a paid booth run free.
 - While an event with **Pay Per Session** runs, the event's price and gateway replace the booth's.
@@ -19,7 +19,7 @@ The Payment screen is where the customer pays for the photo session before choos
 
 ## The Price Card
 
-Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) when you offer them, and can add **additional sessions** with a stepper. The card shows the prints included, using the **Print format** from Booth Pricing: a 2 inch cut shows two strips per sheet, a triple strip three. That number is what the customer takes home; the printer still prints one sheet per print. After each session of a package, the booth shows **Session 2 of 2** (or 3 of 4, and so on) and waits for a tap on **Start**; with no tap in 3 minutes it goes back to the start screen and the rest of the package ends. **Tax** and **fees** appear as their own lines under the subtotal, either added on top or shown as included, and the tax label follows the currency (IVA for Mexico and Chile, for example). Every currency displays the way the dashboard shows it.
+Customers pick **Single**, **Double** (2 sessions) or **Group** (4 sessions) when you offer them, and can add **additional sessions** with a stepper. The card shows the prints included, using the **Print format** from the booth's prices on Products: a 2 inch cut shows two strips per sheet, a triple strip three. That number is what the customer takes home; the printer still prints one sheet per print. After each session of a package, the booth shows **Session 2 of 2** (or 3 of 4, and so on) and waits for a tap on **Start**; with no tap in 3 minutes it goes back to the start screen and the rest of the package ends. **Tax** and **fees** appear as their own lines under the subtotal, either added on top or shown as included, and the tax label follows the currency (IVA for Mexico and Chile, for example). Every currency displays the way the dashboard shows it.
 
 ## Choose Your Print and How Many
 
@@ -32,7 +32,7 @@ When the booth has **Print types** priced (see [Print Types](../../dashboard/boo
 - **Pay with** comes first and has the payment tiles plus **Have a code?** (see [Codes on Pay with](#codes-on-pay-with)). The guest pays with the method picked there (QR, Card or Cash). With a code, that is the rest after the discount. On older booths, **Pay with** comes last and shows the chosen total on the QR tile, so the guest pays the number they saw.
 - Prices show in your account's currency, in that currency's usual format, for example Rp 35.000 or $35.00.
 - **Templates** then shows only frames of the chosen print type.
-- A promo is applied to the total as in [Booth Pricing](../../dashboard/booth-pricing.md#promos-vouchers-and-tickets-with-print-types).
+- A promo is applied to the total as in [Booth Prices and Payment](../../dashboard/booth-pricing.md#promos-vouchers-and-tickets-with-print-types).
 - If you change a price while a guest is on How many?, the booth shows the new total with "Prices have changed. Please check your total." The guest is never charged an amount the screen did not show.
 
 <!-- SHOT-NEEDED: How many? with packages, copies stepper, Save badge and Total -->
@@ -58,7 +58,7 @@ On app 1.2.63 and later with the Light or Dark designs and the phone app's built
 
 The screen starts on the methods you have designed, then moves to a sub-step:
 
-- **QR / QRIS.** The booth shows a QR code from your payment gateway. In Indonesia that is QRIS through DOKU, Midtrans or Xendit, scanned with any banking or e-wallet app. In India it is a UPI QR through Razorpay, in Egypt a Kashier QR that opens its payment page, and in the Philippines, Thailand and Singapore the local QR through Xendit. Elsewhere it is a Stripe QR code that opens the checkout on the customer's phone. The booth creates the charge only when the customer asks for it, so no bank QR is minted for a customer who just looks. The QR image is served through Pixture rather than fetched from the gateway directly, so it loads on venue networks that block other hosts. The code stays valid for the **Payment timeout** set under **Booth Pricing > Time**.
+- **QR / QRIS.** The booth shows a QR code from your payment gateway. In Indonesia that is QRIS through DOKU, Midtrans or Xendit, scanned with any banking or e-wallet app. In India it is a UPI QR through Razorpay, in Egypt a Kashier QR that opens its payment page, and in the Philippines, Thailand and Singapore the local QR through Xendit. Elsewhere it is a Stripe QR code that opens the checkout on the customer's phone. The booth creates the charge only when the customer asks for it, so no bank QR is minted for a customer who just looks. The QR image is served through Pixture rather than fetched from the gateway directly, so it loads on venue networks that block other hosts. The code stays valid for the **Time to pay** set under **Checkout** on the booth's Payment tab.
 - **Voucher.** On older booths and Classic designs, the customer types a code into the voucher box and taps the button or presses Enter. The box accepts 6, 7 or 8 character codes: single and batch vouchers from the dashboard's **Vouchers** page (6), package codes bought in the online voucher shop (7, they carry Single, Double or Group), and group codes bought at a Multi-Booth central cashier (8, they work at any booth in the group). Offline voucher codes are checked on the booth itself, so they work without internet. A voucher that covers the whole price goes straight to Payment Success.
 - **Coin.** A running total while a coin or note acceptor sends keystrokes. See [Hardware Payments](../hardware-payments.md).
 - **Card.** Waits for a card reader or cash system to report the payment. Outside Indonesia, Stripe Terminal card readers are the usual choice. Packages need a reader that can charge a variable amount.
@@ -90,7 +90,7 @@ A single-use free voucher lets you walk through the whole paid flow, prints and 
 
 ## Related
 
-- [Booth Pricing](../../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../../dashboard/booth-pricing.md)
 - [Accept Payments](../../tutorials/accept-payments.md)
 - [Hardware Payments](../hardware-payments.md)
 - [UI Editor](../../dashboard/pix-design/ui-editor.md)

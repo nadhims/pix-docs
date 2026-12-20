@@ -94,7 +94,7 @@ See [Plans & Pricing](../pricing/plans.md).
 
 **Selling more per customer**
 - [Frame Lab](../dashboard/marketing-studio.md): customers design their own frame in the browser and pay per use, at a price you set.
-- Extra prints, print types with their own prices, packages and price per mode. See [Booth Pricing](../dashboard/booth-pricing.md).
+- Extra prints, print types with their own prices, packages and price per mode. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 - Promo: discounts and Pay 1 get 1. Online session shop.
 - [Pix AI](../dashboard/pix-design/pix-ai.md) (beta): customers buy an AI portrait of their photo from the share page.
 

@@ -140,5 +140,5 @@ The booth shows each template card using the thumbnail rendered by this editor, 
 
 - [Assigning Templates](./assigning-templates.md)
 - [Template Categories](./folders-and-collections.md)
-- [Booth Pricing](../booth-pricing.md)
+- [Booth Prices and Payment](../booth-pricing.md)
 - [Design a print template](../../tutorials/design-a-print-template.md)

@@ -82,7 +82,7 @@ The booth's [Pricing](../booth-pricing.md) tab has a card, **AI portrait on the 
 2. Optionally turn on **Offer a print at this booth** and set the **Digital + print price**. The customer gets a 7-character pickup code and types it into the voucher box on the booth's Payment screen; the booth prints the portrait and returns to Start. Keep payment on at that booth so the voucher box is there, and run Pixture Photobooth 1.1.110 or newer.
 3. Click **Save**.
 
-![Booth Pricing tab, full page, ending with the AI portrait on the share page card and its switches](/img/docs/steps/dashboard-pix-design-pix-ai--booth-pricing-full.webp)
+![Products page with a booth picked, with AI portrait and AI portrait + print under Extras](/img/docs/products-booth.webp)
 
 The booth also needs at least one preset ticked for it on the Pix AI page and an active payment gateway that covers the booth's currency. Sales show on the Transactions page as "AI portrait" or "AI portrait + print". The step-by-step version is in [Sell AI portraits](../../tutorials/sell-ai-portraits.md).
 
@@ -91,4 +91,4 @@ The booth also needs at least one preset ticked for it on the Pix AI page and an
 - [Sell AI portraits](../../tutorials/sell-ai-portraits.md)
 - [Microsite (Share Page)](./microsite.md)
 - [Computers and Pairing](../device-management.md)
-- [Booth Pricing](../booth-pricing.md)
+- [Booth Prices and Payment](../booth-pricing.md)

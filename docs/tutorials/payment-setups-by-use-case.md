@@ -29,7 +29,7 @@ The booth travels to the customer. The client pays you a flat fee per event, typ
 
 **What to watch**
 
-- Keep **Payment on this booth** on the booth's Pricing tab for your self-service work; the event setting overrides it while the event runs.
+- Keep **Payment on this booth** on (the booth's Payment tab) for your self-service work; the event setting overrides it while the event runs.
 - A computer you only use at events can run on an **Event Pass** instead of Pix Pro Monthly. See [Add or Move a Computer](./add-or-move-a-computer.md).
 - Planners want a vendor who never causes a complaint. Test the booth with a free voucher the day before, and put the operator PIN on the booth so guests cannot reach the menu.
 
@@ -40,9 +40,9 @@ A fixed unit in a mall corridor, a café, a campus lobby or a cinema foyer that 
 **Set it up**
 
 1. Connect a gateway: **DOKU** for QRIS in Indonesia, **Stripe** elsewhere. Run the test charge. See [Create a Payment Gateway](./create-a-payment-gateway.md).
-2. On the booth's **Pricing** tab, switch **Payment on this booth** on, set the **Session price** and the **Print format** for your paper, and add **Double** and **Group** packages if you want the upsell. See [Accept Payments at the Booth](./accept-payments.md).
+2. On **Products**, edit the booth: switch **Payment on this booth** on, set the **Single** price and the **Print format** for your paper, and add **Double** and **Group** packages if you want the upsell. See [Accept Payments at the Booth](./accept-payments.md).
 3. In the UI Editor, keep **QR Pay** and **Voucher** on. Add **Debit/Credit Card** if you install a reader, **Coin Acceptor** if you install a coin or note box. See [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md).
-4. Set the **Payment timeout** on the Time sub-tab so an abandoned payment returns the booth to the Start screen, and turn on **Extra print price** if customers may buy more prints on the Sharing screen.
+4. Set **Time to pay** under **Checkout** on the booth's Payment tab so an abandoned payment returns the booth to the Start screen, and turn on **Extra prints** on Products if customers may buy more prints on the Sharing screen.
 5. Add a **Menu PIN** on the booth's Settings tab and check the **Health** page for printer paper, camera and online status from wherever you are.
 
 **Cash without a person.** Outside Indonesia a **Stripe Terminal** reader is the simplest card option. For coins and notes anywhere, a CASH-Interface2 kit with the **start-gate** setup keeps the booth honest: the customer pays first, the machine starts by itself, and the session is recorded at the session price. Use the **pay on the Payment screen** setup instead if you sell packages and your reader can charge a variable amount. In Malaysia, a Transpire QR terminal on the same kind of board lets customers pay by DuitNow QR at the booth; see [Setup B4](./connect-a-coin-or-card-reader.md#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr).
@@ -60,7 +60,7 @@ The Korean-style studio: four to eight booths side by side in one unit, each wit
 **Set it up**
 
 1. Connect one gateway. It is the **Organization Default**, so every booth in the studio charges through it, in the same currency.
-2. Price each booth on its own **Pricing** tab, so a themed booth can cost more than the plain one, and put a **Print format** on each that matches its printer's paper.
+2. Price each booth on its own on **Products**, so a themed booth can cost more than the plain one, and put a **Print format** on each that matches its printer's paper.
 3. For cash at the counter, generate a batch of **voucher codes** with a **Value per Code** equal to the session price. The attendant sells codes; customers type them on any booth. That keeps cash sales in **Transactions** like every other sale. See [Take Card, Coin and Cash Payments](./connect-a-coin-or-card-reader.md), Setup D.
 4. Consider **Studio Mode** for the timed, pick-your-favourites session that studios sell, with prices per time package. See [Studio Mode](./studio-mode.md).
 5. Keep templates organized in categories per theme or season, assign them from **Pix Design**, and compare booths on the **Transactions** booth filter and the **Health** page.
