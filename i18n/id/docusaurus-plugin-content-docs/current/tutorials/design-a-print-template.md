@@ -141,7 +141,7 @@ Untuk masang nanti, buka menu kartu di **Template Projects** dan pilih **Assign 
 
 - **Simpan file master dengan kotak hijau.** Simpan desain dengan kotak hijau sebagai master. Untuk event berikutnya kamu cuma ganti nama dan tanggal, export, dan **Remove BG** membersihkan kotaknya lagi dalam sekali klik.
 - **Cek urutan slot sebelum menyimpan.** Slot 1 dapat foto pertama. Kalau layout kamu dibaca dengan urutan lain selain baris per baris, atur ulang atau gambar ulang slotnya.
-- **2 inch cut dan Triple strip:** atur **Print format** di tab [Pricing](../dashboard/booth-pricing.md) booth, biar booth nampilin jumlah cetakan yang benar ke pelanggan.
+- **2 inch cut dan Triple strip:** atur **Print format** di harga booth pada [Products](../dashboard/products.md), biar booth nampilin jumlah cetakan yang benar ke pelanggan.
 - **Category** di template jadi tombol di layar Templates booth, praktis kalau booth nawarin banyak desain. Lihat [Folder dan Kategori](../dashboard/pix-design/folders-and-collections.md).
 - **Di Pix Starter:** begitu ada dua template, **Upgrade to Create** membuka jendela "Pix Pro keeps your work" dengan **Not now**, **Start free trial** dan **Buy Pix Pro**.
 

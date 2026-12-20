@@ -143,7 +143,7 @@ To assign later, open the card's menu on **Template Projects** and choose **Assi
 
 - **Keep a green-box master file.** Save your design with the green boxes as the master. For the next event you change the names and date, export, and **Remove BG** clears the boxes again in one click.
 - **Check slot order before saving.** Slot 1 gets the first photo. If your layout reads in a different order than row by row, rearrange or redraw the slots.
-- **2 inch cut and Triple strip:** set **Print format** on the booth's [Pricing](../dashboard/booth-pricing.md) tab, so the booth shows customers the right number of prints.
+- **2 inch cut and Triple strip:** set **Print format** in the booth's prices on [Products](../dashboard/products.md), so the booth shows customers the right number of prints.
 - **Categories** on templates become buttons on the booth's Templates screen, handy when a booth offers many designs. See [Template Categories](../dashboard/pix-design/folders-and-collections.md).
 - **On Pix Starter:** at two templates, **Upgrade to Create** opens the "Pix Pro keeps your work" window with **Not now**, **Start free trial** and **Buy Pix Pro**.
 

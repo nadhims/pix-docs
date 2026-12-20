@@ -83,7 +83,7 @@ Apa yang bisa di-tap pelanggan di layar Payment datang dari desain layar booth d
 ![UI Editor di tab Payment Screen dengan Payment Screen, switch Payment Methods, Enabled in session flow dan Save ditandai](/img/docs/steps/tutorials-accept-payments--ui-editor-payment.webp)
 
 :::caution Satu desain, banyak booth
-Satu desain layar bisa dipakai beberapa booth. **Enabled in session flow** yang mati bikin semua booth yang pakai desain itu melewati layar Payment, dan booth yang punya harga jadi ngasih sesi gratis. Kalau cuma satu booth yang harus gratis, matikan pembayaran di tab **Pricing** booth itu, atau kasih dia salinan desain sendiri.
+Satu desain layar bisa dipakai beberapa booth. **Enabled in session flow** yang mati bikin semua booth yang pakai desain itu melewati layar Payment, dan booth yang punya harga jadi ngasih sesi gratis. Kalau cuma satu booth yang harus gratis, matikan **Payment on this booth** di tab **Payment** booth itu, atau kasih dia salinan desain sendiri.
 :::
 
 ## Langkah 5: Pakai Gateway Lain di Satu Booth (Opsional) {#step-5-use-a-different-gateway-on-one-booth-optional}

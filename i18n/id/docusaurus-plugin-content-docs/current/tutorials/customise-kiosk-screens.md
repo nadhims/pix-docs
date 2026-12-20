@@ -125,7 +125,7 @@ Di project Light, tamu juga bisa tap satu foto di strip untuk foto ulang foto it
 ## Langkah 7: Desain layar Filter dan Sharing {#step-7-design-the-filter-and-sharing-screens}
 
 1. Di halaman **Filter**, tambahkan blok **Filter Strip**, grid kartu filter, dan pilih rasio kartunya (16:9 sampai persegi; default persegi). Kartu filter ngambil sudut membulatnya dari strip. Tambahkan blok **Filter Preview** biar pelanggan lihat filter pilihannya di foto mereka.
-2. Di halaman **Sharing**, tambahkan blok **QR Code** (link ke foto pelanggan), blok **Composed Preview** (hasil cetakan) dan **Finish Button**. Kalau showcase loop mati, preview nampilin live photo begitu siap; preview GIF nampilin GIF aslinya. Kalau kamu jual cetakan tambahan, harganya diambil dari tab **Pricing > Extra prints** di booth, dan kontrol cetakan tambahan muncul di layar ini.
+2. Di halaman **Sharing**, tambahkan blok **QR Code** (link ke foto pelanggan), blok **Composed Preview** (hasil cetakan) dan **Finish Button**. Kalau showcase loop mati, preview nampilin live photo begitu siap; preview GIF nampilin GIF aslinya. Kalau kamu jual cetakan tambahan, harganya diambil dari **Extra prints** di bagian **Extras** pada harga booth di Products, dan kontrol cetakan tambahan muncul di layar ini.
 
 ![UI Editor di layar Sharing](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-sharing.webp)
 
