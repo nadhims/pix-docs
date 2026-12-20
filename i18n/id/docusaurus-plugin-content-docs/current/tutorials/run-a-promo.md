@@ -24,7 +24,7 @@ Mau ngasih sesi gratis total (tes, crew, VIP)? Pakai staff pass di [Jual dan Bag
 
 - **Pix Pro di setiap komputer booth** yang mau dipasangi promo. Promo gak pernah jalan di booth Pix Starter; halaman Promo ngasih tahu kalau ada booth kamu yang masih Starter.
 - **Pixture Photobooth 1.2.30 atau lebih baru** di booth. Update dari menu operator.
-- **Harga di tab Pricing booth**, dengan **Payment on this booth** nyala. Promo nurunin harga, jadi booth gratis gak punya apa-apa untuk diturunin. Lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
+- **Harga booth di Products**, dengan **Payment on this booth** nyala. Promo nurunin harga, jadi booth gratis gak punya apa-apa untuk diturunin. Lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
 - Payment gateway yang **Active**, untuk pelanggan yang masih bayar sebagian.
 
 ## Persiapan {#prepare}
@@ -77,7 +77,7 @@ Pelanggan ngetik kode promo di kotak voucher yang sama di layar Payment, seperti
 
 Dengan promo Pay 1 get 1, booth bisa minta email atau nomor HP pelanggan sebelum sesi gratisnya mulai, jadi kamu bisa kirim penawaran nanti.
 
-1. Buka **Booths**, klik **Configure** di booth, lalu tab **Pricing**.
+1. Buka **Booths**, klik **Configure** di booth, lalu tab **Payment**.
 2. Di **Ask for contact after Pay 1 get 1**, pilih **Email**, **Phone** atau **Email + phone** (atau **Don't ask**). Langsung tersimpan.
 
 Kontaknya masuk ke **Marketing Studio > Audience**.

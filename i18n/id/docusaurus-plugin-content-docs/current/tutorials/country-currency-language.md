@@ -44,7 +44,7 @@ Semua tanggal di dashboard tampil dalam zona waktu ini, dan Day, Week serta Mont
 Setiap booth pakai mata uang ini, kecuali booth itu punya mata uang sendiri (Langkah 5).
 
 :::caution Angka harga gak berubah
-Ganti mata uang gak pernah mengonversi apa pun. Harga 35.000 dalam IDR jadi 35.000 dalam USD. Begitu selesai ganti, buka tab **Pricing** di setiap booth dan ketik ulang harga, paket dan nilai voucher kamu. Sesi yang sudah lewat tetap pakai mata uang saat sesi itu terjadi dan tetap kelihatan di bawah mata uang itu.
+Ganti mata uang gak pernah mengonversi apa pun. Harga 35.000 dalam IDR jadi 35.000 dalam USD. Begitu selesai ganti, buka **Products** dan ketik ulang harga, paket dan nilai voucher tiap booth. Sesi yang sudah lewat tetap pakai mata uang saat sesi itu terjadi dan tetap kelihatan di bawah mata uang itu.
 :::
 
 Pixture menolak penggantian kalau bakal bikin sesuatu rusak, dan bilang alasannya: payment gateway kamu gak bisa menagih mata uang baru, ada event berbayar yang lagi jalan atau akan datang ("Finish or edit your events before changing the currency."), atau ada booth yang aplikasinya terlalu lama untuk mata uang baru itu.
@@ -79,7 +79,7 @@ Bahasa Indonesia mencakup sidebar, bar atas dan menu akun, halaman utama Dashboa
 
 ![Bagian Booth di tab Settings booth dengan Currency dan Time zone](/img/docs/steps/tutorials-country-currency-language--booth-currency.webp)
 
-Sekarang buka tab **Pricing** booth itu dan pasang harganya dalam mata uang baru. Selama belum, booth nampilin "This booth is in" mata uang itu "but has no" harga dalam mata uang itu, dan sesinya jalan gratis.
+Sekarang buka **Products**, edit booth itu dan pasang harganya dalam mata uang baru. Selama belum, booth nampilin "This booth is in" mata uang itu "but has no" harga dalam mata uang itu, dan sesinya jalan gratis.
 
 Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. Untuk membatalkan, pilih **Same as organization** dan simpan.
 
@@ -88,7 +88,7 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 - **Settings > Preferences** nampilin zona waktu, mata uang dan bahasa booth kamu setelah halaman dimuat ulang.
 - Tanggal di Dashboard dan angka hari ini cocok dengan hari di tempat kamu.
 - Setelah sync berikutnya, jalankan sesi tes: pertanyaan izin dan tulisan bawaan lainnya muncul dalam bahasa booth.
-- Booth dengan mata uang sendiri nampilin harga dalam mata uang itu di tab **Pricing**, dan sesinya muncul di bawah mata uang itu di laporan.
+- Booth dengan mata uang sendiri nampilin harga dalam mata uang itu di **Products**, dan sesinya muncul di bawah mata uang itu di laporan.
 
 ## Tips {#tips}
 
@@ -102,11 +102,11 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Sesi hari ini muncul di kemarin | Zona waktunya salah | Pasang **Timezone** yang benar di **Settings > Preferences** (Langkah 1) |
-| Setelah ganti mata uang, harga Rp 35.000 jadi $35,000 | Angka gak pernah dikonversi | Ketik ulang harga di tab **Pricing** setiap booth |
+| Setelah ganti mata uang, harga Rp 35.000 jadi $35,000 | Angka gak pernah dikonversi | Ketik ulang harga tiap booth di **Products** |
 | "Finish or edit your events before changing the currency." | Ada event berbayar yang lagi jalan atau akan datang | Tunggu sampai selesai, atau ubah setelan pembayarannya, baru ganti |
 | "Your active payment gateway (...) charges ... only." atau "Stripe can't charge ..." | Gateway kamu gak bisa menagih mata uang itu | Pilih mata uang lain, atau kasih booth-nya gateway yang bisa menagihnya |
 | Booth menolak mata uang sendiri dan nyebut nama event | Booth itu ada di event yang lagi jalan atau akan datang, yang harganya dalam mata uang akun | Ganti setelah event selesai |
-| "This booth is in ... but has no ... price yet" | Booth ganti mata uang dan belum punya harga dalam mata uang itu | Pasang harga di tab **Pricing** booth itu |
+| "This booth is in ... but has no ... price yet" | Booth ganti mata uang dan belum punya harga dalam mata uang itu | Pasang harga booth itu di **Products** |
 | Booth masih nampilin tulisan bahasa Inggris | Booth belum sync sejak kamu simpan | Tunggu sync berikutnya, atau restart aplikasi Pixture Photobooth |
 | Dashboard balik ke bahasa Inggris | Bahasa disimpan per browser | Pilih lagi di browser ini |
 | Gak ada tombol **Save** di Preferences | Role kamu gak punya **Manage settings** | Minta tolong pemilik akun |

@@ -210,5 +210,5 @@ Gak bisa. Setiap booth punya satu **Price** Frame Lab, apa pun yang dipilih pela
 - [Frame Lab di Pix Design](../dashboard/pix-design/frame-lab.md)
 - [Marketing Studio](../dashboard/marketing-studio.md)
 - [Terima Pembayaran di Booth](./accept-payments.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Public Links](../reference/public-links.md)

@@ -115,7 +115,7 @@ Daftar Booths, Dashboard dan Health bisa difilter per region lewat **All Regions
 |---|---|---|
 | Kode kasir ditolak di booth | Aplikasi booth lebih lama dari 1.1.102, atau kodenya dari grup lain, atau sudah kedaluwarsa | Update aplikasinya; cek kode dijual untuk grup ini dan belum kedaluwarsa |
 | "Session codes from this counter need Pixture Photobooth 1.1.102 or newer" di tab Cashier | Belum ada booth di grup yang aplikasinya cukup baru | Update booth-nya; barang fisik sudah bisa dijual sekarang |
-| Satu booth nampilin harga yang beda | Tab Pricing booth itu diubah setelah harga grup disimpan | Simpan lagi harga grup, atau **Apply pricing to all booths** dari booth yang benar |
+| Satu booth nampilin harga yang beda | Harga booth itu diubah di Products setelah harga grup disimpan | Simpan lagi harga grup, atau **Apply pricing to all booths** dari booth yang benar |
 | **+ Add booths** bilang "Every active booth is already in a group" | Semua booth sudah masuk grup | Keluarkan booth dari grup lainnya dulu, atau bikin booth baru |
 | **Delete Multi-Booth** ditolak | Ada komputer booth di grup yang pakai Pix Pro | Unlink atau pindahkan komputer itu dulu, atau pertahankan grupnya |
 | Komputer diblokir setelah pairing | Melebihi jumlah komputer yang ditanggung paket kamu | Tambah komputer di **Perangkat > Add computer**, atau pakai Event Pass |

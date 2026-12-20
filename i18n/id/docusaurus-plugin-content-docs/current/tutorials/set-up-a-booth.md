@@ -67,14 +67,16 @@ Pixture punya 14 filter bawaan. Di **Pix Design > Photo Filters** kamu bisa uplo
 
 ## Langkah 5: Atur harga, atau bikin sesi gratis {#step-5-set-the-price-or-make-sessions-free}
 
-1. Buka tab **Pricing**.
+1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya.
 2. Atur switch **Payment on this booth**. Kalau nyala, pelanggan bayar sesuai harga di bawahnya di booth. Kalau mati, semua sesi gratis dan harga kamu tetap tersimpan untuk nanti. Booth juga melewati layar Payment. Booth dengan aplikasi versi 1.2.20 atau lebih lama masih nampilin layar voucher kalau metode Voucher di halaman Payment nyala: update aplikasinya dari [pixture.io/download](https://pixture.io/download).
-3. Di **Price & packages**, isi **Session price**. Pilih **Print format** yang cocok dengan kertas kamu (Standard, 2 inch cut atau Triple strip), dan nyalain **Double session price**, **Group session price** atau **Additional session price** kalau kamu punya paket.
+3. Di **Packages**, isi harga **Single**. Pilih **Print format** yang cocok dengan kertas kamu (Standard, 2 inch cut atau Triple strip), dan nyalain **Double**, **Group** atau **Extra session** kalau kamu punya paket.
 4. Klik **Save changes** di save bar.
 
-![Tab Pricing booth dengan kartu Sell sessions online, switch Payment on this booth, preview booth langsung dan form Price & packages](/img/docs/steps/tutorials-set-up-a-booth--booth-pricing-full.webp)
+![Halaman Products dengan satu booth dipilih: preview booth, Payment on this booth, Packages dan Extras](/img/docs/products-booth.webp)
 
-Untuk terima pembayaran di booth, kamu butuh payment gateway di **Settings > Payment Gateway**, atau coin acceptor atau card reader (lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md)). Di Pix Starter, booth melewati layar Payment, jadi sesi tetap gratis sampai komputernya pakai Pix Pro. Sub-tab lainnya ngatur **Payment timeout** (**Time**), **Extra print price** untuk layar sharing (**Extra prints**) dan **Tax & fees**. Lihat [Harga Booth](../dashboard/booth-pricing.md).
+Time to pay, pajak dan biaya ada di tab **Payment** booth. Lihat [Harga dan Pembayaran Booth](../dashboard/booth-pricing.md).
+
+Untuk terima pembayaran di booth, kamu butuh payment gateway di **Settings > Payment Gateway**, atau coin acceptor atau card reader (lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md)). Di Pix Starter, booth melewati layar Payment, jadi sesi tetap gratis sampai komputernya pakai Pix Pro. Tab **Payment** booth ngatur **Time to pay**, pajak dan biaya, dan **Extras** di Products ngatur **Extra prints** untuk layar sharing. Lihat [Harga dan Pembayaran Booth](../dashboard/booth-pricing.md).
 
 ## Langkah 6: Cek output dan PIN operator {#step-6-check-outputs-and-the-operator-pin}
 
@@ -143,6 +145,6 @@ Kalau **Payment on this booth** nyala, matiin dulu untuk tes, atau bikin voucher
 ## Terkait {#related}
 
 - [Kelola Booth](../dashboard/booth-management.md)
-- [Harga Booth](../dashboard/booth-pricing.md)
+- [Harga dan Pembayaran Booth](../dashboard/booth-pricing.md)
 - [Sesi Foto Pertama Kamu](../getting-started/your-first-session.md)
 - [Pairing Booth Pertama Kamu](../getting-started/pair-your-first-booth.md)

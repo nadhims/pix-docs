@@ -64,18 +64,18 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 ## Langkah 3: Atur Harga di Booth {#step-3-set-the-price-on-the-booth}
 
-1. Buka **Booths**, klik **Configure** di booth, lalu tab **Pricing** dan scroll ke bawah. Akun beta melihat kartu **AI portrait on the share page**.
+1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya. Akun dengan Pix AI melihat **AI portrait** di **Extras**.
 
-   ![Tab Pricing booth dengan kartu AI portrait on the share page, switch Sell AI portraits on the share page dan Offer a print at this booth, dan Save ditandai](/img/docs/steps/tutorials-sell-ai-portraits--booth-pricing-full.webp)
+   ![Halaman Products dengan satu booth dipilih, dengan AI portrait di Extras](/img/docs/products-booth.webp)
 
-2. Nyalakan **Sell AI portraits on the share page** dan isi **Price per portrait**.
-3. Untuk jual cetak, nyalakan **Offer a print at this booth** dan isi **Digital + print price** (potret dan cetaknya sekaligus).
-4. Klik **Save** di kartu itu.
+2. Nyalakan **AI portrait** dan isi harganya, untuk satu potret.
+3. Untuk jual cetak, nyalakan **AI portrait + print** dan isi harganya (potret dan cetaknya sekaligus).
+4. Klik **Save AI portrait**.
 
 ## Langkah 4: Cek Gateway dan Switch Pembayaran {#step-4-check-the-gateway-and-the-payment-switch}
 
 1. Di tab **Settings** booth, cek **Currency** booth (di **Booth**) dan **Payment gateway**-nya (di **Payments**). Akun butuh gateway **Active** yang bisa narik mata uang itu, kalau gak toko gak bisa nerima pembayaran.
-2. Biarkan **Payment on this booth** nyala di atas tab Pricing. Kode ambil diketik di layar Payment, jadi booth dengan pembayaran mati gak bisa ngasih cetakan.
+2. Biarkan **Payment on this booth** nyala, di atas tab **Payment** booth. Kode ambil diketik di layar Payment, jadi booth dengan pembayaran mati gak bisa ngasih cetakan.
 
 ![Tab Settings booth, bagian Payments: Payment gateway dan Payment PIN](/img/docs/steps/tutorials-sell-ai-portraits--booth-settings-tab.webp)
 
@@ -110,7 +110,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Gak ada banner di share page | Ada yang kurang: Pix AI belum nyala untuk akun, kredit habis, gak ada preset yang dipasang ke booth itu, switch di kartu Pricing mati atau tanpa harga, gak ada gateway Active untuk mata uang booth, atau **Single photos** mati | Cek Langkah 1 sampai 4 untuk booth itu |
+| Gak ada banner di share page | Ada yang kurang: Pix AI belum nyala untuk akun, kredit habis, gak ada preset yang dipasang ke booth itu, switch AI portrait di Products mati atau tanpa harga, gak ada gateway Active untuk mata uang booth, atau **Single photos** mati | Cek Langkah 1 sampai 4 untuk booth itu |
 | Toko cuma nawarin digital | **Offer a print at this booth** mati, atau booth offline | Nyalakan cetak; cetak cuma ditawarkan selama booth melapor dalam 12 menit terakhir |
 | Booth nolak kode ambil | Kodenya milik booth lain, sudah dipakai, atau potretnya belum siap. Booth dengan **Payment on this booth** mati gak punya kotak voucher sama sekali | Cek kode dan booth-nya; nyalakan pembayaran |
 | Pelanggan sudah bayar tapi potretnya gak pernah datang | Pembuatan dicoba ulang; kalau terus gagal, gak ada kredit yang terpakai | Refund pelanggan dari dashboard gateway kamu |

@@ -24,7 +24,7 @@ Pelanggan yang bayar pakai aplikasi di HP sudah bisa pakai QR code dari gateway 
 
 - **Pix Pro di komputer booth.** Di Pix Starter, booth melewati layar Payment, jadi gak ada yang bisa ditagih.
 - **Pixture Photobooth 1.1.87 atau lebih baru**, supaya pembayaran hardware tercatat sebagai pendapatan.
-- **Tab Pricing booth sudah diatur:** **Payment on this booth** nyala dan ada **Session price** (lihat [Booth Pricing](../dashboard/booth-pricing.md)). Sistem tunai yang memulai sesi mencatatnya di harga ini.
+- **Harga booth sudah diatur:** **Payment on this booth** nyala dan ada harga **Single** di **Products** (lihat [Booth Prices and Payment](../dashboard/booth-pricing.md)). Sistem tunai yang memulai sesi mencatatnya di harga ini.
 - **Hardware tersambung ke komputer booth dan diatur di sisinya sendiri:** nilai koin, harga, output pulsa atau keystroke. Board CASH-Interface2 butuh catu daya 12 V sendiri; selalu cabut dulu sebelum menyambungkan acceptor.
 - **Gateway Stripe** kalau kamu pakai reader Stripe Terminal; lihat [Bikin Payment Gateway](./create-a-payment-gateway.md).
 
@@ -154,10 +154,10 @@ Pelanggan pilih paket di layar Payment booth dan bayar di reader atau kotak koin
 4. Tes: mulai sesi, pilih paket, tap metode kartu atau koin lalu bayar. Popup tertutup saat F13 masuk dan booth lanjut ke template.
 
 :::caution Paket butuh reader yang bisa narik nominal berubah-ubah
-Setup pulsa dan keystroke sering cuma satu harga tetap. Booth percaya nominal yang dia tampilkan, jadi reader harga tetap plus paket bakal mencatat pendapatan lebih besar dari yang terkumpul. Pastikan dulu reader kamu bisa harga variabel; kalau harganya tetap, matikan paket dan jual harga sesi saja. Tab **Price & packages** juga bilang begitu.
+Setup pulsa dan keystroke sering cuma satu harga tetap. Booth percaya nominal yang dia tampilkan, jadi reader harga tetap plus paket bakal mencatat pendapatan lebih besar dari yang terkumpul. Pastikan dulu reader kamu bisa harga variabel; kalau harganya tetap, matikan paket dan jual harga Single saja. Kartu **Packages** di Products juga bilang begitu.
 :::
 
-![Sub-tab Pricing Price & packages dengan Session price, Print format dan toggle paket](/img/docs/booth-pricing-packages.webp)
+![Halaman Products dengan satu booth dipilih: Packages dengan Single, Double, Group dan Extra session, dan catatan card reader di bawahnya](/img/docs/products-booth.webp)
 
 #### Setup B3: Koin lewat keystroke (tanpa F13)
 
@@ -215,7 +215,7 @@ Transpire QR (transpire.com.my) adalah perusahaan Malaysia yang bikin terminal i
 | Halaman Hardware API | Treat F13 as the cash system's paid signal | **On** | Off |
 | | Keyboard coin input | Off | **On**, **Value per keystroke** = credit per pulse |
 
-1. Atur mata uang booth ke **MYR** dan **Session price**-nya di tab Pricing (lihat [Booth Pricing](../dashboard/booth-pricing.md)).
+1. Atur mata uang booth ke **MYR** dan harga **Single**-nya di **Products** (lihat [Booth Prices and Payment](../dashboard/booth-pricing.md)).
 2. Minta Transpire mengatur harga dan nilai pulsa terminal sesuai tabel. Setelan pulsa terminal ada di sisi Transpire, bukan di Pixture.
 3. Ikuti **B1** di atas untuk satu harga: receiver `Pix - START`, **F13** sebagai satu-satunya session trigger, dan **Treat F13 as the cash system's paid signal** nyala.
 4. Atau ikuti **B3** supaya booth yang ngitung: atur board CI2 ngetik satu tombol per pulsa, nyalakan **Debit/Credit Card** di UI Editor, dan di halaman Hardware API nyalakan **Enable keyboard coin input** dengan **Value per keystroke** sama dengan satu pulsa. Popup Tap to Pay nampilin nominal yang sudah masuk dibanding harga, dan lanjut begitu harga terpenuhi.
@@ -308,5 +308,5 @@ Biarkan **QR Pay** juga nyala, supaya pelanggan yang lebih suka bayar pakai HP t
 - [Bikin Payment Gateway](./create-a-payment-gateway.md)
 - [Hardware Payments](../desktop-app/hardware-payments.md)
 - [Payment](../desktop-app/session-flow/payment.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Vouchers](../dashboard/vouchers.md)

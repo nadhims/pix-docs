@@ -64,7 +64,7 @@ Judul dan tombolnya tetap dan mengikuti bahasa booth; teks kamu cuma mengganti i
 Tab **Audience** berisi pelanggan yang ninggalin email atau nomor HP, dengan **Contact**, **Visits** dan **Last seen**.
 
 1. Bikin promo **Pay 1 get 1** di tab **Promo**. Lihat [Jalankan Promo](./run-a-promo.md).
-2. Di tab **Pricing** tiap booth, atur **Ask for contact after Pay 1 get 1** ke **Email**, **Phone** atau **Email + phone** (default-nya **Don't ask**).
+2. Di tab **Payment** tiap booth, atur **Ask for contact after Pay 1 get 1** ke **Email**, **Phone** atau **Email + phone** (default-nya **Don't ask**).
 3. Pelanggan yang klaim sesi gratis dan ninggalin kontaknya muncul di **Audience**. **Remove** menghapus kontak yang minta dilupakan.
 
 ![Tab Audience berisi kontak contoh, Visits dan Last seen, dengan Remove ditandai](/img/docs/steps/tutorials-marketing-studio--audience.webp)
@@ -112,7 +112,7 @@ Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk 
 | **Marketing Studio** gak ada di sidebar | Akun di Pix Starter, atau role kamu gak punya area Marketing Studio | Ambil Pix Pro; minta pemilik akun nambah area Marketing Studio ke role kamu di **Settings** |
 | Booth gak pernah nampilin pertanyaan izin | **Marketing consent** mati untuk booth itu, atau booth melewati layar share | Nyalakan untuk booth itu dan **Save changes**; pertahankan layar share di desain booth |
 | "No consented photos for this booth yet" | Belum ada yang bilang iya, atau kamu lagi lihat booth lain | Cek pemilih **Booth**; tunggu beberapa sesi |
-| **Audience** tetap kosong | **Ask for contact after Pay 1 get 1** masih **Don't ask**, atau belum ada promo Pay 1 get 1 | Bikin promonya dan atur kolom kontak di tab **Pricing** booth |
+| **Audience** tetap kosong | **Ask for contact after Pay 1 get 1** masih **Don't ask**, atau belum ada promo Pay 1 get 1 | Bikin promonya dan atur kolom kontak di tab **Payment** booth |
 | "Name and at least one lever are required." | Campaign belum punya nama, atau gak ada yang dicentang di **Promos to include** | Isi nama dan centang minimal satu |
 | Campaign gak nyala tepat di jam mulai | Campaign nyala dalam beberapa menit setelah jam mulai | Tunggu beberapa menit, atau klik **Activate now** |
 
