@@ -22,7 +22,7 @@ Gak perlu kalau kamu cuma mau pelanggan beli sesi online: link shop dan QR milik
 
 - **Pix Pro yang dibayar Monthly atau Yearly** untuk publikasi. Free trial atau Event Pass gak dihitung: kamu bisa bikin halamannya, tapi tombolnya bertuliskan **Pix Pro to publish**.
 - **Brand kamu sudah diatur** (logo, warna, font) di **Pix Design > Brand**, kalau mau halamannya serasi. Lihat [Atur Brand Kamu](./set-up-your-brand.md).
-- **Harga booth dan payment gateway** kalau mau jual sesi: shop ngambil harga dari tab **Pricing** tiap booth dan uangnya masuk ke gateway kamu.
+- **Harga booth dan payment gateway** kalau mau jual sesi: shop ngambil harga tiap booth dari **Products** dan uangnya masuk ke gateway kamu.
 - **HP di dekat kamu** untuk ngecek halamannya seperti yang pelanggan lihat.
 
 ## Persiapan {#prepare}
@@ -70,7 +70,7 @@ Taruh **Buy a photo session** paling atas: tombol itu yang menghasilkan uang.
 2. Tambahkan foto dan lokasi ke tiap booth.
 3. Klik **Details** untuk menambah **Opening hours**, **Google Maps link** dan nomor **WhatsApp** cabang itu.
 
-Harga gak diatur di sini: harga datang dari tab **Pricing** tiap booth, jadi gak ada yang perlu disamakan dua kali. Booth dalam satu grup Multi-Booth tampil bersama.
+Harga gak diatur di sini: harga datang dari harga tiap booth di **Products**, jadi gak ada yang perlu disamakan dua kali. Booth dalam satu grup Multi-Booth tampil bersama.
 
 ## Langkah 5: Pilih Tampilan dan Poster Pembuka {#step-5-choose-the-look-and-the-home-poster}
 
@@ -98,7 +98,7 @@ Status berubah jadi **Live** dan halamanmu ada di `handle.pixture.io`. Handle-ny
 ## Cek Hasilnya {#check-it-worked}
 
 - Buka `handle.pixture.io` di HP, di luar Wi-Fi kamu. Poster pembuka (kalau nyala), profil, tombol-tombol dan pemilih booth muncul.
-- Tap **Buy a photo session**, pilih booth dan paket: harganya sama dengan tab **Pricing** booth itu.
+- Tap **Buy a photo session**, pilih booth dan paket: harganya sama dengan harga booth itu di **Products**.
 - Halaman terbuka dalam bahasa Inggris atau Indonesia, mengikuti bahasa HP.
 
 ## Tips {#tips}
@@ -118,7 +118,7 @@ Status berubah jadi **Live** dan halamanmu ada di `handle.pixture.io`. Handle-ny
 | Kotak alamat bilang **Taken** atau **Not available** | Akun lain sudah pakai, atau Pixture menyimpan kata itu | Coba handle lain, misalnya ditambah nama kota |
 | "This link can't be added" | Link-nya gagal cek penipuan dan keamanan | Pakai link profil kamu sendiri; cek link-nya kebuka di browser |
 | Satu tombol tampil **Link blocked** | Situs di baliknya jadi gak aman di cek harian | Hapus atau ganti link-nya |
-| Shop nampilin harga yang gak kamu duga | Shop ngambil harga dari tab **Pricing** tiap booth | Ubah harga di tab **Pricing** booth itu; di Website gak ada yang perlu diubah |
+| Shop nampilin harga yang gak kamu duga | Shop ngambil harga tiap booth dari **Products** | Ubah harga booth itu di **Products**; di Website gak ada yang perlu diubah |
 | "Your page is still online. Renew Pix Pro to edit it." | Pix Pro kamu berakhir | Klik **Renew Pix Pro** dalam 6 bulan supaya bisa edit lagi |
 | Link lama gak jalan | Alamatnya diganti | Bagikan alamat baru dan cetak ulang QR code |
 

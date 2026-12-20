@@ -110,7 +110,7 @@ Tap **ADVANCED SETTINGS > Open Printer Properties** di **Printer Settings**. Pri
 
 **Desain template-nya untuk dipotong.** Cutter membelah lembar 4x6 tepat di tengah, jadi desainnya harus berisi dua strip 2x6 yang sama persis, berdampingan. Jumlah foto yang diambil pelanggan tetap ngikutin slot foto: untuk dua strip kembar berisi 3 foto, taruh 3 slot yang sama di tiap separuh. Printer tanpa cutter nyetak lembarnya utuh.
 
-Terakhir, di dashboard buka tab **Pricing** booth dan set **Print format** ke **2 inch cut** (2 prints per sheet), biar layar Payment ngasih tahu pelanggan mereka dapat 2 strip per cetak. Ini cuma ngubah angka yang dibaca pelanggan; cara cetaknya tetap sama.
+Terakhir, di dashboard buka **Products**, edit booth-nya dan set **Print format** ke **2 inch cut** (2 prints per sheet), biar layar Payment ngasih tahu pelanggan mereka dapat 2 strip per cetak. Ini cuma ngubah angka yang dibaca pelanggan; cara cetaknya tetap sama.
 
 ## Langkah 5: Nyalakan penghitung kertas {#step-5-start-the-paper-counter}
 
@@ -165,5 +165,5 @@ Kasus lain: [Masalah Printer](../troubleshooting/printer.md).
 - [Printer yang Didukung](../reference/supported-printers.md)
 - [Pakai Satu Printer untuk Beberapa Booth](./share-a-printer.md)
 - [Bikin Template Cetak](./design-a-print-template.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Health](../dashboard/health.md)

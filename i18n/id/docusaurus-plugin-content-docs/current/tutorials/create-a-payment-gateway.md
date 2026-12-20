@@ -151,7 +151,7 @@ Selengkapnya soal reader, kotak koin dan uang tunai ada di [Terima Bayaran Kartu
 
 Selalu biarkan satu gateway **Active**: booth yang pakai **Same as organization**, online shop dan Frame Lab semuanya narik bayaran lewat gateway itu.
 
-Gateway cuma nentuin uangnya masuk ke mana. Harga sesi diatur per booth di tab **Pricing**; lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
+Gateway cuma nentuin uangnya masuk ke mana. Harga sesi diatur per booth di **Products**; lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
 
 ## Cek Hasilnya {#check-it-worked}
 

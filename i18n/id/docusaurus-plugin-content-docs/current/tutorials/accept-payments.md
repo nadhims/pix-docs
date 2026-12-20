@@ -59,23 +59,21 @@ Belum punya akun merchant, atau bingung letak setiap key di dashboard penyedia? 
 
 ## Langkah 3: Atur Harga di Booth {#step-3-set-prices-on-the-booth}
 
-1. Buka **Booths**, klik **Configure** di booth, lalu tab **Pricing**. Nyalakan **Payment on this booth**. Preview di kiri nampilin layar payment booth selagi kamu edit.
+1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya. Nyalakan **Payment on this booth**. Preview di kiri nampilin layar payment booth selagi kamu edit.
 
-   ![Tab Pricing booth, satu halaman penuh, dengan switch Payment on this booth, live preview dan Price & packages](/img/docs/steps/tutorials-accept-payments--booth-pricing-full.webp)
+   ![Halaman Products dengan satu booth dipilih: preview booth, Payment on this booth, Packages dan Extras](/img/docs/products-booth.webp)
 
-2. Di **Price & packages**, isi **Session price** (harus di atas 0) dan pilih **Print format** yang cocok dengan kertas kamu. Tambahkan paket **Double**, **Group** dan **Additional session** kalau kamu jual.
+2. Di **Packages**, isi harga **Single** (harus di atas 0) dan pilih **Print format** yang cocok dengan kertas kamu. Tambahkan **Double**, **Group** dan **Extra session** kalau kamu jual. Di **Extras**, atur **Extra prints** kalau pelanggan boleh beli cetak tambahan. Klik **Save changes**.
 
-   ![Kartu Pricing dengan Payment on this booth nyala dan sub-tab Price & packages: Session price $8.00, Print format, Double $14.00, Group $20.00 dan Additional session price](/img/docs/steps/tutorials-accept-payments--booth-pricing-packages.webp)
+3. Di tab **Payment** booth (**Booths**, **Configure**, **Payment**), atur **Time to pay**, dan pajak atau biaya di **Checkout** kalau perlu, lalu klik **Save changes**.
 
-3. Atur **Payment timeout** di **Time**, **Extra print price** di **Extra prints**, dan pajak atau biaya di **Tax & fees** kalau perlu, lalu klik **Save changes**.
-
-   ![Kartu Pricing di sub-tab Tax & fees: Sales tax 10%, Charge to Guest, Fees dan + Add fee](/img/docs/steps/tutorials-accept-payments--booth-pricing-tax-fees.webp)
+   ![Tab Payment booth dengan Payment on this booth, daftar Prices, Checkout dan Sell online](/img/docs/booth-payment-tab.webp)
 
 Semua kolom, lengkap dengan trik paket, jumlah cetak dan pajak, ada di [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
 
 ## Langkah 4: Pilih Apa yang Ditawarkan Layar Payment {#step-4-choose-what-the-payment-screen-offers}
 
-Apa yang bisa di-tap pelanggan di layar Payment datang dari desain layar booth di UI Editor, bukan dari tab Pricing.
+Apa yang bisa di-tap pelanggan di layar Payment datang dari desain layar booth di UI Editor, bukan dari harganya.
 
 1. Buka **Pix Design**, buka desain layar booth di UI Editor, dan klik **Payment** di daftar halaman.
 2. Di **Payment Methods**, biarkan **QR Pay** (gateway kamu) dan **Voucher** nyala. Nyalakan **Debit/Credit Card** cuma kalau ada card reader dan **Coin Acceptor** cuma kalau ada kotak koin atau uang kertas (lihat [Terima Bayaran Kartu, Koin dan Tunai](./connect-a-coin-or-card-reader.md)). Metode terakhir yang nyala gak bisa dimatikan.
@@ -133,7 +131,7 @@ Selengkapnya soal kode di [Jual dan Bagikan Voucher](./vouchers.md).
 
 - **Lakukan satu pembayaran kecil beneran sebelum buka.** Sekali jalan, ini membuktikan key, channel QR gateway, internet booth dan **Transactions**.
 - **Biarkan Voucher nyala** di sebelah QR Pay. Pelanggan yang aplikasi wallet-nya error masih bisa beli kode di toko online kamu atau dari crew.
-- **Atur Payment timeout sesuai kebutuhan pelanggan beneran.** Terlalu pendek, orang kehilangan QR waktu buka aplikasi bank; terlalu lama, pembayaran yang ditinggal bikin booth ketahan.
+- **Atur Time to pay sesuai kebutuhan pelanggan beneran.** Terlalu pendek, orang kehilangan QR waktu buka aplikasi bank; terlalu lama, pembayaran yang ditinggal bikin booth ketahan.
 - **Cek mata uang gateway waktu ganti mata uang booth.** Gateway cuma bisa narik mata uang yang didukungnya.
 
 ## Kalau Ada Masalah {#troubleshooting}
@@ -142,11 +140,11 @@ Selengkapnya soal kode di [Jual dan Bagikan Voucher](./vouchers.md).
 |---|---|---|
 | Booth gak pernah nampilin layar Payment | Komputernya Pix Starter, **Payment on this booth** mati, atau **Enabled in session flow** mati di Payment Screen desainnya | Pasang Pix Pro di komputernya, nyalakan pembayaran, atau nyalakan lagi Payment Screen di UI Editor |
 | Booth gratis (pembayaran mati) minta voucher atau pembayaran ke pelanggan pertama | Pixture Photobooth sebelum 1.2.21 minta voucher ke booth gratis setiap kali Payment Screen-nya punya metode Voucher, dan semua desain default punya. Booth yang lagi gak ada internet juga gak bisa ngecek bahwa dia gratis, jadi bisa nampilin layar Payment sampai koneksi balik | Update aplikasi booth dari menu operator. Untuk booth yang memang gak pernah narik bayaran, buka juga desainnya di **Pix Design > UI Editor**, klik **Payment Screen**, matikan **Enabled in session flow** lalu klik **Save** (cuma di desain yang gak dipakai booth berbayar) |
-| "Enter a price, or switch payment off above." waktu menyimpan | Harga sesinya 0 | Sesi gratis itu switch di atas tab Pricing, bukan harga 0 |
+| "Enter a price, or switch payment off above." waktu menyimpan | Harga sesinya 0 | Sesi gratis itu switch **Payment on this booth**, bukan harga 0 |
 | "Payment isn't available right now. Please ask the booth staff for help." | Gak ada gateway di akun yang bertanda **Active** | Klik **Activate** di kartu gateway di **Settings > Payment Gateway** |
 | Tagihan Stripe sukses tapi uangnya gak cair | Key yang tersimpan `sk_test_` | Tempel key live `sk_live_`, simpan, dan jalankan tes lagi |
 | Kotak QR tetap kosong selama hitung mundur | Booth gagal download gambar QR | Cek koneksi internet booth dan mulai pembayaran lagi |
-| Wallet pelanggan bilang "Merchant tidak ditemukan" | Pesan itu dari wallet pelanggan: data seluler lemah, atau QR sudah kedaluwarsa (berlaku selama **Payment timeout**) | Batalkan dan mulai pembayaran baru |
+| Wallet pelanggan bilang "Merchant tidak ditemukan" | Pesan itu dari wallet pelanggan: data seluler lemah, atau QR sudah kedaluwarsa (berlaku selama **Time to pay**) | Batalkan dan mulai pembayaran baru |
 | Pembayaran sudah masuk gateway tapi sesinya gak ada pendapatan | Konfirmasinya gak sampai ke Pixture | Jalankan **Sync with payment gateway** di halaman Transactions untuk tanggal itu |
 
 ## Terkait {#related}
@@ -156,6 +154,6 @@ Selengkapnya soal kode di [Jual dan Bagikan Voucher](./vouchers.md).
 - [Jual dan Bagikan Voucher](./vouchers.md)
 - [Setup Pembayaran per Model Bisnis](./payment-setups-by-use-case.md)
 - [Terima Bayaran Kartu, Koin dan Tunai](./connect-a-coin-or-card-reader.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Transactions](../dashboard/transactions.md)
 - [Layar Payment di booth](../desktop-app/session-flow/payment.md)

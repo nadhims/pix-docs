@@ -24,7 +24,7 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 
 - **Pix Pro di komputer booth.** Kode diketik di layar Payment, yang gak pernah tampil di komputer Pix Starter.
 - **Payment gateway yang tersambung dan Active** (**Settings > Payment Gateway**), yang bisa narik mata uang booth.
-- **Harga tersimpan di tab Pricing booth**, dengan **Payment on this booth** nyala. Toko jual persis apa yang dijual booth. Lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
+- **Harga booth tersimpan di Products**, dengan **Payment on this booth** nyala. Toko jual persis apa yang dijual booth. Lihat [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md).
 - **Pixture Photobooth 1.1.101 atau lebih baru** di booth. Versi lama cuma bisa nerima kode untuk satu sesi, jadi toko cuma jual single untuk booth itu.
 
 ## Persiapan {#prepare}
@@ -34,9 +34,9 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 
 ## Langkah 1: Cari Link dan QR Code {#step-1-find-the-link-and-qr-code}
 
-1. Buka **Booths**, klik **Configure** di booth, lalu tab **Pricing**. Kartu **Sell sessions online** di paling atas nampilin link booth dengan **Copy**, **Open** dan QR code.
+1. Buka **Booths**, klik **Configure** di booth, lalu tab **Payment**. Kartu **Sell online** nampilin link booth dengan **Copy link**, **Open page**, QR code dan **Download QR**.
 
-   ![Tab Pricing booth, bagian atas, dengan kartu Sell sessions online, link-nya, Copy, Open dan QR](/img/docs/steps/tutorials-sell-sessions-online--booth-pricing-tab.webp)
+   ![Tab Payment booth dengan kartu Sell online, link-nya, Copy link, Open page dan QR](/img/docs/booth-payment-tab.webp)
 
 2. Untuk satu link ke semua booth kamu, buka **Vouchers** dan klik **Online shop link**. Link-nya tersalin; tombolnya bertuliskan **Copied!**.
 
@@ -44,11 +44,11 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 
 ## Langkah 2: Cek Harga yang Akan Tampil di Toko {#step-2-check-the-prices-the-shop-will-show}
 
-1. Di sub-tab **Price & packages**, cek **Session price**, paket **Double** dan **Group**, **Additional session price**, **Print format** dan jumlah cetak. Toko nampilin pilihan yang sama dengan pilihan paket di booth.
+1. Daftar **Prices** di tab Payment nampilin apa yang dijual toko. Untuk mengubahnya, klik **Edit on Products** lalu cek **Single**, **Double**, **Group**, **Extra session**, **Print format** dan jumlah cetak. Toko nampilin pilihan yang sama dengan pilihan paket di booth.
 
-   ![Kartu Pricing dengan Payment on this booth nyala dan sub-tab Price & packages: Session price $8.00, Print format, Double $14.00, Group $20.00 dan Additional session price](/img/docs/steps/tutorials-sell-sessions-online--booth-pricing-packages.webp)
+   ![Halaman Products dengan satu booth dipilih: preview booth, Packages dan Extras](/img/docs/products-booth.webp)
 
-2. Pajak dan biaya dari sub-tab **Tax & fees** juga berlaku di toko. Klik **Save changes** kalau ada yang kamu ubah.
+2. Pajak dan biaya di **Checkout** pada tab Payment juga berlaku di toko. Klik **Save changes** kalau ada yang kamu ubah.
 
 ## Langkah 3: Cetak atau Bagikan QR Code {#step-3-print-or-share-the-qr-code}
 
@@ -91,7 +91,7 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Toko cuma nawarin sesi single, tanpa paket | Aplikasi booth lebih lama dari 1.1.101 | Update aplikasi booth dari menu operator |
-| Link akun bilang "Nothing for sale here yet", atau ada booth yang gak ada di daftar | Cuma booth dengan harga tersimpan dan **Payment on this booth** nyala yang ditampilkan | Simpan harga di tab Pricing booth itu dan nyalakan pembayaran |
+| Link akun bilang "Nothing for sale here yet", atau ada booth yang gak ada di daftar | Cuma booth dengan harga tersimpan dan **Payment on this booth** nyala yang ditampilkan | Simpan harga booth itu di **Products** dan nyalakan pembayaran |
 | Langkah bayar gagal dengan pesan soal gateway | Gak ada gateway yang Active, atau gateway gak bisa narik mata uang booth | Aktifkan gateway yang bisa narik mata uang booth |
 | "Enter a valid email so we can send your code." | Kolom email kosong atau salah ketik | Ketik email yang aktif |
 | Pelanggan sudah bayar tapi gak lihat kode | Halaman belum mendeteksi pembayarannya | Tap **I have paid, check again**, atau cek email |
@@ -102,6 +102,6 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 - [Jual dan Bagikan Voucher](./vouchers.md)
 - [Atur Harga, Paket dan Cetak Tambahan](./prices-and-packages.md)
 - [Terima Pembayaran di Booth](./accept-payments.md)
-- [Booth Pricing](../dashboard/booth-pricing.md)
+- [Booth Prices and Payment](../dashboard/booth-pricing.md)
 - [Vouchers](../dashboard/vouchers.md)
 - [Offline mode](../desktop-app/offline-mode.md)
