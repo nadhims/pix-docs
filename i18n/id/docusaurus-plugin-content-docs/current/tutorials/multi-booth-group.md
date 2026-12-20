@@ -104,7 +104,7 @@ Daftar Booths, Dashboard dan Health bisa difilter per region lewat **All Regions
 ## Tips {#tips}
 
 - **Sempurnakan satu booth dulu,** lalu salin harganya pakai **Apply pricing to all booths** dan simpan template serta desainnya untuk grup.
-- **Satu booth masih bisa beda.** **Configure > Pricing** milik booth tetap bisa diubah untuk pengecualian, sampai kamu simpan lagi harga grup.
+- **Satu booth masih bisa beda.** Harga booth itu sendiri di **Products** tetap bisa diubah untuk pengecualian, sampai kamu simpan lagi harga grup.
 - **Jual merchandise di kasir juga.** Produk dengan **No booth sessions** dan barang seperti magnet jadi penjualan kasir biasa.
 - **Satu internet per venue cukup.** Booth di satu venue boleh berbagi koneksi; tiap venue butuh koneksinya sendiri.
 - **Menghapus grup gak pernah menghapus booth.** **Delete Multi-Booth** cuma memisahkan booth-nya, dan ditolak selama ada komputer booth di grup itu yang pakai Pix Pro.

@@ -127,7 +127,7 @@ On a Light project, guests can also tap a photo in the strip to retake just that
 ## Step 7: Design the Filter and Sharing screens
 
 1. On the **Filter** page, add the **Filter Strip** block, a grid of filter cards, and choose its card ratio (16:9 to square; square is the default). Filter cards take their corner radius from the strip. Add a **Filter Preview** block so customers see the chosen filter on their photo.
-2. On the **Sharing** page, add the **QR Code** block (the link to the customer's photos), the **Composed Preview** block (the finished print) and a **Finish Button**. With the showcase loop off, the preview shows the live photo once it is ready; GIF previews show the real GIF. If you sell extra prints, the price comes from the booth's **Pricing > Extra prints** tab and the extra prints control appears on this screen.
+2. On the **Sharing** page, add the **QR Code** block (the link to the customer's photos), the **Composed Preview** block (the finished print) and a **Finish Button**. With the showcase loop off, the preview shows the live photo once it is ready; GIF previews show the real GIF. If you sell extra prints, the price comes from **Extra prints** under **Extras** in the booth's prices on Products and the extra prints control appears on this screen.
 
 ![UI Editor on the Sharing screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-sharing.webp)
 

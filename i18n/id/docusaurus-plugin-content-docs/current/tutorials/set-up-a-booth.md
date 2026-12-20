@@ -74,8 +74,6 @@ Pixture punya 14 filter bawaan. Di **Pix Design > Photo Filters** kamu bisa uplo
 
 ![Halaman Products dengan satu booth dipilih: preview booth, Payment on this booth, Packages dan Extras](/img/docs/products-booth.webp)
 
-Time to pay, pajak dan biaya ada di tab **Payment** booth. Lihat [Harga dan Pembayaran Booth](../dashboard/booth-pricing.md).
-
 Untuk terima pembayaran di booth, kamu butuh payment gateway di **Settings > Payment Gateway**, atau coin acceptor atau card reader (lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md)). Di Pix Starter, booth melewati layar Payment, jadi sesi tetap gratis sampai komputernya pakai Pix Pro. Tab **Payment** booth ngatur **Time to pay**, pajak dan biaya, dan **Extras** di Products ngatur **Extra prints** untuk layar sharing. Lihat [Harga dan Pembayaran Booth](../dashboard/booth-pricing.md).
 
 ## Langkah 6: Cek output dan PIN operator {#step-6-check-outputs-and-the-operator-pin}

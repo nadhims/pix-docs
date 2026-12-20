@@ -104,7 +104,7 @@ The Booths list, the Dashboard and Health filter by region with **All Regions**.
 ## Tips
 
 - **Get one booth perfect first,** then copy its pricing with **Apply pricing to all booths** and save its templates and design for the group.
-- **A booth can still differ.** A booth's own **Configure > Pricing** stays editable for a one-off change, until you save the group's pricing again.
+- **A booth can still differ.** A booth's own prices on **Products** stay editable for a one-off change, until you save the group's pricing again.
 - **Sell merchandise at the counter too.** A product with **No booth sessions** and items like a magnet works as a simple counter sale.
 - **One internet per venue is fine.** Booths at one venue can share a connection; each venue needs its own.
 - **Deleting a group never deletes booths.** **Delete Multi-Booth** ungroups them, and it is refused while any booth's computer is on Pix Pro.

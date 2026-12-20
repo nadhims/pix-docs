@@ -74,8 +74,6 @@ Pixture ships 14 built-in filters. **Pix Design > Photo Filters** lets you uploa
 
 ![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
 
-Time to pay, tax and fees are on the booth's **Payment** tab. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
-
 Taking payments at the booth needs a payment gateway under **Settings > Payment Gateway**, or a coin or card reader (see [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md)). On Pix Starter the booth skips the Payment screen, so sessions stay free until the computer runs Pix Pro. The booth's **Payment** tab sets **Time to pay**, tax and fees, and **Extras** on Products sets **Extra prints** for the sharing screen. See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
 ## Step 6: Check outputs and the operator PIN
