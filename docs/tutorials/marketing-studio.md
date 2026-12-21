@@ -74,13 +74,13 @@ The **Audience** tab lists the customers who left an email or a phone number, wi
 1. Open **Campaigns** and click **New campaign**.
 2. Give it a **Name** (for example "School Holiday").
 3. Under **Copy settings from**, pick the booth where you already set the offer up.
-4. Under **Roll out to**, tick the booths that get it. Leave every box empty to roll it out to every other booth.
-5. Under **Promos to include**, tick what to copy: **Frame Lab**, **Marketing Consent** and **Promo Banner / Microsite**. A campaign needs a name and at least one of these.
+4. **Copy to** says **Every other booth**. To pick some booths instead, click **Choose**.
+5. Under **What to copy**, tick **Frame Lab**, **Marketing consent** and/or **Promo banner on the share page**. A campaign needs a name and at least one of these.
 6. Set **Starts (optional)** and **Ends (optional)**, then click **Save campaign**.
 
 ![New campaign with the New campaign button, Name and Copy settings from marked](/img/docs/steps/tutorials-marketing-studio--new-campaign.webp)
 
-With dates, the campaign switches on and off by itself (Pixture checks every few minutes). Without dates, click **Activate now** on its row; **Deactivate** ends it. Each row shows **Scheduled**, **Active** or **Ended** and when it last ran.
+With dates, the campaign switches on and off by itself (Pixture checks every few minutes). Without dates, click **Start now** on its card; **Stop** ends it. Each card shows **Scheduled**, **Active** or **Ended**, what it copies, and when it last started. Once it has run, it also shows the paid sales at those booths while it ran, compared with the same number of days just before it.
 
 When a campaign ends, each booth goes back to exactly how it was before the campaign, for the parts the campaign changed. You do not have to undo anything by hand.
 
@@ -95,14 +95,14 @@ When a campaign ends, each booth goes back to exactly how it was before the camp
 
 - Finish a session on a booth with consent on: the question appears over the share screen.
 - Tap **Yes, I agree**: the photo appears on **Consent photos** for that booth, and **Consented photos** on **Performance** goes up by one.
-- After **Activate now**, the target booths show the copied settings; after **Deactivate**, they are back as before.
+- After **Start now**, the other booths show the copied settings; after **Stop**, they are back as before.
 
 ## Tips
 
 - **Ask for consent every day, post once a week.** A booth with steady traffic fills the library fast; pick the best five on Monday for the week's posts.
 - **Keep the consent text short.** Two sentences that name your business and where you will post work best; long text gets skipped and answered "No thanks".
 - **Promise and keep it.** If a customer later asks you to remove their photo from your posts, do it. The built-in text tells them they can withdraw by contacting you.
-- **Test a campaign on one booth** with **Roll out to** set to that booth only, then widen it.
+- **Test a campaign on one booth**: under **Copy to**, click **Choose** and pick that booth only, then widen it.
 - **Pay 1 get 1 is the fastest win:** it costs one extra session and, with contact capture on, gives you a contact to invite back.
 
 ## Troubleshooting
@@ -113,8 +113,8 @@ When a campaign ends, each booth goes back to exactly how it was before the camp
 | The booth never shows the consent question | **Marketing consent** is off for that booth, or the booth skips the share screen | Switch it on for that booth and **Save changes**; keep the share screen in the booth's design |
 | "No consented photos for this booth yet" | Nobody has said yes yet, or you are looking at another booth | Check the **Booth** picker; wait for a few sessions |
 | **Audience** stays empty | **Ask for contact after Pay 1 get 1** is **Don't ask**, or there is no Pay 1 get 1 promo | Create the promo and set the contact field on the booth's **Payment** tab |
-| "Name and at least one lever are required." | The campaign has no name, or nothing ticked under **Promos to include** | Fill in the name and tick at least one |
-| A campaign did not switch on at its start | It switches within a few minutes of the start time | Wait a few minutes, or click **Activate now** |
+| "Add a name and pick at least one thing to copy." | The campaign has no name, or nothing ticked under **What to copy** | Fill in the name and tick at least one |
+| A campaign did not switch on at its start | It switches within a few minutes of the start time | Wait a few minutes, or click **Start now** |
 
 ## Related
 

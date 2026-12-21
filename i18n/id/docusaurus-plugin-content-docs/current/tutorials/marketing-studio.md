@@ -74,13 +74,13 @@ Tab **Audience** berisi pelanggan yang ninggalin email atau nomor HP, dengan **C
 1. Buka **Campaigns** dan klik **New campaign**.
 2. Kasih **Name** (misalnya "Libur Sekolah").
 3. Di **Copy settings from**, pilih booth tempat kamu sudah mengatur penawarannya.
-4. Di **Roll out to**, centang booth yang dapat penawaran itu. Kosongkan semua untuk menyebarkannya ke semua booth lain.
-5. Di **Promos to include**, centang apa yang disalin: **Frame Lab**, **Marketing Consent** dan **Promo Banner / Microsite**. Campaign butuh nama dan minimal satu dari ini.
+4. **Copy to** tertulis **Every other booth**. Untuk pilih booth tertentu, klik **Choose**.
+5. Di **What to copy**, centang **Frame Lab**, **Marketing consent** dan/atau **Promo banner on the share page**. Campaign butuh nama dan minimal satu dari ini.
 6. Isi **Starts (optional)** dan **Ends (optional)**, lalu klik **Save campaign**.
 
 ![New campaign dengan tombol New campaign, Name dan Copy settings from ditandai](/img/docs/steps/tutorials-marketing-studio--new-campaign.webp)
 
-Kalau ada tanggalnya, campaign nyala dan mati sendiri (Pixture ngecek tiap beberapa menit). Tanpa tanggal, klik **Activate now** di barisnya; **Deactivate** mengakhirinya. Tiap baris nampilin **Scheduled**, **Active** atau **Ended** dan kapan terakhir jalan.
+Kalau ada tanggalnya, campaign nyala dan mati sendiri (Pixture ngecek tiap beberapa menit). Tanpa tanggal, klik **Start now** di kartunya; **Stop** mengakhirinya. Tiap kartu nampilin **Scheduled**, **Active** atau **Ended**, apa yang disalin, dan kapan terakhir mulai. Setelah jalan, kartunya juga nampilin penjualan berbayar di booth-booth itu selama campaign jalan, dibandingkan dengan jumlah hari yang sama tepat sebelumnya.
 
 Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk bagian yang diubah campaign. Gak ada yang perlu kamu balikin manual.
 
@@ -95,14 +95,14 @@ Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk 
 
 - Selesaikan satu sesi di booth yang consent-nya nyala: pertanyaannya muncul di atas layar share.
 - Tap **Yes, I agree**: fotonya muncul di **Consent photos** booth itu, dan **Consented photos** di **Performance** naik satu.
-- Setelah **Activate now**, booth tujuan nampilin setelan yang disalin; setelah **Deactivate**, semuanya balik seperti semula.
+- Setelah **Start now**, booth lain nampilin setelan yang disalin; setelah **Stop**, semuanya balik seperti semula.
 
 ## Tips {#tips}
 
 - **Minta izin tiap hari, posting seminggu sekali.** Booth yang ramai cepat ngisi galeri; pilih lima terbaik tiap Senin untuk posting minggu itu.
 - **Bikin teks izin singkat.** Dua kalimat yang nyebut nama bisnis kamu dan tempat kamu posting paling efektif; teks panjang dilewati dan dijawab "No thanks".
 - **Janji dan tepati.** Kalau pelanggan nanti minta fotonya dihapus dari postingan kamu, lakukan. Teks bawaan bilang ke mereka bahwa izinnya bisa ditarik dengan menghubungi kamu.
-- **Tes campaign di satu booth** dengan **Roll out to** cuma booth itu, lalu perluas.
+- **Tes campaign di satu booth**: di **Copy to**, klik **Choose** dan pilih booth itu saja, lalu perluas.
 - **Pay 1 get 1 itu kemenangan tercepat:** modalnya satu sesi tambahan dan, dengan minta kontak, kamu dapat kontak untuk diundang balik.
 
 ## Kalau Ada Masalah {#troubleshooting}
@@ -113,8 +113,8 @@ Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk 
 | Booth gak pernah nampilin pertanyaan izin | **Marketing consent** mati untuk booth itu, atau booth melewati layar share | Nyalakan untuk booth itu dan **Save changes**; pertahankan layar share di desain booth |
 | "No consented photos for this booth yet" | Belum ada yang bilang iya, atau kamu lagi lihat booth lain | Cek pemilih **Booth**; tunggu beberapa sesi |
 | **Audience** tetap kosong | **Ask for contact after Pay 1 get 1** masih **Don't ask**, atau belum ada promo Pay 1 get 1 | Bikin promonya dan atur kolom kontak di tab **Payment** booth |
-| "Name and at least one lever are required." | Campaign belum punya nama, atau gak ada yang dicentang di **Promos to include** | Isi nama dan centang minimal satu |
-| Campaign gak nyala tepat di jam mulai | Campaign nyala dalam beberapa menit setelah jam mulai | Tunggu beberapa menit, atau klik **Activate now** |
+| "Add a name and pick at least one thing to copy." | Campaign belum punya nama, atau gak ada yang dicentang di **What to copy** | Isi nama dan centang minimal satu |
+| Campaign gak nyala tepat di jam mulai | Campaign nyala dalam beberapa menit setelah jam mulai | Tunggu beberapa menit, atau klik **Start now** |
 
 ## Terkait {#related}
 
