@@ -62,21 +62,21 @@ Frame Lab lets a customer design their own frame on their phone, pay for it, and
 
 ## Campaigns
 
-![Marketing Studio Campaigns tab](/img/docs/marketing-campaigns.webp)
+![Marketing Studio Campaigns tab](/img/docs/marketing-campaigns-cards.webp)
 
-A campaign switches a set of promotions on across booths for a period, so a school holiday or a mall anniversary is one thing to start and one thing to stop.
+A campaign copies one booth's offer to your other booths, on the dates you pick, so a school holiday or a mall anniversary is one thing to set up. It switches on and off by itself.
 
-![New campaign modal: Name, Copy settings from, Roll out to, Promos to include, Starts, Ends](/img/docs/marketing-new-campaign-modal.webp)
+![New campaign form: Name, Copy settings from, Copy to, What to copy, Starts, Ends](/img/docs/marketing-new-campaign-form.webp)
 
 | Field | What it is |
 |---|---|
 | **Name** | What you call it |
-| **Copy settings from** | A booth whose current Frame Lab, consent and promo banner settings the campaign reuses |
-| **Roll out to** | The booths it applies to |
-| **Promos to include** | **Frame Lab**, **Marketing Consent**, **Promo Banner / Microsite** |
+| **Copy settings from** | The booth where your offer is already set up. Its settings are copied to the others |
+| **Copy to** | The booths that get it. **Every other booth** unless you **Choose** some |
+| **What to copy** | **Frame Lab**, **Marketing consent**, **Promo banner on the share page** |
 | **Starts (optional)**, **Ends (optional)** | The campaign's dates. It turns on and off on those dates by itself |
 
-Click **Save campaign**. Each campaign row has **Activate now**, **Deactivate** and **Delete**. When a campaign ends, its booths go back to how they were before it. Step by step: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md#step-5-roll-an-offer-out-with-a-campaign).
+Click **Save campaign**. Each campaign card has **Start now** (or **Stop** while it runs) and **Delete**. When a campaign ends, its booths go back to how they were before it. Once it has run, the card shows the paid sales at those booths while it ran, and how that compares with the same number of days just before it (for example **+17% vs the days before**). Step by step: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md#step-5-roll-an-offer-out-with-a-campaign).
 
 ## Performance
 
