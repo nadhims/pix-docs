@@ -60,7 +60,9 @@ Good to know:
 - Merchandise is for Kiosk sessions. It is not sold for events.
 - Sales show in [Transactions](./transactions.md) with the label **Merchandise**.
 
-![The customer's page: the pickup code 7KQ2 with the paid items, and products to add](/img/docs/share-shop.webp)
+<div className="phone-row">
+  <figure><img src="/img/docs/share-shop.webp" alt="The customer's page: the pickup code 7KQ2 with the paid items, and products to add" /><figcaption>What the customer sees after paying.</figcaption></figure>
+</div>
 
 ## Stock
 
