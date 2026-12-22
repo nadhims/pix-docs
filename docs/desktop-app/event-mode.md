@@ -145,7 +145,7 @@ An Event computer is never stopped by the event's dates: an ended event keeps ru
 
 ## Payment
 
-On an Event computer guests pay as the event says. With **Pay Per Session** on, the booth asks for the event's session price (or the mode's own price, when the event sets one per mode), with its packages and payment gateway, in a payment popup on the start screen. With it off, every session is free. A booth's **Pricing** tab and the **Payment Screen** page of a UI project do not apply. See [Events](../dashboard/events.md) for the event's payment settings.
+On an Event computer guests pay as the event says. With **Pay Per Session** on, the booth asks for the event's session price (or the mode's own price, when the event sets one per mode), with its packages and payment gateway, in a payment popup on the start screen. With it off, every session is free. The booth's own prices on Products, its **Payment** tab and the **Payment Screen** page of a UI project do not apply. See [Events](../dashboard/events.md) for the event's payment settings.
 
 ## Related
 

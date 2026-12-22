@@ -38,11 +38,22 @@ On **Products > Prices** with the booth picked. The kiosk preview on the left sh
 | Row | What it sets |
 |---|---|
 | **Single** | One photo session. Always on: tapping its switch offers to turn off payment instead, because a booth that charges sells at least Single |
-| **Double** | Two sessions as one package. Switch on to sell it |
-| **Group** | Four sessions as one package. Switch on to sell it |
+| **Double** | Two sessions as one package, or 2 to 5 if you change **Sessions**. Switch on to sell it |
+| **Group** | Four sessions as one package, or 3 to 10 if you change **Sessions**. It must have more sessions than Double. Switch on to sell it |
 | **Extra session** | Lets a customer add sessions on top of a package with the + button, at this price each |
 
-Each row has **Sessions** (how many photo rounds the guest gets), **Prints** and **Price** in the booth's currency, above 0. **Print format** above the table is **Standard, 1 per sheet**, **2 inch cut, 2 per sheet** or **Triple strip, 3 per sheet**. It is display only: the booth shows customers how many pieces they take home without changing what the printer produces.
+Each row has the package's name, **Sessions** (how many photo rounds the guest gets), **Prints** and **Price** in the booth's currency, above 0. A package's Prints is its total and can't be lower than its Sessions.
+
+### Rename a Package or Change Its Sessions
+
+- **Name**: type your own name over Single, Double or Group, up to 20 characters, for example "Duo" or "Squad". Leave it empty for the standard name. The booth, the online shop and the order email show your name. It wins over the package text set in [Pix Design](./pix-design/ui-editor.md).
+- **Sessions**: type the number for Double or Group. Single and Extra session are always 1.
+
+Both need Pixture Photobooth 1.2.81 or newer on the booth. An older booth keeps showing the standard names. It also hides a package whose Sessions you changed, so a guest never pays for 3 sessions and gets 2. Products then says which version the booth runs and to update it. A Central cashier product with changed Sessions appears once every booth in the group runs 1.2.81. Events with **Pay Per Session** always use the standard packages.
+
+### Print Format
+
+**Print format** above the table is **Standard, 1 per sheet**, **2 inch cut, 2 per sheet** or **Triple strip, 3 per sheet**. It is display only: the booth shows customers how many pieces they take home without changing what the printer produces.
 
 Every print count here is a number of **sheets**. A 4x6 sheet with a 2 inch cut is one sheet to the printer and two prints to the customer, so keep Prints at 1 and set Print format to 2 inch cut; the payment screen then shows two prints. Setting the count to 2 would print two sheets.
 
@@ -67,7 +78,7 @@ A print type is a kind of print the booth makes, set by the template: **Photo 4R
 | **Double** and **Group** | Read only. They follow the ratio of your booth prices: if the booth sells Double at 85% of two Singles, the type does too, rounded to the currency. A booth that does not sell Double or Group has only Single |
 | **Extra copies** | Up to three prices for the 1st, 2nd and 3rd extra copy of each session, for example Rp 15.000, Rp 13.000, Rp 12.000. **The last row repeats** for every copy after it. With no rows, extra copies cost the booth's **Extra print price**; with neither, the guest cannot add copies |
 
-A copy is one more print of the same session, so a Double with 2 copies adds the extra copy price for each of its 2 sessions. A package includes `prints included / sessions` copies per session (1 when no count is set), and a guest can take up to 10 copies per session.
+A copy is one more print of the same session, so a Double of 2 sessions with 2 copies adds the extra copy price for each of its 2 sessions. A package includes `prints included / sessions` copies per session (1 when no count is set), and a guest can take up to 10 copies per session.
 
 With a type On, the booth's **Price per mode** only prices AI. Photo and Studio use the print type prices. Events keep their own price and never show print types.
 
