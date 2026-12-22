@@ -52,6 +52,7 @@ Some rows carry a type label:
 | Orphan Payment | A payment your gateway confirmed that no photo session claimed, for example when the customer paid and walked away before the session started |
 | Imported | A row you uploaded from a spreadsheet |
 | AI portrait, AI portrait + print | A portrait sold from the share page. Beta accounts only |
+| Merchandise | A [product](./products.md#merchandise) sold from the share page |
 
 **Validate** on a row opens Transaction Validation, where you check the payment against your gateway's own record before deciding what to do with an orphan or a disputed charge.
 

@@ -23,7 +23,7 @@ The preview block on Sharing can run a **Showcase loop** that cycles the composi
 
 ## The Share Page
 
-The QR leads to a branded page that you design under **Pix Design > Microsite**: colours, header, buttons, a promo banner and menu links. Customers download their files or share them on from there. When the booth or event has GIF templates, **Pick a frame** under the GIF lets the customer choose **Original** or a frame before they download; see [GIF templates on the photo page](../../dashboard/pix-design/filters-and-overlays.md#gif-templates-on-the-photo-page). The page goes live as soon as the booth has uploaded the session. On accounts with the AI portrait shop (available to beta accounts) the page also offers an AI portrait, with a pickup code the customer types into the booth for a print.
+The QR leads to a branded page that you design under **Pix Design > Microsite**: colours, header, buttons, a promo banner and menu links. Customers download their files or share them on from there. When the booth or event has GIF templates, **Pick a frame** under the GIF lets the customer choose **Original** or a frame before they download; see [GIF templates on the photo page](../../dashboard/pix-design/filters-and-overlays.md#gif-templates-on-the-photo-page). The page goes live as soon as the booth has uploaded the session. On accounts with the AI portrait shop (available to beta accounts) the page also offers an AI portrait, with a pickup code the customer types into the booth for a print. When the booth sells [merchandise](../../dashboard/products.md#merchandise), the page also shows **Take something home**.
 
 ## When the Internet Is Down
 

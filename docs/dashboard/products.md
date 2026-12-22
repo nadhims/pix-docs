@@ -1,13 +1,13 @@
 ---
 sidebar_position: 4.5
 title: Products
-description: The Products page, with every booth's prices in one table, one booth's prices with the kiosk preview, and the Stock tab for paper and spare rolls.
-tags: [dashboard, pricing, payments, paper]
+description: The Products page, with every booth's prices in one table, one booth's prices with the kiosk preview, merchandise with pickup codes, and stock for paper and products.
+tags: [dashboard, pricing, payments, paper, merchandise, pickup]
 ---
 
 # Products
 
-**Products** in the sidebar, under Booths, is where you set what guests pay at each booth and keep an eye on its paper. It has two tabs: **Prices** and **Stock**.
+**Products** in the sidebar, under Booths, is where you set what guests pay at each booth, sell merchandise and keep an eye on stock. It has three tabs: **Prices**, **Stock** and **Pickups**.
 
 ## Prices
 
@@ -36,19 +36,74 @@ Changes show the save bar: **Cancel** and **Save changes**. Prices reach the boo
 
 Editing prices needs the **Manage booths** permission. Team members without it see the table only.
 
+### Merchandise
+
+Sell physical products such as keychains, envelopes and magnets. Customers buy them on their share page after the session, pay there, and collect them from your staff with a pickup code. The booth app needs no update.
+
+![Merchandise card with a photo, name, price and Edit button per product, and one product not sold at this booth](/img/docs/products-merchandise.webp)
+
+Pick a booth, scroll to **Merchandise** and press **+ Add product**:
+
+| Field | What it does |
+|---|---|
+| **Photo** and **Name** | What customers see. The same at every booth |
+| **Price at this booth** | In the booth's currency. Each booth has its own |
+| **In stock** | How many this booth has now. Later changes are made on the [Stock](#stock) tab |
+| **Alert at** | You get an alert when this many are left. Empty means no low alert |
+| **On sale at this booth** | Turn it off to stop selling without removing the product |
+
+To sell the same product at another booth, pick that booth and press **Sell here**. The bin icon in the product window removes it from every booth; orders already paid can still be collected.
+
+Good to know:
+
+- The booth needs its own payment gateway. Without one the page says so and customers see no products.
+- Merchandise is for Kiosk sessions. It is not sold for events.
+- Sales show in [Transactions](./transactions.md) with the label **Merchandise**.
+
+![The customer's page: the pickup code 7KQ2 with the paid items, and products to add](/img/docs/share-shop.webp)
+
 ## Stock
 
 ![Products page, Stock tab: Needs restock, then Paper with each booth's printer count, spare rolls and sessions left, and History](/img/docs/products-stock.webp)
 
 | Section | What it shows |
 |---|---|
-| **Needs restock** | Booths whose printer roll is low (**Change roll**, the same rule as the [Health](./health.md) page) or that have 1 spare roll or none (**Buy paper**) |
+| **Needs restock** | Booths whose printer roll is low (**Change roll**, the same rule as the [Health](./health.md) page) or that have 1 spare roll or none (**Buy paper**), and merchandise that is low or sold out |
 | **Paper** | Per booth: the sheets left **In the printer** (from the booth's paper counter or its printer), the **Spare rolls** on your shelf, and about how many **Sessions left** that covers, based on the booth's prints per session over the last 30 days |
-| **History** | Spare roll changes and rolls used |
+| **Merchandise** | Per booth: how many are left, the alert number, how many sold this week and how many paid items wait for pickup |
+| **History** | Paper and merchandise together: rolls, sales, restocks and counts, with who did it |
 
 **Spare rolls** is a count you keep: type how many rolls you have for that booth and press **Save**. One roll comes off by itself when the booth reports a new roll, whether you press **New roll loaded** here, on the booth, or on the Health page. Leave the box empty to stop counting.
 
-Changing spare rolls or pressing **New roll loaded** needs the **Operate booths** permission.
+### Merchandise Stock
+
+![Merchandise on the Stock tab: left, alert at, sold this week, and the Count and Restock buttons](/img/docs/products-stock-merchandise.webp)
+
+- **+ Restock** adds new items to the count.
+- **Count** sets the number after you count the shelf by hand. Type everything on the shelf, including items that wait for pickup.
+- Sold items come off by themselves when the customer starts to pay, and go back if the payment isn't finished.
+
+Low and sold out alerts follow the same notification switch as paper alerts.
+
+Changing stock, spare rolls or pressing **New roll loaded** needs the **Operate booths** permission.
+
+## Pickups
+
+![Pickups tab: orders waiting for pickup with items, code, time, and Open and Hand over buttons](/img/docs/products-pickups.webp)
+
+1. Ask the customer for the code on their share page, for example `7KQ2`.
+2. Type it in the box and press **Find**. Only that order opens.
+3. Give the items and press **Hand over**.
+
+![One order: the code, each product with its quantity, Hand over and Cancel order](/img/docs/products-pickup-order.webp)
+
+Each code works once. Type it again and the page shows who handed it over and when.
+
+**Cancel order** puts the items back in stock. It does not send the money back: refund the customer in your payment gateway.
+
+**Sold too many** means a payment arrived after the last item was sold. Give the item if you still have one, or cancel the order and refund it.
+
+Handing over needs the **Operate booths** permission. A code for an [AI portrait print](../desktop-app/session-flow/sharing.md#the-share-page) is typed on the booth, not here.
 
 ## Related
 
