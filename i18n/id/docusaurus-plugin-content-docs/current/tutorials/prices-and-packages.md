@@ -44,9 +44,10 @@ Gak perlu untuk event yang dibayar flat oleh klien: matikan **Payment on this bo
 1. **Payment on this booth**: nyala. Kalau mati, setiap sesi gratis dan booth melewati layar Payment; harga kamu tetap disimpan.
 2. **Print format**: **Standard, 1 per sheet**, **2 inch cut, 2 per sheet** atau **Triple strip, 3 per sheet**. Ini cuma ngubah jumlah cetakan yang dibaca pelanggan; proses cetaknya sendiri sama.
 3. **Single**: isi **Price**-nya, harga satu sesi. Harus lebih dari 0. **Prints** adalah berapa lembar yang dicetak sesi Single, 1 sampai 20; biarkan di **Default** untuk pakai jumlah copy default printer. Single selalu nyala.
-4. **Double**: nyalakan dan isi harga untuk 2 sesi penuh. **Prints**-nya adalah total untuk kedua sesi, minimal 2.
-5. **Group**: nyalakan untuk 4 sesi penuh. **Prints**-nya minimal 4.
+4. **Double**: nyalakan dan isi harga untuk 2 sesi penuh. **Prints**-nya adalah total untuk seluruh paket, minimal satu per sesi.
+5. **Group**: nyalakan untuk 4 sesi penuh. **Prints**-nya sama caranya.
 6. **Extra session**: nyalakan untuk nampilin tombol **+**, jadi pelanggan bisa nambah sesi dengan harga ini per sesi.
+   Mau ganti nama paket? Ketik langsung di namanya, misalnya "Duo". Mau ganti jumlah sesinya? Ubah **Sessions**: Double 2 sampai 5, Group 3 sampai 10. Keduanya butuh aplikasi booth 1.2.81 atau lebih baru; lihat [Ganti nama paket](../dashboard/booth-pricing.md#rename-a-package-or-change-its-sessions).
 7. Klik **Save changes**.
 
 ![Halaman Products dengan satu booth dipilih: preview booth, Payment on this booth, Packages dan Extras](/img/docs/products-booth.webp)

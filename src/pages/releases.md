@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.81 (22 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Your own package names**: rename Single, Double and Group on **Products**, for example "Duo" or "Squad", and the booth's payment screen shows your names. A booth you don't rename keeps the names it has. See [Rename a package](/docs/dashboard/booth-pricing#rename-a-package-or-change-its-sessions).
+- **Choose how many sessions a package gives**: Double can be 2 to 5 sessions and Group 3 to 10. The booth plays that many sessions, for payments on the booth, vouchers and codes sold online. Packages you don't change stay at 2 and 4.
+
 ## 1.2.80 (19 December 2026, Mac and Windows)
 
 Every booth:

@@ -58,7 +58,7 @@ Pixture is photobooth software in two parts: the **Pixture Photobooth** app runs
 
 - **Payment Integration.** DOKU, Midtrans, Xendit, Stripe, Razorpay, Kashier and HitPay, in any currency. The money goes straight to you. See [Payment Gateway Reference](../guides/payment-gateway-setup.md) and [Create a Payment Gateway](../tutorials/create-a-payment-gateway.md). Tutorial: [Accept Payments at the Booth](../tutorials/accept-payments.md). <!-- lesson 13 -->
 - **Payment Hardware.** Stripe Terminal, coin and note acceptors, Nayax and EDC readers and a Transpire QR DuitNow terminal. See [Hardware Payments](../desktop-app/hardware-payments.md) and [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md).
-- **Pricing & Packages.** Sessions, prints, extra copies and a price per mode. See [Booth Prices and Payment](../dashboard/booth-pricing.md). Tutorial: [Set Prices, Packages and Extra Prints](../tutorials/prices-and-packages.md).
+- **Pricing & Packages.** Name your packages, choose how many sessions Double and Group give, and set prints, extra copies and a price per mode. See [Booth Prices and Payment](../dashboard/booth-pricing.md). Tutorial: [Set Prices, Packages and Extra Prints](../tutorials/prices-and-packages.md). <!-- new 2026-12-22 -->
 - **Products.** Every booth's prices in one table, one booth's prices next to its kiosk preview, and a Stock tab with paper per booth, spare rolls that count down when a new roll goes in, and Buy paper alerts. See [Products](../dashboard/products.md). <!-- new 2026-12-20 -->
 - **Online Ticket Sales.** Customers pay on their phone and get a code the booth accepts, even offline. See [Sell Sessions Online](../tutorials/sell-sessions-online.md).
 

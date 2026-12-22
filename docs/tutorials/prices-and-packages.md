@@ -44,9 +44,10 @@ Not needed for an event that the client pays as a flat fee: switch **Payment on 
 1. **Payment on this booth**: on. Off means every session is free and the booth skips the Payment screen; your prices are kept for later.
 2. **Print format**: **Standard, 1 per sheet**, **2 inch cut, 2 per sheet** or **Triple strip, 3 per sheet**. It only changes the print counts customers read; printing itself is the same.
 3. **Single**: type its **Price**, what one session costs. It must be more than 0. **Prints** is how many sheets a Single session prints, 1 to 20; leave it on **Default** to keep the printer's default copies. Single is always on.
-4. **Double**: switch it on and enter the price for 2 full sessions. Its **Prints** is the total for both sessions, at least 2.
-5. **Group**: switch it on for 4 full sessions. Its **Prints** is at least 4.
+4. **Double**: switch it on and enter the price for 2 full sessions. Its **Prints** is the total for the whole package, at least one per session.
+5. **Group**: switch it on for 4 full sessions. Its **Prints** works the same way.
 6. **Extra session**: switch it on to show a **+** button, so customers can add more sessions at this price each.
+   To rename a package, type over its name, for example "Duo". To change how many sessions it gives, change **Sessions**: Double 2 to 5, Group 3 to 10. Both need app 1.2.81 or newer on the booth; see [Rename a package](../dashboard/booth-pricing.md#rename-a-package-or-change-its-sessions).
 7. Click **Save changes**.
 
 ![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
