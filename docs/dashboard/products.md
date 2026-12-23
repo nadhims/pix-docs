@@ -38,7 +38,7 @@ Editing prices needs the **Manage booths** permission. Team members without it s
 
 ### Merchandise
 
-Sell physical products such as keychains, envelopes and magnets. Customers buy them on their share page after the session, pay there, and collect them from your staff with a pickup code. The booth app needs no update.
+Sell physical products such as keychains, envelopes and magnets. Customers buy them after the session, on the booth's Sharing screen or on their share page, and collect them from your staff with a pickup code. Selling on the Sharing screen needs Pixture Photobooth 1.2.82; the share page needs no update.
 
 ![Merchandise card with a photo, name, price and Edit button per product, and one product not sold at this booth](/img/docs/products-merchandise.webp)
 
@@ -50,7 +50,7 @@ Pick a booth, scroll to **Merchandise** and press **+ Add product**:
 | **Price at this booth** | In the booth's currency. Each booth has its own |
 | **In stock** | How many this booth has now. Later changes are made on the [Stock](#stock) tab |
 | **Alert at** | You get an alert when this many are left. Empty means no low alert |
-| **On sale at this booth** | Turn it off to stop selling without removing the product |
+| **Sell it on** | **Booth's sharing screen**, **Guest's share page**, or both. Untick both to stop selling at this booth without removing the product |
 
 To sell the same product at another booth, pick that booth and press **Sell here**. The bin icon in the product window removes it from every booth; orders already paid can still be collected.
 
@@ -58,7 +58,19 @@ Good to know:
 
 - The booth needs its own payment gateway. Without one the page says so and customers see no products.
 - Merchandise is for Kiosk sessions. It is not sold for events.
+- Products added before 1.2.82 sell on the share page only, until you tick **Booth's sharing screen**.
+- The Sharing screen sells while the booth is online, on computer booths. The page tells you when a booth's app is too old for it.
 - Sales show in [Transactions](./transactions.md) with the label **Merchandise**.
+
+#### On the booth
+
+The customer taps **Add-ons** on the Sharing screen, picks products and pays by QR, or on the booth's Stripe card reader if it has one. The pickup code shows on the screen and on their share page. The Sharing page's timer waits while they shop.
+
+![The booth's Sharing screen with Email, AirDrop and the Add-ons button](/img/docs/sharing-add-ons.webp)
+
+![The Add-ons window: products with photo, price and quantity, the total with tax, and Pay](/img/docs/sharing-add-ons-list.webp)
+
+#### On the share page
 
 <div className="phone-row">
   <figure><img src="/img/docs/share-shop.webp" alt="The customer's page: the pickup code 7KQ2 with the paid items, and products to add" /><figcaption>What the customer sees after paying.</figcaption></figure>
