@@ -34,10 +34,10 @@ Gak perlu untuk event yang dibayar flat oleh klien: matikan **Payment on this bo
 
 ## Langkah 1: Buka Harga Booth {#step-1-open-the-booths-prices}
 
-1. Klik **Products** di sidebar. Tab **Prices** nampilin semua booth dengan harganya.
-2. Klik **Edit** di baris booth-nya, atau pilih booth-nya di menu **Booth**. Sisi kiri adalah preview langsung layar payment booth; sisi kanan berisi **Packages** dan **Extras**.
+1. Klik **Products** di sidebar. Tab **Prices** nampilin satu kartu untuk tiap barang yang kamu jual. Mau ganti satu harga di banyak booth? Klik kartunya; lihat [Prices](../dashboard/products.md#prices).
+2. Pilih booth-nya di menu **Booth** di atas kartu. Sisi kiri adalah preview langsung layar payment booth; sisi kanan berisi **Packages** dan **Extras**.
 
-![Halaman Products, tab Prices: satu baris per booth dengan harganya dan link Edit](/img/docs/products-prices.webp)
+![Halaman Products, tab Prices: menu Booth, lalu satu kartu per produk dengan harganya](/img/docs/products-cards.webp)
 
 ## Langkah 2: Atur Harga dan Paket {#step-2-set-the-price-and-the-packages}
 

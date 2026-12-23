@@ -67,7 +67,7 @@ Pixture ships 14 built-in filters. **Pix Design > Photo Filters** lets you uploa
 
 ## Step 5: Set the price, or make sessions free
 
-1. Click **Products** in the sidebar, then **Edit** on the booth's row.
+1. Click **Products** in the sidebar, then pick the booth in the **Booth** menu.
 2. Set the **Payment on this booth** switch. On, customers pay the prices below at the booth. Off, every session is free and your prices are kept for later. The booth then skips the Payment screen. Booths on app 1.2.20 or older still show a voucher screen when the Payment page has the Voucher method on: update the app from [pixture.io/download](https://pixture.io/download).
 3. Under **Packages**, enter the **Single** price. Pick the **Print format** that matches your paper (Standard, 2 inch cut or Triple strip), and turn on **Double**, **Group** or **Extra session** if you offer packages.
 4. Click **Save changes** in the save bar.
