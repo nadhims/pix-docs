@@ -34,10 +34,10 @@ Not needed for an event that the client pays as a flat fee: switch **Payment on 
 
 ## Step 1: Open the Booth's Prices
 
-1. Click **Products** in the sidebar. The **Prices** tab lists every booth with its prices.
-2. Click **Edit** on the booth's row, or pick it in the **Booth** menu. The left side is a live preview of the booth's payment screen; the right side holds **Packages** and **Extras**.
+1. Click **Products** in the sidebar. The **Prices** tab shows a card for each thing you sell. To change one price at many booths, press its card; see [Prices](../dashboard/products.md#prices).
+2. Pick the booth in the **Booth** menu above the cards. The left side is a live preview of the booth's payment screen; the right side holds **Packages** and **Extras**.
 
-![Products page, Prices tab: one row per booth with its prices and an Edit link](/img/docs/products-prices.webp)
+![Products page, Prices tab: the Booth menu, then a card per product with its price](/img/docs/products-cards.webp)
 
 ## Step 2: Set the Price and the Packages
 

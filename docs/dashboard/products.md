@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Products
-description: The Products page, with every booth's prices in one table, one booth's prices with the kiosk preview, merchandise with pickup codes, and stock for paper and products.
+description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, merchandise with pickup codes, and stock for paper and products.
 tags: [dashboard, pricing, payments, paper, merchandise, pickup]
 ---
 
@@ -11,19 +11,24 @@ tags: [dashboard, pricing, payments, paper, merchandise, pickup]
 
 ## Prices
 
-![Products page, Prices tab: one row per booth with Single, Double, Group, Extra session and Extra print, and an Edit link](/img/docs/products-prices.webp)
+![Products page, Prices tab: cards for Single, Double, Group, Extra session and Extra print, then a card per merchandise product and Add product](/img/docs/products-cards.webp)
 
-The table has one row per booth with its **Single**, **Double**, **Group**, **Extra session** and **Extra print** prices, and where they come from:
+Everything you sell has a card with its price, from the lowest to the highest across your booths, and how many booths sell it. Merchandise cards also show how many are left, and a **Low** or **Sold out** label.
 
-| Source | Meaning |
-|---|---|
-| **Own prices** | The booth has its own prices |
-| **Account default** | The booth uses the account's default prices |
-| **Free** | Payment is off on the booth, or no price is set |
+Press a card to see its price at every booth.
+
+![The Double card open: Same price at every booth with Set all, then one row per booth with its price](/img/docs/products-card.webp)
+
+- **Change a price** in a booth's row and press **Save**. Only the booths you changed are saved.
+- **Same price at every booth**: type one price, press **Set all**, check the rows and **Save**. It shows when your booths use one currency.
+- **Leave a price empty** and that booth doesn't sell it. **Single** always has a price.
+- **Free** means payment is off on that booth, or it has no price yet. Press the booth's name to change that.
+
+Package names, session counts, prints, tax and fees stay as each booth has them. A small line under the booth's name tells you when its package has its own name or session count.
 
 ### One Booth's Prices
 
-Press **Edit** on a row, or pick a booth in the **Booth** menu above the table, to change that booth's prices on this page.
+Pick a booth in the **Booth** menu above the cards, or press its name in a card, to see everything that booth sells on this page.
 
 ![Products page with Pix Back Bay picked: the kiosk preview on the left, the Payment on this booth switch, Packages and Extras, and the save bar](/img/docs/products-booth.webp)
 
@@ -34,25 +39,29 @@ Press **Edit** on a row, or pick a booth in the **Booth** menu above the table, 
 
 Changes show the save bar: **Cancel** and **Save changes**. Prices reach the booth on its next check-in. Time to pay, tax and fees are on the booth's [Payment tab](./booth-pricing.md#checkout).
 
-Editing prices needs the **Manage booths** permission. Team members without it see the table only.
+Editing prices needs the **Manage booths** permission. Team members without it see the cards and prices but can't change them.
 
 ### Merchandise
 
 Sell physical products such as keychains, envelopes and magnets. Customers buy them after the session, on the booth's Sharing screen or on their share page, and collect them from your staff with a pickup code. Selling on the Sharing screen needs Pixture Photobooth 1.2.82; the share page needs no update.
 
-![Merchandise card with a photo, name, price and Edit button per product, and one product not sold at this booth](/img/docs/products-merchandise.webp)
-
-Pick a booth, scroll to **Merchandise** and press **+ Add product**:
+Press **Add product** at the end of the cards:
 
 | Field | What it does |
 |---|---|
 | **Photo** and **Name** | What customers see. The same at every booth |
-| **Price at this booth** | In the booth's currency. Each booth has its own |
-| **In stock** | How many this booth has now. Later changes are made on the [Stock](#stock) tab |
-| **Alert at** | You get an alert when this many are left. Empty means no low alert |
-| **Sell it on** | **Booth and share page**, **Booth only** (its Sharing screen), **Share page only**, or **Not on sale** to stop selling at this booth without removing the product |
+| **Sell it on** | **Booth and share page**, **Booth only** (its Sharing screen), **Share page only**, or **Not on sale** to stop selling without removing the product |
+| **Low stock alert at** | You get an alert when a booth has this many left. Empty means no low alert |
+| **Price** | Per booth, in the booth's currency. Empty means the booth doesn't sell it |
+| **In stock** | Per booth, how many are on the shelf now, with items waiting for pickup |
 
-To sell the same product at another booth, pick that booth and press **Sell here**. The bin icon in the product window removes it from every booth; orders already paid can still be collected.
+![A product's card open: photo, name, Sell it on and Low stock alert at, then the price and stock at every booth](/img/docs/products-card-merchandise.webp)
+
+To sell it at another booth later, open its card and type a price there. To stop at one booth, empty its price. The bin icon removes the product from every booth; orders already paid can still be collected.
+
+To sell a product in a different place at one booth, for example on the share page only, pick that booth in the **Booth** menu and press **Edit** in its **Merchandise** list.
+
+![Merchandise card with a photo, name, price and Edit button per product, and one product not sold at this booth](/img/docs/products-merchandise.webp)
 
 Good to know:
 

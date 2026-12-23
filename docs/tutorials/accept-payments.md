@@ -59,7 +59,7 @@ No merchant account yet, or unsure where each key lives on the provider's dashbo
 
 ## Step 3: Set Prices on the Booth
 
-1. Click **Products** in the sidebar, then **Edit** on the booth's row. Turn **Payment on this booth** on. The preview on the left shows the booth's payment screen as you edit.
+1. Click **Products** in the sidebar, then pick the booth in the **Booth** menu. Turn **Payment on this booth** on. The preview on the left shows the booth's payment screen as you edit.
 
    ![Products page with a booth picked: the kiosk preview, Payment on this booth, Packages and Extras](/img/docs/products-booth.webp)
 

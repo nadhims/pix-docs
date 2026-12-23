@@ -64,7 +64,7 @@ The portrait is sold after the session, on the customer's phone. It adds to what
 
 ## Step 3: Set the Price on the Booth
 
-1. Click **Products** in the sidebar, then **Edit** on the booth's row. Accounts with Pix AI see **AI portrait** under **Extras**.
+1. Click **Products** in the sidebar, then pick the booth in the **Booth** menu. Accounts with Pix AI see **AI portrait** under **Extras**.
 
    ![Products page with a booth picked, with AI portrait under Extras](/img/docs/products-booth.webp)
 

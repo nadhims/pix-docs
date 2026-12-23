@@ -67,7 +67,7 @@ Pixture punya 14 filter bawaan. Di **Pix Design > Photo Filters** kamu bisa uplo
 
 ## Langkah 5: Atur harga, atau bikin sesi gratis {#step-5-set-the-price-or-make-sessions-free}
 
-1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya.
+1. Klik **Products** di sidebar, lalu pilih booth-nya di menu **Booth**.
 2. Atur switch **Payment on this booth**. Kalau nyala, pelanggan bayar sesuai harga di bawahnya di booth. Kalau mati, semua sesi gratis dan harga kamu tetap tersimpan untuk nanti. Booth juga melewati layar Payment. Booth dengan aplikasi versi 1.2.20 atau lebih lama masih nampilin layar voucher kalau metode Voucher di halaman Payment nyala: update aplikasinya dari [pixture.io/download](https://pixture.io/download).
 3. Di **Packages**, isi harga **Single**. Pilih **Print format** yang cocok dengan kertas kamu (Standard, 2 inch cut atau Triple strip), dan nyalain **Double**, **Group** atau **Extra session** kalau kamu punya paket.
 4. Klik **Save changes** di save bar.

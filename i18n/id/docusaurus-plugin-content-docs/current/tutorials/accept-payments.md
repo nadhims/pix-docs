@@ -59,7 +59,7 @@ Belum punya akun merchant, atau bingung letak setiap key di dashboard penyedia? 
 
 ## Langkah 3: Atur Harga di Booth {#step-3-set-prices-on-the-booth}
 
-1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya. Nyalakan **Payment on this booth**. Preview di kiri nampilin layar payment booth selagi kamu edit.
+1. Klik **Products** di sidebar, lalu pilih booth-nya di menu **Booth**. Nyalakan **Payment on this booth**. Preview di kiri nampilin layar payment booth selagi kamu edit.
 
    ![Halaman Products dengan satu booth dipilih: preview booth, Payment on this booth, Packages dan Extras](/img/docs/products-booth.webp)
 

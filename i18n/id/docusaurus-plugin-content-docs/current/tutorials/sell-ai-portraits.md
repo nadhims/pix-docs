@@ -64,7 +64,7 @@ Potretnya dijual setelah sesi, di HP pelanggan. Ini nambah pendapatan per sesi, 
 
 ## Langkah 3: Atur Harga di Booth {#step-3-set-the-price-on-the-booth}
 
-1. Klik **Products** di sidebar, lalu **Edit** di baris booth-nya. Akun dengan Pix AI melihat **AI portrait** di **Extras**.
+1. Klik **Products** di sidebar, lalu pilih booth-nya di menu **Booth**. Akun dengan Pix AI melihat **AI portrait** di **Extras**.
 
    ![Halaman Products dengan satu booth dipilih, dengan AI portrait di Extras](/img/docs/products-booth.webp)
 
