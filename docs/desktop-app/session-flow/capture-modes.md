@@ -55,6 +55,8 @@ The number of shots is the template's slot count, minus any slot set to **Copy o
 
 The **Live View** and **Review Photo** blocks have a **Camera Frame** ratio option (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1). Pick the ratio that matches your camera and the block fits the whole camera frame inside itself without cropping. Leave it unset and the block fills itself edge to edge with a 16:9 centre crop, as older designs did.
 
+A camera mounted on its side (**CAMERA ROTATION** 90 or 270) does not need a ratio from Pixture Photobooth 1.2.83. A wide Live View shows its whole picture with bars at the sides, black on Dark and Classic designs and the page's own colour on Light. A tall Live View fills itself. Older versions zoom in and cut the top and bottom of the picture on screen; the photos and prints are complete.
+
 ## Recorded Motion
 
 **RECORDED MOTION (EXPERIMENTAL)** on the booth's Camera Settings page builds the live photo from a recording of the live view, including hand sign effects. With it off, which is the default, live photos are still made from the live view frames around each shot, just without the effects. See [Camera Settings](../camera-setup/camera-settings.md).

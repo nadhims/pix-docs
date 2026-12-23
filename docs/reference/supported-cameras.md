@@ -73,7 +73,7 @@ If the camera is mounted rotated, for example a portrait-mounted body in a tall 
 1. Open the operator menu and tap **Camera Settings**.
 2. Under **CAPTURE**, set **CAMERA ROTATION** to 90, 180 or 270.
 
-The live view, the crop guide and the captured photo all follow the rotation.
+The live view, the crop guide and the captured photo all follow the rotation. From Pixture Photobooth 1.2.83 the live view shows the whole picture; see [Camera Frame Ratio](../desktop-app/session-flow/capture-modes.md#camera-frame-ratio).
 
 ## Webcam fallback
 

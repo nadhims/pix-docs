@@ -212,7 +212,7 @@ The template picker. The **Template Cards** block is a grid you shape with a car
 
 The shooting screen, and the page whose settings change the booth's behaviour most.
 
-- **Live View** shows the camera. Pick a **Camera Frame** ratio (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1) and the booth fits the whole camera frame inside the block without cropping. Its text overlay can run to several lines, each with its own font, size, weight and colour.
+- **Live View** shows the camera. Pick a **Camera Frame** ratio (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1) and the booth fits the whole camera frame inside the block without cropping. With no ratio, a camera turned with **CAMERA ROTATION** 90 or 270 is still shown whole (1.2.83). Its text overlay can run to several lines, each with its own font, size, weight and colour.
 - **Camera trigger**: **Tap** (the customer taps the screen), **Shutter button** (an on-screen button), **Camera shutter** (the photographer presses the camera's own shutter) or **Auto** (Photobooth projects only; every slot shoots on the countdown). With Tap or Shutter button the customer triggers the first photo and the booth runs the remaining slots by itself.
 - The **countdown** before each shot. At an event, the event's own Countdown is used instead: on the event page, **Edit appearance** > **Countdown**.
 - **Session Time**: the length of the session from the first capture, and what happens when it runs out. It runs whether or not you place a **Session Timer** block; the block only displays it. A **Photo Counter** block shows "n of N".
@@ -297,6 +297,7 @@ The last screen: QR code, print, and back to Start.
 - The **Share buttons (QR, AirDrop, Print)** block puts round buttons on the screen: **Scan QR** (opens a big QR code, or tick **Show the QR code** to show it right on the screen), **AirDrop or Share** (AirDrop on a Mac booth, the share sheet on a phone or tablet, left out on Windows), **Email** and **Print**, which reads **Extra print** when the page prints by itself. The **Email** switch is on by default and shows next to **Scan QR**. The Email button only shows on a Pix Pro booth, on a booth that can share soft files, when email sharing is switched on for your account, and never on a phone. Turn **Email** off to hide the button. **Free extra prints** sets how many extra prints are free per session.
 - **Finish** ends the session; the page timer returns to Start if the customer walks away.
 - Extra prints are sold here when **Extra prints** is on for the booth on Products; the print mockup follows the booth's print format.
+- On booths that sell [merchandise](../products.md#on-the-booth) here, the design's **Extra Prints** button says **Add-ons** and opens the products with extra prints inside. To place your own, give any button or click area the **Add-ons** action. It shows only on booths that sell products and needs 1.2.83. An Extra Prints button you made yourself keeps its look and opens Add-ons with one print picked.
 - The GIF and live photo previews show the real files once encoded.
 
 ## Working With Blocks
