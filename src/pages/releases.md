@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.82 (23 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Add-ons on the Sharing screen**: sell keychains, envelopes and other products right after the photos. Guests tap **Add-ons**, pay by QR or on the booth's Stripe card reader, and get a pickup code to show your staff. Choose which products sell here under **Products > Merchandise > Sell it on**. Products you already sell stay on the share page only until you tick the box. A booth with no products looks the same as before. See [Merchandise](/docs/dashboard/products#merchandise).
+- **Extra prints wait for the payment**: the Sharing page's timer no longer ends the session and cancels the payment while a guest is still paying for Extra prints.
+- **Card reader booths say Pay by card**: on booths with a Stripe card reader, the payment window and Extra prints now say **Pay by card** and show the amount, instead of **Preparing payment**. Extra prints at events too.
+
 ## 1.2.81 (22 December 2026, Mac and Windows)
 
 Every booth:
