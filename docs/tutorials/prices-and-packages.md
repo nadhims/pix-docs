@@ -81,7 +81,7 @@ Guests then go from Start to **Pay with**, **Choose your print**, **How many?** 
 1. Under **Extras** on the same page, switch on **Extra prints**.
 2. Enter the price per copy. Click **Save changes**.
 
-After the photos, the Sharing screen shows an **Extra prints** button. The customer picks how many, pays by QR through your gateway, and the printer runs the copies. The button only appears while a gateway is active and payment is on for the booth.
+After the photos, the Sharing screen shows an **Extra prints** button. The customer picks how many, pays by QR through your gateway, and the printer runs the copies. The button only appears while a gateway is active and payment is on for the booth. If the booth also sells [merchandise](../dashboard/products.md#on-the-booth) on this screen, extra prints are the first item inside **Add-ons**, in the same payment.
 
 ## Step 5: Set How Long Customers Have to Pay
 
@@ -120,7 +120,7 @@ Still under **Checkout** on the Payment tab:
 | "A price must be more than 0. Leave it empty to use the booth's price." | A box in **Price per mode** has 0 | Empty the box, or type a real price |
 | A yellow banner says "This booth is in MYR but has no MYR price yet" (or another currency) and sessions run free | The booth's currency is not the account's currency, and the account-wide price does not carry over | Set a price for this booth on **Products** in its own currency |
 | The booth prints twice as many sheets as expected | **Prints** was set to prints, not sheets, with **2 inch cut** | Set the count in sheets (1 sheet = 2 strips) |
-| No **Extra prints** button on the Sharing screen | **Extra prints** is off, payment is off on the booth, or no gateway is active | Switch them on, and activate a gateway |
+| No **Extra prints** button on the Sharing screen | **Extra prints** is off, payment is off on the booth, no gateway is active, or the booth sells products and has them inside **Add-ons** | Switch them on, and activate a gateway. With products on sale, look inside **Add-ons** |
 | Packages appear on the booth but a coin box only charges the single price | Pulse and keystroke readers are usually fixed price | Keep packages off on that booth, or use a reader that charges a variable amount |
 | "Couldn't save changes. Check your connection and try again." | The save did not reach Pixture | Check your connection and click **Retry** |
 

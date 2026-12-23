@@ -98,7 +98,7 @@ Booth di app 1.2.55 atau lebih lama tetap menagih harga booth. Kartu Print types
 1. Di **Extras** di halaman yang sama, nyalakan **Extra prints**.
 2. Isi harga per lembar. Klik **Save changes**.
 
-Setelah foto, layar Sharing nampilin tombol **Extra prints**. Pelanggan pilih jumlahnya, bayar pakai QR lewat gateway kamu, dan printer langsung nyetak. Tombolnya cuma muncul selama ada gateway aktif dan pembayaran nyala di booth.
+Setelah foto, layar Sharing nampilin tombol **Extra prints**. Pelanggan pilih jumlahnya, bayar pakai QR lewat gateway kamu, dan printer langsung nyetak. Tombolnya cuma muncul selama ada gateway aktif dan pembayaran nyala di booth. Kalau booth juga jual [merchandise](../dashboard/products.md#on-the-booth) di layar ini, extra prints ada di urutan pertama di dalam **Add-ons**, dalam satu pembayaran.
 
 ## Langkah 5: Atur Berapa Lama Pelanggan Bisa Bayar {#step-5-set-how-long-customers-have-to-pay}
 
@@ -137,7 +137,7 @@ Masih di **Checkout** pada tab Payment:
 | "A price must be more than 0. Leave it empty to use the booth's price." | Ada kotak di **Price per mode** yang isinya 0 | Kosongkan kotaknya, atau isi harga beneran |
 | Banner kuning bilang "This booth is in MYR but has no MYR price yet" (atau mata uang lain) dan sesi jalan gratis | Mata uang booth beda dari mata uang akun, dan harga level akun gak ikut berlaku | Isi harga booth ini di **Products** dalam mata uangnya sendiri |
 | Booth nyetak dua kali lipat lembar dari yang diharapkan | **Prints** diisi jumlah cetakan, bukan lembar, dengan **2 inch cut** | Isi dalam lembar (1 lembar = 2 strip) |
-| Gak ada tombol **Extra prints** di layar Sharing | **Extra prints** mati, pembayaran booth mati, atau gak ada gateway aktif | Nyalakan semuanya, dan aktifkan gateway |
+| Gak ada tombol **Extra prints** di layar Sharing | **Extra prints** mati, pembayaran booth mati, gak ada gateway aktif, atau booth jual produk dan extra prints ada di dalam **Add-ons** | Nyalakan semuanya, dan aktifkan gateway. Kalau ada produk yang dijual, cek di dalam **Add-ons** |
 | Paket muncul di booth tapi kotak koin cuma narik harga single | Reader pulsa dan keystroke biasanya harga tetap | Matikan paket di booth itu, atau pakai reader yang bisa narik nominal berubah-ubah |
 | "Couldn't save changes. Check your connection and try again." | Penyimpanan gak sampai ke Pixture | Cek koneksi dan klik **Retry** |
 

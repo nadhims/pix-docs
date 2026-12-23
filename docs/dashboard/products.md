@@ -66,9 +66,11 @@ Good to know:
 
 The customer taps **Add-ons** on the Sharing screen, picks products and pays by QR, or on the booth's Stripe card reader if it has one. The pickup code shows on the screen and on their share page. The Sharing page's timer waits while they shop.
 
-![The booth's Sharing screen with Email, AirDrop and the Add-ons button](/img/docs/sharing-add-ons.webp)
+If the booth also sells [Extra prints](./booth-pricing.md#extras), they are the first item in **Add-ons**. The customer pays once for both: the prints come out right away, and the pickup code is for the products. **Add-ons** then takes the place of the **Extra Prints** button, next to **Finish**. Needs Pixture Photobooth 1.2.83; on 1.2.82 the two are separate buttons.
 
-![The Add-ons window: products with photo, price and quantity, the total with tax, and Pay](/img/docs/sharing-add-ons-list.webp)
+![The booth's Sharing screen with the Add-ons button next to Finish](/img/docs/sharing-add-ons.webp)
+
+![The Add-ons window: Extra prints with the customer's own print, then products with photo, price and quantity, the total with tax, and Pay](/img/docs/sharing-add-ons-list.webp)
 
 #### On the share page
 

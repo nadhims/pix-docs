@@ -70,6 +70,20 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Still stuck:** Send support the camera model, the app version and a sample print.
 
+### The live view is zoomed in or cuts heads off
+
+**On screen:** No error. The camera is mounted on its side, and the live view on the Capture screen shows only a zoomed strip of the picture. The photos and prints are complete.
+
+**Also described as:** "live view kepotong", "live view is cropped".
+
+**Check first:** The app version in the menu footer, and **Camera Settings > CAMERA ROTATION**.
+
+**Fix:**
+1. Update the app to 1.2.83 or newer. The live view then shows the whole picture, with bars at the sides.
+2. On an older version, open the UI project, select **Live View** on the Capture page and pick a **Camera Frame** ratio of 2:3 or 9:16.
+
+**Still stuck:** Send support the camera model, the app version and a photo of the screen.
+
 ### Photos are mirrored or reversed
 
 **On screen:** No error. Text in the background reads backwards on the photo and print, or the photo is the other way round from what you expect.

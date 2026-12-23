@@ -7,6 +7,15 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.83 (23 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Extra prints inside Add-ons**: on a booth that sells products on its Sharing screen, Extra prints is the first item in **Add-ons**, with the guest's own print as its picture. Guests pick prints and products together and pay once. **Add-ons** now sits next to **Finish**, at the same size. Booths that sell no products keep the **Extra Prints** button as it is. See [On the booth](/docs/dashboard/products#on-the-booth).
+- **Your own Add-ons button**: in the UI Editor, any button or click area on the Sharing page can open Add-ons with the **Add-ons** action. See [Sharing in the UI Editor](/docs/dashboard/pix-design/ui-editor#sharing).
+- **Camera on its side, whole picture**: with **CAMERA ROTATION** at 90 or 270 and no Camera Frame ratio chosen, the live view shows the camera's whole picture with bars at the sides instead of a zoomed strip. The photo check after each shot shows the photo the way it prints. Prints and saved photos are the same as before. See [Camera Frame Ratio](/docs/desktop-app/session-flow/capture-modes#camera-frame-ratio).
+- **Payment QR text for every country**: the line under a payment QR no longer names payment apps.
+
 ## 1.2.82 (23 December 2026, Mac and Windows)
 
 Every booth:

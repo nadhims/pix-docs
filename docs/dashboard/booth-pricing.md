@@ -101,7 +101,7 @@ What guests buy after the photos, also on **Products > Prices** with the booth p
 
 | Row | What it sets |
 |---|---|
-| **Extra prints** | More copies on the sharing screen, at this price each. Switch it off to hide the option |
+| **Extra prints** | More copies on the sharing screen, at this price each. Switch it off to hide the option. On a booth that sells [merchandise](./products.md#on-the-booth) there, they are inside **Add-ons** (1.2.83) |
 | **AI portrait** | Pix AI accounts only. One AI portrait per guest on the share page, at this price. See [Sell AI Portraits](../tutorials/sell-ai-portraits.md) |
 | **AI portrait + print** | Shows while AI portrait is on. Switch it on to let the guest also pick up one 4x6 print at this booth, at this price |
 
