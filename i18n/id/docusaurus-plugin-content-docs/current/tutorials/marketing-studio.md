@@ -12,7 +12,7 @@ Di tutorial ini kamu nyalain pertanyaan izin (consent) di booth, supaya pelangga
 ## Kapan Dipakai {#when-to-use-it}
 
 - **Booth self-service yang butuh konten.** Instagram dan TikTok kamu butuh foto pelanggan asli tiap minggu. Dengan consent nyala, tiap pelanggan yang tap iya nambah satu foto yang boleh kamu posting.
-- **Studio multi-booth yang lagi musim promo.** Libur sekolah atau ulang tahun mall: atur penawarannya di satu booth, lalu nyalakan di semua booth lewat satu campaign, dan matikan lagi di hari terakhir.
+- **Studio multi-booth yang lagi musim promo.** Libur sekolah atau ulang tahun mall: satu campaign memasang penawaran dan frame musiman di semua booth di hari pertama, lalu melepasnya lagi setelah hari terakhir.
 - **Bikin pelanggan balik lagi.** Dengan Pay 1 get 1 dan minta kontak, tiap pelanggan yang klaim sesi gratis ninggalin email atau nomor HP yang bisa kamu undang lagi.
 
 Bukan untuk posting foto tamu event: foto event milik klien kamu. Tanya kliennya, dan pakai album event. Lihat [Jalankan Event](./run-an-event.md).
@@ -27,7 +27,7 @@ Bukan untuk posting foto tamu event: foto event milik klien kamu. Tanya kliennya
 
 - **Tentukan foto mau dipakai untuk apa** (Instagram, iklan, poster) dan sebutkan di teks izin. Pelanggan cuma bisa setuju dengan yang kamu sampaikan.
 - **Kasih tahu crew:** jawabannya pilihan pelanggan sendiri, dan bilang gak itu gak pernah mengubah foto atau download mereka.
-- **Untuk campaign, atur penawarannya di satu booth dulu** (Frame Lab, consent dan promo banner-nya), biar campaign punya sesuatu untuk disalin.
+- **Untuk campaign, siapkan frame template musimannya** di Pix Design, dan kasih tiap booth frame template sehari-harinya sendiri. Booth yang belum punya nampilin semua template di akun kamu, termasuk yang musiman.
 
 ## Langkah 1: Nyalakan Pertanyaan Izin {#step-1-turn-on-the-consent-question}
 
@@ -71,18 +71,25 @@ Tab **Audience** berisi pelanggan yang ninggalin email atau nomor HP, dengan **C
 
 ## Langkah 5: Sebarkan Penawaran lewat Campaign {#step-5-roll-an-offer-out-with-a-campaign}
 
+Campaign memasang penawaran dan desain musiman di booth kamu selama tanggal yang kamu pilih, lalu melepasnya lagi sendiri.
+
 1. Buka **Campaigns** dan klik **New campaign**.
-2. Kasih **Name** (misalnya "Libur Sekolah").
-3. Di **Copy settings from**, pilih booth tempat kamu sudah mengatur penawarannya.
-4. **Copy to** tertulis **Every other booth**. Untuk pilih booth tertentu, klik **Choose**.
-5. Di **What to copy**, centang **Frame Lab**, **Marketing consent** dan/atau **Promo banner on the share page**. Campaign butuh nama dan minimal satu dari ini.
-6. Isi **Starts (optional)** dan **Ends (optional)**, lalu klik **Save campaign**.
+2. Pilih mulai dari mana. Untuk momen musiman, pilih **Occasion** lalu pilih momennya di daftar: nama dan tanggalnya terisi sendiri.
+3. Cek **Campaign name** dan tanggalnya.
+4. Klik **Continue**.
 
-![New campaign dengan tombol New campaign, Name dan Copy settings from ditandai](/img/docs/steps/tutorials-marketing-studio--new-campaign.webp)
+![Popup New campaign dengan lima pilihan awal, Campaign name dan Continue ditandai](/img/docs/steps/tutorials-marketing-studio--campaign-start.webp)
 
-Kalau ada tanggalnya, campaign nyala dan mati sendiri (Pixture ngecek tiap beberapa menit). Tanpa tanggal, klik **Start now** di kartunya; **Stop** mengakhirinya. Tiap kartu nampilin **Scheduled**, **Active** atau **Ended**, apa yang disalin, dan kapan terakhir mulai. Setelah jalan, kartunya juga nampilin penjualan berbayar di booth-booth itu selama campaign jalan, dibandingkan dengan jumlah hari yang sama tepat sebelumnya.
+Sekarang isi formulirnya:
 
-Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk bagian yang diubah campaign. Gak ada yang perlu kamu balikin manual.
+1. **Runs at**: **All booths**, atau pilih beberapa booth saja.
+2. **Offer**: misalnya **Percentage off**, 10.
+3. **Campaign kit** (opsional): nyalakan **Frame templates** dan pilih yang musiman, atau **UI Project** untuk tampilan layar booth bertema.
+4. Cek **Summary** di kanan, lalu klik **Start campaign**, atau **Schedule campaign** kalau mulainya nanti.
+
+![Formulir campaign dengan Runs at, jenis penawaran dan switch Frame templates ditandai](/img/docs/steps/tutorials-marketing-studio--campaign-form.webp)
+
+Mau berhenti sebentar? Klik nama campaign-nya di daftar, lalu **Pause**; **Resume** menyalakannya lagi. **End now** mengakhirinya untuk seterusnya. Waktu campaign selesai, penawarannya mati, frame template tambahannya dilepas, dan desain serta popup-nya balik ke yang dipunya tiap booth sebelumnya. Semua yang bisa dilakukan campaign: [Campaigns](../dashboard/campaigns.md).
 
 ## Langkah 6: Baca Performanya {#step-6-read-the-performance}
 
@@ -95,14 +102,14 @@ Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk 
 
 - Selesaikan satu sesi di booth yang consent-nya nyala: pertanyaannya muncul di atas layar share.
 - Tap **Yes, I agree**: fotonya muncul di **Consent photos** booth itu, dan **Consented photos** di **Performance** naik satu.
-- Setelah **Start now**, booth lain nampilin setelan yang disalin; setelah **Stop**, semuanya balik seperti semula.
+- Setelah **Start campaign**, booth nampilin harga dan frame template baru dalam beberapa menit; setelah **End now**, semuanya balik seperti semula.
 
 ## Tips {#tips}
 
 - **Minta izin tiap hari, posting seminggu sekali.** Booth yang ramai cepat ngisi galeri; pilih lima terbaik tiap Senin untuk posting minggu itu.
 - **Bikin teks izin singkat.** Dua kalimat yang nyebut nama bisnis kamu dan tempat kamu posting paling efektif; teks panjang dilewati dan dijawab "No thanks".
 - **Janji dan tepati.** Kalau pelanggan nanti minta fotonya dihapus dari postingan kamu, lakukan. Teks bawaan bilang ke mereka bahwa izinnya bisa ditarik dengan menghubungi kamu.
-- **Tes campaign di satu booth**: di **Copy to**, klik **Choose** dan pilih booth itu saja, lalu perluas.
+- **Tes campaign di satu booth**: di **Runs at**, pilih booth itu saja. Kalau sudah pas, klik **Pause**, lalu **Edit**, dan tambahkan booth lainnya.
 - **Pay 1 get 1 itu kemenangan tercepat:** modalnya satu sesi tambahan dan, dengan minta kontak, kamu dapat kontak untuk diundang balik.
 
 ## Kalau Ada Masalah {#troubleshooting}
@@ -113,12 +120,14 @@ Waktu campaign selesai, tiap booth balik persis seperti sebelum campaign, untuk 
 | Booth gak pernah nampilin pertanyaan izin | **Marketing consent** mati untuk booth itu, atau booth melewati layar share | Nyalakan untuk booth itu dan **Save changes**; pertahankan layar share di desain booth |
 | "No consented photos for this booth yet" | Belum ada yang bilang iya, atau kamu lagi lihat booth lain | Cek pemilih **Booth**; tunggu beberapa sesi |
 | **Audience** tetap kosong | **Ask for contact after Pay 1 get 1** masih **Don't ask**, atau belum ada promo Pay 1 get 1 | Bikin promonya dan atur kolom kontak di tab **Payment** booth |
-| "Add a name and pick at least one thing to copy." | Campaign belum punya nama, atau gak ada yang dicentang di **What to copy** | Isi nama dan centang minimal satu |
-| Campaign gak nyala tepat di jam mulai | Campaign nyala dalam beberapa menit setelah jam mulai | Tunggu beberapa menit, atau klik **Start now** |
+| Frame musiman sudah muncul sebelum campaign mulai | Booth-nya belum punya frame template sendiri, jadi semuanya tampil | Kasih booth itu template sehari-harinya: **Booths**, booth-nya, **Templates**, **Manage Templates** |
+| Gak ada tombol **Edit** di campaign | Campaign-nya lagi aktif | Klik **Pause** dulu, lalu **Edit** |
+| Campaign gak nyala tepat di jam mulai | Campaign nyala dalam beberapa menit setelah jam mulai, sesuai zona waktu booth | Tunggu beberapa menit, dan cek zona waktu booth-nya |
 
 ## Terkait {#related}
 
 - [Referensi Marketing Studio](../dashboard/marketing-studio.md)
+- [Campaigns](../dashboard/campaigns.md)
 - [Jalankan Promo](./run-a-promo.md)
 - [Biarkan Pelanggan Mendesain Frame Sendiri](./frame-lab.md)
 - [Atur Halaman Share](./share-page.md)

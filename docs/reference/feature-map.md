@@ -64,7 +64,7 @@ Pixture is photobooth software in two parts: the **Pixture Photobooth** app runs
 
 ## Marketing
 
-- **Marketing Studio.** Promos (amount off, a promo price or pay 1 get 1, automatic or with a code), consent photos, your customer audience, campaigns and how they perform. See [Marketing Studio](../dashboard/marketing-studio.md). Tutorial: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md). Tutorial: [Run a Promo](../tutorials/run-a-promo.md).
+- **Marketing Studio.** Promos (amount off, a promo price or pay 1 get 1, automatic or with a code), consent photos, your customer audience, campaigns that put an offer, seasonal frame templates, a design and a share page popup on your booths for set dates, and how your promos perform. See [Marketing Studio](../dashboard/marketing-studio.md) and [Campaigns](../dashboard/campaigns.md). Tutorial: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md). Tutorial: [Run a Promo](../tutorials/run-a-promo.md).
 - **Business Website.** A page at `handle.pixture.io` with your booths, a shop, Frame Lab and photo lookup. See [Website](../dashboard/pix-design/website.md). Tutorial: [Publish Your Website](../tutorials/publish-your-website.md).
 - **Vouchers.** Session tickets, staff passes and batches of codes, for cash at the counter or gifts. See [Vouchers](../dashboard/vouchers.md). Tutorial: [Sell and Give Vouchers](../tutorials/vouchers.md).
 

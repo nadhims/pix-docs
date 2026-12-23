@@ -60,7 +60,7 @@ The Microsite works on Pix Starter: design it and save it to your booth. On a Pi
 The **Powered by Pixture** footer at the bottom of the page stays on unless your account has Pix Pro Yearly and you switch it off. See [Pixture Footer](./brand.md#pixture-footer).
 
 :::info
-Microsite visits are counted in **Marketing Studio > Performance**, and the promo banner can be rolled out as part of a campaign there. See [Marketing Studio](../marketing-studio.md).
+Microsite visits are counted in **Marketing Studio > Performance**, and a campaign can show its own popup on the share page for its dates, then bring yours back. See [Campaigns](../campaigns.md).
 :::
 
 ## Related

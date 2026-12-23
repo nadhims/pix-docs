@@ -7,7 +7,7 @@ tags: [dashboard, marketing, promo, frame-lab]
 
 # Marketing Studio
 
-**Marketing Studio** groups the tools that bring customers back: permission to reuse their photos, a contact list, discounts and Pay 1 get 1 deals, customer-designed frames, and campaigns that switch all of it on for a season. It is Pix Pro only and does not appear in the sidebar on Pix Starter.
+**Marketing Studio** groups the tools that bring customers back: permission to reuse their photos, a contact list, discounts and Pay 1 get 1 deals, customer-designed frames, and campaigns that put an offer and a seasonal design on your booths for set dates. It is Pix Pro only and does not appear in the sidebar on Pix Starter.
 
 ![Marketing Studio Consent photos tab: Marketing consent switch, Consent text, live booth consent prompt preview](/img/docs/marketing-content.webp)
 
@@ -62,21 +62,11 @@ Frame Lab lets a customer design their own frame on their phone, pay for it, and
 
 ## Campaigns
 
-![Marketing Studio Campaigns tab](/img/docs/marketing-campaigns-cards.webp)
+A campaign puts an offer, extra frame templates, a UI Project and a share page popup on your booths for the dates you choose, then takes them off again. It starts and ends by itself, in each booth's own time zone, and each booth gets back what it had.
 
-A campaign copies one booth's offer to your other booths, on the dates you pick, so a school holiday or a mall anniversary is one thing to set up. It switches on and off by itself.
+![Marketing Studio Campaigns with the New campaign button, the reminders and the list of campaigns](/img/docs/campaigns-list.webp)
 
-![New campaign form: Name, Copy settings from, Copy to, What to copy, Starts, Ends](/img/docs/marketing-new-campaign-form.webp)
-
-| Field | What it is |
-|---|---|
-| **Name** | What you call it |
-| **Copy settings from** | The booth where your offer is already set up. Its settings are copied to the others |
-| **Copy to** | The booths that get it. **Every other booth** unless you **Choose** some |
-| **What to copy** | **Frame Lab**, **Marketing consent**, **Promo banner on the share page** |
-| **Starts (optional)**, **Ends (optional)** | The campaign's dates. It turns on and off on those dates by itself |
-
-Click **Save campaign**. Each campaign card has **Start now** (or **Stop** while it runs) and **Delete**. When a campaign ends, its booths go back to how they were before it. Once it has run, the card shows the paid sales at those booths while it ran, and how that compares with the same number of days just before it (for example **+17% vs the days before**). Step by step: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md#step-5-roll-an-offer-out-with-a-campaign).
+Everything about it is on its own page: [Campaigns](./campaigns.md). Step by step: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md#step-5-roll-an-offer-out-with-a-campaign).
 
 ## Performance
 
@@ -90,6 +80,7 @@ Of everything here, a Pay 1 get 1 promo is the fastest win: it costs one extra p
 
 ## Related
 
+- [Campaigns](./campaigns.md)
 - [Booth Prices and Payment](./booth-pricing.md)
 - [Microsite](./pix-design/microsite.md)
 - [Gallery](./gallery.md)

@@ -167,6 +167,7 @@ const sidebars: SidebarsConfig = {
         'dashboard/transactions',
         'dashboard/vouchers',
         'dashboard/marketing-studio',
+        'dashboard/campaigns',
         'dashboard/gallery',
         'dashboard/health',
         'dashboard/billing',
