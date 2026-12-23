@@ -50,7 +50,7 @@ Pick a booth, scroll to **Merchandise** and press **+ Add product**:
 | **Price at this booth** | In the booth's currency. Each booth has its own |
 | **In stock** | How many this booth has now. Later changes are made on the [Stock](#stock) tab |
 | **Alert at** | You get an alert when this many are left. Empty means no low alert |
-| **Sell it on** | **Booth's sharing screen**, **Guest's share page**, or both. Untick both to stop selling at this booth without removing the product |
+| **Sell it on** | **Booth and share page**, **Booth only** (its Sharing screen), **Share page only**, or **Not on sale** to stop selling at this booth without removing the product |
 
 To sell the same product at another booth, pick that booth and press **Sell here**. The bin icon in the product window removes it from every booth; orders already paid can still be collected.
 
@@ -58,7 +58,7 @@ Good to know:
 
 - The booth needs its own payment gateway. Without one the page says so and customers see no products.
 - Merchandise is for Kiosk sessions. It is not sold for events.
-- Products added before 1.2.82 sell on the share page only, until you tick **Booth's sharing screen**.
+- Products added before 1.2.82 sell on the share page only, until you set **Sell it on** to **Booth and share page**.
 - The Sharing screen sells while the booth is online, on computer booths. The page tells you when a booth's app is too old for it.
 - Sales show in [Transactions](./transactions.md) with the label **Merchandise**.
 
@@ -80,9 +80,11 @@ If the booth also sells [Extra prints](./booth-pricing.md#extras), they are the 
 
 ## Stock
 
-![Products page, Stock tab: Needs restock, then Paper with each booth's printer count, spare rolls and sessions left, and History](/img/docs/products-stock.webp)
+![Stock tab, Paper list: search, region and order on top, then each booth's printer count, spare rolls and sessions left](/img/docs/products-stock-paper.webp)
 
-| Section | What it shows |
+Search by booth or product, or pick a region. The order menu puts what runs out first on top, or sorts by name, spare rolls or best sellers. Each list shows ten rows a page.
+
+| List | What it shows |
 |---|---|
 | **Needs restock** | Booths whose printer roll is low (**Change roll**, the same rule as the [Health](./health.md) page) or that have 1 spare roll or none (**Buy paper**), and merchandise that is low or sold out |
 | **Paper** | Per booth: the sheets left **In the printer** (from the booth's paper counter or its printer), the **Spare rolls** on your shelf, and about how many **Sessions left** that covers, based on the booth's prints per session over the last 30 days |
@@ -93,7 +95,7 @@ If the booth also sells [Extra prints](./booth-pricing.md#extras), they are the 
 
 ### Merchandise Stock
 
-![Merchandise on the Stock tab: left, alert at, sold this week, and the Count and Restock buttons](/img/docs/products-stock-merchandise.webp)
+![Merchandise list on the Stock tab: left, alert at, sold this week, and the Count and Restock buttons](/img/docs/products-stock-merchandise-list.webp)
 
 - **+ Restock** adds new items to the count.
 - **Count** sets the number after you count the shelf by hand. Type everything on the shelf, including items that wait for pickup.
