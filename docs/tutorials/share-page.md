@@ -55,19 +55,21 @@ Customers open the page on a phone, often outdoors. Pick a button colour that st
 
 Each switch is per booth. Leave them all on unless you have a reason: customers share GIFs and live photos far more than the print.
 
+Every file is free for customers. To sell some of them, see [Step 4b](#step-4b-sell-the-digital-files-optional).
+
 ## Step 2: Brand the page
 
-1. Open **Pix Design > Microsite**. The tabs across the top are **Page**, **Header**, **Buttons**, **Promo banner** and **Menu links**, with a live preview of the page on the right.
+1. Open **Pix Design > Microsite**. The tabs across the top are **Page**, **Header**, **Buttons**, **Paid files**, **Promo banner** and **Menu links**. On the right is the customer's real page, with the newest photos from this booth.
 2. On **Page**, set the **Background**, **Text** and **Details** colours. Optionally pick a **Font**, upload a **Custom font (optional)** or a **Background image**.
 3. Under **Show first**, choose which file the page opens on: **Live Photo** (the default), **Prints**, **GIF** or **Singles**. A session without that file opens on its print.
 4. Under **AR Print**, leave **Show the button** on (the default) to give customers the AR Print button. See [AR Print](#ar-print) below.
 5. Watch the preview after each change, then click **Save changes** (Step 4 covers which booths get it).
 
-![Microsite page with the Page, Header, Buttons, Promo banner and Menu links tabs, the colours, Show first and Save changes marked](/img/docs/steps/tutorials-share-page--microsite.webp)
+![Microsite page with the tabs, the page colours and Save changes marked, and the customer's page on the right](/img/docs/steps/share-page-editor.webp)
 
 ### AR Print {#ar-print}
 
-When a session has a live photo, the page shows an **AR Print** button under the downloads. The customer taps it, allows the camera and points their phone at the printed strip: the live photo plays on the print and follows the paper as they move. They tap the round button to record a clip (tap again to stop, or hold it down), then save or share it. It runs in Safari on iPhone and Chrome on Android, with no app to install. The camera screen uses your Microsite button colour and font.
+When a session has a live photo, the page shows an **AR Print** button next to the other files. The customer taps it, allows the camera and points their phone at the printed strip: the live photo plays on the print and follows the paper as they move. They tap the round button to record a clip (tap again to stop, or hold it down), then save or share it. It runs in Safari on iPhone and Chrome on Android, with no app to install. The camera screen uses your Microsite button colour and font.
 
 To hide the button, turn off **Show the button** under **AR Print** on the **Page** tab and save. You can also switch it in the Pixture Manager app, under **Pix Design > Microsite > Page**.
 
@@ -92,6 +94,16 @@ The share page design is held per booth, so you choose which booths get it.
 With only one booth, **Save changes** saves straight away.
 
 ![Save to booths window with Choose and Save, and the booth list with Apply](/img/docs/steps/tutorials-share-page--save-to-booths.webp)
+
+## Step 4b: Sell the Digital Files (Optional)
+
+Give the print picture away and charge for the extras, for example the live photo or all the single photos.
+
+1. Open **Products** in the sidebar. Under **Digital files**, press **Singles**, **Live Photo**, **GIF**, **AR Print** or **All files**.
+2. Type a price per booth, or one price and **Set all**, then press **Save**.
+3. Back in **Pix Design > Microsite**, open **Paid files** to see the payment sheet and change its colours.
+
+Customers see a small lock on those files and pay on the page, through your own payment gateway. It applies to photos taken after you save, and never to events. The rules are in [Digital Files](../dashboard/products.md#digital-files).
 
 ## Step 5: Hide the Powered by Pixture footer (Pix Pro Yearly)
 
@@ -141,7 +153,8 @@ The full walk-through, with the DNS record and fixes for a failed check, is in [
 
 | Problem | Why | Fix |
 |---|---|---|
-| The page still has the plain Pixture look | The design was not saved to this booth | Click **Save changes** and tick this booth |
+| The page still has the plain Pixture look | The design was not saved to this booth | Open **Pix Design > Microsite**. If a line above the preview names this booth, press **Add it**. Or click **Save changes** and tick the booth |
+| A file with a price has no lock | The photos are from before the price or from an event, or the booth has no active payment gateway | Take a new photo session, and check the gateway in [Create a Payment Gateway](./create-a-payment-gateway.md) |
 | The photos carry a Pixture watermark | The booth's computer is on Pix Starter, or its Pix Pro ran out | Put the computer on Pix Pro or an Event Pass. See [Add a Second Computer or Move Pix Pro](./add-or-move-a-computer.md) |
 | No GIF, Live Photo or Singles button | The switch is off in **Photos & sharing**, or the computer is on Pix Starter | Turn it on in Step 1 (needs Pix Pro) |
 | No **AR Print** button | The session has no live photo, or **Show the button** under **AR Print** is off | Turn on **Live Photo** (Step 1) and the AR Print switch (Step 2) |

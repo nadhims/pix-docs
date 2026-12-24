@@ -37,7 +37,7 @@ Not needed for an event that the client pays as a flat fee: switch **Payment on 
 1. Click **Products** in the sidebar. The **Prices** tab shows a card for each thing you sell. To change one price at many booths, press its card; see [Prices](../dashboard/products.md#prices).
 2. Pick the booth in the **Booth** menu above the cards. The left side is a live preview of the booth's payment screen; the right side holds **Packages** and **Extras**.
 
-![Products page, Prices tab: the Booth menu, then a card per product with its price](/img/docs/products-cards.webp)
+![Products page, Prices tab: the Booth menu, then a card per product with its price, digital files and merchandise](/img/docs/products-cards.webp)
 
 ## Step 2: Set the Price and the Packages
 
@@ -82,6 +82,8 @@ Guests then go from Start to **Pay with**, **Choose your print**, **How many?** 
 2. Enter the price per copy. Click **Save changes**.
 
 After the photos, the Sharing screen shows an **Extra prints** button. The customer picks how many, pays by QR through your gateway, and the printer runs the copies. The button only appears while a gateway is active and payment is on for the booth. If the booth also sells [merchandise](../dashboard/products.md#on-the-booth) on this screen, extra prints are the first item inside **Add-ons**, in the same payment.
+
+You can also sell the digital files, such as the live photo or the single photos, on the customer's share page. See [Digital Files](../dashboard/products.md#digital-files).
 
 ## Step 5: Set How Long Customers Have to Pay
 
