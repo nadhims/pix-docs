@@ -62,7 +62,7 @@ Enter a **Campaign name** and dates, then click **Continue** and fill in the for
 | Part | What it does |
 |---|---|
 | **Offer** | **Pay 1 get 1**, **Percentage off**, **Fixed amount off** or **Special price**, or **No offer**. It applies by itself (**Automatic**) or with a **Promo code**. Pay 1 get 1 is always automatic. **Limits** caps the uses per day and in total |
-| **Lead capture** | With Pay 1 get 1: the booth asks for a phone number or email before it gives the free photo session. The contacts appear on the [Audience](./marketing-studio.md#audience) tab |
+| **Lead capture** | With Pay 1 get 1: the booth asks for a phone number or email before it gives the free photo session. The contacts appear on the [Audience](./audience.md) tab |
 | **Frame templates** | Extra frame templates from Pix Design, shown before or after the booth's own |
 | **UI Project** | A design from Pix Design for the booth's screens |
 | **Popup** | A picture on the share page, with a link if you want, shown when customers open their photos |

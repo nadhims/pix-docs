@@ -32,7 +32,7 @@ Uploads run in the background and retry on their own. The QR still shows, and if
 
 ## The Consent Prompt
 
-With **Marketing consent** on in Marketing Studio, the Sharing screen asks the customer "May we feature your photos?" with **Yes, I agree** and **No thanks**. Only photos with a yes are marked as consented in your Gallery; the customer gets their photos either way. The consent text is yours to edit in Marketing Studio.
+With **Ask guests after each session** on in **Marketing Studio > Consent photos**, the Sharing screen asks the customer "May we feature your photos?" with **Yes, I agree** and **No thanks**. Only photos with a yes appear on the Consent photos tab; the customer gets their photos either way. The message and the picture are yours to change. See [Consent Photos](../../dashboard/consent-photos.md).
 
 ## Watermark
 
