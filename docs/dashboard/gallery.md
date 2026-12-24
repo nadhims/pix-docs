@@ -65,7 +65,7 @@ So a photo taken 50 days ago and deleted today can be recovered for 10 more days
 
 ## Consented Photos
 
-When the **Marketing consent** prompt is on in [Marketing Studio](./marketing-studio.md), the photos of customers who tap **Yes, I agree** are collected in the gallery below the consent settings on the Content tab, so you can find photos you are allowed to reuse without asking twice. Performance counts them as Consented photos.
+When a booth asks for consent, the photos of customers who tap **Yes, I agree** are on **Marketing Studio > Consent photos**, so you can find photos you are allowed to reuse without asking twice. See [Consent Photos](./consent-photos.md). Performance counts them as Consented photos.
 
 ## Event gallery
 

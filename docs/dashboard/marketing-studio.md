@@ -9,28 +9,21 @@ tags: [dashboard, marketing, promo, frame-lab]
 
 **Marketing Studio** groups the tools that bring customers back: permission to reuse their photos, a contact list, discounts and Pay 1 get 1 deals, customer-designed frames, and campaigns that put an offer and a seasonal design on your booths for set dates. It is Pix Pro only and does not appear in the sidebar on Pix Starter.
 
-![Marketing Studio Consent photos tab: Marketing consent switch, Consent text, live booth consent prompt preview](/img/docs/marketing-content.webp)
-
 ## Consent Photos
 
-The **Consent photos** tab holds the photos customers let you use for marketing.
-Ask customers whether you may feature their photos. Pick a **Booth** at the top, then:
+A booth can ask guests if you may use their photos for marketing. The **Consent photos** tab has the photos of everyone who said yes: filter them, download them, or withdraw one when a guest changes their mind. **Edit popup** sets which booths ask, with your own message and picture.
 
-| Control | What it does |
-|---|---|
-| **Marketing consent** | "Ask guests if you may reuse their photos for marketing. Opt-ins appear in the gallery below. Off by default." |
-| **Consent text** | Your own wording. "Blank = built-in default in the booth's language." |
-| Live preview | The booth prompt as customers see it: "May we feature your photos?" with **Yes, I agree** and **No thanks** |
-| **Apply to all booths** | Copies this booth's consent settings to every booth |
-| **Save changes** | Saves the selected booth |
+![Consent photos tab with the Consent popup row, the filters and the photos guests agreed to](/img/docs/consent-photos-page.webp)
 
-Photos from customers who agreed appear in the gallery below these settings, so you can find them for social media. Step by step, with what customers see at the booth: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md).
+Everything about it is on its own page: [Consent Photos](./consent-photos.md). Step by step, with what customers see at the booth: [Collect Consent Photos and Run a Campaign](../tutorials/marketing-studio.md).
 
 ## Audience
 
-The contacts captured at your booths, with **Contact**, **Visits** and **Last seen**, and **Remove** for anyone who asks to be forgotten. Contacts come from Pay 1 get 1: on a booth's **Payment** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone** (or **Don't ask**), and customers who claim the free session appear here.
+The guests who left their phone number or email at your booths, with their photos and visits. Search and filter the list, download it as a CSV file, or remove a guest who asks to be forgotten. Contacts come from Pay 1 get 1 and from campaigns with **Lead capture**.
 
-![Marketing Studio Audience tab](/img/docs/marketing-audience.webp)
+![Audience tab with the search, the filters and the list of guests](/img/docs/audience-page.webp)
+
+Everything about it is on its own page: [Audience](./audience.md).
 
 ## Promo
 
