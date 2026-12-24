@@ -100,6 +100,8 @@ Booth di app 1.2.55 atau lebih lama tetap menagih harga booth. Kartu Print types
 
 Setelah foto, layar Sharing nampilin tombol **Extra prints**. Pelanggan pilih jumlahnya, bayar pakai QR lewat gateway kamu, dan printer langsung nyetak. Tombolnya cuma muncul selama ada gateway aktif dan pembayaran nyala di booth. Kalau booth juga jual [merchandise](../dashboard/products.md#on-the-booth) di layar ini, extra prints ada di urutan pertama di dalam **Add-ons**, dalam satu pembayaran.
 
+File digital juga bisa dijual, misalnya live photo atau foto satuan, di share page pelanggan. Lihat [Digital Files](../dashboard/products.md#digital-files).
+
 ## Langkah 5: Atur Berapa Lama Pelanggan Bisa Bayar {#step-5-set-how-long-customers-have-to-pay}
 
 1. Buka tab **Payment** booth: **Booths**, **Configure** di booth-nya, lalu **Payment**.

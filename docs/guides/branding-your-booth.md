@@ -58,7 +58,7 @@ The share page is what a customer opens from the QR code on the Sharing screen.
 3. Pick a font from the font picker or upload one under **Custom font (optional)**, and set a **Background image**.
 4. Tap **Save changes**, then **Save to booths** to apply it.
 
-![Microsite page with its section tabs, the phone preview and Save changes](/img/docs/steps/guides-branding-your-booth--pix-design-microsite.webp)
+![Microsite page with its section tabs, the phone preview and Save changes](/img/docs/microsite-editor.webp)
 
 **Show promo popup again** re-arms the promo banner for customers who already dismissed it.
 

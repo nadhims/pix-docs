@@ -53,19 +53,21 @@ Pelanggan buka halaman ini di HP, sering di luar ruangan. Pilih warna tombol yan
 
 Setiap switch berlaku per booth. Nyalakan semuanya kecuali ada alasan khusus: pelanggan jauh lebih sering share GIF dan live photo daripada hasil cetak.
 
+Semua file gratis buat pelanggan. Mau jual sebagian? Lihat [Langkah 4b](#step-4b-sell-the-digital-files-optional).
+
 ## Langkah 2: Kasih halaman tampilan brand kamu {#step-2-brand-the-page}
 
-1. Buka **Pix Design > Microsite**. Tab di atas: **Page**, **Header**, **Buttons**, **Promo banner** dan **Menu links**, dengan preview langsung halamannya di kanan.
+1. Buka **Pix Design > Microsite**. Tab di atas: **Page**, **Header**, **Buttons**, **Paid files**, **Promo banner** dan **Menu links**. Di kanan ada halaman pelanggan yang asli, pakai foto terbaru dari booth ini.
 2. Di **Page**, atur warna **Background**, **Text** dan **Details**. Kalau mau, pilih **Font**, upload **Custom font (optional)** atau **Background image**.
 3. Di **Show first**, pilih file yang tampil pertama saat halaman dibuka: **Live Photo** (bawaan), **Prints**, **GIF** atau **Singles**. Sesi yang gak punya file itu terbuka di hasil cetaknya.
 4. Di **AR Print**, biarkan **Show the button** nyala (bawaan) supaya customer dapat tombol AR Print. Lihat [AR Print](#ar-print) di bawah.
 5. Lihat preview setiap kali ngubah sesuatu, terus klik **Save changes** (booth mana yang kebagian dibahas di Langkah 4).
 
-![Halaman Microsite dengan tab Page, Header, Buttons, Promo banner dan Menu links, warna, Show first dan Save changes ditandai](/img/docs/steps/tutorials-share-page--microsite.webp)
+![Halaman Microsite dengan tab, warna halaman dan Save changes ditandai, dan halaman pelanggan di kanan](/img/docs/steps/share-page-editor.webp)
 
 ### AR Print {#ar-print}
 
-Kalau sesinya punya live photo, halaman share menampilkan tombol **AR Print** di bawah tombol download. Customer tap tombolnya, izinkan kamera, lalu arahkan HP ke hasil cetaknya: live photo diputar di atas cetakan dan ikut bergerak bersama kertasnya. Tap tombol bulat untuk merekam klip (tap lagi untuk berhenti, atau tahan tombolnya), lalu simpan atau bagikan. Jalan di Safari di iPhone dan Chrome di Android, tanpa install aplikasi. Layar kameranya pakai warna tombol dan font Microsite kamu.
+Kalau sesinya punya live photo, halaman share menampilkan tombol **AR Print** di sebelah file lainnya. Customer tap tombolnya, izinkan kamera, lalu arahkan HP ke hasil cetaknya: live photo diputar di atas cetakan dan ikut bergerak bersama kertasnya. Tap tombol bulat untuk merekam klip (tap lagi untuk berhenti, atau tahan tombolnya), lalu simpan atau bagikan. Jalan di Safari di iPhone dan Chrome di Android, tanpa install aplikasi. Layar kameranya pakai warna tombol dan font Microsite kamu.
 
 Untuk menyembunyikan tombolnya, matikan **Show the button** di **AR Print** pada tab **Page** lalu simpan. Bisa juga diatur dari aplikasi Pixture Manager, di **Pix Design > Microsite > Page**.
 
@@ -90,6 +92,16 @@ Desain halaman share disimpan per booth, jadi kamu yang pilih booth mana yang da
 Kalau booth kamu cuma satu, **Save changes** langsung menyimpan.
 
 ![Jendela Save to booths dengan Choose dan Save, serta daftar booth dengan Apply](/img/docs/steps/tutorials-share-page--save-to-booths.webp)
+
+## Langkah 4b: Jual File Digital (Opsional) {#step-4b-sell-the-digital-files-optional}
+
+Hasil cetaknya tetap gratis, tambahannya yang kamu jual. Misalnya live photo, atau semua foto satuan.
+
+1. Buka **Products** di sidebar. Di **Digital files**, klik **Singles**, **Live Photo**, **GIF**, **AR Print** atau **All files**.
+2. Isi harga per booth, atau isi satu harga lalu **Set all**, terus klik **Save**.
+3. Balik ke **Pix Design > Microsite**, buka **Paid files** buat lihat halaman bayarnya dan ganti warnanya.
+
+Pelanggan lihat gembok kecil di file itu dan bayar langsung di halamannya, lewat payment gateway kamu sendiri. Berlaku untuk foto yang diambil setelah harganya disimpan, dan gak berlaku untuk event. Aturan lengkapnya ada di [Digital Files](../dashboard/products.md#digital-files).
 
 ## Langkah 5: Sembunyikan footer Powered by Pixture (Pix Pro Yearly) {#step-5-hide-the-powered-by-pixture-footer-pix-pro-yearly}
 
@@ -137,7 +149,8 @@ Panduan lengkapnya, dengan record DNS dan solusi kalau pengecekan gagal, ada di 
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini | Klik **Save changes** dan centang booth ini |
+| Halamannya masih tampilan Pixture polos | Desainnya belum disimpan ke booth ini | Buka **Pix Design > Microsite**. Kalau baris di atas preview nyebut booth ini, klik **Add it**. Atau klik **Save changes** dan centang booth-nya |
+| File yang ada harganya gak dikunci | Fotonya diambil sebelum harga diisi atau dari event, atau booth-nya gak punya payment gateway aktif | Coba sesi foto baru, dan cek gateway-nya di [Buat Payment Gateway](./create-a-payment-gateway.md) |
 | Foto kena watermark Pixture | Komputer booth pakai Pix Starter, atau Pix Pro-nya sudah habis | Pasang Pix Pro atau Event Pass di komputernya. Lihat [Tambah Komputer Kedua atau Pindahkan Pix Pro](./add-or-move-a-computer.md) |
 | Gak ada tombol **AR Print** | Sesinya gak punya live photo, atau **Show the button** di **AR Print** mati | Nyalakan **Live Photo** (Langkah 1) dan switch AR Print (Langkah 2) |
 | AR Print gak menemukan cetakannya | Silau lampu, cahaya kurang, atau HP terlalu dekat atau terlalu miring | Pegang HP 20 sampai 30 cm di atas cetakan, lurus, jauh dari sorot lampu langsung |

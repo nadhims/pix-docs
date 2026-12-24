@@ -1,17 +1,17 @@
 ---
 sidebar_position: 4.5
 title: Products
-description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, merchandise with pickup codes, and stock for paper and products.
-tags: [dashboard, pricing, payments, paper, merchandise, pickup]
+description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, paid digital files, merchandise with pickup codes, and stock for paper and products.
+tags: [dashboard, pricing, payments, paper, digital files, merchandise, pickup]
 ---
 
 # Products
 
-**Products** in the sidebar, under Booths, is where you set what guests pay at each booth, sell merchandise and keep an eye on stock. It has three tabs: **Prices**, **Stock** and **Pickups**.
+**Products** in the sidebar, under Booths, is where you set what guests pay at each booth, sell digital files and merchandise, and keep an eye on stock. It has three tabs: **Prices**, **Stock** and **Pickups**.
 
 ## Prices
 
-![Products page, Prices tab: cards for Single, Double, Group, Extra session and Extra print, then a card per merchandise product and Add product](/img/docs/products-cards.webp)
+![Products page, Prices tab: cards for Single, Double, Group, Extra session and Extra print, then Digital files, then a card per merchandise product and Add product](/img/docs/products-cards.webp)
 
 Everything you sell has a card with its price, from the lowest to the highest across your booths, and how many booths sell it. Merchandise cards also show how many are left, and a **Low** or **Sold out** label.
 
@@ -40,6 +40,44 @@ Pick a booth in the **Booth** menu above the cards, or press its name in a card,
 Changes show the save bar: **Cancel** and **Save changes**. Prices reach the booth on its next check-in. Time to pay, tax and fees are on the booth's [Payment tab](./booth-pricing.md#checkout).
 
 Editing prices needs the **Manage booths** permission. Team members without it see the cards and prices but can't change them.
+
+### Digital Files
+
+Every digital file is free for your customers until you give it a price. The finished print picture is always free.
+
+![The Digital files cards: Singles, Live Photo, GIF, AR Print and All files, each with its price](/img/docs/products-digital-files.webp)
+
+| Card | What the customer pays for |
+|---|---|
+| **Singles** | Each photo on its own, all of them together |
+| **Live Photo** | The short moving clip |
+| **GIF** | The animation of the shots |
+| **AR Print** | The live photo playing on the print |
+| **All files** | Everything that is still locked, for one price |
+
+1. Press a card and type a price for each booth, or type one price and press **Set all**.
+2. Press **Save**. Photos taken from now on follow the new price.
+3. To make a file free again, empty its price. It opens for everyone, older photos included.
+
+![The Singles card open: one row per booth with its price, Free where the price is empty](/img/docs/products-card-digital.webp)
+
+On the customer's page a file with a price has a small lock. Tapping it opens a payment sheet with the price. After they pay, the file opens right away and stays open on that page.
+
+<div className="phone-row">
+  <figure><img src="/img/docs/share-paid-files.webp" alt="The customer's page: Prints and GIF are free, Live Photo, Singles and AR Print have a small lock" /><figcaption>A lock on every file you sell.</figcaption></figure>
+  <figure><img src="/img/docs/share-paid-files-pay.webp" alt="The payment sheet: Singles for $3 or All files for $5, and the Pay button" /><figcaption>The price shows when they tap one.</figcaption></figure>
+</div>
+
+Good to know:
+
+- The booth needs its own payment gateway. Without one, every file stays free.
+- Photos taken before you set the price stay free. So do files from events.
+- **All files** shows only while two or more files are locked and it costs less than buying them one by one.
+- **AR Print** plays the live photo, so a price on **Live Photo** locks AR Print too.
+- **AirDrop**: a booth app older than 1.2.84 can still send the live photo by AirDrop or Share for free. The page tells you how many of your booths do.
+- Tax and percentage fees are added as on [extra prints](./booth-pricing.md#extras). Sales show in [Transactions](./transactions.md) with the label **Digital files**.
+
+The colours of the lock and the payment sheet are in [Microsite](./pix-design/microsite.md#paid-files).
 
 ### Merchandise
 
@@ -136,4 +174,5 @@ Handing over needs the **Operate booths** permission. A code for an [AI portrait
 
 - [Booth Prices and Payment](./booth-pricing.md)
 - [Set Prices, Packages and Extra Prints](../tutorials/prices-and-packages.md)
+- [Microsite (Share Page)](./pix-design/microsite.md)
 - [Health](./health.md)
