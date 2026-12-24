@@ -7,7 +7,7 @@ tags: [tutorials, events, album, event-pass]
 
 # Jalankan Event
 
-Di tutorial ini kamu bikin event lewat wizard, pairing komputer yang jalanin event itu, mulai Event Pass di tiap komputer pas hari H, atur mode, output, template dan layar pembuka, bagikan album online ke klien, terus catat bayaran klien supaya kamu lihat profit event-nya. Kerjaan di dashboard sekitar 15 menit; setelah itu event jalan sendiri di tanggalnya.
+Di tutorial ini kamu bikin event, pairing komputer yang jalanin event itu, mulai Event Pass di tiap komputer pas hari H, atur mode, output, template dan layar pembuka, bagikan album online ke klien, terus catat bayaran klien supaya kamu lihat profit event-nya. Kerjaan di dashboard sekitar 15 menit; setelah itu event jalan sendiri di tanggalnya.
 
 ## Kapan Dipakai {#when-to-use-it}
 
@@ -34,18 +34,21 @@ Bukan untuk booth yang tiap hari jalan di satu tempat buat pelanggan walk-in: it
 
 ## Langkah 1: Bikin Event {#step-1-create-the-event}
 
-1. Buka **Events** dan klik **+ Create Event**. Wizard terbuka di **Details**.
+Semua isiannya ada di satu halaman. Layar pembuka booth untuk event ini tampil di sebelah kanan dan ikut berubah sesuai yang kamu ketik.
+
+1. Buka **Events** dan klik **+ Create Event**.
 
    ![Halaman Events dengan satu kartu event yang sedang berjalan dan tombol + Create Event](/img/docs/steps/tutorials-run-an-event--events-list.webp)
 
-2. Isi **Event Name** dan **Client**. Buka dropdown **Modes** dan pilih satu atau lebih. Mode dikelompokkan jadi "Guests pick" (**Photo** nyala dari awal, plus **Video**, **360/Slow-mo**, **Studio** dan **Decor**) dan "Carried to guests" (**Photographer** dan **Mingle**). Buka dropdown **Output** dan pilih apa yang tamu dapat: **Prints**, **GIF**, **Live photo** atau **Singles** (foto mentah). Terus isi **Event date**, **Start Time** dan **End Time** (opsional), dan **Venue**, lalu klik **Next**.
+2. **Details**: ketik **Name**. Tamu lihat nama ini di layar pembuka, jadi cek ejaannya. Pilih **Date** (satu hari, atau beberapa hari), lalu isi **Start time**, **End time**, **Venue** dan **Client** kalau sudah ada.
+3. **Modes**: **Photo** sudah nyala. Centang mode lain kalau tamu butuh: **Video**, **360/Slow-mo**, **Studio**, **Decor**, **Photographer** atau **Mingle**.
+4. **Output**: apa yang tamu bawa pulang. **Prints**, **GIF**, **Live photo** dan **Singles** (foto mentah) nyala semua; matikan yang gak kamu mau.
+5. **Templates**: centang minimal satu template yang bisa dipilih tamu. Belum siap? Klik **Later** dan tambahkan di halaman event (Langkah 6). Booth gak bisa mulai event foto tanpa template.
+6. **Screens**: gak ada yang perlu diatur di sini. Layar pembuka kamu desain di halaman event (Langkah 5).
+7. **Price**: biarkan **Charge guests** mati kalau klien yang bayar kamu. Kalau tamu yang bayar, nyalakan dan isi **Session price**. Nyalakan **Double session price**, **Group session price** atau **Additional session price** cuma untuk paket yang kamu jual, dan biarkan **Payment gateway** di **Organization default** kecuali event ini butuh yang lain.
+8. Klik **Create Event**. Halaman event terbuka di tab **Setup** dengan popup **Pair a computer** sudah terbuka.
 
-   ![Wizard Create Event, langkah Details dengan Event Name, Client, dropdown Modes dan Output, dan Event date](/img/docs/event-create-wizard.webp)
-
-3. **Templates**: klik **Configure** dan centang template yang bisa dipilih tamu, atau lewati dan tambahkan nanti di tab Setup. **Next**.
-4. **Screens**: "You set up the start screen on the event page, after you create the event." **Next**.
-5. **Payment**: nyalakan **Pay Per Session** dan isi **Session price** kalau tamu bayar di event ini, lalu nyalakan **Double session price**, **Group session price** atau **Additional session price** cuma untuk paket yang kamu jual. Biarkan mati untuk event yang dibayar klien. Pilih **Payment gateway** atau pakai default organisasi.
-6. Klik **Create event**. Halaman event terbuka di tab **Setup** dengan popup **Pair a computer** sudah terbuka.
+   ![Form New Event dengan Details dan Modes di kiri dan layar pembuka booth di kanan](/img/docs/event-create-form.webp)
 
 ## Langkah 2: Pahami Status Event {#step-2-understand-the-event-status}
 
@@ -65,7 +68,9 @@ Bukan untuk booth yang tiap hari jalan di satu tempat buat pelanggan walk-in: it
 
    ![Popup Pair a computer dengan kode 6 digit, Waiting... dengan hitung mundur, Copy, New code, "You have Pix Pro or an Event Pass ready for a computer." dan Pair later](/img/docs/event-pair-popup-code.webp)
 
-3. Di venue, buka aplikasi Pixture Photobooth. Di komputer baru, masukkan kodenya di layar login. Di komputer yang sudah ter-setup, buka menu operator dan tap **Pair with a code**; ini gak bikin kamu logout. Ulangi untuk tiap komputer di event.
+3. Di komputer booth, buka aplikasi Pixture Photobooth. Di komputer baru, ketik kodenya di layar pertama. Di komputer yang sudah ter-setup, tap dua kali gembok kecil di kanan atas layar, tap **Pair with a code** dan ketik enam angkanya; booth tersambung sendiri dan kamu gak logout. Kalau bisa, lakukan di rumah sehari sebelumnya. Ulangi untuk tiap komputer di event, masing-masing dengan kodenya sendiri.
+
+   Setelah lima kali coba dalam sepuluh menit, booth minta kamu tunggu sepuluh menit, lalu bisa coba kode lagi.
 4. Tiap komputer yang ter-pairing muncul di kartu **Computers**. **Needs Pix Pro or Event Pass** artinya belum ada Event Pass atau Pix Pro yang jalan di komputer itu; itu normal sampai hari H (langkah berikutnya).
 
 :::tip Bawa komputer yang sudah pakai Pix Pro
@@ -74,14 +79,13 @@ Unlink dulu dari booth hariannya di dashboard. Komputernya logout dan Pix Pro-ny
 
 ## Langkah 4: Mulai Event Pass di Hari H {#step-4-start-the-event-pass-on-the-day}
 
-Di tanggal event, tiap komputer yang ter-pairing tanpa Pix Pro nampilin popup di layar pembuka sebelum tamu pertama datang.
+Komputer yang sudah ter-pairing terbuka di daftar event, dengan event ini sudah terpilih.
 
-1. Baca judulnya: **Use an Event Pass for today?** Popup ini nyebut nama event, bilang pass jalan 24 jam (sampai jam yang sama besok) dan berapa Event Pass yang tersisa di akun kamu.
-2. Tap **Use Event Pass**. Kalau kamu pasang PIN menu, booth minta PIN dulu, jadi tamu gak bisa ngabisin pass. Hitungan 24 jam mulai sekarang. Kalau ada Pix Pro cadangan di akun, popup juga nawarin **Use Pix Pro**.
+1. Klik **Launch event**. Kalau akun kamu punya PIN menu, ketik dulu PIN-nya, jadi tamu gak bisa memulai atau mengganti event. Tombolnya abu-abu? Event-nya belum punya template (Langkah 6).
+2. Menu operator terbuka dan mengecek kamera, printer dan lainnya. Bereskan yang berwarna oranye sebelum tamu datang.
+3. Tap **Start Booth**. Kalau ada Event Pass yang belum terpakai, kartu **Use 1 Event Pass** nampilin sampai jam berapa pass jalan, 24 jam dari sekarang, dan berapa pass yang tersisa. Tap **Start Booth** di kartu itu cuma kalau kamu sudah siap: hitungan 24 jam mulai sekarang. **Not yet** menutup kartunya.
 
-![Popup Use an Event Pass for today? di booth dengan judul dan Use Event Pass ditandai](/img/docs/steps/tutorials-run-an-event--use-event-pass.webp)
-
-Kalau gak ada pass yang belum terpakai, popup bertuliskan **No Event Passes left**: tap **Buy Event Passes**, scan QR-nya pakai HP dan bayar, lalu tap **Recheck**. **Not now** menutup popup, tapi booth gak mulai sesi sampai punya Event Pass atau Pix Pro.
+Komputer yang sudah punya Pix Pro gak nampilin kartu ini. Pix Pro cadangan di akun kamu masuk ke komputer dengan sendirinya. Kalau gak ada yang bisa dipakai, booth nampilin **No Event Pass or Pix Pro** dengan QR: scan pakai HP, beli satu, dan booth lanjut sendiri. Selengkapnya di [Event Mode](../desktop-app/event-mode.md#start-booth).
 
 Di dashboard, baris komputer itu sekarang nampilin **Event Pass** dengan hitung mundur.
 
@@ -149,7 +153,7 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 
 ## Tips {#tips}
 
-- **Mulai pass di venue, bukan di rumah.** Hitungan 24 jam mulai waktu kamu tap **Use Event Pass**. Kalau dimulai malam sebelumnya, jam yang kamu butuhkan di hari H kepotong.
+- **Mulai pass di venue, bukan di rumah.** Hitungan 24 jam mulai waktu kamu tap **Start Booth** di kartu **Use 1 Event Pass**. Kalau dimulai malam sebelumnya, jam yang kamu butuhkan di hari H kepotong.
 - **Event dua hari di satu komputer:** pakai satu pass di hari pertama, lalu **Extend 24h** menjelang habis, atau biarkan booth memulai pass cadangan sendiri di sesi berikutnya.
 - **Pasang PIN menu sebelum hari H** (**Settings > Security**). Jadi cuma crew kamu yang bisa ngabisin pass atau buka menu. Lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 - **Kirim link album sebelum event**, biar klien bisa taruh di undangan atau layar, dan tamu nemu fotonya malam itu juga.
@@ -160,13 +164,14 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | **Pair a computer** bilang "Get Pix Pro or an Event Pass first" | Gak ada Event Pass yang belum terpakai dan gak ada Pix Pro yang lagi gak dipakai komputer mana pun | Klik **Get Pix Pro or an Event Pass**, atau unlink komputer Pix Pro dari booth-nya untuk membebaskan Pix Pro-nya |
-| Komputer nampilin **Needs Pix Pro or Event Pass** | Belum ada yang memulai pass di komputer itu | Di booth, tap **Use Event Pass** (atau **Use Pix Pro**); atau klik **Use Pix Pro** di barisnya kalau ada Pix Pro yang nganggur |
-| Booth bilang event "needs an Event Pass or Pix Pro before it can start sessions" | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Tap **Buy Event Passes**, bayar lewat HP dari QR-nya, lalu tap **Recheck** |
+| Komputer nampilin **Needs Pix Pro or Event Pass** | Belum ada yang memulai pass di komputer itu | Di booth, tap **Start Booth**; atau klik **Use Pix Pro** di barisnya kalau ada Pix Pro yang nganggur |
+| Booth nampilin **No Event Pass or Pix Pro** | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Scan QR-nya pakai HP dan beli satu; booth lanjut sendiri |
 | Tamu gak bisa mulai sesi di malam hari | Pass 24 jam habis dan gak ada pass cadangan, atau booth offline | Beli pass, lalu **Extend 24h** di baris komputer atau di menu operator; cek internetnya |
 | Booth masih nampilin template hariannya | Komputer gak ter-pairing ke event, atau tanggal event gak mencakup hari ini | Cek kartu **Computers** dan tanggal di **Edit** |
 | Booth tampil Darkroom | Booth jalan di Pixture Photobooth lebih lama dari 1.2.63 | Update aplikasinya ke 1.2.63 atau lebih baru |
 | Booth nampilin Photo strip, bukan tombol mode | Pixture Photobooth-nya versi lama | Update aplikasinya; halaman event nyebut nama komputernya |
-| Tamu gak lihat apa-apa di layar template | Belum ada template yang dipasang ke event | Tambahkan di tab **Setup** |
+| **Launch event** abu-abu, dan event bertuliskan **Not set up** | Belum ada template yang dipasang ke event | Tambahkan di tab **Setup**, lalu buka lagi daftar event |
+| Booth bilang "Terlalu banyak percobaan" waktu kamu ketik kode | Lima kali coba dalam sepuluh menit, dari komputer mana pun di internet yang sama | Tunggu sepuluh menit, lalu ketik kodenya lagi |
 | Link album gak kebuka | **Link Sharing** OFF | Nyalakan lagi |
 | Perubahan mode gak sampai ke booth | Booth ngambil perubahan di layar Start | Selesaikan sesi yang sedang jalan dulu |
 | Booking fee gak muncul di Finance | Event gak punya tanggal, atau bulannya masih nanti | Isi tanggal event di **Edit**; fee dihitung di bulan itu |

@@ -70,14 +70,14 @@ A booth with no templates assigned has nothing for customers to pick. Keep at le
 
 An event carries its own templates, separate from the booths' everyday set. While the event runs (its dates plus one night of grace), every computer on the event shows the event's templates instead of its booth's own. When the event ends, the booths return to their usual assignments by themselves.
 
-You set the event's templates on the event's **Setup** tab, on the **Template** tab of the booth mode settings (or on the wizard's Templates step when you create the event):
+You set the event's templates on the event's **Setup** tab, on the **Template** tab of the booth mode settings (or under **Templates** on the Create Event form):
 
 - **Browse template packs** opens the browser of free template packs from Pixture, when packs are available. Each pack brings its print layouts, a GIF overlay and a matching booth look, and **Use this pack** copies all of that into the event.
 - **Add templates** (or **Manage Templates**) opens the same modal as on a booth, so you can pick from your own template projects.
 
 ![Manage Templates modal on an event](/img/docs/event-manage-templates-modal.webp)
 
-Until at least one template is assigned, the card warns: "Assign at least 1 template. Until you do, guests at this event have nothing to pick." The **Templates** picker on the Create Event form does the same job at creation time. See [Events](../events.md).
+Until at least one template is assigned, the card warns: "Assign at least 1 template. Until you do, guests at this event have nothing to pick." The booth can't start the event either. See [Events](../events.md).
 
 ## Checking Where a Template Is Used
 

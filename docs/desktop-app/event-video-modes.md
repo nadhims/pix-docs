@@ -13,7 +13,7 @@ An event can turn every booth in it into a video booth for the day. The mode is 
 
 Video is one of the event's booth modes, set per **event**, not per booth:
 
-1. In the dashboard, open **Events**, pick the event and open its **Setup** tab. (Or pick it while creating the event: the wizard's Details step has **Booth mode**, or **Modes** when the start screen is on.)
+1. In the dashboard, open **Events**, pick the event and open its **Setup** tab. (Or pick it while creating the event: tick **Video** or **360/Slow-mo** under **Modes**.)
 2. On an event with a [start screen](../dashboard/event-start-screen.md), click **Edit modes**, tick **Video** or **360/Slow-mo** and **Save**; then click the mode's card to open its tab. On an event without one, click **Change** in the **Booth mode** box and choose **Video** from the Video group; there **360 Slow-mo** is marked **Soon** and cannot be chosen unless the event already had it.
 3. Fill in the settings on the **Video** or **360/Slow-mo** tab. **General**: **Countdown**, **Video length** (Video only), **Quality**, **Size**, **Orientation** (**Landscape 16:9** or **Portrait 9:16**), **Display text before recording**, and for Video **Mirror captured videos** and **Keep original clip**. Then the **Overlays** list (below) and an optional **Intro video** and **Outro video** (MP4 or MOV, up to 30 MB). The **Timeline** (**Preset**, **Reverse**, clip durations and speeds) and the **Soundtrack** (MP3, M4A, AAC or WAV, up to 15 MB) belong to 360/Slow-mo. Changes save as you go.
 

@@ -7,7 +7,7 @@ tags: [tutorials, events, album, event-pass]
 
 # Run an Event
 
-In this tutorial you will create an event with the wizard, pair the computers that run it, start an Event Pass on each one on the day, set the modes, outputs, templates and start screen, share the online album with your client, and record what the client paid so you see the event's profit. The dashboard work takes about 15 minutes; the event then runs itself on its dates.
+In this tutorial you will create an event, pair the computers that run it, start an Event Pass on each one on the day, set the modes, outputs, templates and start screen, share the online album with your client, and record what the client paid so you see the event's profit. The dashboard work takes about 15 minutes; the event then runs itself on its dates.
 
 ## When to Use It
 
@@ -34,18 +34,21 @@ Not for a booth that runs every day in one place for walk-in customers: that is 
 
 ## Step 1: Create the Event
 
-1. Open **Events** and click **+ Create Event**. The wizard opens on **Details**.
+The whole form is one page. The booth's own start screen for this event shows on the right and follows what you type.
+
+1. Open **Events** and click **+ Create Event**.
 
    ![Events page with one ongoing event card and the + Create Event button](/img/docs/steps/tutorials-run-an-event--events-list.webp)
 
-2. Fill in **Event Name** and **Client**. Open the **Modes** dropdown and pick one or more. They are grouped as "Guests pick" (**Photo** is on by default, plus **Video**, **360/Slow-mo**, **Studio** and **Decor**) and "Carried to guests" (**Photographer** and **Mingle**). Open the **Output** dropdown and pick what guests get: **Prints**, **GIF**, **Live photo** or **Singles** (the raw photos). Then set the **Event date**, the optional **Start Time** and **End Time**, and the **Venue**, and click **Next**.
+2. **Details**: type the **Name**. Guests see it on the start screen, so check the spelling. Pick the **Date** (one day, or a range), then fill in **Start time**, **End time**, **Venue** and **Client** if you have them.
+3. **Modes**: **Photo** is already on. Tick more if guests should have them: **Video**, **360/Slow-mo**, **Studio**, **Decor**, **Photographer** or **Mingle**.
+4. **Output**: what guests take home. **Prints**, **GIF**, **Live photo** and **Singles** (the raw photos) are all on; turn off what you don't want.
+5. **Templates**: tick at least one template for guests to pick from. Not ready yet? Click **Later** and add one on the event page (Step 6). A booth can't start a photo event without a template.
+6. **Screens**: nothing to do here. You design the start screen on the event page (Step 5).
+7. **Price**: leave **Charge guests** off when the client pays you. When guests pay, turn it on and enter the **Session price**. Switch on **Double session price**, **Group session price** or **Additional session price** only for the packages you sell, and keep the **Payment gateway** on **Organization default** unless this event needs another one.
+8. Click **Create Event**. The event page opens on the **Setup** tab with the **Pair a computer** popup already open.
 
-   ![Create Event wizard, Details step with Event Name, Client, the Modes and Output dropdowns and the Event date](/img/docs/event-create-wizard.webp)
-
-3. **Templates**: click **Configure** and tick the templates guests can choose from, or skip this and add them on the Setup tab later. **Next**.
-4. **Screens**: "You set up the start screen on the event page, after you create the event." **Next**.
-5. **Payment**: turn on **Pay Per Session** and enter the **Session price** if guests pay at this event, then switch on **Double session price**, **Group session price** or **Additional session price** only for the packages you sell; leave it off for a client-paid event. Pick a **Payment gateway** or keep the organization default.
-6. Click **Create event**. The event page opens on the **Setup** tab with the **Pair a computer** popup already open.
+   ![New Event form with Details and Modes on the left and the booth's start screen on the right](/img/docs/event-create-form.webp)
 
 ## Step 2: Understand the Event Status
 
@@ -65,7 +68,9 @@ Not for a booth that runs every day in one place for walk-in customers: that is 
 
    ![Pair a computer popup with a 6-digit code, Waiting... with the countdown, Copy, New code, "You have Pix Pro or an Event Pass ready for a computer." and Pair later](/img/docs/event-pair-popup-code.webp)
 
-3. At the venue, open the Pixture Photobooth app. On a fresh computer, enter the code on the login screen. On a computer that is already set up, open the operator menu and tap **Pair with a code**; it does not log you out. Repeat for every computer at the event.
+3. On the booth computer, open the Pixture Photobooth app. On a new computer, type the code on the first screen. On a computer that is already set up, double tap the small lock at the top right of the screen, tap **Pair with a code** and type the six digits; it connects by itself and does not log you out. Do this at home the day before if you can. Repeat for every computer at the event, each with its own code.
+
+   After five tries in ten minutes the booth asks you to wait ten minutes, then takes a code again.
 4. Each paired computer appears in the **Computers** card. **Needs Pix Pro or Event Pass** means it has no Event Pass or Pix Pro running yet; that is normal until the day (next step).
 
 :::tip Bringing a computer that already runs Pix Pro
@@ -74,14 +79,13 @@ Unlink it from its everyday booth on the dashboard first. That signs it out and 
 
 ## Step 4: Start the Event Pass on the Day
 
-On the event date, each paired computer without Pix Pro shows a popup on its start screen before the first guest.
+A paired computer opens on its list of events, with this event selected.
 
-1. Read the title: **Use an Event Pass for today?** It names the event, says the pass runs 24 hours (until the same time tomorrow) and how many Event Passes your account has left.
-2. Tap **Use Event Pass**. If you set a menu PIN, the booth asks for it first, so a guest can never spend a pass. The 24 hours start now. With a spare Pix Pro on your account, the popup offers **Use Pix Pro** instead or as well.
+1. Click **Launch event**. If your account has a menu PIN, type it first, so a guest can never start or change an event. Greyed out? The event has no template yet (Step 6).
+2. The operator menu opens and checks the camera, the printer and the rest. Fix anything orange before guests arrive.
+3. Tap **Start Booth**. With an unused Event Pass, the **Use 1 Event Pass** card shows the time it runs until, 24 hours from now, and how many passes are left. Tap **Start Booth** on the card only when you're ready: the 24 hours start now. **Not yet** closes it.
 
-![The booth's Use an Event Pass for today? popup with the title and Use Event Pass marked](/img/docs/steps/tutorials-run-an-event--use-event-pass.webp)
-
-With no unused pass, the popup reads **No Event Passes left**: tap **Buy Event Passes**, scan the QR with your phone and pay, then tap **Recheck**. **Not now** closes the popup, but the booth does not start sessions until it has an Event Pass or Pix Pro.
+A computer that already has Pix Pro skips the card. A spare Pix Pro in your account goes on the computer by itself. With nothing to use, the booth shows **No Event Pass or Pix Pro** with a QR code: scan it with your phone, buy one, and the booth moves on by itself. More in [Event Mode](../desktop-app/event-mode.md#start-booth).
 
 In the dashboard, the computer's row now shows **Event Pass** with a countdown.
 
@@ -149,7 +153,7 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 
 ## Tips
 
-- **Start the passes at the venue, not at home.** The 24 hours start when you tap **Use Event Pass**. Starting it the evening before eats the hours you need on the day.
+- **Start the passes at the venue, not at home.** The 24 hours start when you tap **Start Booth** on the **Use 1 Event Pass** card. Starting it the evening before eats the hours you need on the day.
 - **A two-day event on one computer:** use one pass on day one, then **Extend 24h** when it nears its end, or let the booth start the next spare pass by itself at the next session.
 - **Set a menu PIN before the day** (**Settings > Security**). Then only your staff can spend a pass or open the menu. See [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 - **Send the album link before the event**, so the client can put it on the invitation or a screen and guests find their photos the same night.
@@ -160,13 +164,14 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 | Problem | Why | Fix |
 |---|---|---|
 | **Pair a computer** says "Get Pix Pro or an Event Pass first" | No unused Event Pass and no Pix Pro that is on no computer | Click **Get Pix Pro or an Event Pass**, or unlink a Pix Pro computer from its booth to free its Pix Pro |
-| A computer shows **Needs Pix Pro or Event Pass** | Nobody has started a pass on it yet | On the booth, tap **Use Event Pass** (or **Use Pix Pro**); or click **Use Pix Pro** on its row if a Pix Pro is free |
-| The booth says the event "needs an Event Pass or Pix Pro before it can start sessions" | The account has no unused pass and no spare Pix Pro | Tap **Buy Event Passes**, pay on your phone from the QR, then tap **Recheck** |
+| A computer shows **Needs Pix Pro or Event Pass** | Nobody has started a pass on it yet | On the booth, tap **Start Booth**; or click **Use Pix Pro** on its row if a Pix Pro is free |
+| The booth shows **No Event Pass or Pix Pro** | The account has no unused pass and no spare Pix Pro | Scan the QR with your phone and buy one; the booth moves on by itself |
 | Guests cannot start a session in the evening | The 24-hour pass ran out and there was no spare pass, or the booth was offline | Buy a pass, then **Extend 24h** on the row or in the operator menu; check the internet |
 | The booth still shows its everyday templates | The computer is not paired to the event, or the event's dates do not include today | Check the **Computers** card and the dates under **Edit** |
 | A booth shows Darkroom | The booth runs Pixture Photobooth older than 1.2.63 | Update the app to 1.2.63 or newer |
 | The booth shows Photo strip instead of the mode buttons | It runs an older Pixture Photobooth | Update the app; the event page names the computer |
-| Guests see nothing on the template screen | No template is assigned to the event | Add one on the **Setup** tab |
+| **Launch event** is greyed out, and the event says **Not set up** | No template is assigned to the event | Add one on the **Setup** tab, then open the event list again |
+| The booth says "Too many tries" when you type a code | Five tries in ten minutes, from any computer on the same internet | Wait ten minutes, then type the code again |
 | The album link does not open | **Link Sharing** is OFF | Turn it on again |
 | A mode change does not reach the booth | The booth picks it up on its Start screen | Finish the current session first |
 | The booking fee is not on Finance | The event has no date, or its month is still ahead | Add the event date under **Edit**; the fee counts in that month |

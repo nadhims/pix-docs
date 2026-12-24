@@ -21,18 +21,20 @@ Each event is a card with its cover photo, name, client, venue, dates, status, a
 
 ## Creating an Event
 
-**+ Create Event** opens a short wizard. A progress bar across the top shows where you are: **Details**, **Templates**, **Screens**, **Payment**, then **Pair**, which happens on the event page once it exists.
+**+ Create Event** opens one form. Your choices are on the left; the booth's own start screen for the event is on the right and follows what you type.
 
-![Create Event wizard, Details step with Event Name, Client, the Modes and Output dropdowns and the Event date](/img/docs/event-create-wizard.webp)
+![New Event form with Details and Modes on the left and the booth's start screen on the right](/img/docs/event-create-form.webp)
 
-| Step | What you set |
+| Section | What you set |
 |---|---|
-| **Details** | **Event Name**, **Client**, **Modes**, **Output**, **Event date** (prefilled with today), **Start Time** and **End Time** (both optional) and **Venue** |
-| **Templates** | The print templates guests can pick at this event |
-| **Screens** | "You set up the start screen on the event page, after you create the event." See [Event Start Screen](./event-start-screen.md) |
-| **Payment** | **Pay Per Session**: on, guests pay at the booth with the **Session price**, plus **Double session price**, **Group session price** and **Additional session price**, each behind its own switch and on only if you sell it; off, every session is free, for a hosted wedding or a sponsored booth. **Payment gateway**: leave it on the organization default unless the client needs another. Without a connected gateway, turning on Pay Per Session tells you to connect one first in **Settings > Payment Gateway** |
+| **Details** | **Name**, **Date** (prefilled with today, one day or a range), **Start time** and **End time** (both optional), **Venue** and **Client** |
+| **Modes** | What guests can make: **Photo** is on. See [Modes](#modes) |
+| **Output** | What guests get: **Prints**, **GIF**, **Live photo** and **Singles**, all on |
+| **Templates** | **Pick**: tick at least one template for guests to pick from. **Later**: create the event now and add one on the event page. A booth can't start a photo event without a template; an event with only **Video**, **360/Slow-mo** or **Photographer** doesn't need one |
+| **Screens** | Nothing to set here: "Set up on the event page, after you create it." See [Event Start Screen](./event-start-screen.md) |
+| **Price** | **Charge guests**: on, guests pay at the booth with the **Session price**, plus **Double session price**, **Group session price** and **Additional session price**, each behind its own switch and on only if you sell it; off, every session is free, for a hosted wedding or a sponsored booth. **Payment gateway**: leave it on **Organization default** unless the client needs another. Without a connected gateway, turning it on tells you to connect one first in **Settings > Payment Gateway** |
 
-**Create event** saves it and opens the event page with **Pair a computer** ready.
+**Create Event** saves it and opens the event page with **Pair a computer** ready.
 
 ### Modes
 
@@ -40,7 +42,7 @@ Each event is a card with its cover photo, name, client, venue, dates, status, a
 That is a different thing. The switcher at the bottom of the sidebar changes which workspace you see (see [Pixture Event, Pixture Kiosk and Overview](./views.md)). The modes below are how the booth takes photos.
 :::
 
-Every new event gets the [event start screen](./event-start-screen.md): guests pick the mode on the booth every session. The wizard's **Modes** offers **Photo**, **Video**, **360/Slow-mo**, **Studio**, **Decor**, **Photographer** and **Mingle**. The **Modes** dropdown lets you pick one or more, grouped as "Guests pick" and "Carried to guests". Each mode in "Guests pick" becomes a button on the start screen, and guests pick one every session. **Photographer** and **Mingle** are carried to guests and are not buttons (see [Photographer](#photographer) and [Mingle](#mingle)).
+Every new event gets the [event start screen](./event-start-screen.md): guests pick the mode on the booth every session. The form's **Modes** offers **Photo**, **Video**, **360/Slow-mo**, **Studio**, **Decor**, **Photographer** and **Mingle**. Pick one or more. Each one becomes a button on the start screen, and guests pick one every session. **Photographer** and **Mingle** are carried to guests and are not buttons (see [Photographer](#photographer) and [Mingle](#mingle)).
 
 ### Booth Mode (Older Events)
 
@@ -58,7 +60,7 @@ An event created before the start screen has **one booth mode**, changed with **
 
 **Photographer** is for a photographer who shoots each group: "A photographer shoots each group; every group gets its print and QR." It was called **Roaming** before. A Photographer computer skips the start screen and opens straight into shooting.
 
-Turn it on in the wizard's **Modes** (under "Carried to guests") or with **Edit modes** on the event page, then set it on the **Photographer** tab:
+Turn it on under **Modes** on the Create Event form or with **Edit modes** on the event page, then set it on the **Photographer** tab:
 
 | Setting | What it does |
 |---|---|
@@ -84,7 +86,7 @@ Without a template picked, the booth keeps the old single-photo behaviour: each 
 
 **Mingle** is its own mode: "Carry the booth to your guests." It runs the Photo session (templates, filters, prints, share) on a computer you carry to your guests.
 
-Turn it on in the wizard's **Modes** (under "Carried to guests") or with **Edit modes** on the event page. With Mingle on, the event has a **Template** tab (pick the guest templates as for Photo) and its own **Mingle** row under **Price per mode**. A package that Mingle leaves empty uses Photo's price for that package, then the event price.
+Turn it on under **Modes** on the Create Event form or with **Edit modes** on the event page. With Mingle on, the event has a **Template** tab (pick the guest templates as for Photo) and its own **Mingle** row under **Price per mode**. A package that Mingle leaves empty uses Photo's price for that package, then the event price.
 
 Which computers mingle:
 
@@ -177,7 +179,7 @@ Everything captured during the event, newest first, with a filter by computer, *
 ![Event Setup tab: the Computers card with a computer on an Event Pass, Booth mode with the Photo and Studio cards and Edit modes, the Appearance tab with Edit appearance, and the Preview](/img/docs/event-setup-computers.webp)
 
 - Everything on this tab saves as you go; a small "Saving…" then "Saved" confirms it.
-- **Setup progress.** The same five steps as the wizard. Click a step to jump to the part of the page where it is done. The bar disappears once every step is done.
+- **Setup progress.** What is left before the event is ready. Click a step to jump to the part of the page where it is done. The bar disappears once every step is done.
 - **Computers.** Every computer paired to the event, with its state:
 
   | State | Meaning |
