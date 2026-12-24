@@ -7,6 +7,16 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.84 (24 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Your own picture on the consent popup**: the popup that asks guests if you may use their photo shows the picture you upload under **Marketing Studio > Consent photos**. Its title stays on one line, and a design without its own popup look shows the Light popup with black buttons. See [Your own words and picture](/docs/dashboard/consent-photos#your-own-words-and-picture).
+- **Live photos you sell stay locked**: when **Live Photo** has a price, **AirDrop** and **Share** on the booth send the print only. Guests get the live photo on their share page after they pay. Video takes and events are the same as before. See [Digital files](/docs/dashboard/products#digital-files).
+- **Clearer Paid screen for Add-ons**: after a guest pays, one picture shows where to take the prints and another shows where to collect the products. The pickup code has its own large section. See [Merchandise](/docs/dashboard/products#merchandise).
+- **Pairing says what went wrong**: after too many tries the booth says to wait 10 minutes, and without internet it says so, instead of "That code didn't work". See [Pair your first booth](/docs/getting-started/pair-your-first-booth).
+- **Payment QR text outside Indonesia**: while the QR loads, the line under it says **Scan with your phone**. Booths that charge in rupiah still say **Scan with your banking app**.
+
 ## 1.2.83 (23 December 2026, Mac and Windows)
 
 Every booth:
