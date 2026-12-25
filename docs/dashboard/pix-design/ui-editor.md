@@ -120,7 +120,7 @@ Light needs booth app 1.2.63 or newer for the new look. Older booths keep the pr
 The editor fills the whole window, in dark grey, so the design stands out.
 
 - **Top bar.** The Pixture logo at the top left goes back to the dashboard, and the arrow next to it goes back to your UI projects. If you have unsaved changes, the editor asks first. Then the project name, its screen and where it is used ("Unused" or "N booths"). At the top right: undo and redo, a "Saved" state, **Preview** and **Save**.
-- **Page list.** Down the left side, every page in the order guests see them, each with a small picture: Start, Custom, Payment, Templates, Capture, Adjust, Filter, Sharing. Studio projects add Assign photos and Decor projects add Decor. Adjust is there for Photo and Decor projects; Simple projects have no Custom, Templates or Adjust. Review sits under Capture, and on a Light project Payment's own pages sit under Payment. Click a page to open it. A page the booth skips is crossed out. Hide the list with the button at its top, and bring it back with **Pages** on the canvas.
+- **Page list.** Down the left side, every page in the order guests see them, each with a small picture: Start, Custom, Payment, Templates, Capture, Adjust, Filter, Sharing. Studio projects add Assign photos and Decor projects add Decor. Simple projects have no Custom or Templates. Review sits under Capture, and on a Light project Payment's own pages sit under Payment. Click a page to open it. A page the booth skips is crossed out. Hide the list with the button at its top, and bring it back with **Pages** on the canvas.
 - **View.** At the top right of the canvas: **Snap**, then **Popup** (show one of the booth's popups over the page) with **Style**, and **Print** (the sample print the preview draws: **2x6 strip** or **4x6**). None of these change the design.
 - **Zoom.** At the bottom right of the canvas: **Fit**, zoom out, the zoom level, zoom in and **1:1**.
 - **Canvas.** The screen at booth resolution. Drag a block to move it, drag its corners to resize it.
@@ -234,9 +234,9 @@ When the review moves on by itself, the **Looks good** button can empty as the t
 
 ### Adjust
 
-"Adjust your photos": after the last shot of a Photo or Decor session, the customer sees the strip with all their photos. They drag a photo to move it, pinch to zoom, drag one photo onto another to swap them, and tap **Mirror** to flip every photo. **Next** moves on, and so does the page timer after 60 seconds. Studio sessions skip it (they arrange photos on Assign photos).
+"Adjust your photos" is in every mode: after the last shot, after Assign photos in Studio, and after the portrait is made in AI. The customer sees the print with all their photos. They drag a photo to move it, pinch to zoom, drag one photo onto another to swap them, and tap **Mirror** to flip every photo. **Next** moves on, and so does the page timer after 60 seconds. Studio and AI sessions show it on Pixture Photobooth 1.2.86 or newer; an older booth skips it there.
 
-**Beautify** is a guest button above **Mirror**. It is off by default. When a guest turns it on, the booth smooths and brightens skin on every photo of the session: the print, the soft file and every preview. There is no setting for it in the editor. It is not in Studio, AI or event sessions.
+**Beautify** is a guest button above **Mirror**. It is off by default. When a guest turns it on, the booth smooths and brightens skin on every photo of the session: the print, the soft file and every preview. There is no setting for it in the editor. It is not in event sessions.
 
 <!-- SHOT-NEEDED: booth: Adjust your photos screen with the Beautify button above Mirror -->
 

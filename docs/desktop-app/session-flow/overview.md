@@ -23,7 +23,7 @@ A photo session is the customer's whole journey through the booth, from the Star
 
 6. **Pool Assignment.** Studio sessions only. The customer takes a pool of shots first and then drops their favourites into the template slots. See [Studio Sessions](../studio-sessions.md).
 
-7. **Adjust your photos.** Photo and Decor sessions, when the UI project's Adjust page is on (on by default in new projects). The customer moves, zooms and swaps their photos and taps **Mirror** to flip them all. See [Review and Adjust](./review-and-adjust.md).
+7. **Adjust your photos.** Every mode, when the UI project's Adjust page is on (on by default in new projects). In AI it comes after the portrait is made. Studio and AI need Pixture Photobooth 1.2.86 or newer. The customer moves, zooms and swaps their photos and taps **Mirror** to flip them all. See [Review and Adjust](./review-and-adjust.md).
 
 8. **AI.** Only on accounts with Pix AI (available to beta accounts). The customer picks an AI style for a portrait.
 
@@ -45,7 +45,7 @@ There is no separate "Thank you" screen. Sharing is the last screen.
 | Template Selection | Always on for photo sessions | UI Editor, **Templates** page |
 | Capture and Review | Always on | UI Editor, **Capture** and **Review** pages |
 | Pool Assignment | Studio mode UI project | UI Editor, **Assign photos** page |
-| Adjust your photos | **Enabled in session flow** on the page (Photo and Decor) | UI Editor, **Adjust** page |
+| Adjust your photos | **Enabled in session flow** on the page | UI Editor, **Adjust** page |
 | Filter | **Enabled in session flow** on the page | UI Editor, **Filter** page |
 | Decor | Decor mode UI project | UI Editor, **Decor** page |
 | Sharing | Always on | UI Editor, **Sharing** page |
