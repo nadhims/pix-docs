@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.85 (25 December 2026, Mac and Windows)
+
+Every booth:
+
+- **"Add something extra?" before the payment**: on a booth that sells products, guests can add them after they press **Pay**, or press **Skip**. They pay once for everything. The pickup code shows on the Paid screen and again on the Sharing screen. A booth with no products goes straight to the payment as before. Not for events. See [Before the payment](/docs/dashboard/products#before-the-payment).
+- **Your own words on it**: change the popup's title and buttons in the UI Editor under **Popups**, like every other booth popup. See [Popups](/docs/dashboard/pix-design/ui-editor#popups).
+- **Free booths start without internet**: a booth without a price now starts the session when the internet is down, also after a restart. A booth with a price still asks for payment. See [Payments Offline](/docs/desktop-app/offline-mode#payments-offline).
+
 ## 1.2.84 (24 December 2026, Mac and Windows)
 
 Every booth:

@@ -43,6 +43,7 @@ The booth cleans up on its own when free disk space drops below 1 GB, and warns 
 
 ## Payments Offline
 
+- **Free booths** start the session without internet, also after a restart, when the booth's last known price was free. A booth with a price still asks for payment. Needs 1.2.85.
 - **Vouchers** keep working. Offline voucher codes (6, 7 or 8 characters) are checked on the booth itself, so a code from the online shop or a central cashier redeems without internet.
 - **QR payments** need the gateway, so they need internet. A customer cannot pay by QRIS or Stripe QR while the line is down.
 - **Coin and card readers** attached to the computer talk to the booth locally and keep working; the session is recorded as paid and uploaded when the line returns.

@@ -156,7 +156,7 @@ A Light project with more than one mode uses the popup. Booths older than 1.2.56
 
 #### Popups
 
-The **Popups** panel gives all the booth's popups one style: payment (QR, card, cash, voucher), extra prints, email, consent, staff PIN, pick a mode, timeout, use a pass and bonus session. Open it with **Popups: Edit** under the lock settings. A live preview has a chooser, so you can look at each popup.
+The **Popups** panel gives all the booth's popups one style: payment (QR, card, cash, voucher), add-ons, extra prints, email, consent, staff PIN, pick a mode, timeout, use a pass and bonus session. Open it with **Popups: Edit** under the lock settings. A live preview has a chooser, so you can look at each popup.
 
 - **Colours**: card, text, title, subtitle, accent, price, error, and the background dim with its strength.
 - **Buttons**: for the main button, the fill, text, **Gradient** on or off, corner roundness and height. For the other button, the fill, text and border.
