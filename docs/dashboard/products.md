@@ -81,14 +81,14 @@ The colours of the lock and the payment sheet are in [Microsite](./pix-design/mi
 
 ### Merchandise
 
-Sell physical products such as keychains, envelopes and magnets. Customers buy them after the session, on the booth's Sharing screen or on their share page, and collect them from your staff with a pickup code. Selling on the Sharing screen needs Pixture Photobooth 1.2.82; the share page needs no update.
+Sell physical products such as keychains, envelopes and magnets. Customers buy them on the booth, before the payment or on the Sharing screen, or later on their share page, and collect them from your staff with a pickup code. Selling on the Sharing screen needs Pixture Photobooth 1.2.82, and before the payment 1.2.85; the share page needs no update.
 
 Press **Add product** at the end of the cards:
 
 | Field | What it does |
 |---|---|
 | **Photo** and **Name** | What customers see. The same at every booth |
-| **Sell it on** | **Booth and share page**, **Booth only** (its Sharing screen), **Share page only**, or **Not on sale** to stop selling without removing the product |
+| **Sell it on** | **Booth and share page**, **Booth only** (its Payment and Sharing screens), **Share page only**, or **Not on sale** to stop selling without removing the product |
 | **Low stock alert at** | You get an alert when a booth has this many left. Empty means no low alert |
 | **Price** | Per booth, in the booth's currency. Empty means the booth doesn't sell it |
 | **In stock** | Per booth, how many are on the shelf now, with items waiting for pickup |
@@ -106,8 +106,22 @@ Good to know:
 - The booth needs its own payment gateway. Without one the page says so and customers see no products.
 - Merchandise is for Kiosk sessions. It is not sold for events.
 - Products added before 1.2.82 sell on the share page only, until you set **Sell it on** to **Booth and share page**.
-- The Sharing screen sells while the booth is online, on computer booths. The page tells you when a booth's app is too old for it.
-- Sales show in [Transactions](./transactions.md) with the label **Merchandise**.
+- The booth sells while it is online, on computer booths. The page tells you when a booth's app is too old for it.
+- Sales show in [Transactions](./transactions.md) with the label **Merchandise**. Products paid together with the session are part of that session's row, as **incl. add-ons**.
+
+#### Before the payment
+
+After the customer picks a package and presses **Pay**, the booth asks **Add something extra?** and shows your products with the total.
+
+- **Pay** charges the package and the products together, in one payment.
+- **Skip** charges the package only.
+- **X** goes back to the packages.
+
+The pickup code shows on the Paid screen and again on the Sharing screen. If a product sells out while the customer is choosing, the booth says so and asks again; the amount never changes without them seeing it.
+
+The booth asks only when the customer pays by QR or on its Stripe card reader. With coins, another card machine or a free voucher it goes on as before. There is nothing to switch on: every product that sells on the booth is offered. Needs Pixture Photobooth 1.2.85.
+
+![The Add something extra popup: products with photo and price, the total, Skip and Pay](/img/docs/payment-add-ons.webp)
 
 #### On the booth
 

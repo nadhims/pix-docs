@@ -43,6 +43,10 @@ When the booth has **Print types** priced (see [Print Types](../../dashboard/boo
 
 **AI** keeps its own mode price and never asks. **Events** keep their own price and never show print types. **Extra prints** on the Sharing screen stay one flat price. The extra sessions stepper is hidden while print types are on, because How many? already has the packages.
 
+### Add something extra?
+
+On a booth that sells [merchandise](../../dashboard/products.md#before-the-payment), a popup offers the products after the customer presses **Pay**. **Skip** pays for the package only, **Pay** pays for everything at once, and the Paid screen shows a pickup code for the products. A booth with no products, an event, or a payment with coins or a free voucher doesn't show it. Needs 1.2.85.
+
 ### Codes on Pay with
 
 On app 1.2.63 and later with the Light or Dark designs and the phone app's built-in booth screens, the guest types a code on **Pay with**, before choosing a print.
