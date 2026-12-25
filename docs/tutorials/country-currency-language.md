@@ -1,7 +1,7 @@
 ---
 sidebar_position: 67
 title: Set Your Country, Currency and Language
-description: Set the time zone and currency your account reports in, give a booth in another country its own currency and clock, and choose the language of your dashboard and of the booth screens guests see.
+description: Set the time zone and currency your account reports in, give a booth in another country its own currency and clock, and choose the language of your dashboard, of the booth screens guests see and of the pixture.io website (15 languages).
 tags: [tutorials, settings, currency, timezone, language]
 ---
 
@@ -64,11 +64,17 @@ One setting covers every booth on the account. It changes the prompts the booth 
 
 ![Language with the English and Bahasa Indonesia buttons marked](/img/docs/steps/tutorials-country-currency-language--dashboard-language.webp)
 
-The same switch is in the account menu: click your initials at the top right, then **Language**. The choice is yours only and is kept in this browser, so set it again on another computer or phone.
+The same switch is in the account menu: click your initials at the top right, then **Language**. The choice is yours only and is saved to your account, so it follows you to another computer.
 
-:::info Not every page is translated yet
-Bahasa Indonesia covers the sidebar, the top bar and account menu, the Dashboard home, most of Finance, the login, sign-up and invitation pages and the main pages of the public website. Most other pages, such as Booths, Events, Gallery, Health, Pix Design and most of Settings, still show English. Anything not translated yet shows in English.
+:::info Not every page is in Bahasa Indonesia yet
+The Dashboard home, Booths, Events, Finance and Settings are in Bahasa Indonesia, with the sidebar, the top bar and the account menu. Products, Transactions, Gallery, Health, Vouchers, Marketing Studio and Pix Design still show mostly English.
 :::
+
+### The website in 15 languages {#website-languages}
+
+The website [pixture.io](https://pixture.io) opens in the language of your browser. To change it, click the globe at the top of the page. The homepage, Pricing, Download, sign-up and sign-in pages come in English, Bahasa Indonesia, Bahasa Melayu, Spanish, Portuguese (Brazil), French, German, Italian, Russian, Simplified Chinese, Japanese, Korean, Thai, Hindi and Arabic.
+
+The dashboard is in English and Bahasa Indonesia only. If you picked another language on the website, the dashboard shows in English. The blog, the Terms and the Privacy page are in English or Bahasa Indonesia too. The guest screens on a booth follow the **Booth language** in Step 3.
 
 ## Step 5: Give one booth its own currency and time zone
 
@@ -108,7 +114,7 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 | A booth refuses its own currency and names an event | That booth is on a running or upcoming event, whose prices are in the account currency | Switch after the event |
 | "This booth is in ... but has no ... price yet" | The booth changed currency and has no price in it | Set the booth's prices on **Products** |
 | The booth still shows English prompts | The booth has not synced since you saved | Wait for its next sync, or restart the Pixture Photobooth app |
-| The dashboard went back to English | The language is kept per browser | Pick it again on this browser |
+| The dashboard went back to English | You picked another language on the website, such as Japanese. The dashboard has English and Bahasa Indonesia only | Pick Bahasa Indonesia again in the account menu |
 | No **Save** buttons on Preferences | Your role has no **Manage settings** | Ask the owner |
 
 ## Related

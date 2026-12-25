@@ -68,7 +68,7 @@ The dashboard works on a phone. Keep it open at an event to watch sessions arriv
 On an iPhone or Android phone, the [Pixture Manager app](../iphone-app/overview.md) does the same with booth alerts, a fingerprint or Face ID lock and a layout made for the phone.
 
 :::tip Language
-The dashboard is available in English and Bahasa Indonesia. Switch from the account menu, or under **Settings > Preferences**. The booth's customer-facing language is a separate setting on the same page.
+The dashboard is available in English and Bahasa Indonesia. Switch from the account menu, or under **Settings > Preferences**. The website pixture.io comes in [15 languages](../tutorials/country-currency-language.md#website-languages), from the globe at the top. The booth's customer-facing language is a separate setting on the same page.
 :::
 
 ## Related
