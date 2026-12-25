@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0.5
 title: Coming Soon
-description: Pixture features on the way that are not available yet, including a mobile booth app for iPad, iPhone and tablets coming soon, a print station for Multi-Booth groups, and Pix Station.
+description: Pixture features on the way that are not available yet, including the booth app for iPhone and iPad, a print station for Multi-Booth groups, and Pix Station.
 tags: [roadmap, coming-soon, reference]
 ---
 
@@ -9,11 +9,11 @@ tags: [roadmap, coming-soon, reference]
 
 These features are on the way. **None of them is available yet.** Each one moves to its own guide the day it ships. For everything you can use today, see [Everything Pixture Does](./feature-map.md).
 
-## Mobile App for iPad, iPhone and Tablets
+## Booth App for iPhone and iPad
 
-A mobile booth app for iPad, iPhone and Android tablets is coming soon, with the same dashboard, templates, screen designs and payments.
+Pixture Photobooth for iPhone and iPad is coming soon, with the same dashboard, templates, screen designs and payments.
 
-**Today:** run the booth on a Mac or Windows computer, and manage booths, pricing and galleries from any phone or tablet browser at pixture.io. See [System Requirements](./system-requirements.md).
+**Today:** run the booth on a Mac or Windows computer, or on an Android phone or tablet with [Pixture Photobooth on Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth), and manage booths, pricing and galleries from any phone or tablet browser at pixture.io. See [System Requirements](./system-requirements.md).
 
 ## Print Station for Multi-Booth Groups
 
