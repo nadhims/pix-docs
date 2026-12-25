@@ -15,16 +15,18 @@ tags: [dashboard, pricing, payments, paper, digital files, merchandise, pickup]
 
 Everything you sell has a card with its price, from the lowest to the highest across your booths, and how many booths sell it. Merchandise cards also show how many are left, and a **Low** or **Sold out** label.
 
-Press a card to see its price at every booth.
+Press a card to see its price at every booth. **Single**, **Double** and **Group** also show the sessions and prints each booth gives.
 
-![The Double card open: Same price at every booth with Set all, then one row per booth with its price](/img/docs/products-card.webp)
+![The Double card open: Every booth with Set all, then one row per booth with its sessions, prints and price](/img/docs/products-card.webp)
 
-- **Change a price** in a booth's row and press **Save**. Only the booths you changed are saved.
-- **Same price at every booth**: type one price, press **Set all**, check the rows and **Save**. It shows when your booths use one currency.
+- **Change a price, sessions or prints** in a booth's row and press **Save**. Only the booths you changed are saved.
+- **The same at every booth**: type it in the top row, press **Set all**, check the rows and **Save**. A price for all shows when your booths use one currency.
+- **Sessions**: Double runs 2 to 5 and Group 3 to 10, always more than Double. Single is always 1. A booth needs Pixture Photobooth 1.2.81 or newer to sell a package whose sessions you changed.
+- **Prints** can't be fewer than the sessions, and go up to 20. Empty means your printer's default.
 - **Leave a price empty** and that booth doesn't sell it. **Single** always has a price.
 - **Free** means payment is off on that booth, or it has no price yet. Press the booth's name to change that.
 
-Package names, session counts, prints, tax and fees stay as each booth has them. A small line under the booth's name tells you when its package has its own name or session count.
+Package names, tax and fees stay as each booth has them. A small line under the booth's name tells you when its package has its own name.
 
 ### One Booth's Prices
 
