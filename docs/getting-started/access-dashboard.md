@@ -32,7 +32,7 @@ If your account has events, the bottom of the sidebar has a switcher between **P
 | **Events** | Dated setups such as weddings and expos, each with its own booths, pricing, template pack and public album |
 | **Booths** | One entry per booth. Open a booth for its Templates, Filters, UI Project, Pricing, Activity Log, Device and Settings tabs |
 | **Transactions** | Every paid photo session, with search, booth and date filters, an Excel export and a sync with your payment gateway |
-| **Vouchers** | Free, percentage or fixed-amount codes, single or in batches, plus the **Online shop link** |
+| **Vouchers** | Session tickets and staff passes, one code or a batch, and the link to your online shop |
 | **Marketing Studio** | Pix Pro only: consent photos, audience, Promo, Frame Lab, campaigns and performance |
 | **Gallery** | Browse, download and delete the photos your booths produced |
 | **Health** | Live booth status, what each booth reports now, today's sessions, last seen, 60 days of history per booth, and incidents to download |

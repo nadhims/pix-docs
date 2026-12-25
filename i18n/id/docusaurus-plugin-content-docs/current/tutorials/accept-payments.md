@@ -113,9 +113,9 @@ Satu desain layar bisa dipakai beberapa booth. **Enabled in session flow** yang 
 
 ## Langkah 8: Tes Tanpa Keluar Uang {#step-8-test-without-spending-money}
 
-1. Buka **Vouchers**, klik **+ Create**, lalu **Single Voucher**. Isi **Voucher Code**, atur **What is it?** ke **Staff pass** (sesi gratis yang bukan penjualan), lalu klik **Create Voucher**.
+1. Buka **Vouchers**, klik **+ Create**, lalu **One code**. Isi **Code**, pilih **Staff pass** (sesi gratis yang bukan penjualan) di **What is it?**, lalu klik **Create code**.
 
-   ![Jendela Create voucher dengan Voucher Code, What is it? (Sold session atau Staff pass), Max Redemptions, Booth Restriction dan Expiration Date](/img/docs/steps/tutorials-accept-payments--vouchers-create-single.webp)
+   ![Jendela New code dengan Code, What is it? (Session ticket atau Staff pass), Times it works, Works at dan Works until](/img/docs/steps/tutorials-accept-payments--vouchers-create-single.webp)
 
 2. Di layar Payment booth, tap tombol voucher (**Use Voucher** di desain default) dan ketik kodenya. Sesi lanjut seperti sesi berbayar, tanpa tagihan.
 

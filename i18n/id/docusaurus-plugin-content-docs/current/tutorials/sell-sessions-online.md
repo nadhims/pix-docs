@@ -38,9 +38,9 @@ Jualan tunai di kasir? Pakai satu batch tiket sesi: lihat [Jual dan Bagikan Vouc
 
    ![Tab Payment booth dengan kartu Sell online, link-nya, Copy link, Open page dan QR](/img/docs/booth-payment-tab.webp)
 
-2. Untuk satu link ke semua booth kamu, buka **Vouchers** dan klik **Online shop link**. Link-nya tersalin; tombolnya bertuliskan **Copied!**.
+2. Untuk satu link ke semua booth kamu, buka **Vouchers**, klik **Share links**, lalu **Copy** di sebelah **Online shop**. Tombolnya bertuliskan **Copied!**.
 
-   ![Halaman Vouchers setelah klik Online shop link: tombolnya bertuliskan Copied!](/img/docs/steps/tutorials-sell-sessions-online--vouchers-online-shop-link.webp)
+   ![Menu Share links di Vouchers dengan Copy di sebelah Online shop ditandai](/img/docs/steps/tutorials-sell-sessions-online--vouchers-online-shop-link.webp)
 
 ## Langkah 2: Cek Harga yang Akan Tampil di Toko {#step-2-check-the-prices-the-shop-will-show}
 

@@ -25,7 +25,7 @@ A booth that opens every day runs on **Pix Pro**, monthly or yearly, on its comp
 2. On **Products**, edit the booth: switch **Payment on this booth** on, set the **Single** price, and add **Double** or **Group** packages if you want the upsell. Turn on **Extra prints** so customers can buy more prints on the Sharing screen. See [Accept Payments at the Booth](../tutorials/accept-payments.md).
 3. Set **Time to pay** on the booth's **Payment** tab so an abandoned payment returns the booth to the Start screen.
 4. For customers who would rather pay with a card or cash, add a Stripe Terminal card reader, a coin or note acceptor, or a Nayax reader. See [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md).
-5. Keep **Voucher** on the Payment screen and share the **Online shop link** from **Vouchers**, so a customer whose wallet fails can buy a session on their phone and type the code. See [Sell Sessions Online](../tutorials/sell-sessions-online.md).
+5. Keep **Voucher** on the Payment screen and share your online shop link (**Vouchers > Share links**), so a customer whose wallet fails can buy a session on their phone and type the code. See [Sell Sessions Online](../tutorials/sell-sessions-online.md).
 
 ### 3. Lock the booth
 

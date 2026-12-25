@@ -105,7 +105,7 @@ Kalau popup nampilin "All N computers are in use" atau "Pix Starter runs on one 
 3. Scan kode QR pakai HP kamu dan cek hasil cetaknya keluar.
 
 :::tip Tes dengan pembayaran nyala
-Kalau **Payment on this booth** nyala, matiin dulu untuk tes, atau bikin voucher di **Vouchers > + Create > Single Voucher** dengan **What is it?** diisi **Staff pass**, terus masukkan kodenya di layar Payment.
+Kalau **Payment on this booth** nyala, matiin dulu untuk tes, atau bikin voucher di **Vouchers > + Create > One code** dengan **What is it?** diisi **Staff pass**, terus masukkan kodenya di layar Payment.
 :::
 
 ## Cek Hasilnya {#check-it-worked}

@@ -47,7 +47,7 @@ Each photo leaves the album 60 days after it was taken, when its files are delet
 
 What the customer sees: the booth's packages (Single, Double, Group, additional sessions) at the booth's prices from Products, paid on their phone. They receive a 7-character code that the booth redeems even when it is offline.
 
-Where it comes from: the **Sell online** button on any row of the **Booths** list (link and a QR PNG), the **Sell online** card on the booth's **Payment** tab, or **Online shop link** on the **Vouchers** page. Needs Pixture Photobooth 1.1.101 or newer on the booth.
+Where it comes from: the **Sell online** button on any row of the **Booths** list (link and a QR PNG), the **Sell online** card on the booth's **Payment** tab, or **Share links > Online shop** on the **Vouchers** page. Needs Pixture Photobooth 1.1.101 or newer on the booth.
 
 ## Frame Lab guest upload page
 

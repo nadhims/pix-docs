@@ -18,7 +18,7 @@ Use an **Event Pass** on the booth PC for each event day, or Pix Pro if you go o
 ### 2. Take payment at the stall
 
 - Connect a gateway for QR payments, the same as for a fixed booth. See [Create a Payment Gateway](../tutorials/create-a-payment-gateway.md).
-- Put the **Online shop link** on a sign at the stall: customers buy a session on their phone and get a code the booth accepts even when the venue Wi-Fi is down. See [Sell Sessions Online](../tutorials/sell-sessions-online.md).
+- Put your online shop link (**Vouchers > Share links**) on a sign at the stall: customers buy a session on their phone and get a code the booth accepts even when the venue Wi-Fi is down. See [Sell Sessions Online](../tutorials/sell-sessions-online.md).
 - For cash, take it yourself and hand over codes from a voucher batch generated before you leave, with the event date as the **Expiration Date**. See [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md#setup-d-cash-at-the-counter-as-voucher-codes).
 
 ### 3. Plan for weak internet
