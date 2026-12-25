@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Design a Print Template
-description: Prepare a PNG at print size with clean photo boxes, turn it into a template in Pix Design, make the boxes see-through with Remove BG in one click, check the photo slots and assign the template to your booths.
+description: Prepare a PNG at print size with clean photo boxes, turn it into a template in Pix Design, make the boxes see-through with Remove BG in one click, check, tilt and copy the photo slots and assign the template to your booths.
 tags: [tutorials, pix-design, templates, print]
 ---
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Set Prices, Packages and Extra Prints
-description: On Products, set what a session costs at one booth, sell Double and Group packages and extra sessions, charge for extra prints, price each mode, and add tax and fees, with the preview showing what customers will see.
+description: On Products, set what a session costs at one booth, sell Double and Group packages and extra sessions, charge for extra prints, sell 2 prints of one session at a set price, price each mode, and add tax and fees, with the preview showing what customers will see.
 tags: [tutorials, payments, pricing, packages, tax]
 ---
 

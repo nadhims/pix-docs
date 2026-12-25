@@ -17,7 +17,7 @@ The hub is a set of cards. Each opens one editor.
 
 **Brand.** Your logo, colours and fonts for events, microsites and UI projects. Set them once and they become the default look everywhere else. See [Brand](./brand.md).
 
-**Template Editor.** Design photo layouts with backgrounds, frames, and overlay elements. You upload a PNG with transparent windows, the editor turns the windows into photo slots, and the booth composites the customer's photos into it for printing and sharing. See [Template Editor](./creating-templates.md).
+**Template Editor.** Design photo layouts with backgrounds, frames, and overlay elements. You upload a PNG with transparent windows, the editor turns the windows into photo slots, and the booth composites the customer's photos into it for printing and sharing. A photo slot can be tilted to any angle in the editor; the whole template is turned in your own design tool. See [Template Editor](./creating-templates.md).
 
 **UI Editor.** Customize the booth UI/UX including buttons, backgrounds, and screen layouts for each page. A UI project holds every booth screen, from the Start Screen to Sharing, together with the session settings that go with them: what starts a session, how long it lasts, how the Payment screen behaves. See [UI Editor](./ui-editor.md).
 
