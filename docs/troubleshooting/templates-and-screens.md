@@ -80,7 +80,7 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Fix:**
 1. Update the app to 1.2.83 or newer. The live view then shows the whole picture, with bars at the sides.
-2. On an older version, open the UI project, select **Live View** on the Capture page and pick a **Camera Frame** ratio of 2:3 or 9:16.
+2. On an older version, open the UI project, select **Live View** on the Capture page and set **Camera** to **Whole picture**.
 
 **Still stuck:** Send support the camera model, the app version and a photo of the screen.
 
@@ -90,7 +90,7 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Also described as:** "kenapa hasilnya jadi terbalik", "foto kebalik", "prints are mirrored".
 
-**Check first:** **Camera Settings > MIRROR LIVE VIEW**. It is the same switch as **Pix Design > UI Editor > Capture > Live View > Mirror live view**, and it is on by default.
+**Check first:** **Camera Settings > MIRROR LIVE VIEW**. It is the same switch as **Pix Design > UI Editor > Capture > Live View > Mirror**, and it is on by default.
 
 **Fix:**
 1. With **Mirror live view** on, customers see themselves like a mirror and the saved photo is mirrored the same way, like a selfie. Turn it off for photos that read the right way round, as the camera sees them.
