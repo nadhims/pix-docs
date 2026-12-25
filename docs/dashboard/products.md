@@ -17,13 +17,13 @@ Everything you sell has a card with its price, from the lowest to the highest ac
 
 Press a card to see its price at every booth. **Single**, **Double** and **Group** also show the sessions and prints each booth gives.
 
-![The Double card open, renamed Couple: Name at every booth, Every booth with Set all, then one row per booth with its sessions, prints and price](/img/docs/products-card.webp)
+![The Double card open, renamed Couple: the pencil next to its name, Every booth with Set all, then one row per booth with its sessions, prints and price](/img/docs/products-card.webp)
 
 - **Change a price, sessions or prints** in a booth's row and press **Save**. Only the booths you changed are saved.
 - **The same at every booth**: type it in the top row, press **Set all**, check the rows and **Save**. A price for all shows when your booths use one currency.
 - **Sessions**: Double runs 2 to 5 and Group 3 to 10, always more than Double. Single is always 1. A booth needs Pixture Photobooth 1.2.81 or newer to sell a package whose sessions you changed.
 - **Prints** can't be fewer than the sessions, and go up to 20. Empty means your printer's default.
-- **Name at every booth** renames Single, Double or Group at every booth that sells it, up to 20 characters. Empty means your design's own words. To give one booth its own name, pick that booth in the **Booth** menu.
+- **The pencil** next to the title renames Single, Double or Group at every booth that sells it, up to 20 characters. Press **Save** to keep the new name. Empty means your design's own words. To give one booth its own name, pick that booth in the **Booth** menu.
 - **Leave a price empty** and that booth doesn't sell it. **Single** always has a price.
 - **Free** means payment is off on that booth, or it has no price yet. Press the booth's name to change that.
 
