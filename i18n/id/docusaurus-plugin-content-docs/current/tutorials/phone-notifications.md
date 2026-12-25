@@ -1,7 +1,7 @@
 ---
 sidebar_position: 67
 title: Atur Notifikasi yang Pas di HP
-description: "Notifikasi Pixture Manager: notifikasi apa saja yang ada dan siapa yang dapat, cara owner atur notifikasi dan wilayah per role, switch, booth, Pause dan tombol tes milik tiap orang, tombol di notifikasi, ringkasan pagi, ringkasan penjualan, tips dan milestone, dan apa yang dicek kalau notifikasi gak masuk."
+description: "Notifikasi Pixture Manager: notifikasi apa saja yang ada dan siapa yang dapat, cara owner atur notifikasi dan wilayah per role, switch, booth, Pause dan tombol tes milik tiap orang, tombol di notifikasi, ringkasan pagi, ringkasan penjualan, tips dan milestone, event live di layar kunci, dan apa yang dicek kalau notifikasi gak masuk."
 tags: [tutorials, notifications, alerts, push, phone, iphone, android, roles, regions, summaries]
 ---
 
@@ -177,11 +177,55 @@ Ringkasan pakai angka yang sama dengan Dashboard kamu dan cuma ngitung booth kam
 
 **Masih offline dan kertas masih habis.** Kalau booth masih offline atau kertasnya masih habis setelah satu jam jam bukanya, dan belum ada orang di tim yang baca notifikasi pertamanya, notifikasinya dikirim sekali lagi: "Wynwood Mall masih offline. Tidak ada sinyal lebih dari satu jam." Di luar jam buka, notifikasinya nunggu.
 
+**Jam buka bikin jam tutup tetap sepi.** Notifikasi offline gak dikirim di luar jam buka booth, tapi cuma kalau booth itu ikut jam buka (**Health > Opening hours**, di HP atau di website). Booth tanpa jam buka dianggap buka seharian. Lihat [Kasih jam buka ke booth kamu](./booth-health-alerts.md#step-3-give-your-booths-opening-hours).
+
+## Langkah 9: Pantau event dari layar kunci {#step-9-follow-an-event-on-your-lock-screen}
+
+Selama event jalan, layar kunci HP kamu nampilin event itu secara live: jam event, jumlah sesi dan cetak hari ini, level kertas paling rendah di antara booth-nya, dan satu baris kondisi. Uang gak pernah ditampilkan.
+
+Butuh Pixture Manager 1.0.6 atau lebih baru di iPhone, atau 1.0.3 atau lebih baru di Android. Gak ada yang perlu dinyalakan: semua orang yang role-nya punya **View events** dapat semua event akun yang sedang jalan, di semua HP tempat mereka login.
+
+Tampilan live ikut bahasa HP. Contoh di bawah pakai bahasa Indonesia.
+
+![Contoh layar kunci iPhone yang digambar aplikasinya: Rina & Dimas Wedding, 18:00 - 23:00, 148 Sesi, 212 Cetak, 8% Kertas, 1 masalah · Kemang Mall kertas 8%, dengan Foto, Event dan Kondisi](/img/docs/steps/tutorials-phone-notifications--live-iphone-id.webp)
+
+- **Jam** di atas: "18:00 - 23:00". Sebelum mulai: "Mulai 18:00". Di event beberapa hari: "Hari 2 dari 3 · 10:00 - 22:00", dengan angka hari itu. Setelah selesai: "Selesai 23:08".
+- **Baris kondisi** punya ikon dan warnanya sendiri: "Semua aman · 3 dari 3 online" hijau, "1 peringatan · Hall B kertas 18%" kuning, "1 masalah · Kemang Mall kertas 8%" merah. Angka Kertas juga ikut jadi kuning atau merah.
+- **Tombol:** **Foto** buka album event, **Event** buka halaman event, dan **Kondisi** buka halaman Health, atau halaman kondisi booth itu kalau cuma satu booth yang perlu dicek. **Kondisi** cuma muncul kalau role kamu bisa lihat Health. Setelah event selesai, tinggal **Foto** dan **Event**. Tiap tombol buka aplikasinya setelah HP dibuka kuncinya.
+
+**Telat.** Cuma untuk event yang punya tanggal dan jam mulai:
+
+- Setelah jam mulai ditambah toleransi telat kamu (**Count as late after** di [Health > Opening hours](./booth-health-alerts.md#step-3-give-your-booths-opening-hours), 15 menit kalau belum diubah), booth yang belum nyala tampil merah: "Kemang Mall telat 17 mnt". Kalau belum ada booth yang nyala sama sekali, seluruh event tampil **Telat**.
+- Booth yang nyalanya telat tampil kuning selama 30 menit: "Kemang Mall telat buka 19 mnt".
+- Tiap booth yang telat juga ngirim satu notifikasi berbunyi, sekali per hari event, di grup Booth health: "Kemang Mall belum buka. Rina & Dimas Wedding mulai 18:00, tapi booth belum online."
+
+![Contoh layar kunci iPhone yang digambar aplikasinya untuk event yang telat: Telat, 18:00 - 23:00, 0 Sesi, 0 Cetak, Telat 17 mnt · 0 dari 3 online](/img/docs/steps/tutorials-phone-notifications--live-late-iphone-id.webp)
+
+**Kapan jalannya:**
+
+- **Mulai** waktu booth pertama di event itu online, atau di jam mulai event, mana yang duluan.
+- **Selesai** waktu event selesai, atau setelah semua booth offline 30 menit (kecuali event-nya lagi telat). Angka terakhirnya tetap tampil sekitar 1 jam.
+- Gak pernah bunyi, dan **Pause** gak menghentikannya. Masalah yang beneran tetap datang sebagai notifikasi sendiri.
+
+**Di iPhone** tampil di layar kunci dan di Dynamic Island. Tekan dan tahan Dynamic Island untuk lihat angka, baris kondisi dan tombolnya. Paling banyak 5 event tampil bersamaan, yang mulainya paling awal duluan. Hari yang panjang tetap jalan terus melewati batas 8 jam dari Apple.
+
+**Di Android** tampil sebagai notifikasi di atas layar kunci, dengan **Foto**, **Event** dan **Kondisi**. Di Android 16 ada chip di status bar yang nampilin jumlah sesi, atau masalahnya ("Telat 17 mnt"). Android yang lebih lama nampilin notifikasi yang sama tanpa chip. Kalau digeser untuk ditutup, notifikasinya gak muncul lagi di HP itu selama sisa hari itu.
+
+![Event live di layar kunci Android dalam bahasa Inggris: Live · 18:00 - 23:00, 148 sessions, 212 prints, Paper 63%, All good · 3 of 3 online, dengan Photos, Event dan Health](/img/docs/steps/tutorials-phone-notifications--live-android.webp)
+
+**Untuk mematikannya**, pakai pengaturan HP. Aplikasinya gak punya switch untuk ini.
+
+- iPhone: **Settings > Pixture Manager > Live Activities**.
+- Android: notifikasi **Event live** dari Pixture Manager.
+
+Kalau HP-nya memblokir, halaman event nampilin "Lock screen: off in phone settings · Open settings" di iPhone, atau "Layar kunci: mati di pengaturan HP · Buka pengaturan" di Android berbahasa Indonesia. Tap **Open settings** (**Buka pengaturan**) untuk mengizinkannya lagi.
+
 ## Cek Hasilnya {#check-it-worked}
 
 - **Send a test notification** bilang "Sent to 1 phone." dan contoh notifikasi muncul untuk tiap grup yang nyala.
 - Minta teman satu tim dengan role wilayah lihat baris **Booths** mereka: isinya cuma wilayah mereka.
 - Tutup aplikasi Pixture Photobooth di booth uji coba saat jam bukanya. Dalam sekitar 12 menit HP kamu dapat notifikasi "🔴 ... offline" dengan **Mute 1 hour** dan **Mark as read**.
+- Di hari event, kunci HP kamu. Begitu ada booth event itu yang online, event-nya tampil dengan jam, angka dan baris kondisinya.
 
 ## Tips {#tips}
 
@@ -200,11 +244,15 @@ Ringkasan pakai angka yang sama dengan Dashboard kamu dan cuma ngitung booth kam
 | Teman satu tim dapat notifikasi soal booth yang bukan miliknya | Role-nya mencakup **All booths** | Batasi role-nya ke wilayah atau booth (Langkah 1) |
 | Gak ada notifikasi tiap penjualan | **Every sale** mati dari awal untuk role tanpa **Manage finance** | Nyalakan **Every sale** di **Sales** |
 | Notifikasi penjualan kebanyakan | **Every sale** nyala | Matiin dan pakai **Daily summary** |
-| Gak ada notifikasi offline di malam hari | Booth tutup sesuai jam bukanya | Memang begitu. Ubah jam buka di Health kalau booth-nya harusnya buka |
+| Gak ada notifikasi offline di malam hari | Booth-nya ikut jam buka dan sekarang lagi tutup (Langkah 8) | Memang begitu. Ubah jamnya di **Health > Opening hours** kalau booth-nya harusnya buka |
 | Gak ada ringkasan pagi | Booth kamu gak punya jam buka hari ini, atau **Morning brief** mati | Kasih jam buka ke booth-nya |
 | Notifikasi pakai bahasa yang salah | Notifikasi ikut bahasa HP waktu Pixture Manager terakhir dibuka. Aplikasi versi lama selalu dapat bahasa Inggris | Update Pixture Manager, atur bahasa HP, terus buka aplikasinya lagi (atau tap **Send a test notification**) |
 | Gak ada gambar atau tombol di notifikasi | Gambar dan tombol cuma muncul kalau notifikasinya dibuka lebar. Aplikasi versi lama gak punya keduanya | Tekan dan tahan (iPhone) atau buka lebar (Android). Update Pixture Manager |
 | Tombol bilang "Did not work" | Gak ada internet, atau role kamu gak boleh melakukannya di booth itu | Buka aplikasinya dan kerjakan dari situ |
+| Event live gak tampil di layar kunci | Pixture Manager lebih lama dari 1.0.6 (iPhone) atau 1.0.3 (Android), atau role kamu gak punya **View events** | Update Pixture Manager. Minta **View events** ke owner |
+| Halaman event bilang "Lock screen: off in phone settings" (Android: "Layar kunci: mati di pengaturan HP") | HP-nya memblokir | Tap **Open settings** (**Buka pengaturan**). Di iPhone, izinkan **Live Activities**. Di Android, izinkan notifikasi aplikasinya, termasuk **Event live** |
+| iPhone cuma nampilin sebagian event yang jalan | iPhone nampilin paling banyak 5 sekaligus, yang mulainya paling awal duluan | Buka event lainnya di aplikasi |
+| Booth gak pernah tampil telat | Event-nya gak punya tanggal atau jam mulai | Kasih tanggal dan jam mulai ke event-nya |
 
 ## Terkait {#related}
 
