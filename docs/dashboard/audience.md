@@ -18,9 +18,9 @@ Open **Marketing Studio > Audience**.
 Only when a booth asks for their contact:
 
 - **Pay 1 get 1**: on the booth's **Payment** tab, set **Ask for contact after Pay 1 get 1** to **Email**, **Phone** or **Email + phone**. It is off by default (**Don't ask**). Guests who claim the free session and leave their contact appear here. You need a [Pay 1 get 1 promo](./marketing-studio.md#promo) that is running.
-- **A campaign** with **Lead capture** asks too. See [Campaigns](./campaigns.md).
+- **A campaign** with **Lead capture** asks too. With an offer other than Pay 1 get 1, or none, it asks on the Sharing screen and guests can skip it. See [Campaigns](./campaigns.md).
 
-Booths start asking after the booth app is opened again.
+For Pay 1 get 1, booths start asking after the booth app is opened again.
 
 ## Find a Guest
 
