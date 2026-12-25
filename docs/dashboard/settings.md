@@ -21,7 +21,7 @@ The **Organization** card: the name with **Save**, the logo (**Upload Logo** or 
 
 | Setting | What it does |
 |---|---|
-| **Language** | English or Bahasa Indonesia for the dashboard and website, for you only, in this browser |
+| **Language** | English or Bahasa Indonesia for the dashboard, for you only, saved to your account. The website has [15 languages](../tutorials/country-currency-language.md#website-languages) |
 | **Booth language** | The language of the customer-facing prompts on every booth, such as the consent question. One setting for the whole organization |
 | **Timezone** | Any timezone. Reports, daily limits and event dates follow it |
 | **Default currency** | Any currency. Booths inherit it unless they set their own |

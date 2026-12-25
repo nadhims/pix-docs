@@ -64,11 +64,17 @@ Satu setelan ini berlaku untuk semua booth di akun. Yang berubah adalah tulisan 
 
 ![Language dengan tombol English dan Bahasa Indonesia ditandai](/img/docs/steps/tutorials-country-currency-language--dashboard-language.webp)
 
-Tombol yang sama ada di menu akun: klik inisial kamu di kanan atas, terus **Language**. Pilihannya cuma berlaku untuk kamu dan disimpan di browser ini, jadi atur lagi di komputer atau HP lain.
+Tombol yang sama ada di menu akun: klik inisial kamu di kanan atas, terus **Language**. Pilihannya cuma berlaku untuk kamu dan disimpan di akun kamu, jadi tetap sama waktu kamu pindah komputer.
 
-:::info Belum semua halaman diterjemahkan
-Bahasa Indonesia mencakup sidebar, bar atas dan menu akun, halaman utama Dashboard, sebagian besar Finance, halaman login, daftar dan undangan, serta halaman utama website publik. Kebanyakan halaman lain, seperti Booths, Events, Gallery, Health, Pix Design dan sebagian besar Settings, masih berbahasa Inggris. Yang belum diterjemahkan tampil dalam bahasa Inggris.
+:::info Belum semua halaman berbahasa Indonesia
+Halaman utama Dashboard, Booths, Events, Finance dan Settings sudah berbahasa Indonesia, bareng sidebar, bar atas dan menu akun. Products, Transactions, Gallery, Health, Vouchers, Marketing Studio dan Pix Design sebagian besar masih bahasa Inggris.
 :::
+
+### Website dalam 15 bahasa {#website-languages}
+
+Website [pixture.io](https://pixture.io) terbuka dalam bahasa browser kamu. Mau ganti? Klik ikon globe di atas halaman. Halaman utama, harga, download, daftar dan login tersedia dalam 15 bahasa, termasuk Bahasa Melayu, Inggris, Jepang, Korea, Thailand dan Arab.
+
+Dashboard hanya dalam bahasa Inggris dan Bahasa Indonesia. Kalau kamu pilih bahasa lain di website, dashboard tampil dalam bahasa Inggris. Tampilan tamu di booth ikut **Booth language** di Langkah 3.
 
 ## Langkah 5: Kasih satu booth mata uang dan zona waktu sendiri {#step-5-give-one-booth-its-own-currency-and-time-zone}
 
@@ -108,7 +114,7 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 | Booth menolak mata uang sendiri dan nyebut nama event | Booth itu ada di event yang lagi jalan atau akan datang, yang harganya dalam mata uang akun | Ganti setelah event selesai |
 | "This booth is in ... but has no ... price yet" | Booth ganti mata uang dan belum punya harga dalam mata uang itu | Pasang harga booth itu di **Products** |
 | Booth masih nampilin tulisan bahasa Inggris | Booth belum sync sejak kamu simpan | Tunggu sync berikutnya, atau restart aplikasi Pixture Photobooth |
-| Dashboard balik ke bahasa Inggris | Bahasa disimpan per browser | Pilih lagi di browser ini |
+| Dashboard balik ke bahasa Inggris | Kamu pilih bahasa lain di website, misalnya bahasa Jepang. Dashboard cuma ada dalam bahasa Inggris dan Bahasa Indonesia | Pilih Bahasa Indonesia lagi di menu akun |
 | Gak ada tombol **Save** di Preferences | Role kamu gak punya **Manage settings** | Minta tolong pemilik akun |
 
 ## Terkait {#related}
