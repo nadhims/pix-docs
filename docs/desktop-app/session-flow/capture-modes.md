@@ -15,7 +15,7 @@ When a shot is triggered, the booth counts down on the live view and fires the c
 
 ## What Triggers a Shot
 
-The **Camera trigger** dropdown on the Capture page (also on the Live View block panel) decides how the first shot starts:
+The **Starts with** dropdown under **Camera trigger** on the Capture page (also on the Live View block panel) decides how the first shot starts:
 
 - **Tap**: the customer taps the screen. The default for a photobooth.
 - **Shutter button**: an on-screen shutter button in your design.
@@ -51,11 +51,13 @@ One session makes up to four outputs. Which ones are made is set per booth under
 
 The number of shots is the template's slot count, minus any slot set to **Copy of** another slot: a 2-up strip with 6 slots and 3 copies takes 3 shots. The chosen filter is applied to the composite, the GIF and the live photo alike, and any per-photo adjust (zoom, pan, mirror) carries into all of them, so every output matches the print.
 
-## Camera Frame Ratio
+## Fill the Box or Whole Picture {#camera-frame-ratio}
 
-The **Live View** and **Review Photo** blocks have a **Camera Frame** ratio option (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1). Pick the ratio that matches your camera and the block fits the whole camera frame inside itself without cropping. Leave it unset and the block fills itself edge to edge with a 16:9 centre crop, as older designs did.
+The **Live View** block's **Camera** setting decides how the camera fits. **Fill the box** fills the block edge to edge and crops what does not fit. **Whole picture** shows everything the camera sees, with bars when the shapes differ.
 
-A camera mounted on its side (**CAMERA ROTATION** 90 or 270) does not need a ratio from Pixture Photobooth 1.2.83. A wide Live View shows its whole picture with bars at the sides, black on Dark and Classic designs and the page's own colour on Light. A tall Live View fills itself. Older versions zoom in and cut the top and bottom of the picture on screen; the photos and prints are complete.
+The **Review Photo** block has a **Camera Frame** ratio instead (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1). Pick the one that matches your camera to show the shot without cropping.
+
+A camera mounted on its side (**CAMERA ROTATION** 90 or 270) does not need **Whole picture** from Pixture Photobooth 1.2.83. A wide Live View shows its whole picture with bars at the sides, black on Dark and Classic designs and the page's own colour on Light. A tall Live View fills itself. Older versions zoom in and cut the top and bottom of the picture on screen; the photos and prints are complete.
 
 ## Recorded Motion
 

@@ -47,7 +47,7 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 1. Open the **Capture** page.
 2. In the right rail, under **Studio session**, set **Session length** in seconds. 0 means no time limit.
 3. Set **Max photos**. 0 means no limit, and 40 is the most a session can hold.
-4. Under **Camera trigger**, pick the **Trigger**: **Tap to start** (customers tap the live view), **Shutter button** (an on-screen button) or **Camera shutter** (the camera's own shutter button takes the photo, with no countdown; this needs a Canon camera).
+4. Under **Camera trigger**, pick what each shot **Starts with**: **Tap to start** (customers tap the live view), **Shutter button** (an on-screen button) or **Camera shutter** (the camera's own shutter button takes the photo, with no countdown; this needs a Canon camera).
 
 ![UI Editor Capture tab with Session length, Max photos and the camera Trigger marked](/img/docs/steps/tutorials-studio-mode--ui-editor-studio-session.webp)
 
