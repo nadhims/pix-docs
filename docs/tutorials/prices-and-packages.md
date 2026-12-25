@@ -85,6 +85,18 @@ After the photos, the Sharing screen shows an **Extra prints** button. The custo
 
 You can also sell the digital files, such as the live photo or the single photos, on the customer's share page. See [Digital Files](../dashboard/products.md#digital-files).
 
+### Two prints of one session at a set price {#two-prints-of-one-session}
+
+**Double** is two photo sessions, not two prints of one session. To sell, for example, one session for £8 and a second print of the same photos for £15 in total:
+
+1. Leave **Single** at £8.
+2. Switch on **Extra prints** and set it to £7, the difference.
+3. Switch **Double** off if you do not sell two sessions.
+
+The customer pays £8, takes the photos, then buys the second print for £7 on the Sharing screen. To let customers choose the number of copies before they pay, use **Extra copies** in [Print types](#step-3b-price-each-print-type-optional), which shows when the booth's templates make two or more kinds of print.
+
+If every session should come with two prints, set **Prints** on **Single** to 2 and price it for both. Prints are sheets of paper.
+
 ## Step 5: Set How Long Customers Have to Pay
 
 1. Open the booth's **Payment** tab: **Booths**, **Configure** on the booth, then **Payment**.

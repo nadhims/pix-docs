@@ -117,9 +117,10 @@ Panel samping nampilin **Photo Slots (n)**, diberi nomor sesuai urutan foto diam
 1. Hitung slotnya, cocokkan dengan desain kamu. Kalau ada yang kurang, klik **+ Add slot manually** dan gambar slotnya. Slot yang digambar di atas artwork dapat **Cut out artwork**, yang menghapus persegi itu dari desain waktu kamu simpan.
 2. Untuk merapikan slot, tarik kotak di sekelilingnya (atau tekan Cmd+A di Mac, Ctrl+A di Windows) terus pindahkan atau ubah ukurannya bareng-bareng. Slot nempel ke tengah kanvas dan ke satu sama lain.
 3. Mau foto yang sama dua kali di satu strip? Pilih satu slot dan atur **Copy of** ke slot yang mau diulang. Pelanggan jadi ngambil foto lebih sedikit dari jumlah slotnya.
-4. Untuk mencetak QR code yang mengarah ke soft file pelanggan, klik **+ Add QR code** dan taruh di tempatnya.
-5. Klik **Preview** untuk lihat layout-nya dengan foto contoh.
-6. Perlu ubah desain? Perbaiki di aplikasi desain kamu, terus klik **Re-upload**. Project-nya tetap pakai nama dan setelannya, dan slotnya dicari ulang.
+4. Mau fotonya miring? Klik slotnya, lalu geser slider 0° sampai 359° di bawahnya. Kalau jendela fotonya bagian dari desain, miringkan juga di aplikasi desain kamu dan bikin transparan, karena **Cut out artwork** selalu memotong kotak lurus. Mau memutar seluruh template, misalnya dari tegak jadi mendatar? Putar desainnya di aplikasi desain kamu, export PNG-nya, lalu bikin **New Project**.
+5. Untuk mencetak QR code yang mengarah ke soft file pelanggan, klik **+ Add QR code** dan taruh di tempatnya.
+6. Klik **Preview** untuk lihat layout-nya dengan foto contoh.
+7. Perlu ubah desain? Perbaiki di aplikasi desain kamu, terus klik **Re-upload**. Project-nya tetap pakai nama dan setelannya, dan slotnya dicari ulang.
 
 ## Langkah 5: Simpan, kasih nama dan pasang {#step-5-save-name-and-assign}
 

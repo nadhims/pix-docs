@@ -85,6 +85,8 @@ Contact support from the dashboard's **Help** chat, or on WhatsApp at +62 851-21
 
 US dollars internationally, rupiah in Indonesia. The currency follows your location at checkout. Rupiah prices are set in rupiah, not converted, so they do not move with the exchange rate.
 
+Outside Indonesia, the website and the dashboard's buy popup can show the price in your own currency, such as pounds or ringgit, so you can judge it at a glance. That amount follows the exchange rate. The price itself is in US dollars: $39.99 per month, $299.99 per year or $5 for an Event Pass.
+
 ## How does the free trial work?
 
 Once per account: 3 days of Pix Pro on one computer, no card. It does not start by itself. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (on an event computer, **Start free 3-day trial** at **Start Booth**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.

@@ -104,6 +104,14 @@ Select one slot to see its extra rows in the side panel:
 - **Copy of** makes the slot repeat another slot's photo, so the customer takes fewer photos than the template has slots, for example a strip with the same photo printed twice.
 - **Layer** buttons appear when slots overlap: **Send to back**, **Send backward**, **Bring forward** and **Bring to front**, with a "Layer 2/3" readout. Slot numbers, and so the order photos are taken in, never change.
 
+### Tilt a Photo or Turn the Whole Template {#tilt-or-turn}
+
+**Tilt one photo slot.** Click the slot, on the canvas or under **Photo Slots**. A slider from 0° to 359° appears under it in the side panel. Drag it to the angle you want, or double-click it to go back to 0°. The round arrow button on the selected slot turns it to the next quarter: 90°, 180°, 270°, then 0°. The booth prints the photo at that angle. The slider shows only while exactly one slot is selected.
+
+If the photo window is part of your artwork, tilt the window in your design tool too, make it transparent and use the same angle on the slot. **Cut out artwork** always clears a straight rectangle, also under a tilted slot, so it does not fit a tilted photo on solid artwork.
+
+**Turn the whole template**, artwork included, for example from portrait to landscape: the editor has no button for this. Turn the design in your own design tool, export the PNG and create a **New Project** with it. The canvas follows the PNG's orientation, so a landscape PNG gives a landscape template. To tilt only the artwork by a few degrees, do that in your design tool as well.
+
 ### Selecting and Moving Slots
 
 ![Template editor with both photo slots selected in one box with eight handles](/img/docs/pix-design-template-multiselect.webp)
@@ -128,7 +136,7 @@ On the first **Save** the editor asks you to **Name Your Template** and offers *
 ## Tips
 
 - **Slot order is capture order.** Slot 1 gets the first photo. Check the numbering under **Photo Slots** before you save.
-- **Prints per sheet is a pricing setting.** With 2 inch cut or Triple strip media, set **Print format** on the booth's [Pricing](../booth-pricing.md) tab so the booth shows the customer the right number of prints. It changes what is shown, not what is printed.
+- **Prints per sheet is a pricing setting.** With 2 inch cut or Triple strip media, set **Print format** in the booth's prices on [Products](../products.md) so the booth shows the customer the right number of prints. It changes what is shown, not what is printed.
 - **Many PNGs at once?** **Settings > Data > Import Templates** takes a ZIP of up to 50 PNGs at one print size.
 - **Categories** on templates become buttons on the booth's Templates screen. See [Template Categories](./folders-and-collections.md).
 

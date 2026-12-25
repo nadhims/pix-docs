@@ -119,9 +119,10 @@ The side panel lists **Photo Slots (n)**, numbered in the order photos are taken
 1. Count the slots against your design. If one is missing, click **+ Add slot manually** and draw it. A slot drawn over your artwork gets **Cut out artwork**, which clears that rectangle from the design when you save.
 2. To line slots up, drag a box around them (or press Cmd+A on a Mac, Ctrl+A on Windows) and move or resize them together. They snap to the canvas centre and to each other.
 3. Want the same photo twice on one strip? Select a slot and set **Copy of** to the slot it should repeat. The customer then takes fewer photos than there are slots.
-4. To print a QR code that leads to the customer's digital copies, click **+ Add QR code** and place it.
-5. Click **Preview** to see the layout with sample photos.
-6. Need to change the design? Fix it in your design tool and click **Re-upload**. The project keeps its name and settings, and the slots are found again.
+4. Want a photo at an angle? Select its slot and drag the 0° to 359° slider under it. See [Tilt a photo or turn the whole template](../dashboard/pix-design/creating-templates.md#tilt-or-turn).
+5. To print a QR code that leads to the customer's digital copies, click **+ Add QR code** and place it.
+6. Click **Preview** to see the layout with sample photos.
+7. Need to change the design? Fix it in your design tool and click **Re-upload**. The project keeps its name and settings, and the slots are found again.
 
 ## Step 5: Save, name and assign
 
