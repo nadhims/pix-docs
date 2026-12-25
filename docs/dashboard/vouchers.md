@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Vouchers
-description: Session tickets, staff passes and promo codes, single vouchers and batches of up to 1000 codes, the online shop link and how customers redeem codes at the booth.
+description: Session tickets, staff passes and promo codes, one code or a batch of up to 1000, the online shop link and how customers redeem codes at the booth.
 tags: [dashboard, vouchers, promotions]
 ---
 
@@ -11,60 +11,63 @@ A voucher is a code a customer types into the voucher box on the booth's Payment
 
 ## The Vouchers Page
 
-The buttons at the top are **Online shop link**, **Template shop link**, **Get-my-photos link** and **+ Create**, which opens a menu with **Single Voucher** and **Generate Batch**. The tabs, each with its count:
+**+ Create** opens a menu with **One code** and **A batch of codes**. **Share links** copies the links to your online shop, your template shop and the page where guests find their photos. The tabs, each with its count:
 
 | Tab | What it holds |
 |---|---|
-| **Session tickets** | "Sessions you sell ahead of time." Codes for a session that is already paid for |
-| **Staff passes** | "Free entry for troubleshooting or a reshoot." Free sessions that are not a sale |
-| **From promos** | Codes made by a promo in Marketing Studio. They are read-only here: **Open promo** takes you to the promo. Older discount codes show as **Discount code (older)** |
-| **Batches** | Codes generated together, with **View** for the codes |
+| **All** | Every code: tickets, staff passes and promo codes |
+| **Made by you** | Session tickets you made |
+| **Sold online** | Codes guests bought in your online shop, your template shop or Frame Lab |
+| **Staff passes** | Free codes for your team. They are not a sale |
+| **From promos** | Codes that belong to a promo. This tab shows when you have some. **Open promo** takes you to the promo |
+| **Batches** | Codes made together, with **View** for the codes |
 
-If older codes are not yet sorted, a banner lists the codes to sort with **Staff pass** and **Session ticket** buttons. One click sorts them all.
+![+ Create menu on Vouchers: One code, A batch of codes](/img/docs/vouchers-create-menu.webp)
 
-![+ Create menu on Vouchers: Single Voucher, Generate Batch](/img/docs/vouchers-create-menu.webp)
+A code is **Active** (it works now), **Off** (switched off), **Used** (no uses left) or **Expired** (past its end date). Promo codes can also be **Paused** or **Ended**.
 
-## Creating a Single Voucher
+## Make One Code {#creating-a-single-voucher}
 
-1. Click **+ Create** and choose **Single Voucher**.
+1. Click **+ Create**, then **One code**.
 2. Fill in the form.
-3. Click **Create Voucher**.
+3. Click **Create code**.
 
-![Create voucher window with Voucher Code, What is it? (Sold session or Staff pass), Value, Max Redemptions, Booth Restriction and Expiration Date](/img/docs/steps/dashboard-vouchers--vouchers-create-single.webp)
+![New code window with Code, What is it? (Session ticket or Staff pass), Price paid, Times it works, Works at and Works until](/img/docs/steps/dashboard-vouchers--vouchers-create-single.webp)
 
 | Field | What it is |
 |---|---|
-| **Voucher Code** | The code the customer types |
-| **What is it?** | **Sold session** (a session ticket) or **Staff pass** (free) |
-| **Value** | Sold session only, optional. What you sold the voucher for. It "Counts as revenue when the voucher is redeemed" |
-| **Max Redemptions** | How many times the code works. "1 = single-use, higher = multi-use" |
-| **Booth Restriction** | **All Booths**, or one booth only |
-| **Expiration Date (optional)** | The code stops working after this date, in your organization's timezone |
+| **Code** | What the customer types |
+| **What is it?** | **Session ticket**: "Paid ahead, like for a client or a prize." **Staff pass**: "Free, for your team's test shots or a reshoot." |
+| **Price paid** | Session tickets only, optional. Added to your sales when the code is used |
+| **Times it works** | 1 means it works once |
+| **Works at** | **All booths**, or one booth |
+| **Works until** | Optional. The code stops working after this date, in your business's time zone |
 
-## Generating a Batch
+## Make a Batch {#generating-a-batch}
 
-1. Click **+ Create** and choose **Generate Batch**.
-2. Enter a **Batch Name** and the **Number of Codes** (up to 1000), pick **What is it?** (**Sold session** or **Staff pass**), and set **Value per Code**, **Max Redemptions per Code**, **Booth Restriction** and **Expiration Date (optional)**.
-3. Click **Generate Codes**.
+1. Click **+ Create**, then **A batch of codes**.
+2. Type a **Name** and **How many codes** you need (up to 1000), then fill in the same fields as for one code.
+3. Click **Make codes**.
 
-Every code in a batch is 6 characters and unique. Open a batch on the **Batches** tab to see Total Codes, Redeemed, Remaining and Total Value Redeemed, and the codes themselves.
+Each code is 6 letters and numbers, and no two are the same. Click a batch on the **Batches** tab to see its codes, how many were used and how many are left. **Export CSV** downloads them.
 
 ![Vouchers page, Batches tab](/img/docs/vouchers-batches.webp)
 
-## Refill and Delete
+## Change a Code {#refill-and-delete}
 
-Each voucher or batch row has two actions.
+Open the **...** menu at the end of its row:
 
 | Action | What it does |
 |---|---|
-| **Refill** | Opens **Add Uses** and **New Expiration Date**, so a code that ran out keeps its name and history |
+| **Turn off** or **Turn on** | Stops the code, or lets it work again |
+| **Add uses** | More uses for the same code, and a new end date if you want. On an expired code it is called **Extend** |
 | **Delete** | Removes the code. Photo sessions it was used on stay in Transactions |
 
 ## The Online Shop Link
 
-**Online shop link** copies the link to your online shop, where customers pick a package, pay, and receive a code the booth accepts. Each booth's own link, with a QR to print, is at the top of its [Pricing](./booth-pricing.md) tab.
+Click **Share links**, then **Copy** next to **Online shop**. In your online shop, customers pick a package, pay, and get a code the booth accepts. Each booth also has its own link, with a QR to print, on the **Sell online** card of its [Payment](./booth-pricing.md) tab.
 
-![The Vouchers page right after clicking Online shop link: the button reads Copied! and the link is on the clipboard](/img/docs/vouchers-online-shop-link.webp)
+![The Share links menu right after copying the online shop link: the button reads Copied!](/img/docs/vouchers-online-shop-link.webp)
 
 ## How Customers Redeem {#how-guests-redeem}
 

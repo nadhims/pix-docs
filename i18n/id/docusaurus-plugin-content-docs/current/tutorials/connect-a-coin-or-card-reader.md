@@ -250,12 +250,12 @@ Bridge yang umum polling `/api/v1/status`, nunggu sampai booth ada di layar Paym
 
 Untuk booth yang dijaga dan ada orang yang terima tunai, satu batch kode voucher sekali pakai mengubah setiap pembayaran jadi tiket yang dimengerti booth, dan pendapatannya tetap masuk laporan.
 
-1. Buka **Vouchers**, klik **+ Create**, lalu **Generate Batch**.
-2. Kasih batch **Batch Name** (misalnya venue dan bulan), **Number of Codes** yang kamu butuhkan (kode 6 karakter, maksimal 1000 per batch), dan atur **What is it?** ke **Sold session**: setiap kode adalah sesi yang sudah dibayar seseorang.
-3. Isi **Value per Code**: harga sesi kamu. Nominal itu dicatat ke setiap sesi yang memakai kode di **Transactions**, jadi penjualan tunai dihitung sebagai pendapatan.
-4. Biarkan **Max Redemptions per Code** di 1, batasi batch ke booth itu di **Booth Restriction** kalau mau, atur **Expiration Date** di akhir hari atau event, lalu klik **Generate Codes**. Batch dan kodenya muncul di tab **Batches**.
+1. Buka **Vouchers**, klik **+ Create**, lalu **A batch of codes**.
+2. Kasih batch **Name** (misalnya venue dan bulan), **How many codes** yang kamu butuhkan (kode 6 karakter, maksimal 1000 per batch), dan atur **What is it?** ke **Session ticket**: setiap kode adalah sesi yang sudah dibayar seseorang.
+3. Isi **Price paid per code**: harga sesi kamu. Nominal itu dicatat ke setiap sesi yang memakai kode di **Transactions**, jadi penjualan tunai dihitung sebagai pendapatan.
+4. Biarkan **Times each code works** di 1, batasi batch ke booth itu di **Works at** kalau mau, atur tanggal **Works until** di akhir hari atau event, lalu klik **Make codes**. Batch dan kodenya muncul di tab **Batches**.
 
-![Jendela Generate Batch dengan Batch Name, Number of Codes, What is it?, Value per Code, Max Redemptions per Code, Booth Restriction dan Expiration Date](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--vouchers-create-batch.webp)
+![Jendela A batch of codes dengan Name, How many codes, What is it?, Price paid per code, Times each code works, Works at dan Works until](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--vouchers-create-batch.webp)
 
 5. Kasir terima uang dan kasih satu kode. Di layar Payment booth pelanggan tap **Voucher** dan ketik kodenya; booth nerima dan lanjut.
 

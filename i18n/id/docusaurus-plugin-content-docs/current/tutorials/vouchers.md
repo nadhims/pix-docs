@@ -11,7 +11,7 @@ Di tutorial ini kamu bikin kode voucher yang membayar satu sesi di booth: staff 
 
 Voucher adalah kode yang diketik pelanggan di layar Payment booth sebagai ganti bayar di situ. Pixture punya dua jenis:
 
-- **Tiket sesi** (dibuat sebagai **Sold session**): sesi yang sudah dibayar ke kamu, di kasir atau di muka. Kasih nilai, dan nilainya tercatat sebagai pendapatan waktu dipakai.
+- **Tiket sesi** (**Session ticket**): sesi yang sudah dibayar ke kamu, di kasir atau di muka. Kasih harga, dan harganya tercatat sebagai pendapatan waktu dipakai.
 - **Staff pass**: sesi gratis yang bukan penjualan. Untuk tes kamu, crew kamu, tamu VIP, atau komplain yang mau kamu tebus.
 
 Diskon bukan voucher: potongan persen atau nominal itu promo, dibuat di **Marketing Studio** (lihat [Jalankan Promo](./run-a-promo.md)).
@@ -42,31 +42,31 @@ Mau pelanggan bayar online di HP dan dapat kode sendiri? Pakai [Jual Sesi Online
 ## Langkah 1: Buka Vouchers {#step-1-open-vouchers}
 
 1. Klik **Vouchers** di sidebar.
-2. Tab-tabnya mengelompokkan kode kamu: **Session tickets**, **Staff passes**, **From promos** (kode buatan promo) dan **Batches**.
+2. Tab-tabnya mengelompokkan kode kamu: **All**, **Made by you**, **Sold online**, **Staff passes** dan **Batches**. **From promos** muncul kalau ada promo yang punya kode.
 3. Klik **+ Create**.
-4. **Single Voucher** bikin satu kode yang kamu ketik sendiri.
-5. **Generate Batch** bikin banyak kode acak sekaligus.
+4. **One code** bikin satu kode yang kamu ketik sendiri.
+5. **A batch of codes** bikin banyak kode acak sekaligus.
 
-![Halaman Vouchers dengan Vouchers di sidebar, tab-tab, + Create, Single Voucher dan Generate Batch ditandai](/img/docs/steps/tutorials-vouchers--create-menu.webp)
+![Halaman Vouchers dengan Vouchers di sidebar, tab-tab, + Create, One code dan A batch of codes ditandai](/img/docs/steps/tutorials-vouchers--create-menu.webp)
 
 ## Langkah 2: Bikin Staff Pass {#step-2-make-a-staff-pass}
 
-1. Klik **+ Create > Single Voucher**, ketik **Voucher Code** yang gampang diingat (maksimal 50 karakter, misalnya STAFFTEST), dan atur **What is it?** ke **Staff pass**.
+1. Klik **+ Create > One code** dan ketik **Code** yang gampang diingat (maksimal 50 karakter, misalnya STAFFTEST).
+2. Di **What is it?**, pilih **Staff pass**. Atur **Times it works** (1 artinya sekali pakai; 30 artinya 30 sesi, untuk satu tim crew). Pilih booth di **Works at** atau biarkan **All booths**, dan isi tanggal **Works until** kalau perlu.
+3. Klik **Create code**.
 
-![Jendela Create voucher dengan What is it? ditandai, Staff pass terpilih](/img/docs/steps/tutorials-vouchers--create-single.webp)
-
-Lalu atur **Max Redemptions** (1 artinya sekali pakai; 30 artinya 30 sesi, untuk satu tim crew), pilih booth di **Booth Restriction** atau biarkan **All Booths**, tambah **Expiration Date (optional)** dalam zona waktu akun kamu, lalu klik **Create Voucher**.
+![Jendela New code dengan kodenya, Staff pass dan Create code ditandai](/img/docs/steps/tutorials-vouchers--create-single.webp)
 
 Staff pass gak pernah dihitung sebagai pendapatan, jadi penjualan kamu gak kelihatan lebih besar dari aslinya.
 
 ## Langkah 3: Jual Tiket Sesi dalam Batch {#step-3-sell-session-tickets-in-a-batch}
 
-1. Klik **+ Create > Generate Batch** dan ketik **Batch Name**.
-2. Atur **Number of Codes** (maksimal 1000; masing-masing kode acak 6 karakter), dan **What is it?** ke **Sold session**.
-3. Isi **Value per Code**: harga yang dibayar pelanggan untuk satu sesi. Nilainya dihitung sebagai pendapatan waktu kode dipakai.
-4. Biarkan **Max Redemptions per Code** di 1, pilih booth di **Booth Restriction** kalau tiketnya untuk satu booth, atur **Expiration Date (optional)**, lalu klik **Generate Codes**.
+1. Klik **+ Create > A batch of codes** dan ketik **Name**.
+2. Atur **How many codes** (maksimal 1000; masing-masing kode acak 6 karakter), dan pilih **Session ticket** di **What is it?**.
+3. Isi **Price paid per code**: harga yang dibayar pelanggan untuk satu sesi. Harganya dihitung sebagai pendapatan waktu kode dipakai.
+4. Biarkan **Times each code works** di 1, pilih booth di **Works at** kalau tiketnya untuk satu booth, atur **Works until** kalau ada tanggal berakhirnya, lalu klik **Make codes**.
 
-![Jendela Generate Batch dengan Number of Codes, Value per Code dan Generate Codes ditandai](/img/docs/steps/tutorials-vouchers--create-batch.webp)
+![Jendela A batch of codes dengan Name, How many codes, Price paid per code dan Make codes ditandai](/img/docs/steps/tutorials-vouchers--create-batch.webp)
 
 Batch-nya muncul di tab **Batches**.
 
@@ -94,31 +94,33 @@ Batch-nya muncul di tab **Batches**.
 
 ## Langkah 6: Rapikan Daftarnya {#step-6-keep-the-list-tidy}
 
-- **Deactivate** bikin kode gak bisa dipakai (kartu hilang, crew yang sudah keluar); **Activate** nyalakan lagi.
-- **Refill** ngasih kode yang sudah habis tambahan pemakaian lewat **Add Uses**, dan bisa atur **New Expiration Date** atau **Remove expiry date (never expires)**.
-- **Delete** menghapus kode, atau seluruh batch dari tab **Batches**.
-- Kode dari sebelum ada tiket sesi dan staff pass muncul di banner kuning (misalnya "2 codes to sort"). Klik **Staff pass** atau **Session ticket** sekali untuk mengelompokkan semuanya.
+Buka menu **...** di ujung baris kodenya.
 
-![Banner codes to sort dengan kode-kodenya serta tombol Staff pass dan Session ticket ditandai](/img/docs/steps/tutorials-vouchers--sort-codes.webp)
+- **Turn off** bikin kode gak bisa dipakai (kartu hilang, crew yang sudah keluar). **Turn on** nyalakan lagi.
+- **Add uses** ngasih kode yang sudah habis tambahan pemakaian, dan tanggal berakhir baru kalau perlu. Di kode yang sudah kedaluwarsa namanya **Extend**.
+- **Delete** menghapus kode. Untuk menghapus seluruh batch, pakai ikon tempat sampah di tab **Batches**.
 
 ## Langkah 7: Jual Tiket Online (Opsional) {#step-7-sell-tickets-online-optional}
 
-Klik **Online shop link** di atas halaman Vouchers untuk menyalin link toko online kamu. Pelanggan buka di HP, pilih booth dan paket, bayar lewat gateway kamu, dan dapat kode yang diterima booth walaupun lagi offline. Setup lengkapnya di [Jual Sesi Online](./sell-sessions-online.md).
+1. Klik **Share links** di atas halaman Vouchers.
+2. Di sebelah **Online shop**, klik **Copy**.
 
-![Halaman Vouchers dengan tombol Online shop link ditandai](/img/docs/steps/tutorials-vouchers--online-shop-link.webp)
+Pelanggan buka di HP, pilih booth dan paket, bayar lewat gateway kamu, dan dapat kode yang diterima booth walaupun lagi offline. Setup lengkapnya di [Jual Sesi Online](./sell-sessions-online.md).
+
+![Halaman Vouchers dengan Share links dan Copy di sebelah Online shop ditandai](/img/docs/steps/tutorials-vouchers--online-shop-link.webp)
 
 ## Cek Hasilnya {#check-it-worked}
 
-- Kodenya muncul di tab **Session tickets** atau **Staff passes** (kode batch di **Batches**).
+- Kodenya muncul di tab **Made by you** atau **Staff passes** (kode batch di **Batches**).
 - Diketik di booth, kodenya memulai sesi tanpa pembayaran.
-- Jumlah pemakaiannya naik, dan tiket sesi yang punya nilai muncul di **Transactions** dengan nominal itu.
+- Jumlah pemakaiannya naik, dan tiket sesi yang punya harga muncul di **Transactions** dengan nominal itu.
 
 ## Tips {#tips}
 
 - **Simpan satu staff pass untuk kamu sendiri** dengan banyak pemakaian dan tanpa kedaluwarsa, dibatasi ke booth tes kamu. Ini cara tercepat ngecek booth setelah ada perubahan.
 - **Satu batch per tempat dan per bulan.** Daftar yang di-export jadi cocok dengan buku kas, dan batch yang kedaluwarsa gampang dihapus.
 - **Batasi tiket ke satu booth** kalau harga booth beda-beda, biar tiket murah gak dipakai di booth yang mahal.
-- **Isi nilai dalam mata uang booth.** Kode yang punya nilai cuma berlaku di booth dengan mata uang yang sama.
+- **Isi harga dalam mata uang booth.** Kode yang punya harga cuma berlaku di booth dengan mata uang yang sama.
 - **Hindari huruf yang mirip di kode yang kamu ketik sendiri** (I dan 1, O dan 0), biar pelanggan langsung benar ngetiknya.
 
 ## Kalau Ada Masalah {#troubleshooting}
@@ -126,12 +128,12 @@ Klik **Online shop link** di atas halaman Vouchers untuk menyalin link toko onli
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Booth gak pernah minta kode | Booth jalan gratis (pembayaran mati atau Pix Starter), atau **Voucher** mati di Payment Screen desainnya | Nyalakan pembayaran dan nyalakan **Voucher** di **Payment Methods** di UI Editor |
-| "This voucher is not valid for this booth." | Kodenya dibatasi ke booth lain (atau grup Multi-Booth lain) | Bikin kode untuk booth ini, atau untuk **All Booths** |
-| "This voucher has been fully redeemed." | Sudah mencapai **Max Redemptions** | **Refill** dengan **Add Uses**, atau bikin yang baru |
-| "This voucher has expired." | **Expiration Date** sudah lewat (dalam zona waktu akun kamu) | **Refill** dengan **New Expiration Date** |
-| "This voucher is in IDR and cannot be used at this booth." (atau mata uang lain) | Nilai kodenya dalam mata uang yang beda dari booth | Bikin kode dengan nilai dalam mata uang booth |
+| "This voucher is not valid for this booth." | Kodenya dibatasi ke booth lain (atau grup Multi-Booth lain) | Bikin kode untuk booth ini, atau untuk **All booths** |
+| "This voucher has been fully redeemed." | Pemakaiannya sudah habis | **Add uses**, atau bikin yang baru |
+| "This voucher has expired." | Tanggal **Works until** sudah lewat (dalam zona waktu bisnis kamu) | **Extend** dengan **New end date** |
+| "This voucher is in IDR and cannot be used at this booth." (atau mata uang lain) | Harga kodenya dalam mata uang yang beda dari booth | Bikin kode dengan harga dalam mata uang booth |
 | "Failed to validate voucher. Please try again." | Booth offline; kode dari halaman Vouchers dicek online | Online-kan booth lagi; untuk jualan offline pakai kode dari toko online |
-| Gak ada pilihan diskon di **Create voucher** | Diskon itu promo | Bikin di **Marketing Studio > Promo** |
+| Gak ada pilihan diskon di **New code** | Diskon itu promo | Bikin di **Marketing Studio > Promo** |
 
 ## Terkait {#related}
 

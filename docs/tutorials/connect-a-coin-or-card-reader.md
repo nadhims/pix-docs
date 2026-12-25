@@ -250,12 +250,12 @@ A typical bridge polls `/api/v1/status`, waits until the booth is on the Payment
 
 For an attended booth where a person takes the cash, a batch of single-use voucher codes turns each payment into a ticket the booth understands, and keeps the revenue in your reports.
 
-1. Open **Vouchers**, click **+ Create**, then **Generate Batch**.
-2. Give the batch a **Batch Name** (the venue and month, for example), the **Number of Codes** you need (6-character codes, up to 1000 per batch), and set **What is it?** to **Sold session**: each code is a session someone has already paid for.
-3. Enter the **Value per Code**: your session price. That amount is attributed to each redeemed session in **Transactions**, so cash sales count as revenue.
-4. Leave **Max Redemptions per Code** at 1, restrict the batch to the booth under **Booth Restriction** if you like, set an **Expiration Date** for the end of the day or the event, and click **Generate Codes**. The batch and its codes appear under the **Batches** tab.
+1. Open **Vouchers**, click **+ Create**, then **A batch of codes**.
+2. Give the batch a **Name** (the venue and month, for example), set **How many codes** you need (6 characters each, up to 1000 per batch), and set **What is it?** to **Session ticket**: each code is a session someone has already paid for.
+3. Enter the **Price paid per code**: your session price. That amount is attributed to each redeemed session in **Transactions**, so cash sales count as revenue.
+4. Leave **Times each code works** at 1, restrict the batch to the booth under **Works at** if you like, set an **Works until** date for the end of the day or the event, and click **Make codes**. The batch and its codes appear under the **Batches** tab.
 
-![Generate Batch window with Batch Name, Number of Codes, What is it?, Value per Code, Max Redemptions per Code, Booth Restriction and Expiration Date](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--vouchers-create-batch.webp)
+![A batch of codes window with Name, How many codes, What is it?, Price paid per code, Times each code works, Works at and Works until](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--vouchers-create-batch.webp)
 
 5. The cashier takes the money and hands over one code. On the booth's Payment screen the customer taps **Voucher** and types it; the booth accepts it and continues.
 

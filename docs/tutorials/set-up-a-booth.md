@@ -105,7 +105,7 @@ If the popup shows "All N computers are in use" or "Pix Starter runs on one comp
 3. Scan the QR code with your phone and check that the print comes out.
 
 :::tip Testing with payment on
-If **Payment on this booth** is on, either switch it off for the test or create a voucher under **Vouchers > + Create > Single Voucher** with **What is it?** set to **Staff pass**, and enter its code on the Payment screen.
+If **Payment on this booth** is on, either switch it off for the test or create a voucher under **Vouchers > + Create > One code** with **What is it?** set to **Staff pass**, and enter its code on the Payment screen.
 :::
 
 ## Check It Worked

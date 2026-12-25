@@ -113,9 +113,9 @@ A screen design can be used by several booths. **Enabled in session flow** off m
 
 ## Step 8: Test Without Spending Money
 
-1. Open **Vouchers**, click **+ Create**, then **Single Voucher**. Enter a **Voucher Code**, set **What is it?** to **Staff pass** (a free session that is not a sale), and click **Create Voucher**.
+1. Open **Vouchers**, click **+ Create**, then **One code**. Enter a **Code**, pick **Staff pass** (a free session that is not a sale) under **What is it?**, and click **Create code**.
 
-   ![Create voucher window with Voucher Code, What is it? (Sold session or Staff pass), Max Redemptions, Booth Restriction and Expiration Date](/img/docs/steps/tutorials-accept-payments--vouchers-create-single.webp)
+   ![New code window with Code, What is it? (Session ticket or Staff pass), Times it works, Works at and Works until](/img/docs/steps/tutorials-accept-payments--vouchers-create-single.webp)
 
 2. On the booth's Payment screen, tap the voucher button (**Use Voucher** in the default design) and type the code. The session continues like a paid one, with no charge created.
 

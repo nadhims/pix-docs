@@ -38,9 +38,9 @@ Selling for cash at a counter instead? Use a batch of session tickets: see [Sell
 
    ![Booth Payment tab with the Sell online card, its link, Copy link, Open page and QR](/img/docs/booth-payment-tab.webp)
 
-2. For one link to all your booths, open **Vouchers** and click **Online shop link**. It copies the link; the button reads **Copied!**.
+2. For one link to all your booths, open **Vouchers**, click **Share links**, then **Copy** next to **Online shop**. The button reads **Copied!**.
 
-   ![The Vouchers page right after clicking Online shop link: the button reads Copied!](/img/docs/steps/tutorials-sell-sessions-online--vouchers-online-shop-link.webp)
+   ![The Share links menu on Vouchers with Copy next to Online shop marked](/img/docs/steps/tutorials-sell-sessions-online--vouchers-online-shop-link.webp)
 
 ## Step 2: Check the Prices the Shop Will Show
 
