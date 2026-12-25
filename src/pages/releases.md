@@ -7,6 +7,18 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.86 (DATE, Mac and Windows)
+
+Every booth:
+
+- **Consent question after a restart**: a booth that restarts without internet still asks guests if you may use their photos.
+- **Event design from the start**: a booth that joins an event shows the event's own start screen right away, instead of a plain one for up to a minute.
+
+Pix Pro:
+
+- **Start screen popup**: a campaign can show a poster over the booth's start screen. You choose its size, when it shows and how it closes. See [A Poster on the Start Screen](/docs/dashboard/campaigns#a-poster-on-the-start-screen).
+- **Stay in touch**: a campaign with **Lead capture** can ask for a guest's email or phone number on the Sharing screen. Guests can skip it. See [Campaigns](/docs/dashboard/campaigns).
+
 ## 1.2.85 (25 December 2026, Mac and Windows)
 
 Every booth:
