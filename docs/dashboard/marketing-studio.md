@@ -63,9 +63,9 @@ Everything about it is on its own page: [Campaigns](./campaigns.md). Step by ste
 
 ## Performance
 
-![Marketing Studio Performance tab: This month and All time metrics](/img/docs/marketing-performance.webp)
+![Performance tab with revenue, sessions, discount cost, leads, two campaign results, peak hours and daily revenue](/img/docs/marketing-performance-results.webp)
 
-**This month** and **All time** figures for **Promo uses**, **Tickets used**, **Staff passes used**, **Pay 1 get 1 granted**, **Pay 1 get 1 used**, **Consented photos**, **Frame Lab sales** and **Microsite visits** (always all-time).
+Your month on one page: revenue, sessions, what your discounts cost, which campaigns made money, and your busy and quiet hours. Everything about it: [Campaign Results and Performance](./campaign-results.md).
 
 :::tip Start with Pay 1 get 1
 Of everything here, a Pay 1 get 1 promo is the fastest win: it costs one extra photo session and, with contact capture on, gives you a contact you can invite back.

@@ -170,6 +170,8 @@ const sidebars: SidebarsConfig = {
         'dashboard/consent-photos',
         'dashboard/audience',
         'dashboard/campaigns',
+        'dashboard/campaign-results',
+        'dashboard/brand-requests',
         'dashboard/gallery',
         'dashboard/health',
         'dashboard/billing',

@@ -1,13 +1,13 @@
 ---
 sidebar_position: 10
 title: Campaigns
-description: Put an offer, extra frame templates, a design and a share page popup on your booths for set dates. A campaign starts and ends by itself, and each booth gets back what it had.
+description: Put an offer, extra frame templates, a design and popups on your booths for set dates. A campaign starts and ends by itself, and each booth gets back what it had.
 tags: [dashboard, marketing, campaigns, promo, pix-pro]
 ---
 
 # Campaigns
 
-A **campaign** puts an offer, extra frame templates, a UI Project and a share page popup on your booths for the dates you choose, then takes them off again. Use one of them or all of them: 10% off for Valentine's Day, Christmas frames until New Year, or Pay 1 get 1 on quiet mornings.
+A **campaign** puts an offer, extra frame templates, a UI Project and popups on your booths for the dates you choose, then takes them off again. Use one of them or all of them: 10% off for Valentine's Day, Christmas frames until New Year, or Pay 1 get 1 on quiet mornings.
 
 Open **Marketing Studio > Campaigns**. For a discount and nothing else, a [Promo](./marketing-studio.md#promo) is enough.
 
@@ -62,16 +62,34 @@ Enter a **Campaign name** and dates, then click **Continue** and fill in the for
 | Part | What it does |
 |---|---|
 | **Offer** | **Pay 1 get 1**, **Percentage off**, **Fixed amount off** or **Special price**, or **No offer**. It applies by itself (**Automatic**) or with a **Promo code**. Pay 1 get 1 is always automatic. **Limits** caps the uses per day and in total |
-| **Lead capture** | With Pay 1 get 1: the booth asks for a phone number or email before it gives the free photo session. The contacts appear on the [Audience](./audience.md) tab |
 | **Frame templates** | Extra frame templates from Pix Design, shown before or after the booth's own |
 | **UI Project** | A design from Pix Design for the booth's screens |
-| **Popup** | A picture on the share page, with a link if you want, shown when customers open their photos |
+| **Start screen popup** | A poster over the booth's start screen. See [below](#a-poster-on-the-start-screen) |
+| **Lead capture** | The booth asks for a phone number, an email or both. With Pay 1 get 1 it asks before it gives the free photo session. With any other offer, or none, it asks on the Sharing screen, and guests can skip it. The contacts appear on the [Audience](./audience.md) tab |
+| **Share page popup** | A picture on the share page, with a link if you want, shown when customers open their photos |
 
 :::info Lead capture needs a restart of the booth app
-Booths start asking after the booth app is closed and opened again, and stop asking the same way after the campaign.
+With Pay 1 get 1, booths start asking after the booth app is closed and opened again, and stop asking the same way after the campaign.
 :::
 
 A fixed amount off and a special price need booths that use the same currency. A UI Project in Simple mode can't be used in a campaign, and a booth that shows a Simple screen gets no extra frame templates.
+
+### A Poster on the Start Screen
+
+Turn on **Start screen popup** and add a JPG or PNG. The small preview shows how it sits on the booth.
+
+![The Start screen popup in the campaign form, with a poster, its shape, size, when it shows and how it closes](/img/docs/campaigns-start-screen-popup.webp)
+
+| Setting | Choices |
+|---|---|
+| **Shape** | Portrait 4:5, Square 1:1 or Landscape 16:9 |
+| **Size on screen** | Small, Medium, Large or Full screen |
+| **Shows** | When the start screen opens, after 30 seconds with no one at the booth, or every 2 minutes |
+| **Closes** | When a guest taps it, after 10 seconds, or when the session starts |
+
+:::info Needs booth app 1.2.86 or later
+The Start screen popup, and Lead capture on the Sharing screen, need version 1.2.86 of the booth app. The form names the booths that are too old. [Software Updates](../desktop-app/software-updates.md) shows how to update them.
+:::
 
 ## Dates and Hours
 
@@ -86,7 +104,8 @@ The box in the summary says it for your campaign. In general:
 
 - The offer is off.
 - The frame templates the campaign added are removed. The ones the booth already had stay.
-- The UI Project, the popup and Lead capture go back to what the booth had before.
+- The Start screen popup stops showing.
+- The UI Project, the Share page popup and Lead capture go back to what the booth had before.
 - Anything you changed by hand during the campaign stays, with two exceptions: a new link alone doesn't keep the campaign's popup, and one of the campaign's frame templates that you assigned yourself is removed too.
 
 ## Pause, Edit, End or Run Again
@@ -115,13 +134,14 @@ In **Pix Design > Templates** you can also set an **Occasion** on a frame templa
 
 ## Two Campaigns on One Booth
 
-Both run, and customers see the frame templates of both. If both set the UI Project or the popup, the one that went on the booth last wins. When it ends, the other one's is back if that campaign still runs.
+Both run, and customers see the frame templates of both. If both set the UI Project or the same popup, the one that went on the booth last wins. When it ends, the other one's is back if that campaign still runs.
 
 A photo session gets one discount, the best one. Pay 1 get 1 comes on top.
 
 ## Good to Know
 
-- **Results:** **Compare with** in the form saves what a campaign is measured against. The comparison itself is not on the page yet. The **Promo** tab shows how often an offer was used.
+- **Results:** click a campaign's name to see if it made money. See [Campaign Results and Performance](./campaign-results.md).
+- **Brands:** let a brand ask for a campaign on your booths. See [Brand Requests](./brand-requests.md).
 - **Phone apps:** make campaigns on the website. The phone apps can't make this kind of campaign yet.
 - **Team:** a team member who only has some booths can run campaigns on those booths only.
 
