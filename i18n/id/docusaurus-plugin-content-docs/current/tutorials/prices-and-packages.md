@@ -102,6 +102,18 @@ Setelah foto, layar Sharing nampilin tombol **Extra prints**. Pelanggan pilih ju
 
 File digital juga bisa dijual, misalnya live photo atau foto satuan, di share page pelanggan. Lihat [Digital Files](../dashboard/products.md#digital-files).
 
+### Dua cetakan dari satu sesi dengan harga sendiri {#two-prints-of-one-session}
+
+**Double** itu dua sesi foto, bukan dua cetakan dari satu sesi. Misalnya satu sesi Rp 35.000, dan dengan cetakan kedua dari foto yang sama totalnya Rp 50.000:
+
+1. Biarkan **Single** di Rp 35.000.
+2. Nyalakan **Extra prints** dan isi Rp 15.000, selisihnya.
+3. Matikan **Double** kalau kamu gak jual dua sesi.
+
+Pelanggan bayar Rp 35.000, foto, lalu beli cetakan kedua Rp 15.000 di layar Sharing. Mau pelanggan pilih jumlah copy sebelum bayar? Pakai **Extra copies** di [Print types](#step-3b-price-each-print-type-optional), yang muncul kalau template booth punya dua jenis cetakan atau lebih.
+
+Kalau semua sesi harus dapat dua cetakan, isi **Prints** di **Single** jadi 2 dan pasang harga untuk keduanya. Prints dihitung per lembar kertas.
+
 ## Langkah 5: Atur Berapa Lama Pelanggan Bisa Bayar {#step-5-set-how-long-customers-have-to-pay}
 
 1. Buka tab **Payment** booth: **Booths**, **Configure** di booth-nya, lalu **Payment**.

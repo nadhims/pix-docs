@@ -42,6 +42,8 @@ On **Products > Prices** with the booth picked. The kiosk preview on the left sh
 | **Group** | Four sessions as one package, or 3 to 10 if you change **Sessions**. It must have more sessions than Double. Switch on to sell it |
 | **Extra session** | Lets a customer add sessions on top of a package with the + button, at this price each |
 
+**Double and Group are more sessions, not more prints.** To sell a second print of the same session, use **Extra prints**; see [Two prints of one session](../tutorials/prices-and-packages.md#two-prints-of-one-session).
+
 Each row has the package's name, **Sessions** (how many photo rounds the guest gets), **Prints** and **Price** in the booth's currency, above 0. A package's Prints is its total and can't be lower than its Sessions.
 
 ### Rename a Package or Change Its Sessions
