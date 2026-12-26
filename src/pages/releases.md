@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.88 (26 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Camera settings for each photo**: the Staff page shows the ISO, shutter, aperture, lens and flash of every photo in a booth's last sessions, so your staff can see why a photo came out dark or blurry. Webcams don't report these. Older versions of the app show one set of settings for the whole session.
+- **Cancelled start codes stop working**: when your staff cancels a sale on the Staff page, the booth no longer accepts its start code. This needs internet. Without it the booth still accepts the code, and the sale counts as paid again.
+
 ## 1.2.87 (26 December 2026, Mac and Windows)
 
 Every booth:
