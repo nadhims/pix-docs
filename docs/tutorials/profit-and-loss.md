@@ -131,7 +131,7 @@ A kiosk with a healthy contribution margin pays its way, even if its net profit 
 
 ![Profit and Loss Statement PDF for October 2026, number PL-2026-10: revenue, costs, net profit, profit distribution and performance by unit](/img/docs/finance-pl-pdf.webp)
 
-The PDF carries your logo from **Pix Design > Brand** and comes in your dashboard language, English or Bahasa Indonesia. Without paid Pix Pro the button carries a **Pix Pro** tag and opens the **Devices** page.
+The PDF carries your logo from **Pix Design > Brand** and comes in Bahasa Indonesia when your dashboard is in Bahasa Indonesia, otherwise in English. Without paid Pix Pro the button carries a **Pix Pro** tag and opens the **Devices** page.
 
 ## Check It Worked
 
