@@ -38,7 +38,13 @@ On Pix Starter you can design and save your own templates in the template editor
 
 ## During an Event
 
-While an event runs on the booth, the event's template set replaces the booth's own. The event set is exclusive: if the event has no templates, the guest has nothing to pick, which is why the event's Setup tab says to assign at least one. The quickest way to fill an event is a **template pack**: **Events > event > Setup > Browse template packs** opens the pack browser, and **Use this pack** copies the pack's print layouts, a GIF overlay and a matching booth screens project into the event. The booth follows the event's dates plus one night of grace, then returns to its own templates. See [Events](../../dashboard/events.md).
+While an event runs on the booth, the event's template set replaces the booth's own. The event set is exclusive: if the event has no templates, the guest has nothing to pick, which is why the event's Setup tab says to assign at least one. The quickest way to fill an event is a **template pack**: **Events > event > Setup > Template > Manage Templates > Browse template packs** opens the pack browser, and **Use this pack** copies the pack's print layouts, a GIF overlay and a matching booth screens project into the event. The booth follows the event's dates plus one night of grace, then returns to its own templates. See [Events](../../dashboard/events.md).
+
+### Before an event opens
+
+A booth needs internet once to save the event's designs. Until all of them are on the booth, its Start screen shows a small line, "Designs downloading, 2 of 3", and tries the missing ones again every minute. The line goes away when everything is saved, and from then on the designs work without internet. Guests can start any time.
+
+You can check the same thing in two more places: **Preflight Check** in the booth's Admin Panel, and the **Computers** list on the event's **Setup** tab, which shows **Designs ready** for each computer. This needs Pixture Photobooth 1.2.87 or newer.
 
 If the event pins Video or 360 Slow-mo, this screen is skipped altogether and the booth records instead. See [Event Video Modes](../event-video-modes.md).
 

@@ -103,7 +103,7 @@ Di dashboard, baris komputer itu sekarang nampilin **Event Pass** dengan hitung 
 
 ## Langkah 6: Pasang Template {#step-6-assign-templates}
 
-1. Di mode foto, tab **Template** bertuliskan "Assign at least 1 template. Until you do, guests at this event have nothing to pick." Klik **Add templates** (atau **+ Manage Templates**) untuk mencentang template dari project Pix Design kamu; tombol **Browse template packs** di popup membuka pack gratis Pixture (kalau tersedia): tiap pack bawa layout cetak, overlay GIF dan tampilan booth yang serasi.
+1. Di mode foto, tab **Template** bertuliskan "Assign at least 1 template. Until you do, guests at this event have nothing to pick." Klik **Create new template** untuk bikin desain khusus event ini: editor terbuka, dan **Save** membawa kamu balik ke sini dengan desainnya sudah masuk. Atau klik **Manage Templates** untuk mencentang template dari project Pix Design kamu; kotak **Browse template packs** di popup membuka pack gratis Pixture (kalau tersedia): tiap pack bawa layout cetak, overlay GIF dan tampilan booth yang serasi.
 
    ![Modal Manage Templates di event](/img/docs/steps/tutorials-run-an-event--event-manage-templates-modal.webp)
 

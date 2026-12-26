@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.87 (26 December 2026, Mac and Windows)
+
+Every booth:
+
+- **See when designs are still downloading**: the Start screen shows a small line, "Designs downloading, 2 of 3", until every template is saved on the booth. It goes away by itself, and guests can start any time. **Preflight Check** shows the same count. See [Template Selection](/docs/desktop-app/session-flow/template-selection#before-an-event-opens).
+- **Missing designs keep trying**: a template that didn't download is tried again every minute, without a restart.
+- **Ready or not, on the dashboard**: an event's **Computers** list shows **Designs ready** or **Downloading designs, 2 of 3** for each computer. See [Events](/docs/dashboard/events#setup).
+
 ## 1.2.86 (26 December 2026, Mac and Windows)
 
 Every booth:

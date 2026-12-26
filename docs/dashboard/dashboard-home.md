@@ -56,7 +56,7 @@ Voucher redemptions in the period. See [Vouchers](./vouchers.md).
 
 ### Templates Usage
 
-Which templates customers picked, most used first, with a search box for accounts with many templates.
+Which templates customers picked, most used first, with a search box for accounts with many templates. Sessions at events don't count here: an event has its own set of designs.
 
 ![Dashboard home, full page, with Top Booth Revenue and Health below the first row of cards](/img/docs/dashboard-home-full.webp)
 
