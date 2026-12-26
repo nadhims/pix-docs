@@ -7,10 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
-## 1.2.86 (DATE, Mac and Windows)
+## 1.2.86 (26 December 2026, Mac and Windows)
 
 Every booth:
 
+- **No more prints without the design on slow internet**: the booth now waits for a template that is still downloading, and uses a smaller copy when the full one takes too long. If it has no copy at all, it doesn't print a white photo: the Sharing screen says so and guests can tap **Try again**. A template downloaded once stays on the booth.
+- **Adjust your photos in every mode**: Studio sessions show it after Assign photos, and AI sessions after the portrait. It is on in new designs. Designs your booths already use keep it off until you switch it on. See [Adjust Your Photos](/docs/desktop-app/session-flow/review-and-adjust#adjust-your-photos).
+- **Live view words, small or big**: choose **Small button** or **Big words** for the text on the live view, with your own font. Studio now shows what will not print too, the same as Photo. See [UI Editor](/docs/dashboard/pix-design/ui-editor).
 - **Consent question after a restart**: a booth that restarts without internet still asks guests if you may use their photos.
 - **Event design from the start**: a booth that joins an event shows the event's own start screen right away, instead of a plain one for up to a minute.
 
