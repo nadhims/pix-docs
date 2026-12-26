@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Let Customers Design Their Own Frame (Frame Lab)
-description: Switch on Frame Lab in Pix Design, share the customer link, and follow a customer from designing a frame on their phone to paying, receiving a voucher and using it at the booth.
+description: Switch on Frame Lab in Pix Design, set perforated paper, share the customer link, and follow a customer from picking a template and stickers on their phone to paying, receiving a voucher and using it at the booth.
 tags: [tutorials, frame-lab, pix-design, vouchers]
 ---
 
@@ -54,14 +54,16 @@ Every change saves by itself. The tag next to the title then says, for example, 
 
 ## Step 2: Check the Paper and Add Studio Assets
 
-Click the **Studio** tab. **Paper** shows what your booths print on, for example **4x6 · Photo paper** or **4x6 · Perforated**. It comes from the template assigned to each booth, so you do not set it here, and the studio follows it by itself:
+Click the **Studio** tab. **Paper** shows what your booths print on, for example **4x6 · Photo paper** or **4x6 · Perforated**. It comes from the template assigned to each booth, and the studio follows it by itself:
 
-- **Perforated paper.** The customer sees the tear line on screen (it is never printed). Photos are laid out around it, and anything placed across it turns red with "This crosses the tear line".
+- **Perforated paper.** The customer sees the tear line on screen (it is never printed). Every template keeps clear of it. A photo, sticker or text dragged across it shows "This crosses the tear line", then moves to one side when the customer lets go. Only a hand drawing can still cross it.
 - **4x6 with 2-inch cut.** The customer designs one 2x6 strip. The booth prints it twice on the sheet and the printer cuts it into two strips.
 - **Plain 4x6 photo paper.** A full 4x6 frame. If the booth's printer cuts 2-inch strips, turn on **Guests can pick 2-inch cut**: customers then choose **One 4x6** or **Two strips**.
 - **Any other size.** The studio is not offered; customers upload a finished design.
 
-![Frame Lab Studio tab: Paper, Guests can pick 2-inch cut, Backgrounds and Graphics](/img/docs/framelab-page-studio.webp)
+**Check the Perforated paper row.** Pixture turns it on by itself for a booth that has a 4x6 template with the **Perforated** media type. If a booth uses perforated paper but none of its templates say so, click **Choose booths**, tick the booth and click **Save**. Untick a booth that prints on plain photo paper.
+
+![Frame Lab Studio tab: Paper, Perforated paper with Choose booths, Guests can pick 2-inch cut, Backgrounds and Graphics](/img/docs/framelab-page-studio.webp)
 
 Under **Backgrounds** and **Graphics**, click **+** to add your own textures and stickers (PNG, JPG or WebP, up to 5 MB each, up to 60 for the account). Backgrounds appear as patterns in the studio; graphics appear as stickers the customer can place, resize and turn. They are shared by every booth.
 
@@ -89,14 +91,15 @@ In the studio the customer works through the tools at the bottom of the screen. 
 
 | Tool | What the customer can do |
 |---|---|
-| **Layout** | Pick a layout for the booth's paper (and **One 4x6** or **Two strips** where the booth allows it), add or remove photos (**Fewer**, **More**), and set the photo **Outline** (**Off**, **Thin**, **Medium** or **Bold**). Tapping a photo on the preview selects it to resize or change its shape. |
-| **Background** | The **Paper** colour, a **Texture** (built-in ones and the textures you uploaded) and an accent **Line**, or a photo as the background. |
-| **Add** | **Text** (a caption and the date), a **Graphic** (built-in stickers and the graphics you uploaded) or an **Image** of their own. Each one can be dragged, resized and turned. |
+| **Layout** | Start from one of six ready-made templates: grid paper, blue sky, pink gingham, night sky, kraft paper or denim. One tap sets the photos, the background and the stickers. Then pick **One 4x6** or **Two strips** where the booth allows it, add or remove **Photos**, and set the photo **Outline** (**Off**, **Thin**, **Medium** or **Thick**). Tapping a photo on the preview selects it to resize or change its shape. |
+| **Background** | The **Paper** colour, a **Texture** (built-in ones and the textures you uploaded) and an accent **Line**, or a photo as the background. A new frame has no words: **Add caption** and **Show date** add them under the photos. The date starts as today's date. |
+| **Add** | **Text**, a **Graphic** or an **Image** of their own. **Graphic** has 71 stickers in five groups (**Love**, **Sparkle**, **Party**, **Cute** and **Doodles**), plus the graphics you uploaded. Each one can be dragged, resized and turned. |
 | **Draw** | Draw on the frame by hand. |
 
 <div className="phone-row">
-  <figure><img src="/img/docs/framelab-paper-studio-perforated-layout.webp" alt="The studio on a perforated booth: a four-photo 4x6 frame with the dashed tear line between photo 2 and 3" /><figcaption>On perforated paper the tear line shows on screen.</figcaption></figure>
-  <figure><img src="/img/docs/framelab-paper-studio-plain-twostrips.webp" alt="The studio with Two strips picked: one 2x6 strip design" /><figcaption>With Two strips the customer designs one strip; the booth prints it twice.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-paper-studio-perforated-layout.webp" alt="The Layout panel on a perforated booth: six templates, the blue sky one picked, with the dashed tear line between the photos" /><figcaption>Six templates to start from. On perforated paper the tear line shows on screen.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-studio-stickers.webp" alt="The Graphic panel with the Love stickers: hearts, a kiss, cherries, bows, a locket, a love letter, a rose and sunglasses" /><figcaption>Stickers sit in five groups under Graphic.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-paper-studio-plain-twostrips.webp" alt="The studio with Two strips picked: one 2x6 strip design on pink gingham, shown twice" /><figcaption>With Two strips the customer designs one strip; the booth prints it twice.</figcaption></figure>
 </div>
 
 When the frame is ready the customer taps **Use →**:
@@ -184,6 +187,7 @@ Rules to tell your staff:
 | "This booth prints ..." when uploading | The PNG is not at the booth's print size | Export the design at the size shown on the drop zone (for example 2:3 for a 4x6 print) |
 | "File must be a PNG image." or "File is too large (max 15MB)." | A JPG, or a very large file | Export as PNG and keep it under 15 MB |
 | The upload finds no photo spots | The photo areas are painted, not see-through | Tap **Pick color** and tap each photo area (or **Same color**), or delete the photo areas and export as a transparent PNG |
+| The middle of the frame is torn through on the print | The booth uses perforated paper, but none of its templates say so | Tick the booth in **Pix Design > Frame Lab > Studio > Perforated paper** |
 | The booth says the code is invalid | Typing error, a different booth, expired, or already used | Check the code on the **Orders** tab; a code is tied to one booth (or its group) and one session |
 | The code is accepted but the frame does not appear | Extra prints or sessions were added before the code | Start again and enter the code with the standard session selected |
 
@@ -191,7 +195,7 @@ Rules to tell your staff:
 
 ### Can customers design for perforated paper or 2-inch cut?
 
-Yes. The studio follows the paper of the template assigned to the booth. On perforated paper the customer sees the tear line while designing. On a 2-inch cut booth they design one strip that prints twice and is cut. On plain 4x6 photo paper they can choose **Two strips** when you turn on **Guests can pick 2-inch cut** for booths whose printer cuts.
+Yes. The studio follows the paper of the template assigned to the booth. On perforated paper the customer sees the tear line while designing, and photos, stickers and text stay off it. If a booth on perforated paper does not show the line, tick it under **Perforated paper** on the **Studio** tab. On a 2-inch cut booth they design one strip that prints twice and is cut. On plain 4x6 photo paper they can choose **Two strips** when you turn on **Guests can pick 2-inch cut** for booths whose printer cuts.
 
 ### Can a booth offer my own templates and Frame Lab together?
 
