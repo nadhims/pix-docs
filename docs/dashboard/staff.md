@@ -7,7 +7,7 @@ tags: [dashboard, staff, cashier, shifts]
 
 # Staff
 
-The people at your booths get their own page. They open it on a phone or a computer, sign in with a username and password you give them, and see what needs doing. They never open your dashboard and never see your revenue.
+The people at your booths get their own page. They open it on a phone or a computer, sign in with a username and password you give them, and see what needs doing. They can't open your dashboard. They see their own sales of the day and what a single session paid, but no revenue totals.
 
 Teammates who need the dashboard itself, like a manager or a bookkeeper, are invited as members in [Settings](./settings.md) instead.
 
