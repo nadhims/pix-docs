@@ -164,6 +164,7 @@ const sidebars: SidebarsConfig = {
         'dashboard/products',
         'dashboard/booth-pricing',
         'dashboard/device-management',
+        'dashboard/staff',
         'dashboard/transactions',
         'dashboard/vouchers',
         'dashboard/marketing-studio',
