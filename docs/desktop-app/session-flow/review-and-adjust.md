@@ -41,9 +41,9 @@ After the last shot of a Photo or Decor session, the booth shows "Adjust your ph
 - Tap **Mirror** to flip every photo.
 - Tap **Next** to go on to the filter. With no tap, the booth moves on by itself after 60 seconds.
 
-A short finger animation shows each move the first time. Studio sessions skip this screen; their customers arrange photos on Assign photos.
+A short finger animation shows each move the first time. Every mode has this screen. In Studio it comes after Assign photos, and in AI after the portrait is made; both need Pixture Photobooth 1.2.86 or newer.
 
-The screen is the **Adjust** page of the UI project in Pix Design. It is on by default in new projects. A project your booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust tab and save. Event Photo and Decor sessions always show the event's own version of it. See [UI Editor](../../dashboard/pix-design/ui-editor.md).
+The screen is the **Adjust** page of the UI project in Pix Design. It is on by default in new projects. A project your booths already run keeps it off until you turn on **Enabled in session flow** on the Adjust tab and save. An event shows its own version, switched on or off under **Steps** in **Edit appearance**. See [UI Editor](../../dashboard/pix-design/ui-editor.md).
 
 ## Auto-advance
 
@@ -63,7 +63,7 @@ The first time you turn Advanced mode on, the editor seeds the photo, Retake, Ne
 
 ## In Studio Sessions
 
-Review works the same way in a Studio pool session: Next keeps the shot in the pool, Retake drops it. The scale, mirror and drag adjust of a placed photo then happens on the Assign photos screen. See [Studio Sessions](../studio-sessions.md).
+Review works the same way in a Studio pool session: Next keeps the shot in the pool, Retake drops it. The scale, mirror and drag adjust of a placed photo then happens on the Assign photos screen, and once more on Adjust your photos when it is on. See [Studio Sessions](../studio-sessions.md).
 
 ## Related
 

@@ -16,7 +16,7 @@ In this tutorial you will plug a USB button box, clicker or foot switch into the
 - **Group photos at an event rental:** a wireless clicker in the guest's hand, so nobody runs back to the screen.
 - **A pop-up box** where the button box is part of the cabinet you built.
 
-Not needed if customers tap the screen happily. And if you want the camera's own shutter button to take the photo, use the design's **Trigger** **Camera shutter** instead: then the button keys are switched off.
+Not needed if customers tap the screen happily. And if you want the camera's own shutter button to take the photo, use the design's **Starts with: Camera shutter** instead: then the button keys are switched off.
 
 ## Before You Start
 
@@ -90,7 +90,7 @@ Booths that are online get the new keys on their own, without a restart. A booth
 | Problem | Why | Fix |
 |---|---|---|
 | Pressing a button does nothing on the booth | The booth app is older than 1.2.49, or the box does not type a key | Update the app; test the box in a text editor (Prepare) |
-| Nothing happens, even on 1.2.49 | The design's **Trigger** is **Camera shutter** | Use another trigger; with **Camera shutter** the booth leaves the shot to the camera |
+| Nothing happens, even on 1.2.49 | The design's **Starts with** is **Camera shutter** | Use another trigger; with **Camera shutter** the booth leaves the shot to the camera |
 | "That key can't be used" | Ctrl, Cmd or Alt was held, or the key is not on the allowed list | Program the box to type F13 to F24, or pick a key from the list with the arrow |
 | "Two buttons can't use the same key." | The key is already set on another row | Clear it there first, or use a different key |
 | **Retake** does nothing | Retake is off in the design or in the event | Turn the Retake button or step on, or leave Retake unset |

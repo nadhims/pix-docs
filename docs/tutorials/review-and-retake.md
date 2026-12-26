@@ -24,7 +24,7 @@ Retake does not apply to Studio sessions in the same way: there customers keep o
 
 - **For a booth:** a UI project from Pix Design on the booth. You can save one on any plan.
 - **For an event:** an event with a Photo, Decor or Mingle mode. Every computer on an event needs Pix Pro or an **Event Pass**.
-- **Pixture Photobooth 1.2.6 or newer** for the Adjust your photos screen.
+- **Pixture Photobooth 1.2.6 or newer** for the Adjust your photos screen (1.2.86 or newer in Studio and AI).
 
 ## Prepare
 
@@ -106,7 +106,7 @@ Photo review shows for events with Photo, Decor or Mingle; at an event, Adjust y
 |---|---|---|
 | Retake is missing | **Retake button** is off in Review Settings, Retake is off in the event's **Steps**, or the session time ran out | Turn it back on, or give the session more time |
 | The booth never moves on from the review | **Auto-advance after review** is off | Turn it on and set a **Duration** |
-| Adjust your photos never shows | **Enabled in session flow** is off on the Adjust page, the booth app is older than 1.2.6, or it is a Studio session | Turn it on and save, update the booth |
+| Adjust your photos never shows | **Enabled in session flow** is off on the Adjust page, or the booth app is older than 1.2.6 (1.2.86 for Studio and AI) | Turn it on and save, update the booth |
 | The event review time is not used | The change was not saved, or the session is not Photo, Decor or Mingle | Click **Save** in Edit appearance; other modes have no photo review |
 | After Advanced mode, customers cannot retake | No element on the Review page has the Retake action | Add a Retake button or set a click area to Retake |
 
