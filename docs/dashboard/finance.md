@@ -147,7 +147,7 @@ Each PDF has:
 
 - Your logo from **Pix Design > Brand**, or the first letter of your business name on your accent colour, with the business name and the account owner's email.
 - A number: **PL** for Profit and Loss, then **IS** (Investor), **PS** (Profit share), **RS** (Revenue share) or **ST** (Partner statement) for partners. October 2026 is PL-2026-10, and IS-2026-10-003 is partner number 003. Any other period, such as **All months**, gives the year only: PL-2026.
-- Your dashboard language, English or Bahasa Indonesia.
+- Bahasa Indonesia when your dashboard is in Bahasa Indonesia, otherwise English.
 - "Management report, unaudited" at the foot, and "Made with Pixture" unless you switched off the [Pixture footer](./pix-design/brand.md#pixture-footer).
 
 The PDFs are part of paid Pix Pro. Without it, **Export PDF** carries a **Pix Pro** tag and opens the Devices page.

@@ -131,7 +131,7 @@ Kiosk dengan contribution margin yang sehat itu membiayai dirinya sendiri, walau
 
 ![PDF Profit and Loss Statement Oktober 2026, nomor PL-2026-10: omzet, biaya, net profit, profit distribution dan performance by unit](/img/docs/finance-pl-pdf.webp)
 
-PDF-nya pakai logo kamu dari **Pix Design > Brand** dan ikut bahasa dashboard kamu, English atau Bahasa Indonesia. Tanpa Pix Pro berbayar, tombolnya ada tag **Pix Pro** dan membuka halaman **Perangkat**.
+PDF-nya pakai logo kamu dari **Pix Design > Brand** dan pakai Bahasa Indonesia kalau dashboard kamu Bahasa Indonesia, selain itu bahasa Inggris. Tanpa Pix Pro berbayar, tombolnya ada tag **Pix Pro** dan membuka halaman **Perangkat**.
 
 ## Cek Hasilnya {#check-it-worked}
 
