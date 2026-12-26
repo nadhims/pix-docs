@@ -11,8 +11,8 @@ The Pixture Photobooth app updates itself in the background and asks to restart 
 
 Every booth:
 
-- **Camera settings for each photo**: the Staff page shows the ISO, shutter, aperture, lens and flash of every photo in a booth's last sessions, so your staff can see why a photo came out dark or blurry. Webcams don't report these. Older versions of the app show one set of settings for the whole session.
-- **Cancelled start codes stop working**: when your staff cancels a sale on the Staff page, the booth no longer accepts its start code. This needs internet. Without it the booth still accepts the code, and the sale counts as paid again.
+- **Camera settings for each photo**: the Staff page shows the ISO, shutter, aperture, lens and flash of every photo in a booth's last sessions, so your staff can see why a photo came out dark or blurry. Webcams don't report these. Older versions of the app show one set of settings for the whole session. See [Camera settings of each photo](/docs/dashboard/staff#camera-settings).
+- **Cancelled start codes stop working**: when your staff cancels a sale on the Staff page, the booth no longer accepts its start code. This needs internet. Without it the booth still accepts the code, and the sale counts as paid again. See [Cancel a sale](/docs/dashboard/staff#cancel-a-sale).
 
 ## 1.2.87 (26 December 2026, Mac and Windows)
 
