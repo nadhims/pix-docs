@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Frame Lab
-description: Frame Lab has its own page in Pix Design. Set the start screen, see each booth's paper, choose which booths sell custom frames and at what price, and follow the orders.
+description: Frame Lab has its own page in Pix Design. Set the start screen, see each booth's paper, turn on perforated paper, choose which booths sell custom frames and at what price, and follow the orders.
 tags: [dashboard, pix-design, frame-lab, pix-pro]
 ---
 
@@ -37,23 +37,25 @@ The colours follow your published [Website](./website.md), or your [Brand](./bra
 
 ## Studio
 
-![Frame Lab Studio tab: Paper, Guests can pick 2-inch cut, Backgrounds and Graphics](/img/docs/framelab-page-studio.webp)
+![Frame Lab Studio tab: Paper, Perforated paper with Choose booths, Guests can pick 2-inch cut, Backgrounds and Graphics](/img/docs/framelab-page-studio.webp)
 
-**Paper** shows the paper your booths print on, for example **4x6 · Photo paper** or **4x6 · Perforated**. You do not set it here. Each booth's paper comes from the print template assigned to it in Pix Design, so the frame a customer makes always fits the booth they use it at. When booths print on different paper, a tag says **Different on 2 booths**.
+**Paper** shows the paper your booths print on, for example **4x6 · Photo paper** or **4x6 · Perforated**. Each booth's paper comes from the print template assigned to it in Pix Design, so the frame a customer makes always fits the booth they use it at. When booths print on different paper, a tag says **Different on 2 booths**.
 
 What customers can make depends on that paper:
 
 | Booth paper | What the customer gets |
 |---|---|
 | **4x6 Photo paper** | A full 4x6 frame. With **Guests can pick 2-inch cut** on, they choose **One 4x6** or **Two strips** |
-| **4x6 Perforated** | A 4x6 frame with the tear line shown on screen, so nothing important lands on it |
+| **4x6 Perforated** | A 4x6 frame with the tear line shown on screen. Photos, stickers and text stay off it, so nothing is torn through |
 | **4x6 with 2-inch cut** | One 2x6 strip, printed twice on the sheet and cut into two strips |
 | **2x6 strip** | A 2x6 strip frame |
 | **Any other size** | No studio. The customer uploads a finished design instead |
 
+**Perforated paper** appears when at least one booth prints on 4x6 photo paper or perforated paper. Pixture turns it on by itself for a booth that has a 4x6 template with the **Perforated** media type. To change it, click **Choose booths**, tick the booths that use perforated paper and click **Save**. Your choice wins over what the templates say.
+
 **Guests can pick 2-inch cut** appears when at least one booth prints on plain 4x6 photo paper. Turn it on only for booths whose printer cuts 2-inch strips (a DNP printer with the 2-inch cut setting, for example). When some booths have it on and others off, a tag says **On at 2 of 5 booths**.
 
-**Backgrounds** and **Graphics** are your own textures and stickers for the studio. Click **+** to add one (PNG, JPG or WebP, up to 5 MB each, up to 60 for the account) and **×** to remove it. They are shared by every booth and make home-made frames look like yours.
+Customers start from six ready-made templates and can add 71 built-in stickers. **Backgrounds** and **Graphics** are your own textures and stickers on top of those. Click **+** to add one (PNG, JPG or WebP, up to 5 MB each, up to 60 for the account) and **×** to remove it. They are shared by every booth and make home-made frames look like yours.
 
 ## Selling
 

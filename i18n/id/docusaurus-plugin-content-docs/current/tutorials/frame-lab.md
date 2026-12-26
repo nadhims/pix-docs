@@ -54,14 +54,16 @@ Semua perubahan tersimpan sendiri. Tag di sebelah judul lalu nampilin, misalnya,
 
 ## Langkah 2: Cek Kertasnya dan Tambah Aset Studio {#step-2-check-the-paper-and-add-studio-assets}
 
-Klik tab **Studio**. **Paper** nampilin kertas yang dipakai booth kamu, misalnya **4x6 · Photo paper** atau **4x6 · Perforated**. Kertasnya diambil dari template yang terpasang di tiap booth, jadi gak diatur di sini, dan studionya otomatis ngikutin:
+Klik tab **Studio**. **Paper** nampilin kertas yang dipakai booth kamu, misalnya **4x6 · Photo paper** atau **4x6 · Perforated**. Kertasnya diambil dari template yang terpasang di tiap booth, dan studionya otomatis ngikutin:
 
-- **Kertas perforasi.** Pelanggan lihat garis sobek di layar (garisnya gak ikut dicetak). Foto diatur di sekitar garis itu, dan apa pun yang melewati garis berubah merah dengan "Ini melewati garis sobek".
+- **Kertas perforasi.** Pelanggan lihat garis sobek di layar (garisnya gak ikut dicetak). Semua template sudah menghindari garis itu. Foto, stiker atau teks yang digeser melewati garis nampilin "Ini melewati garis sobek", lalu pindah sendiri ke satu sisi waktu dilepas. Cuma gambar tangan yang masih bisa melewati garis.
 - **4x6 dengan 2-inch cut.** Pelanggan desain satu strip 2x6. Booth nyetak strip itu dua kali di satu lembar, lalu printer memotongnya jadi dua strip.
 - **Kertas foto 4x6 biasa.** Frame 4x6 penuh. Kalau printer booth bisa motong strip 2 inci, nyalakan **Guests can pick 2-inch cut**: pelanggan lalu bisa pilih **Satu 4x6** atau **Dua strip**.
 - **Ukuran lain.** Studio gak tersedia; pelanggan upload desain jadi.
 
-![Tab Studio Frame Lab: Paper, Guests can pick 2-inch cut, Backgrounds dan Graphics](/img/docs/framelab-page-studio.webp)
+**Cek baris Perforated paper.** Pixture menyalakannya sendiri untuk booth yang punya template 4x6 dengan jenis media **Perforated**. Kalau booth pakai kertas perforasi tapi gak ada template yang ditandai begitu, klik **Choose booths**, centang booth-nya, lalu klik **Save**. Hapus centang booth yang nyetak di kertas foto biasa.
+
+![Tab Studio Frame Lab: Paper, Perforated paper dengan Choose booths, Guests can pick 2-inch cut, Backgrounds dan Graphics](/img/docs/framelab-page-studio.webp)
 
 Di **Backgrounds** dan **Graphics**, klik **+** untuk nambah tekstur dan stiker kamu sendiri (PNG, JPG atau WebP, maksimal 5 MB per file, maksimal 60 per akun). Background muncul sebagai pola di studio; graphics muncul sebagai stiker yang bisa ditaruh, diubah ukurannya dan diputar pelanggan. Aset ini dipakai bareng semua booth.
 
@@ -89,14 +91,15 @@ Di studio, pelanggan pakai alat-alat di bagian bawah layar. Tur singkat Lucy men
 
 | Alat | Yang bisa dilakukan pelanggan |
 |---|---|
-| **Layout** | Pilih tata letak untuk kertas booth (dan **Satu 4x6** atau **Dua strip** kalau booth-nya ngizinin), tambah atau kurangi foto (**Fewer**, **More**), dan atur **Outline** foto (**Off**, **Thin**, **Medium** atau **Bold**). Tap foto di preview untuk memilihnya, lalu ubah ukuran atau bentuknya. |
-| **Background** | Warna **Paper**, **Texture** (bawaan dan tekstur yang kamu upload) dan **Line** aksen, atau foto sebagai latar. |
-| **Add** | **Text** (caption dan tanggal), **Graphic** (stiker bawaan dan grafis yang kamu upload) atau **Image** milik mereka sendiri. Semuanya bisa digeser, diubah ukurannya dan diputar. |
+| **Layout** | Mulai dari salah satu dari enam template siap pakai: kertas kotak, langit biru, kotak-kotak pink, langit malam, kertas kraft atau denim. Sekali tap, foto, latar dan stikernya langsung terpasang. Lalu pilih **Satu 4x6** atau **Dua strip** kalau booth-nya ngizinin, tambah atau kurangi foto, dan atur **Outline** foto (**Off**, **Thin**, **Medium** atau **Thick**). Tap foto di preview untuk memilihnya, lalu ubah ukuran atau bentuknya. |
+| **Background** | Warna **Paper**, **Texture** (bawaan dan tekstur yang kamu upload) dan **Line** aksen, atau foto sebagai latar. Frame baru belum ada tulisannya: **Add caption** dan **Show date** nambahin tulisan di bawah foto. Tanggalnya otomatis tanggal hari ini. |
+| **Add** | **Text**, **Graphic** atau **Image** milik mereka sendiri. **Graphic** punya 71 stiker dalam lima grup (**Love**, **Sparkle**, **Party**, **Cute** dan **Doodles**), plus grafis yang kamu upload. Semuanya bisa digeser, diubah ukurannya dan diputar. |
 | **Draw** | Gambar tangan langsung di frame. |
 
 <div className="phone-row">
-  <figure><img src="/img/docs/framelab-paper-studio-perforated-layout.webp" alt="Studio di booth kertas perforasi: frame 4x6 empat foto dengan garis sobek putus-putus di antara foto 2 dan 3" /><figcaption>Di kertas perforasi, garis sobek tampil di layar.</figcaption></figure>
-  <figure><img src="/img/docs/framelab-paper-studio-plain-twostrips.webp" alt="Studio dengan Dua strip terpilih: desain satu strip 2x6" /><figcaption>Dengan Dua strip pelanggan desain satu strip; booth nyetaknya dua kali.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-paper-studio-perforated-layout.webp" alt="Panel Layout di booth kertas perforasi: enam template, langit biru terpilih, dengan garis sobek putus-putus di antara foto" /><figcaption>Enam template buat mulai. Di kertas perforasi, garis sobek tampil di layar.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-studio-stickers.webp" alt="Panel Graphic dengan stiker Love: hati, bibir, ceri, pita, liontin, surat cinta, mawar dan kacamata" /><figcaption>Stiker ada di lima grup di bawah Graphic.</figcaption></figure>
+  <figure><img src="/img/docs/framelab-paper-studio-plain-twostrips.webp" alt="Studio dengan Dua strip terpilih: desain satu strip 2x6 kotak-kotak pink, tampil dua kali" /><figcaption>Dengan Dua strip pelanggan desain satu strip; booth nyetaknya dua kali.</figcaption></figure>
 </div>
 
 Kalau frame-nya sudah jadi, pelanggan tap **Use →**:
@@ -184,6 +187,7 @@ Aturan yang perlu diketahui crew:
 | "This booth prints ..." waktu upload | PNG-nya gak sesuai ukuran cetak booth | Export desain dengan ukuran yang tampil di drop zone (misalnya 2:3 untuk cetak 4x6) |
 | "File must be a PNG image." atau "File is too large (max 15MB)." | File JPG, atau file terlalu besar | Export sebagai PNG dan jaga di bawah 15 MB |
 | Upload gak nemu area foto | Area fotonya dicat, bukan transparan | Tap **Pick color** lalu tap setiap area foto (atau **Same color**), atau hapus area foto dan export sebagai PNG transparan |
+| Bagian tengah frame kena sobekan di hasil cetak | Booth pakai kertas perforasi, tapi gak ada template yang ditandai begitu | Centang booth-nya di **Pix Design > Frame Lab > Studio > Perforated paper** |
 | Booth bilang kodenya gak valid | Salah ketik, booth lain, kedaluwarsa, atau sudah dipakai | Cek kodenya di tab **Orders**; satu kode terikat ke satu booth (atau grupnya) dan satu sesi |
 | Kode diterima tapi frame-nya gak muncul | Cetak atau sesi tambahan dipilih sebelum kodenya | Mulai lagi dan masukkan kode saat sesi standar yang terpilih |
 
@@ -191,7 +195,7 @@ Aturan yang perlu diketahui crew:
 
 ### Bisakah pelanggan desain untuk kertas perforasi atau 2-inch cut? {#can-customers-design-for-perforated-paper-or-2-inch-cut}
 
-Bisa. Studio ngikutin kertas dari template yang terpasang di booth. Di kertas perforasi, pelanggan lihat garis sobek waktu desain. Di booth 2-inch cut, mereka desain satu strip yang dicetak dua kali lalu dipotong. Di kertas foto 4x6 biasa, mereka bisa pilih **Dua strip** kalau kamu nyalakan **Guests can pick 2-inch cut** untuk booth yang printernya bisa motong.
+Bisa. Studio ngikutin kertas dari template yang terpasang di booth. Di kertas perforasi, pelanggan lihat garis sobek waktu desain, dan foto, stiker serta teks gak melewati garis itu. Kalau garisnya gak muncul di booth yang pakai kertas perforasi, centang booth-nya di **Perforated paper** di tab **Studio**. Di booth 2-inch cut, mereka desain satu strip yang dicetak dua kali lalu dipotong. Di kertas foto 4x6 biasa, mereka bisa pilih **Dua strip** kalau kamu nyalakan **Guests can pick 2-inch cut** untuk booth yang printernya bisa motong.
 
 ### Bisakah satu booth nawarin template saya dan Frame Lab sekaligus? {#can-a-booth-offer-my-own-templates-and-frame-lab-together}
 
