@@ -103,7 +103,7 @@ In the dashboard, the computer's row now shows **Event Pass** with a countdown.
 
 ## Step 6: Assign Templates
 
-1. In a photo mode, the **Template** tab reads "Assign at least 1 template. Until you do, guests at this event have nothing to pick." Click **Add templates** (or **+ Manage Templates**) to tick templates from your own Pix Design projects; the popup's **Browse template packs** button opens Pixture's free packs (when packs are available): each pack brings its print layouts, a GIF overlay and a matching booth look.
+1. In a photo mode, the **Template** tab reads "Assign at least 1 template. Until you do, guests at this event have nothing to pick." Click **Create new template** to design one for this event: the editor opens, and **Save** brings you back here with the design added. Or click **Manage Templates** to tick templates from your own Pix Design projects; the popup's **Browse template packs** tile opens Pixture's free packs (when packs are available): each pack brings its print layouts, a GIF overlay and a matching booth look.
 
    ![Manage Templates modal on an event](/img/docs/steps/tutorials-run-an-event--event-manage-templates-modal.webp)
 

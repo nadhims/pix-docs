@@ -212,7 +212,7 @@ s **Pay Per Session** switch decides: off, every session is free. Run a one-off 
 **Check first:** The booth's internet.
 
 **Fix:**
-1. Thumbnails are still downloading. Give it a moment.
+1. Designs are still downloading. On booth app 1.2.87 or newer the Start screen shows "Designs downloading, 2 of 3" until they are all saved.
 2. Run a test session before opening, so the booth has the templates and screens cached.
 
 **Still stuck:** Send support the booth name and the time.
