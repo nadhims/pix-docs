@@ -7,7 +7,7 @@ tags: [tutorials, phone, tablet, kiosk, pin, launch]
 
 # Open the App Straight Into a Mode
 
-In this tutorial you will set a Menu PIN on the Pixture Photobooth app, then tell the app which mode to open in. After that, every time the app starts (you open it, it crashes, the tablet restarts) it goes straight to that mode's guest screen with the operator menu locked. Allow about 5 minutes.
+In this tutorial you will set a Menu PIN on the Pixture Mobile app, then tell the app which mode to open in. After that, every time the app starts (you open it, it crashes, the tablet restarts) it goes straight to that mode's guest screen with the operator menu locked. Allow about 5 minutes.
 
 ## When to Use It
 
@@ -16,7 +16,7 @@ In this tutorial you will set a Menu PIN on the Pixture Photobooth app, then tel
 
 ## Before You Start
 
-- The Pixture Photobooth app on the phone or tablet, signed in with your account.
+- The Pixture Mobile app on the phone or tablet, signed in with your account.
 - For Photo Booth (Event), Mingle Photo Booth and Photographer Mode: an event you have already run on this device.
 - To set or change the Menu PIN you must be signed in as the account owner, or as a team member who can manage booths.
 

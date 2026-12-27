@@ -193,6 +193,10 @@ A Pix AI preset is a saved look chosen under **Pix Design > Pix AI** and assigne
 
 The design studio in the dashboard: the Template Editor for prints, the UI Editor for booth screens, filters and overlays, the Microsite for the share page, and Pix AI looks. Open on Pix Starter: design and save your own templates and screens.
 
+### Pixture Mobile
+
+The booth app for phones and tablets, called Pixture Photobooth until December 2026. The name under its icon is **Pixture**. It uses the same account, templates and payments as the computer app. On [Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth) now; the iPhone and iPad app is [coming soon](./coming-soon.md).
+
 ### Pixture Photobooth
 
 The Pixture Photobooth app installed on the booth PC, for Mac and Windows. It runs the customer's screens, drives the camera and printer, takes payments and syncs with the dashboard. Download it from pixture.io/download.
@@ -207,7 +211,7 @@ The free tier. One computer, watermarked photos, prints, GIFs and videos, no Pay
 
 ### Pixture
 
-The company and its dashboard at pixture.io. The booth app is Pixture Photobooth; the other products carry the Pix name: Pix Design, Pix Pro, Pix Starter and Pix AI.
+The company and its dashboard at pixture.io. The booth app is Pixture Photobooth on a computer and Pixture Mobile on a phone or tablet; the other products carry the Pix name: Pix Design, Pix Pro, Pix Starter and Pix AI.
 
 ### Pool
 

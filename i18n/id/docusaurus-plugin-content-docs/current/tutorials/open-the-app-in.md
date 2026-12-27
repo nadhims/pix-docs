@@ -7,7 +7,7 @@ tags: [tutorials, phone, tablet, kiosk, pin, launch]
 
 # Buka Aplikasi Langsung ke Satu Mode
 
-Di tutorial ini kamu atur Menu PIN di aplikasi Pixture Photobooth, lalu kasih tahu aplikasi mau dibuka di mode mana. Setelah itu, setiap kali aplikasi mulai (kamu buka, crash, atau tablet restart) langsung masuk ke layar tamu mode itu dengan menu operator terkunci. Sekitar 5 menit.
+Di tutorial ini kamu atur Menu PIN di aplikasi Pixture Mobile, lalu kasih tahu aplikasi mau dibuka di mode mana. Setelah itu, setiap kali aplikasi mulai (kamu buka, crash, atau tablet restart) langsung masuk ke layar tamu mode itu dengan menu operator terkunci. Sekitar 5 menit.
 
 ## Kapan Dipakai {#when-to-use-it}
 
@@ -16,7 +16,7 @@ Di tutorial ini kamu atur Menu PIN di aplikasi Pixture Photobooth, lalu kasih ta
 
 ## Sebelum Mulai {#before-you-start}
 
-- Aplikasi Pixture Photobooth di HP atau tablet, sudah masuk pakai akunmu.
+- Aplikasi Pixture Mobile di HP atau tablet, sudah masuk pakai akunmu.
 - Untuk Photo Booth (Event), Mingle Photo Booth dan Photographer Mode: event yang sudah pernah dijalankan di perangkat ini.
 - Untuk atur atau ganti Menu PIN, kamu harus masuk sebagai pemilik akun, atau anggota tim yang boleh mengelola booth.
 

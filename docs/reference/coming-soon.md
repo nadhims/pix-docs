@@ -11,9 +11,9 @@ These features are on the way. **None of them is available yet.** Each one moves
 
 ## Booth App for iPhone and iPad
 
-Pixture Photobooth for iPhone and iPad is coming soon, with the same dashboard, templates, screen designs and payments.
+Pixture Mobile for iPhone and iPad is coming soon, with the same dashboard, templates, screen designs and payments.
 
-**Today:** run the booth on a Mac or Windows computer, or on an Android phone or tablet with [Pixture Photobooth on Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth), and manage booths, pricing and galleries from any phone or tablet browser at pixture.io. See [System Requirements](./system-requirements.md).
+**Today:** run the booth on a Mac or Windows computer, or on an Android phone or tablet with [Pixture Mobile on Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth), and manage booths, pricing and galleries from any phone or tablet browser at pixture.io. See [System Requirements](./system-requirements.md).
 
 ## Print Station for Multi-Booth Groups
 
