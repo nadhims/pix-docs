@@ -11,7 +11,7 @@ After the filter step the booth composes the final image, sends it to the printe
 
 ## What the Customer Gets {#what-the-guest-gets}
 
-- **A print.** The composite goes to the printer as soon as the screen opens. Copies follow **COPIES PER SESSION** in the booth's Printer Settings and the prints included in the package. If the printer fails after 3 attempts the customer sees "Print issue — photo saved. Staff: reprint from Admin Panel → Print History". See [Printer Setup](../printer-setup.md).
+- **A print.** The composite goes to the printer as soon as the screen opens. Copies follow **Copies per session** on the booth's **Printer** page and the prints included in the package. If the printer fails after 3 attempts the customer sees "Print issue, photo saved. Staff: reprint from Admin Panel → Print History". See [Printer Setup](../printer-setup.md).
 - **A QR code.** Scanning it opens the customer's own share page with everything the booth is set to make: the composite, the **singles**, the animated **GIF** and the **live photo** clip, plus the customer's **Note** after a Decor session with a note template. **Download All** saves every file, the note included. Which outputs are made is set under **Booths > booth > Settings > Photos & sharing**.
 - **An email.** On Pix Pro the guest can tap **Email** next to **Scan QR** to send the photos to their inbox. See [Email My Photos](./email-my-photos.md).
 - **Extra prints.** If **Extra prints** is on in the booth's prices on Products, a button lets the customer buy more copies on the spot, paid the same way as the session. When the booth also sells products on this screen, extra prints are inside **Add-ons** instead (1.2.83).
@@ -28,7 +28,7 @@ The QR leads to a branded page that you design under **Pix Design > Microsite**:
 
 ## When the Internet Is Down
 
-Uploads run in the background and retry on their own. The QR still shows, and if nothing has uploaded after 15 seconds the screen tells the customer "No connection — your photos will appear at this link once the booth reconnects." The link is valid straight away; the photos fill in once the queue drains. See [Offline Mode](../offline-mode.md).
+Uploads run in the background and retry on their own. The QR still shows, and if nothing has uploaded after 15 seconds the screen tells the customer "No connection. Your photos appear at this link once the booth is back online." The link is valid straight away; the photos fill in once the queue drains. See [Offline Mode](../offline-mode.md).
 
 ## The Consent Prompt
 

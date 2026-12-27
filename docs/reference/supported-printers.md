@@ -13,7 +13,7 @@ Indonesian street prices below are approximate as of August 2026 and drift over 
 
 ## Will my printer work?
 
-Yes, if Windows or macOS can print on it. The Pixture app prints through the operating system's standard print driver, so any printer that prints a test page from Windows or macOS works with Pixture: every Epson EcoTank (L3210, L5210, L805, L8050 and the rest), Canon, HP and Brother inkjets, and every dye-sublimation printer. Install the maker's driver, check it prints from the operating system, then select it on the booth under **Printer Settings**.
+Yes, if Windows or macOS can print on it. The Pixture app prints through the operating system's standard print driver, so any printer that prints a test page from Windows or macOS works with Pixture: every Epson EcoTank (L3210, L5210, L805, L8050 and the rest), Canon, HP and Brother inkjets, and every dye-sublimation printer. Install the maker's driver, check it prints from the operating system, then select it on the booth under **Printer**.
 
 The printers on this page are recommendations for photo quality and speed, not a compatibility list. A 4-colour document EcoTank such as the L3210 or L5210 works, but prints more slowly and with less vivid photos than a 6-colour photo model (L805, L8050) or a dye-sub.
 
@@ -49,7 +49,7 @@ Dye-sub prints emerge dry in seconds with a protective overcoat, so they resist 
 | Canon | Selphy CP1500 | 4x6" | Portable, good for low-traffic or pop-up locations |
 
 :::tip
-The DNP DS-RX1 and DS620 are the most popular choices among photobooth operators. On the booth, set **ORIENTATION** to **Landscape** for dye-sub printers.
+The DNP DS-RX1 and DS620 are the most popular choices among photobooth operators. On the booth, set **Goes in first** to **Long side** for dye-sub printers.
 :::
 
 ## Inkjet alternatives
@@ -89,7 +89,7 @@ Print size is set per template in Pix Design when you create the template projec
 | **6x8"** | Larger format on 6x8"-capable dye-subs |
 | **A-sizes** | Newspaper photobooth format; needs an A3+ inkjet, not the dye-sub printers above |
 
-On the booth, choose the loaded paper under **Printer Settings > MEDIA SIZE (LOADED PAPER)** and set **ORIENTATION** to match. The booth's **Print format** on Products (Standard, 2 inch cut, Triple strip) only changes how many pieces the Payment screen says a sheet becomes; print counts in the booth's prices are always sheets.
+On the booth, choose the loaded paper under **Printer > Paper size** and set **Goes in first** to match. The booth's **Print format** on Products (Standard, 2 inch cut, Triple strip) only changes how many pieces the Payment screen says a sheet becomes; print counts in the booth's prices are always sheets.
 
 ## Setup tips
 
@@ -102,11 +102,11 @@ On the booth, choose the loaded paper under **Printer Settings > MEDIA SIZE (LOA
 - Epson: [epson.co.id](https://www.epson.co.id)
 - Kodak: [kodakmoments.com](https://business.kodakmoments.com)
 
-**Select it on the booth.** Open the operator menu, tap **Printer Settings**, pick the printer under **PRINTER DEVICE**, set **MEDIA SIZE (LOADED PAPER)** and **ORIENTATION**, and press the test print button. Guest printing is disabled until a printer is selected. **COPIES PER SESSION** and **PRINT ALIGNMENT** (scale and offsets) are on the same page.
+**Select it on the booth.** Open the operator menu, tap **Printer**, pick the printer from the card at the top, set **Paper size** and **Goes in first**, and tap **Test Print**. Nothing prints until a printer is selected. **Copies per session** and the size and position of the print are on the same page.
 
 **Test before opening to customers.** Print a sample composite to confirm colours, alignment and paper feed. Dye-sub printers need a short warm-up, so the first print may take longer. With an inkjet, print a couple of test photos and let them dry fully to check for smudging.
 
-**If a print fails**, the booth retries up to 3 times, 5 seconds apart. If it still fails, the customer sees a print issue notice and the photo is saved; reprint it from the operator menu under **Admin Panel > PRINT HISTORY**.
+**If a print fails**, the booth retries up to 3 times, 5 seconds apart. If it still fails, the customer sees a print issue notice and the photo is saved; reprint it from the operator menu under **Admin Panel > Print history**.
 
 **Avoid laser printers** for photo prints; they are not designed for photo output. Inkjet is a different story: dye-sub is faster and more durable, but a well-chosen Epson SureLab or EcoTank is a working option for budget setups. Plan for slower prints and a short drying time.
 

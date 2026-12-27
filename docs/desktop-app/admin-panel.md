@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Operator Menu
-description: How to open the booth's hidden operator menu, protect it with a PIN, read its status bar and readiness checklist, and use each of its pages including the Admin Panel.
+description: How to open the booth's hidden operator menu, protect it with a PIN, read what it says about the camera, printer, paper and plan, and use each of its pages including the Admin Panel.
 tags: [desktop-app, admin, settings, operator]
 ---
 
@@ -20,78 +20,92 @@ On the Login screen, before pairing, five taps within two seconds on a hidden ar
 
 ## The Menu Page
 
-The Menu page has a top bar, a card that tells you whether the booth is ready, a **Settings** column on the right and a footer.
+The Menu page has a bar at the top with **Start Booth**, your booth and its checks in the middle, the settings list on the right and a status line at the bottom.
+
+This page describes Pixture Photobooth 1.2.89 on a computer. An older version has the same settings under longer names, such as **Camera Settings** and **Printer Settings**. Phones and tablets have their own, shorter menu.
 
 ### Top bar
 
-Left to right after **Menu**:
+**Start Booth** is in the corner: it goes back to the customer screens. On a computer in Event mode, **Back to events** is next to it. See [Event Mode](./event-mode.md).
 
-- **Internet: Online** or **Internet: Offline**.
-- **API:** the server's response time, for example "API: 120ms", or "API: Offline". The dot turns amber at 500 ms.
-- **Uploads:** "N waiting" while photos are still queued, or "up to date". See [Offline Mode](./offline-mode.md).
-- The plan badge: **Pix Pro**, **Trial until …**, **Event Pass until HH:mm**, **Watermarked**, **Blocked, all N devices active** or **Pix Pro ended, reconnect to check**. Shortly before a license ends it reads **Event Pass ends at HH:mm**, **Trial ends at HH:mm** or **Pix Pro ends …**; the last one also shows when the card payment for Pix Pro did not go through. See [Pix Pro on the Booth](./licence-on-the-booth.md).
-- **Start Booth**, in the corner: back to the customer screens.
+If the computer is blocked, **Start Booth** opens "All N computers in use" instead. See [Pix Pro on the Booth](./licence-on-the-booth.md#blocked).
 
-The API and Uploads readings are hidden on an unpaired booth.
+### Your booth, its plan and its checks {#the-ready-card}
 
-### The ready card
+At the top is a small picture of what customers see first, the booth's name, "Kiosk mode" (or the event's name and "Event mode") and pictures of its templates.
 
-The card names the booth, with "Kiosk mode" under it, and is headed "Ready to start", or "Before you start" when something below needs you. Each thing to check is a row with a green, amber, red or grey mark:
+**The plan strip** is under it, unless the computer runs Pix Pro. It says what the computer runs on, for example "Event Pass" with the time left, or "Photos have a watermark", and has one button for the next step, such as **Start free trial** or **Get Pix Pro**. See [The Plan Strip](./licence-on-the-booth.md#use-an-event-pass-on-this-computer).
 
-| Row | What it says |
+**Three cards** show what a session needs. A green check means it is fine. Red with a warning sign means it needs you. Tap a card to open the page or popup that fixes it.
+
+| Card | What it says |
 |---|---|
-| **Camera** | "… connected", or "Not connected" with a **Camera Settings** link |
-| **Printer** | The selected printer, or "Not selected, so sessions won't print." with **Choose printer**. Only when the booth prints |
-| **Paper** | "About N of N left" with **New roll**, or "Not counted yet". **Paper running low**, **Paper is probably out**, or "Printer ran out of paper" with a **Yes** button for a new roll. Only when the booth prints, app 1.2.44 or newer. See [Paper Counter](./printer-setup.md#paper-counter) |
+| **Camera** | The camera's name, or "Not connected" with **Connect** |
+| **Printer** | The selected printer, "Not selected" with **Choose**, or "Prints are off" |
+| **Paper** | "About N of N left", or "Not counted yet" with **Set count**. When it is low, "Probably out" or "The printer ran out", the card is red with **New roll**. Only when the booth prints and a printer is selected. See [Paper Counter](./printer-setup.md#paper-counter) |
+
+**Anything else that needs you** is a line under the cards:
+
+| Line | What it says |
+|---|---|
 | **Session price** | "No price set, so sessions run free." |
 | **Payments** | "No payment gateway is connected, so paid sessions cannot charge." |
-| **Storage running low** / **Storage almost full** | "N GB free. Photos and printing can fail when the disk is full.", with **Free Up Space**. Shows below 3 GB free, and turns red below 1 GB |
+| **Storage running low** / **Storage almost full** | "N GB free. Photos and printing can fail when the disk is full.", with **Free Up Space**. Shows below 3 GB free, and says "almost full" below 1 GB |
 | **Clock** | "This computer's clock is … behind" (or ahead). "Fix the date and time in the system settings. Photos and payments are timed by it." Shows when the clock is more than 2 minutes off |
+| **Color grading** | "Grain, vignette and sharpening need graphics acceleration" |
 | **Menu PIN** | "Your admin menu is not PIN-protected. Set a PIN in Dashboard > Booths > Settings to prevent unauthorized access." Can be dismissed |
 | **Layout** | "You're using the default Pix Starter layout. Customize your booth's appearance in Pix Studio." On Pix Pro, until dismissed |
-| **Unpaired** | "Pair to use your own frames, screens and sharing." |
 
-On an iPhone or iPad, the card also lists the steps to turn on Guided Access while it is off.
+When a new version has been downloaded, "Version … is ready" with **Update** shows at the top. See [Software Updates](./software-updates.md).
 
-Under the rows, two previews: **Start screen**, a small picture of what customers see first, and **Templates · N** with the first six templates.
+At the bottom, a banner has a QR code for the Pixture Manager app, to see your booths on your phone. Tap the X to hide it on this computer.
 
-### Settings column
+### Settings list {#settings-column}
 
 | Button | What it opens |
 |---|---|
-| **Camera Settings** | Camera device, live view aids, camera exposure, zoom, rotation, hand sign detection. See [Camera Settings](./camera-setup/camera-settings.md) |
-| **Printer Settings** | Printer, media size, orientation, copies, alignment, test print. See [Printer Setup](./printer-setup.md) |
-| **Capture Settings** | Video and 360 slow-mo settings for a running event. See [Event Video Modes](./event-video-modes.md) |
+| **Camera** | The camera, its exposure, zoom, turn, mirror, hand signs, and a test photo. See [Camera Settings](./camera-setup/camera-settings.md) |
+| **Printer** | The printer, paper, copies, position of the print, test print. See [Printer Setup](./printer-setup.md) |
+| **Color grades** | One color look for every photo. See [Color grades](../dashboard/pix-design/color-grades.md) |
+| **Capture** | Video and 360 slow-mo settings for a running event. See [Event Video Modes](./event-video-modes.md) |
 | **Hardware API** | Local API, CASH-Interface2 F13, keyboard coin input. See [Hardware Payments](./hardware-payments.md) |
-| **Admin Panel** | IDs, start on boot, upload queue, print history, preflight check. See below |
-| **Use an Event Pass on this computer** | Only when the computer is watermarked or blocked. See [Pix Pro on the Booth](./licence-on-the-booth.md) |
-| **Pair with a code** | Moves this computer to another booth or event without logging out, so its Pix Pro moves with it. After the PIN, if one is set, type the 6-digit code on **Enter pairing code**. A wrong code shows "That code didn't work. Check it, or make a new one on the dashboard." The app then reloads on the new booth or event. On an unpaired booth this reads **Pair to your Pixture account** |
-| **Exit** | The Exit card, below |
+| **Admin Panel** | Start on boot, uploads, print history, preflight check. See below |
+| **Pair with a code** | Moves this computer to another booth or event without signing out, so its Pix Pro moves with it. After the PIN, if one is set, type the 6-digit code on **Enter pairing code**. A wrong code shows "That code didn't work. Check it, or make a new one on the dashboard." The app then reloads on the new booth or event |
+| **Updates** | The version, and a check for a new one. See [Software Updates](./software-updates.md) |
+| **Exit** | The Exit popup, below |
 
-On a phone or tablet the column is shorter: camera, printer once printing is available, **Send logs to Pixture**, the Event Pass button, pairing and **Exit** with **Logout** only.
+On a phone or tablet the menu is shorter: camera, printer once printing is available, **Send logs to Pixture**, the Event Pass button, pairing and signing out.
 
-### The Exit card
+### The Exit popup {#the-exit-card}
 
-**Exit** opens a card with:
+**Exit** asks "Close the booth?":
 
-- **Exit App**: closes the app. Not on phones and tablets.
-- **Logout**: unlinks the computer from the booth. Double-tap it, then enter the PIN if one is set ("Double-tap Logout, then enter the PIN."). Not on an unpaired booth. What Logout does to Pix Pro and an Event Pass is on [Pix Pro on the Booth](./licence-on-the-booth.md#logout-and-pix-pro).
-- **Cancel**.
+- **Exit app**: closes the app.
+- **Sign out**: unlinks the computer from the booth. If the menu has a PIN, type it to confirm. What this does to Pix Pro and an Event Pass is on [Pix Pro on the Booth](./licence-on-the-booth.md#logout-and-pix-pro).
 
-### Footer
+To stay in the menu, tap the X, tap outside the popup or press Esc.
 
-The footer shows the account email and the app version as "Pixture Photobooth v…". Support will ask for that version. Next to it is **Check for Updates**, which turns into "Checking for updates…", "Downloading v…", "v… ready to install" with **Restart & Update**, "You're up to date" or "Update check failed". See [Software Updates](./software-updates.md).
+### Status line {#footer}
 
-On a computer in Event mode the menu also has **Back to events** and **Extend Event Pass 24h**, and **Start Booth** checks the license first. See [Event Mode](./event-mode.md).
+At the bottom of the menu, left to right:
+
+- **Internet: Online** or **Internet: Offline**.
+- **API:** the server's response time, for example "API: 120ms", or "API: Offline".
+- **Uploads:** "N waiting" while photos are still queued, or "up to date". See [Offline Mode](./offline-mode.md).
+- The plan badge: **Pix Pro**, **Pix Starter**, **Trial until …**, **Event Pass until …**, **Blocked, all N devices active** or **Pix Pro ended, reconnect to check**. Shortly before a license ends it reads **Event Pass ends at …**, **Trial ends at …** or **Pix Pro ends …**; the last one also shows when the card payment for Pix Pro did not go through. See [Pix Pro on the Booth](./licence-on-the-booth.md).
+- The account email and the app version, for example "Version 1.2.89". Support will ask for that version.
+
+Something that is wrong is red with a warning sign.
 
 ## The Admin Panel
 
-The header reads **Admin Settings**. From the top:
+From the top:
 
-- **Info strip**: the booth, organisation and device IDs. Support may ask for the device ID; it is also on the booth's Device tab in the dashboard.
+- **Info strip**: the booth, organisation and device IDs. Support may ask for the device ID; it is also on the booth's Computer tab in the dashboard.
 - **Start on boot**: launches the app when the computer starts, so a booth recovers from a power cut on its own. It is on by default. Turn it off here to stop the app opening at startup: the app writes this choice into the Windows Startup list or macOS Login Items every time it opens, so removing it there alone does not last.
-- **UPLOAD QUEUE**: every upload waiting to reach Pixture. Filter with the pills **Queued**, **Uploading**, **Done**, **Failed** and **Retrying**. **Process Now** runs the queue immediately. **Clean Storage** removes local copies that have uploaded. **Retry Failed** and **Clear Failed** appear when anything has failed. A line underneath shows cache and disk use. See [Offline Mode](./offline-mode.md).
-- **PRINT HISTORY**: recent sessions, each with a **Print** button to reprint. Use it after "Print issue — photo saved." or when a customer asks for another copy.
+- **Graphics acceleration**: **Auto**, **On** or **Off**. Tap **Restart to apply** after a change.
+- **Uploads**: the sessions of **Today**, **Yesterday**, **Last 7 days** or **All time**, counted as **Uploaded**, **Uploading**, **Waiting** and **Failed**. **Upload now** sends what is waiting. **Clean storage** removes the photo files kept on this computer. **Retry failed** and **Clear failed** appear when anything has failed. See [Offline Mode](./offline-mode.md).
+- **Print history**: recent sessions, each with **Print again**. Use it after "Print issue, photo saved." or when a customer asks for another copy.
 - **Preflight Check**: runs the booth's own checks (camera, printer, connection, and whether every design is saved on the booth) and reports what is not ready. Run it before opening.
 - **Back to Menu**.
 
@@ -100,7 +114,7 @@ The header reads **Admin Settings**. From the top:
 Tap **Start Booth**. The booth returns to the Home screen and nothing from the menu is visible to customers. A session that was running when you opened the menu is not affected by anything you changed; changes apply from the next session.
 
 :::tip
-Two taps top-right, PIN, **Admin Panel**, **Print** is the fastest reprint. Teach it to whoever staffs the booth.
+Two taps top-right, PIN, **Admin Panel**, **Print again** is the fastest reprint. Teach it to whoever staffs the booth.
 :::
 
 ## Related

@@ -58,18 +58,18 @@ Tap **Try it without an account** to run the booth unpaired. It uses the built-i
 
 ## Opening the Operator Menu
 
-All booth-side settings sit behind a hidden menu. Tap the top-right corner of the screen twice within three seconds. If the booth has a menu PIN, type it on the **Enter Admin PIN** pad. From there you reach Camera Settings, Printer Settings, the upload queue and updates. See [Operator Menu](./admin-panel.md).
+All booth-side settings sit behind a hidden menu. Tap the top-right corner of the screen twice within three seconds. If the booth has a menu PIN, type it on the **Enter Admin PIN** pad. From there you reach the camera, the printer, uploads and updates. See [Operator Menu](./admin-panel.md).
 
 ## Automatic Updates
 
-The app checks for updates on its own, downloads them in the background and restarts when the booth is idle. You can also force a check from the operator menu with **Check for Updates**. See [Software Updates](./software-updates.md).
+The app checks for updates on its own, downloads them in the background and restarts when the booth is idle. You can also check yourself: tap **Updates** in the operator menu. See [Software Updates](./software-updates.md).
 
 ## Uninstalling
 
 - **macOS**: drag Pixture Photobooth from Applications to the Trash (on a Mac set up before version 1.1.131 it may still be named Pix).
 - **Windows**: open **Settings > Apps > Installed apps**, find Pixture Photobooth (Pix on versions before 1.1.131) and click **Uninstall**.
 
-Uninstalling does not free the computer's place on your subscription. Log out from the operator menu first, or unlink the computer on the dashboard's **Devices** page. See [Pix Pro on the Booth](./licence-on-the-booth.md).
+Uninstalling does not free the computer's place on your subscription. Sign out from the operator menu first (**Exit**, then **Sign out**), or unlink the computer on the dashboard's **Devices** page. See [Pix Pro on the Booth](./licence-on-the-booth.md).
 
 ## Related
 

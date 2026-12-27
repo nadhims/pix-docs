@@ -94,13 +94,13 @@ Rekaman 4 detik di setengah kecepatan sudah jadi 8 detik; dengan **Reverse** jad
 
 ## Langkah 4: Cek di booth {#step-4-check-it-at-the-booth}
 
-Menu operator booth punya halaman **Capture Settings** dengan setelan yang sama, jadi kamu bisa ngubahnya di hari H tanpa laptop.
+Menu operator booth punya halaman **Capture** dengan setelan yang sama, jadi kamu bisa ngubahnya di hari H tanpa laptop.
 
-1. Buka menu operator (tap dua kali di sudut kanan atas, lalu PIN) dan tap **Capture Settings**. Subjudulnya nyebut event yang tersinkron.
-2. Pil di atas nunjukin mode mana yang diatur halaman ini: **Photo**, **Video** atau **360/Slow-mo**.
+1. Buka menu operator (tap dua kali di sudut kanan atas, lalu PIN) dan tap **Capture**. Baris di paling atas nyebut event yang tersinkron.
+2. Pilihan di atas nunjukin mode mana yang diatur halaman ini: **Photo**, **Video** atau **360/Slow-mo**.
 3. Ubah yang perlu di kartu **Video** (misalnya **Video length** atau **Display text before recording**) atau di kartu **360/Slow-mo** (**Preset**, **Recording duration**, **Reverse**, **Timeline**).
 4. **Image overlay** > **Choose** menaruh PNG dari komputer ini di atas klipnya (PNG transparan, 1280 x 720). Ini menggantikan overlay event, cuma di komputer ini.
-5. Tap **Save**. Tulisannya jadi **Saved & synced ✓**: perubahannya juga masuk ke event.
+5. Tap **Save**. Tulisannya jadi **Saved and synced**: perubahannya juga masuk ke event.
 
 ![Capture settings di booth dengan pil Video, Video length, Display text before recording, Choose dan Save ditandai](/img/docs/steps/tutorials-video-and-360-sessions--capture-settings-video.webp)
 

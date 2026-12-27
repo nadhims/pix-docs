@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Lighting & Flash
-description: How to light a photobooth with the Pixture app, continuous light or flash. Built-in flash, speedlites and studio strobes on a wireless trigger fire with the photo; on Canon DSLRs such as the EOS 600D, turn on EXTERNAL FLASH so a non-Canon flash or trigger fires.
+description: How to light a photobooth with the Pixture app, continuous light or flash. Built-in flash, speedlites and studio strobes on a wireless trigger fire with the photo; on Canon DSLRs such as the EOS 600D, turn on External flash so a non-Canon flash or trigger fires.
 tags: [desktop-app, camera, lighting, flash, hardware]
 ---
 
@@ -21,11 +21,11 @@ The one exception is a **Canon DSLR with a non-Canon flash or a wireless trigger
 
 Quick test: turn on the camera's live view (the **LV** button on a Canon DSLR) and press the shutter button by hand. If the flash fires, it fires from the booth.
 
-### Canon DSLRs: turn on EXTERNAL FLASH
+### Canon DSLRs: turn on External flash
 
 The booth takes Canon photos with live view running, and many Canon DSLRs do not fire a non-Canon flash or a wireless trigger during live view. Canon's own EOS 600D manual says: "A non-Canon flash will not fire during Live View shooting." The sign: the flash fires when you shoot by hand with live view off, but never from the booth.
 
-On these cameras, open **Camera Settings** and, under **CAPTURE**, turn on **EXTERNAL FLASH** (app 1.2.37 or newer). The booth then pauses live view for each photo so the flash fires. Each photo takes about 0.6 seconds longer and the preview blinks once, so leave it off when the flash already fires.
+On these cameras, open **Camera** in the operator menu and, under **Live view and photos**, turn on **External flash** (app 1.2.37 or newer). The booth then pauses live view for each photo so the flash fires. Each photo takes about 0.6 seconds longer and the preview blinks once, so leave it off when the flash already fires.
 
 Canon mirrorless bodies (the EOS R series) fire a flash in live view and do not need it. Canon's manual also asks for a shutter speed of **1/200 or slower** with a non-Canon flash.
 
@@ -44,7 +44,7 @@ For a first booth, one or two bright LED panels or an LED softbox is the easiest
 
 ## Camera settings with flash
 
-Put the camera in **M** mode and set exposure on the booth's [Camera Settings](./camera-settings.md) page:
+Put the camera in **M** mode and set exposure on the booth's **Camera** page (see [Camera Settings](./camera-settings.md)):
 
 - **Shutter speed** at or below the camera's flash sync speed, usually **1/125 to 1/200**. Faster than sync speed gives a dark band across the photo.
 - **ISO** 100 to 200, **aperture** f/5.6 to f/8.

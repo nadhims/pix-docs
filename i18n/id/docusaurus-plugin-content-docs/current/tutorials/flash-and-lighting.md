@@ -25,7 +25,7 @@ Gak perlu kalau venue-nya sudah terang merata dan foto tes kamu sudah pas. Kalau
 - Paket apa saja: lampu jalan sama di Pix Starter, Pix Pro dan Event Pass.
 - Kamera yang sudah tersambung dan dipilih di booth. Lihat [Sambungkan Kamera](./connect-a-camera.md).
 - Lampunya: panel LED, ring light atau softbox LED (continuous), atau speedlite atau strobe studio dengan trigger wireless (flash).
-- Pixture Photobooth 1.2.37 atau lebih baru kalau pakai flash dengan DSLR Canon (untuk **EXTERNAL FLASH**).
+- Pixture Photobooth 1.2.37 atau lebih baru kalau pakai flash dengan DSLR Canon (untuk **External flash**).
 
 ## Persiapan {#prepare}
 
@@ -66,20 +66,20 @@ Booth motret dengan cara mencet shutter kamera untuk kamu. Apa pun yang nyala sa
 
 <!-- SHOT-NEEDED: hardware: camera with a wireless trigger on the hot shoe and a strobe in a softbox -->
 
-Kalau flash nyala saat dipencet tangan tapi gak nyala dari booth, dan kameranya DSLR Canon, nyalakan **EXTERNAL FLASH** di Langkah 3.
+Kalau flash nyala saat dipencet tangan tapi gak nyala dari booth, dan kameranya DSLR Canon, nyalakan **External flash** di Langkah 3.
 
 ## Langkah 3: Atur kamera di booth {#step-3-set-the-camera-on-the-booth}
 
-1. Buka menu operator dan tap **Camera Settings**.
+1. Buka menu operator dan tap **Camera**.
 2. Atur **ISO**: 100 sampai 200 dengan flash atau lampu continuous yang kuat, 400 sampai 800 kalau lampunya lebih lemah.
-3. Atur **SHUTTER**: dengan flash, sama atau di bawah sync speed (misalnya **1/125**). Dengan lampu continuous, **1/125** atau lebih cepat biar pelanggan yang gerak gak blur.
-4. Atur **APERTURE**: f/5.6 sampai f/8 bikin rombongan tetap tajam; f/2.8 sampai f/4 bikin background lebih lembut untuk satu atau dua orang.
-5. Atur **WHITE BALANCE**: **Flash** kalau pakai strobe, atau setelan tetap yang cocok dengan lampu LED kamu. Hindari Auto kalau cahaya venue berubah sepanjang hari.
-6. Tap **Save Camera Settings**.
+3. Atur **Shutter Speed**: dengan flash, sama atau di bawah sync speed (misalnya **1/125**). Dengan lampu continuous, **1/125** atau lebih cepat biar pelanggan yang gerak gak blur.
+4. Atur **Aperture**: f/5.6 sampai f/8 bikin rombongan tetap tajam; f/2.8 sampai f/4 bikin background lebih lembut untuk satu atau dua orang.
+5. Atur **White Balance**: **Flash** kalau pakai strobe, atau setelan tetap yang cocok dengan lampu LED kamu. Hindari Auto kalau cahaya venue berubah sepanjang hari.
+6. Tap **Save**.
 
 ![Camera Settings dengan ISO, SHUTTER, APERTURE, WHITE BALANCE dan Save Camera Settings ditandai](/img/docs/steps/tutorials-flash-and-lighting--camera-exposure.webp)
 
-Mode dial kamera harus di **M** biar setelan ini nempel. DSLR Canon dengan flash non-Canon atau trigger wireless bisa gak nyala selama live view jalan: scroll ke **CAPTURE** dan nyalakan **EXTERNAL FLASH**, seperti di [Live View Tetap Terang Saat Pakai Flash](./bright-live-view-with-flash.md).
+Mode dial kamera harus di **M** biar setelan ini nempel. DSLR Canon dengan flash non-Canon atau trigger wireless bisa gak nyala selama live view jalan: di bagian **Live view and photos**, nyalakan **External flash**, seperti di [Live View Tetap Terang Saat Pakai Flash](./bright-live-view-with-flash.md).
 
 ## Langkah 4: Beresin live view yang gelap (khusus flash) {#step-4-fix-a-dark-live-view-flash-only}
 
@@ -110,12 +110,12 @@ Dengan setelan flash, live view bisa kelihatan hampir hitam, soalnya ruangannya 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Live view hitam atau gelap banget saat pakai flash | Kamera nampilin exposure untuk flash | Modelling light, atau matikan exposure preview: [Live View Tetap Terang Saat Pakai Flash](./bright-live-view-with-flash.md) |
-| Flash nyala kalau dipencet tangan tapi gak dari booth | DSLR Canon gak nyalain flash non-Canon atau trigger selama live view | Nyalakan **EXTERNAL FLASH** di **CAPTURE** |
-| Ada garis gelap melintang di foto | Shutter lebih cepat dari sync speed flash | Set **SHUTTER** ke 1/125 atau 1/160 |
+| Flash nyala kalau dipencet tangan tapi gak dari booth | DSLR Canon gak nyalain flash non-Canon atau trigger selama live view | Nyalakan **External flash** di **Live view and photos** |
+| Ada garis gelap melintang di foto | Shutter lebih cepat dari sync speed flash | Set **Shutter Speed** ke 1/125 atau 1/160 |
 | Foto selang-seling gelap | Flash masih recharge | Countdown lebih panjang di antara foto, atau turunkan power flash |
-| Foto kekuningan atau kebiruan | White balance gak cocok dengan lampunya | Set **WHITE BALANCE** ke **Flash** atau setelan yang cocok dengan LED kamu |
+| Foto kekuningan atau kebiruan | White balance gak cocok dengan lampunya | Set **White Balance** ke **Flash** atau setelan yang cocok dengan LED kamu |
 | Foto berbintik (noise) | ISO terlalu tinggi untuk cahayanya | Tambah lampu, terus turunkan **ISO** |
-| Orang yang gerak jadi blur | Shutter terlalu lambat dengan lampu continuous | **SHUTTER** 1/125 atau lebih cepat, dengan lampu lebih terang |
+| Orang yang gerak jadi blur | Shutter terlalu lambat dengan lampu continuous | **Shutter Speed** 1/125 atau lebih cepat, dengan lampu lebih terang |
 
 ## Terkait {#related}
 

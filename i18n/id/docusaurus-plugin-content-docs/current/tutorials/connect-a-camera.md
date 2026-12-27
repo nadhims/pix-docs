@@ -21,7 +21,7 @@ Di tutorial ini kamu cek dulu apakah kameramu jalan di Pixture, siapin setelan d
 - **Booth self-service di mall** yang nampilin "Camera Disconnected" ke pelanggan. Langkah 4 dan 5 nemuin penyebabnya.
 - **Webcam atau capture card** untuk photobox pop-up yang hemat, demo, atau cadangan kalau kamera utama rusak.
 
-Gak perlu kalau kamera sudah tampil di booth dan **STATUS** sudah **Connected** dan **Active**. Langsung lanjut ke [Pasang Flash dan Lampu](./flash-and-lighting.md).
+Gak perlu kalau kamera sudah tampil di halaman **Camera** di booth dengan tulisan "Connected". Langsung lanjut ke [Pasang Flash dan Lampu](./flash-and-lighting.md).
 
 ## Sebelum Mulai {#before-you-start}
 
@@ -134,20 +134,20 @@ EOS Utility bakal muncul lagi tiap kali Canon dicolok, sampai kamu suruh berhent
 
 ## Langkah 3: Pilih kamera di booth {#step-3-pick-the-camera-on-the-booth}
 
-1. Buka menu operator (tap sudut kanan atas dua kali) dan tap **Camera Settings**.
-2. Di **CAMERA DEVICE**, pilih kameramu dari daftar. **Auto-detect** ngambil kamera pertama yang ketemu, dan itu bisa jadi kamera bawaan laptop, bukan DSLR kamu.
-3. Tap **Set as Default**. Daftarnya sekarang nampilin "(default)" di sebelahnya, dan booth buka kamera yang sama tiap kali restart.
-4. Cek **STATUS**: **Camera** tertulis **Connected** dan **Live View** tertulis **Active**. Live view muncul di sebelah kiri.
+1. Buka menu operator (tap sudut kanan atas dua kali) dan tap **Camera**.
+2. Tap kartu di paling atas setelan dan pilih kameramu dari daftar. **Auto-detect** ngambil kamera pertama yang ketemu, dan itu bisa jadi kamera bawaan laptop, bukan DSLR kamu.
+3. Nyalakan **Always use this camera**, terus tap **Save**. Daftarnya sekarang nampilin "(default)" di sebelahnya, dan booth buka kamera yang sama tiap kali restart.
+4. Cek kartunya nampilin "Connected". Live view muncul di sebelah kiri (di atas setelan kalau layarnya berdiri).
 
 ![Camera Settings dengan CAMERA DEVICE, Set as Default, dan baris status Camera dan Live View ditandai](/img/docs/steps/tutorials-connect-a-camera--camera-device.webp)
 
-**Sony di Windows:** kalau Sony gak muncul di daftar, tap **Show Diagnostics**, terus **Install Sony Driver**, setujui prompt Windows, lalu cabut dan colok lagi kameranya. Tombolnya berubah jadi **Sony Driver Installed**. Cukup sekali per komputer.
+**Sony di Windows:** kalau Sony gak muncul di daftar, buka **Camera details** di paling bawah setelan, tap **Install Sony driver**, setujui prompt Windows, lalu cabut dan colok lagi kameranya. Setelah itu tombolnya nampilin "Installed". Cukup sekali per komputer.
 
-Kalau pakai body kamera, **CAMERA SETTINGS** di bawahnya nampilin ISO, aperture, shutter speed dan white balance. Halaman ini ngingetin kamu soal mode dial kalau setelannya gak ngaruh. Atur semuanya di [Pasang Flash dan Lampu](./flash-and-lighting.md).
+Kalau pakai body kamera, bagian **Picture** di bawahnya nampilin ISO, aperture, shutter speed dan white balance. Kalau setelannya gak bisa diubah, halaman ini ngasih tahu posisi mode dial yang benar. Atur semuanya di [Pasang Flash dan Lampu](./flash-and-lighting.md).
 
 ## Langkah 4: Coba ambil foto {#step-4-take-a-test-photo}
 
-1. Tap tombol shutter bulat di bawah live view. Fotonya muncul di atas preview; tap untuk nutup.
+1. Tap tombol shutter bulat di live view. Fotonya muncul di atas preview; tap untuk nutup.
 2. Tap **Back to Menu**, terus **Start Booth**, dan jalankan satu sesi penuh sampai cetak.
 
 ## Langkah 5: Matikan dan nyalakan lagi {#step-5-turn-it-off-and-on-again}
@@ -159,8 +159,8 @@ Suatu saat kamera pasti mati, kecabut atau tidur. Pastikan booth bisa pulih send
 
 ## Cek Hasilnya {#check-it-worked}
 
-- **Camera Settings > STATUS**: **Camera** tertulis **Connected**, **Camera Name** sesuai kameramu, **Live View** tertulis **Active**.
-- Daftar cek di menu operator nampilin **Camera** dengan nama kameramu dan "connected".
+- Di halaman **Camera**, kartu di paling atas nampilin kameramu dengan "Connected", dan live view-nya muncul.
+- Kartu **Camera** di menu operator nampilin nama kameramu dengan centang hijau.
 - Setelah komputer restart, booth langsung buka kamera yang sama tanpa kamu pilih lagi.
 
 ## Tips {#tips}
@@ -169,21 +169,21 @@ Suatu saat kamera pasti mati, kecabut atau tidur. Pastikan booth bisa pulih send
 - **Kasih label di kabel.** Kabel USB yang pernah bermasalah bakal bermasalah lagi di tengah event. Simpan satu kabel cadangan yang sudah dites di tas.
 - **Jaga kabel USB tetap pendek.** Kabel panjang atau sambungan adalah penyebab umum kamera putus di tengah hari. Kalau kamera harus jauh dari komputer, pakai extension USB aktif (yang ada power-nya).
 - **PC Windows:** di power plan, matikan **USB selective suspend**, biar Windows gak motong daya kamera yang lagi diam.
-- **Kamera dipasang miring untuk booth portrait?** Atur **CAMERA ROTATION** di bagian **CAPTURE** di halaman yang sama.
-- **Kirim log waktu minta bantuan:** **Camera Settings > Show Diagnostics > Copy Today's Logs**, terus tempel di chat.
+- **Kamera dipasang miring untuk booth portrait?** Atur **Turn** di bagian **Live view and photos** di halaman yang sama.
+- **Kirim log waktu minta bantuan:** **Camera > Camera details > Copy today's log**, terus tempel di chat.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Kamera gak pernah muncul di **CAMERA DEVICE** | Body-nya gak didukung (A6400, ZV-E10 pertama, Nikon seri D dan lainnya) | Cek tabel di Persiapan. Pakai body yang didukung, atau capture card HDMI sebagai webcam |
-| Canon gak muncul, atau **Error** nampilin `DEVICE_BUSY` atau `COMM_PORT_IS_IN_USE` | EOS Utility atau aplikasi lain masih megang kamera | Tutup aplikasinya dan matikan auto-start-nya (Langkah 2) |
-| Kamera muncul tapi **Live View** tetap **Inactive** | Wi-Fi kamera nyala, atau kamera tidur | Matikan Wi-Fi, matikan auto power off, terus matikan dan nyalakan kamera |
+| Kamera gak pernah muncul di daftar | Body-nya gak didukung (A6400, ZV-E10 pertama, Nikon seri D dan lainnya) | Cek tabel di Persiapan. Pakai body yang didukung, atau capture card HDMI sebagai webcam |
+| Canon gak muncul, atau halamannya nampilin `DEVICE_BUSY` atau `COMM_PORT_IS_IN_USE` | EOS Utility atau aplikasi lain masih megang kamera | Tutup aplikasinya dan matikan auto-start-nya (Langkah 2) |
+| Kamera muncul tapi live view-nya gak ada | Wi-Fi kamera nyala, atau kamera tidur | Matikan Wi-Fi, matikan auto power off, terus matikan dan nyalakan kamera |
 | Sony terbaca sebagai webcam | Kamera di mode **USB Streaming** | Set mode USB ke **PC Remote** |
-| Sony cuma gak muncul di Windows | Driver Sony belum terpasang | **Show Diagnostics > Install Sony Driver**, terus colok ulang |
-| Fujifilm gak ketemu, atau **Error** nyebut USB connection mode | Connection mode-nya bukan tether shooting | Set **USB TETHER SHOOTING AUTO** (atau **PC SHOOT AUTO**) |
-| Booth nampilin kamera laptop, bukan DSLR | **Auto-detect** ngambil kamera pertama di daftar | Pilih DSLR di **CAMERA DEVICE** dan tap **Set as Default** |
-| Webcam sudah dicolok tapi booth pakai kamera lain | Webcam-nya belum pernah dipilih sebagai kamera booth | Pilih webcam di **CAMERA DEVICE** dan tap **Set as Default** |
+| Sony cuma gak muncul di Windows | Driver Sony belum terpasang | **Camera details > Install Sony driver**, terus colok ulang |
+| Fujifilm gak ketemu, atau pesannya nyebut USB connection mode | Connection mode-nya bukan tether shooting | Set **USB TETHER SHOOTING AUTO** (atau **PC SHOOT AUTO**) |
+| Booth nampilin kamera laptop, bukan DSLR | **Auto-detect** ngambil kamera pertama di daftar | Pilih DSLR di kartu paling atas dan nyalakan **Always use this camera** |
+| Webcam sudah dicolok tapi booth pakai kamera lain | Webcam-nya belum pernah dipilih sebagai kamera booth | Pilih webcam di kartu paling atas dan nyalakan **Always use this camera** |
 | Daftar exposure gak ngaruh apa-apa | Mode dial di Auto atau scene mode | Set **M**, **Av** atau **Tv** (Canon), atau **M**, **A** atau **S** |
 | "Camera Disconnected" muncul lagi di tengah hari | Baterai habis, kamera tidur, hub atau kabel longgar | Pakai listrik, matikan auto power off, port langsung dan kabel yang bagus |
 

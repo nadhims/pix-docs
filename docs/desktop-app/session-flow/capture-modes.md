@@ -11,7 +11,7 @@ The Capture screen is where the photos are taken: a countdown, a shot for each s
 
 ## The Countdown
 
-When a shot is triggered, the booth counts down on the live view and fires the camera. The countdown length and how it looks are set on the Capture page in the UI Editor. At an event, the event's own Countdown is used instead: on the event page, **Edit appearance** > **Countdown**. If the camera is still starting, the booth waits on "Camera is warming up" rather than firing blind; after 30 seconds without a camera it shows "Camera not responding / Returning to home..." and ends the session. If no frame arrives within 15 seconds of a shot, the customer sees "Hmm, the camera didn't respond — let's try again" and the booth retries that slot.
+When a shot is triggered, the booth counts down on the live view and fires the camera. The countdown length and how it looks are set on the Capture page in the UI Editor. At an event, the event's own Countdown is used instead: on the event page, **Edit appearance** > **Countdown**. If the camera is still starting, the booth waits on "Camera is warming up" rather than firing blind; after 30 seconds without a camera it shows "Camera not responding / Returning to home..." and ends the session. If no frame arrives within 15 seconds of a shot, the customer sees "Hmm, the camera didn't respond. Let's try again." and the booth retries that slot.
 
 ## What Triggers a Shot
 
@@ -57,11 +57,11 @@ The **Live View** block's **Camera** setting decides how the camera fits. **Fill
 
 The **Review Photo** block has a **Camera Frame** ratio instead (16:9, 9:16, 4:3, 3:4, 3:2, 2:3 or 1:1). Pick the one that matches your camera to show the shot without cropping.
 
-A camera mounted on its side (**CAMERA ROTATION** 90 or 270) does not need **Whole picture** from Pixture Photobooth 1.2.83. A wide Live View shows its whole picture with bars at the sides, black on Dark and Classic designs and the page's own colour on Light. A tall Live View fills itself. Older versions zoom in and cut the top and bottom of the picture on screen; the photos and prints are complete.
+A camera mounted on its side (**Turn** 90 or 270) does not need **Whole picture** from Pixture Photobooth 1.2.83. A wide Live View shows its whole picture with bars at the sides, black on Dark and Classic designs and the page's own colour on Light. A tall Live View fills itself. Older versions zoom in and cut the top and bottom of the picture on screen; the photos and prints are complete.
 
 ## Recorded Motion
 
-**RECORDED MOTION (EXPERIMENTAL)** on the booth's Camera Settings page builds the live photo from a recording of the live view, including hand sign effects. With it off, which is the default, live photos are still made from the live view frames around each shot, just without the effects. See [Camera Settings](../camera-setup/camera-settings.md).
+**Recorded motion** under **Extras** on the booth's **Camera** page builds the live photo from a recording of the live view, including hand sign effects. With it off, which is the default, live photos are still made from the live view frames around each shot, just without the effects. See [Camera Settings](../camera-setup/camera-settings.md).
 
 ## Related
 

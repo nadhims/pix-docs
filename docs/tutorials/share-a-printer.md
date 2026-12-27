@@ -88,10 +88,10 @@ In **Printers & scanners**, click **Add device**. If the printer does not show, 
 
 ## Step 3: Pick the shared printer in the booth app
 
-1. On the booth, open the operator menu and tap **Printer Settings**.
-2. Under **PRINTER DEVICE**, pick the shared printer. Tap **↻** if it is not listed yet.
-3. Set **MEDIA SIZE (LOADED PAPER)** to the paper in the host's printer, and **ORIENTATION** to **Landscape** for a DNP.
-4. Tap **Test Print**, check the sheet, then tap **Save Printer Settings**.
+1. On the booth, open the operator menu and tap **Printer**.
+2. Tap the printer card at the top and pick the shared printer. Tap the round **Look again** button if it is not listed yet.
+3. Set **Paper size** to the paper in the host's printer, and **Goes in first** to **Long side** for a DNP.
+4. Tap **Test Print**, check the sheet, then tap **Save**.
 
 ![Printer Settings with PRINTER DEVICE, MEDIA SIZE, ORIENTATION and Save Printer Settings marked](/img/docs/steps/tutorials-set-up-a-printer--printer-device.webp)
 
@@ -120,10 +120,10 @@ Repeat on every booth that prints on this printer.
 
 | Problem | Why | Fix |
 |---|---|---|
-| The printer is not in the booth's **PRINTER DEVICE** list | Not added on that computer, or its driver is missing | Add it in the computer's printer settings, install the driver, then tap **↻** |
-| **STATUS** next to **Printer** reads **Not Found** | The host is off, asleep, or the share was removed | Wake the host and print a test page from the booth computer |
+| The printer is not in the booth's list | Not added on that computer, or its driver is missing | Add it in the computer's printer settings, install the driver, then tap **Look again** |
+| The printer card reads "Not found" or "Offline" | The host is off, asleep, or the share was removed | Wake the host and print a test page from the booth computer |
 | Windows cannot find `\\PRINT-HOST\DNP-RX1` | The network is Public, or the name does not resolve | Set the network to **Private** on both; type the host's IP address instead |
-| Prints come out the wrong size | **MEDIA SIZE** differs from the paper in the host's printer | Match **MEDIA SIZE (LOADED PAPER)** on every booth |
+| Prints come out the wrong size | **Paper size** differs from the paper in the host's printer | Match **Paper size** on every booth |
 | Prints arrive late or are lost on Wi-Fi | The network dropped while the print was sent | Use Ethernet; reprint from **Admin Panel > Print history** |
 | Jobs stop for every booth | A jam or empty roll on the host | Clear the error on the host; waiting prints continue |
 

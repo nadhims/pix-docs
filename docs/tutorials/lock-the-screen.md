@@ -139,7 +139,7 @@ Windows has no hot corners. The sleep and screen settings are in [Make the Booth
 
 - **Remove apps the booth does not need.** Every chat, cloud or update app is one more thing that can pop up. A booth computer runs Pixture Photobooth and the printer and camera drivers.
 - **Sleep and screen-off settings** are in [Make the Booth Start by Itself After a Power Cut](./start-after-a-power-cut.md): a screen that turns itself off looks like a broken booth.
-- **Need to use the computer during the day?** Open the operator menu, tap **Exit**, then **Exit App**. See [Lock the Booth and Use the Operator Menu](./operator-menu.md).
+- **Need to use the computer during the day?** Open the operator menu, tap **Exit**, then **Exit app**. See [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 
 ## Troubleshooting
 

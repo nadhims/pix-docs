@@ -7,6 +7,19 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.89 (27 December 2026, Mac and Windows)
+
+Every booth:
+
+- **New look for your staff's screens**: the operator menu, Printer, Camera, Capture, Hardware API, Admin Panel, Color grades and pairing screens have a clearer design. The menu shows your templates, camera, printer and paper together, with problems in red. It fits wide, older and vertical monitors by itself. The screens your guests see keep your own design. Phones and tablets keep their menu. See [Operator Menu](/docs/desktop-app/admin-panel).
+- **Your plan on the menu**: see your free trial or Event Pass count down, and scan a QR code to buy Pix Pro or an Event Pass on your phone. The booth turns on by itself after you pay. If all your computers are in use, you can unlink one first. See [Pix Pro on the Booth](/docs/desktop-app/licence-on-the-booth).
+- **Keep one camera**: the **Always use this camera** switch replaces **Set as Default**. Switch it off to go back to auto-detect. See [Camera Settings](/docs/desktop-app/camera-setup/camera-settings).
+- **Letters in 15 languages for notes**: guests tap the globe key on the on-screen keyboard to write in their own language.
+
+Events:
+
+- **Events with their templates**: the event list shows pictures of each event's templates and start screen. See [Event Mode](/docs/desktop-app/event-mode).
+
 ## 1.2.88 (26 December 2026, Mac and Windows)
 
 Every booth:

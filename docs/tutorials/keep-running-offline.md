@@ -36,7 +36,7 @@ Not a replacement for internet when you sell sessions with QR payments: customer
 ## Step 1: Check the booth is up to date
 
 1. Open the operator menu (tap the top-right corner twice).
-2. Look at the bar at the top: **Internet: Online**, and **Uploads: up to date**.
+2. Look at the line at the bottom: **Internet: Online**, and **Uploads: up to date**.
 3. Tap **Start Booth**.
 
 If **Uploads** shows a number waiting, let it reach **up to date** before you unplug and travel.
@@ -56,8 +56,8 @@ When the internet drops, the booth carries on:
 
 ## Step 3: Watch the photos waiting to upload
 
-1. In the operator menu, the top bar shows **Uploads** with a number waiting while photos wait for the internet.
-2. Tap **Admin Panel**. Under **Uploads**, one row per session shows its state: **Uploaded**, **Uploading**, **Waiting** or **Failed**. Tap a state to show only those sessions, and **Today**, **Yesterday**, **Last 7 days** or **All** to pick the days.
+1. In the operator menu, the line at the bottom shows **Uploads** with a number waiting while photos wait for the internet.
+2. Tap **Admin Panel**. Under **Uploads**, one row per session shows its state: **Uploaded**, **Uploading**, **Waiting** or **Failed**. Tap a state to show only those sessions, and **Today**, **Yesterday**, **Last 7 days** or **All time** to pick the days.
 3. When the internet is back, the booth sends them by itself. To send them now, tap **Upload now**.
 
 ![Admin Settings with Uploads, the Waiting count and Upload now marked](/img/docs/steps/tutorials-keep-running-offline--uploads.webp)
@@ -69,7 +69,7 @@ A network failure never uses up a session's tries: the booth keeps trying until 
 Waiting photos exist only on that computer. Before anyone resets Windows, reinstalls the app, logs the booth out or swaps the computer:
 
 1. Connect the booth to the internet.
-2. Open **Admin Panel** and pick **All** under **Uploads**.
+2. Open **Admin Panel** and pick **All time** under **Uploads**.
 3. Make sure **Waiting**, **Uploading** and **Failed** all show 0, and the header says "All uploaded". If not, tap **Upload now** (or **Retry failed**) and wait.
 4. Only then reset or replace the computer.
 

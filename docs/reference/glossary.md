@@ -91,7 +91,7 @@ A dated job in **Events** with its own booths, templates, screen design, capture
 
 ### Event Pass
 
-24 hours of Pix Pro on one computer, $5 or Rp 85.000. Buy any number at any time, at a flat price. Unused Event Passes wait in your account, shown as "N unused" on the **Event Passes** card of the Devices page. One starts only when you use it at the booth: tap **Use Event Pass** on the event start screen, or **Use an Event Pass on this computer** in the operator menu. If its computer is unlinked, deactivated, removed or signs out, the running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up.
+24 hours of Pix Pro on one computer, $5 or Rp 85.000. Buy any number at any time, at a flat price. Unused Event Passes wait in your account, shown as "N unused" on the **Event Passes** card of the Devices page. One starts only when you use it at the booth: tap **Use Event Pass** on the event start screen, or from the plan strip in the operator menu. If its computer is unlinked, deactivated, removed or signs out, the running Event Pass is set aside with the same end time, and the next event computer that starts its booth continues it. A computer in Kiosk mode cannot pick it up.
 
 ### Extra prints
 
@@ -151,11 +151,11 @@ Several booths set up together from **Booths > + New Booth > Multi-Booth**, shar
 
 ### Offline queue
 
-Photos and session records waiting on the booth to upload. Shown as **Uploads: N waiting** in the operator menu footer and in detail under **Admin Panel > UPLOAD QUEUE**. Network failures retry on their own.
+Photos and session records waiting on the booth to upload. Shown as **Uploads: N waiting** at the bottom of the operator menu and in detail under **Admin Panel > Uploads**. Network failures retry on their own.
 
 ### Operator menu
 
-The booth's staff menu, opened by tapping the top-right corner of the screen twice. It holds Start Booth, Camera Settings, Printer Settings, Capture Settings, Hardware API, Admin Panel, Use an Event Pass on this computer, Logout, Exit App and Check for Updates, with the booth name, plan badge and upload status in the footer.
+The booth's staff menu, opened by tapping the top-right corner of the screen twice. It holds Start Booth, the plan of this computer, Camera, Printer, Color grades, Capture, Hardware API, Admin Panel, Pair with a code, Updates and Exit, with the upload status, plan badge and version at the bottom.
 
 ### Owner's share, owner's net
 

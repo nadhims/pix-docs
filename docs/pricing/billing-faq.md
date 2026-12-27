@@ -89,7 +89,7 @@ Outside Indonesia, the website and the dashboard's buy popup can show the price 
 
 ## How does the free trial work?
 
-Once per account: 3 days of Pix Pro on one computer, no card. It does not start by itself. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (on an event computer, **Start free 3-day trial** at **Start Booth**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
+Once per account: 3 days of Pix Pro on one computer, no card. It does not start by itself. Start it with **Start free trial** on the **You have a 3-day free trial** card in the **Pair a computer** popup, from the bell menu in the dashboard, or from the booth's operator menu (**Start free trial**, booth 1.2.60 or newer). Your 3 days start when the booth computer connects. While it runs your account is Pix Pro. If you unlink the computer, the trial returns to your pool and the next computer you pair takes it. About a day before it ends you get one email, "Your free trial ends soon", unless you have already bought Pix Pro or an Event Pass. It ends for good 3 days after it started, and the account goes back to Pix Starter unless you have bought Pix Pro.
 
 ## Can I pair a second computer on Pix Starter?
 
@@ -97,11 +97,11 @@ No. Pix Starter runs one computer, and a second computer is refused at the pairi
 
 ## The booth says "Device limit reached". What now?
 
-Every computer on your subscription is already active. On **Devices**, unlink a computer you are not using, or add a computer to your subscription. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu and tap **Use an Event Pass on this computer**.
+Every computer on your subscription is already active. On **Devices**, unlink a computer you are not using, or add a computer to your subscription. This computer picks up Pix Pro on its next check-in. Or open the booth's operator menu, tap **Fix this**, and use an unused Event Pass there.
 
 ## Can I buy Event Passes ahead of an event?
 
-Yes. Tap **Buy Event Passes** on the **Event Passes** card of the **Devices** page, or pick **Event Pass** under **Add computer**. Buy as many as you need. They wait in your account and the card shows how many are unused. On the day, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?", or open the operator menu on each computer and tap **Use an Event Pass on this computer**. The 24 hours start from that moment.
+Yes. Tap **Buy Event Passes** on the **Event Passes** card of the **Devices** page, or pick **Event Pass** under **Add computer**. Buy as many as you need. They wait in your account and the card shows how many are unused. On the day, tap **Use Event Pass** when the booth asks "Use an Event Pass for today?", or open the operator menu on each computer and start it there: **Use an Event Pass** on an event computer, or **Get Pix Pro** and then **Use an Event Pass (N left)** on any other. The 24 hours start from that moment.
 
 ## Does an unused Event Pass expire?
 

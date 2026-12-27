@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Printer Problems
-description: "Fixes for printer problems on the booth: finding the printer settings, a printer missing from the list or \"Not Found\", a paper size missing from MEDIA SIZE, two strips per sheet, customers getting no print, \"Print issue, photo saved\", a job stuck in the Windows queue, off-centre prints, the wrong number of prints and a dye-sub printer that stops."
+description: "Fixes for printer problems on the booth: finding the printer settings, a printer missing from the list or \"Not found\", a paper size missing from Paper size, two strips per sheet, customers getting no print, \"Print issue, photo saved\", a job stuck in the Windows queue, off-centre prints, the wrong number of prints and a dye-sub printer that stops."
 tags: [troubleshooting, printer, printing]
 ---
 
@@ -11,31 +11,31 @@ Start here when the booth does not print, or prints the wrong size or number. Pr
 
 ### I cannot find the printer settings, or my printer is not listed
 
-**On screen:** On Admin Panel, "No printer configured — open Printer Settings". In the operator menu checklist, **Printer** "Not selected, so sessions won't print." On Printer Settings, "Guest printing is disabled until a printer is selected." or "Not Found — check USB/power, then Refresh".
+**On screen:** On Admin Panel, "No printer chosen. Open Printer in the menu". In the operator menu, the **Printer** card is red with "Not selected". On the **Printer** page, "Guests cannot print until you choose a printer." or "Not found. Check the cable and power."
 
 **Also described as:** "dimana setting printer", "printer tidak muncul", "printer not detected".
 
 **Check first:** Can the computer print a test page on its own, outside the app?
 
 **Fix:**
-1. Printer settings are on the booth: open the operator menu and tap **Printer Settings** (or **Choose printer** in the menu checklist).
+1. Printer settings are on the booth: open the operator menu and tap **Printer**.
 2. Install the printer's driver and add it in **System Settings > Printers & Scanners** (macOS) or **Settings > Bluetooth & devices > Printers & scanners** (Windows). Print a test page there.
-3. Back in **Printer Settings**, tap the refresh button next to **PRINTER DEVICE** and pick the printer.
-4. "Not Found": the printer chosen before is not answering. Check its USB cable and power, then refresh.
+3. Back on the **Printer** page, tap the round **Look again** button next to the printer card, then tap the card and pick the printer.
+4. "Not found" or "Offline": the printer chosen before is not answering. Check its USB cable and power, then tap **Look again**.
 
-**Still stuck:** Send support the printer model and a photo of the **STATUS** block on Printer Settings.
+**Still stuck:** Send support the printer model and a photo of the **Printer** page.
 
-### My paper size is not in MEDIA SIZE
+### My paper size is not in the list {#my-paper-size-is-not-in-media-size}
 
-**On screen:** "Paper sizes reported by the printer driver." The size you need is not in the **MEDIA SIZE (LOADED PAPER)** list.
+**On screen:** No error. The size you need is not in the **Paper size** list.
 
 **Also described as:** "ukuran kertasnya tidak ada", "cara buat ukuran kertas manual", "paper size missing", "di mac gak ada setingan kertas 4r".
 
 **Check first:** The list comes from the printer driver, so the driver decides what is offered.
 
 **Fix:**
-1. Update the printer's driver from the maker, then reopen **Printer Settings**.
-2. Open **ADVANCED SETTINGS > Open Printer Properties** and check the driver's paper sizes and options there. Some sizes, such as a 2-inch cut on a dye-sub printer, must be enabled in the driver.
+1. Update the printer's driver from the maker, then reopen **Printer**.
+2. Open **Printer's own settings** and check the driver's paper sizes and options there. Some sizes, such as a 2-inch cut on a dye-sub printer, must be enabled in the driver.
 3. Pick the closest size the driver offers that matches the paper actually loaded.
 4. **On a Mac**, update to Pixture Photobooth 1.2.25 or later: the list then shows the driver's own names with their sizes, and a 4x6" (10x15 cm) size is marked **4R**. Older versions show the driver's short codes only (an Epson 4x6 may not be called "4x6").
 
@@ -53,8 +53,8 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Fix:**
 1. Set **Print format** to **2 inch cut** (2 prints per sheet) or **Triple strip** (3 per sheet). Use a template designed for the strip layout.
-2. From app 1.2.43, give the template the **Media Type** **2 inch cut (4R)** in Pix Design: a DNP DS620 or DS-RX1 (Windows and Mac) or a Kodak 305 (Windows) then cuts that template's prints by itself, and other templates print whole. On other printers, or older app versions, turn on the 2-inch cut in the printer driver as the printer's **default**, so the booth's prints use it. On a DNP DS620 or DS-RX1: on Windows, open the printer's **Printing preferences** and tick **2inch cut**; on a Mac, set **2-INCH CUT** to **On** in the booth's **Printer Settings** (app 1.2.22 or later), or see [My 2-inch cut template prints as one full 4x6](#my-2-inch-cut-template-prints-as-one-full-4x6).
-3. Counts stay in sheets: **COPIES PER SESSION** and every price are per sheet of paper.
+2. From app 1.2.43, give the template the **Media Type** **2 inch cut (4R)** in Pix Design: a DNP DS620 or DS-RX1 (Windows and Mac) or a Kodak 305 (Windows) then cuts that template's prints by itself, and other templates print whole. On other printers, or older app versions, turn on the 2-inch cut in the printer driver as the printer's **default**, so the booth's prints use it. On a DNP DS620 or DS-RX1: on Windows, open the printer's **Printing preferences** and tick **2inch cut**; on a Mac, turn on **Cut into 2 strips** on the booth's **Printer** page (app 1.2.22 or later), or see [My 2-inch cut template prints as one full 4x6](#my-2-inch-cut-template-prints-as-one-full-4x6).
+3. Counts stay in sheets: **Copies per session** and every price are per sheet of paper.
 
 **Still stuck:** See [Booth Prices and Payment](../dashboard/booth-pricing.md).
 
@@ -67,14 +67,14 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Check first:** From app 1.2.43, open the template in Pix Design and check its **Media Type** is **2 inch cut (4R)**: the booth then cuts it by itself on a DNP DS620 or DS-RX1 (Windows and Mac) or a Kodak 305 (Windows). On other printers or older app versions, the booth prints with the printer's **default** settings and never opens the print dialog, so the cut must be the printer's default. On a Mac, the DNP driver's 2-inch cut is not a paper size: it is the **Cut Operation** option (DNP Printer Features > Image), so it never shows under Print Size.
 
-**Fix (Mac, app 1.2.22 or later):** On the booth, open **Printer Settings**, pick the DNP printer and set **2-INCH CUT** to **On**, then press the test print. The switch only appears for printers that can cut 2-inch strips (DNP DS620, DS-RX1, DS820, DS40).
+**Fix (Mac, app 1.2.22 or later):** On the booth, open **Printer**, pick the DNP printer, turn on **Cut into 2 strips**, then tap **Test Print**. The switch only appears for printers that can cut 2-inch strips (DNP DS620, DS-RX1, DS820, DS40).
 
 **Fix (Mac, older app versions, DNP DS620 or DS-RX1):**
 1. Open **Terminal** and run `cupsctl WebInterface=yes`. This turns on the Mac's own printer settings page.
 2. In a browser, go to **http://localhost:631/printers** and click the DNP printer.
 3. In the **Administration** menu, choose **Set Default Options**.
 4. Set **Cut Operation** to **2 inch cut** and the paper size to **4x6 (6x4)**, then click **Set Default Options**. Enter the Mac's password if asked.
-5. On the booth, open **Printer Settings**, keep **MEDIA SIZE (LOADED PAPER)** on 4x6 and **ORIENTATION** on **Landscape**, and press the test print. It should come out as two 2x6 strips.
+5. On the booth, open **Printer**, keep **Paper size** on 4x6 and **Goes in first** on **Long side**, and tap **Test Print**. It should come out as two 2x6 strips.
 
 **Fix (Windows):** Open **Settings > Printers & scanners**, choose the DNP printer, open **Printing preferences**, tick **2inch cut**, and click **OK**. Then run the booth's test print.
 
@@ -85,12 +85,12 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "tidak mau print", "no print after session".
 
-**Check first:** Printer Settings **STATUS**, and the booth's **Print** switch.
+**Check first:** The **Printer** card in the operator menu, and the booth's **Print** switch.
 
 **Fix:**
-1. No printer selected: pick one under **PRINTER DEVICE**.
+1. No printer selected: tap **Choose** on the **Printer** card and pick one.
 2. Printer selected: turn on **Print** under **Booths > booth > Settings > Photos & sharing**, then click **Save changes**.
-3. Then run a test print from Printer Settings.
+3. Then run a **Test Print** from the **Printer** page.
 
 **Still stuck:** Send support the booth name and the printer model.
 
@@ -130,12 +130,12 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "print tidak center", "ada pinggiran putih".
 
-**Check first:** **Printer Settings > ORIENTATION** and **PRINT ALIGNMENT**.
+**Check first:** On the **Printer** page, **Goes in first** and **If the print is cut off or not centered**.
 
 **Fix:**
-1. Use **Landscape** for a dye-sub printer such as DNP.
-2. Adjust **PRINT ALIGNMENT** (**Scale**, **Horizontal Offset**, **Vertical Offset**) and test print until the borders match.
-3. For borderless printing, turn it on in **Open Printer Properties**.
+1. Use **Long side** for a dye-sub printer such as DNP.
+2. Adjust **Size**, **Left or right** and **Up or down** and test print until the borders match.
+3. For borderless printing, turn it on in **Printer's own settings**.
 
 **Still stuck:** Send support a photo of the print and the printer model.
 
@@ -145,11 +145,11 @@ A custom paper size made in the Mac or Windows print dialog belongs to that dial
 
 **Also described as:** "print kebanyakan", "print cuma satu".
 
-**Check first:** **Printer Settings > COPIES PER SESSION**, and the prints in the customer's package, in the booth's prices on **Products**.
+**Check first:** **Printer > Copies per session**, and the prints in the customer's package, in the booth's prices on **Products**.
 
 **Fix:**
 1. Copies are counted in sheets. A 2 inch cut prints two strips on each sheet.
-2. Set **COPIES PER SESSION** in sheets.
+2. Set **Copies per session** in sheets.
 
 **Still stuck:** See [Printer Setup](../desktop-app/printer-setup.md).
 

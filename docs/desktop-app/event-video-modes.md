@@ -1,13 +1,13 @@
 ---
 sidebar_position: 7
 title: Event Video Modes
-description: How an event switches its booths to video or 360 slow-mo capture, the Overlays list each video mode has, what the booth's Capture Settings page shows, and what the guest gets.
+description: How an event switches its booths to video or 360 slow-mo capture, the Overlays list each video mode has, what the booth's Capture page shows, and what the guest gets.
 tags: [desktop-app, events, video, slow-mo]
 ---
 
 # Event Video Modes
 
-An event can turn every booth in it into a video booth for the day. The mode is chosen once on the event, synced to each booth, and the booth records short clips with the event's overlays, intro and outro instead of taking photos. This page explains where the mode is set, what the booth's Capture Settings page mirrors, how a video session runs, and where the original clip is kept. Video modes need the Pixture Photobooth 1.1.102 or newer.
+An event can turn every booth in it into a video booth for the day. The mode is chosen once on the event, synced to each booth, and the booth records short clips with the event's overlays, intro and outro instead of taking photos. This page explains where the mode is set, what the booth's **Capture** page mirrors, how a video session runs, and where the original clip is kept. Video modes need the Pixture Photobooth 1.1.102 or newer.
 
 ## Where the Mode Is Chosen
 
@@ -36,14 +36,14 @@ Click a row to see it in the **Preview** card, laid over the recording the way t
 
 **How the booth uses the list.** With two or more overlays the tab says "Guests get them in turn, one per video." Each computer works down the list in order, one overlay per guest, and starts again at the top after the last. A retake keeps the same overlay; the next guest gets the next one. Each computer keeps its own place in the list, also after a restart. A still frame shows over the live view while the guest records; a moving effect is added when the clip is processed. If the overlay cannot be laid over the clip, the guest still gets the video without it. The list needs Pixture Photobooth 1.2.12 or newer; an older booth uses only the first still frame in the list.
 
-## The Booth's Capture Settings Page
+## The Booth's Capture Page {#the-booths-capture-settings-page}
 
-The operator menu has a **Capture Settings** page whose only job is video and 360 slow-mo. Its subtitle tells you whether it is live: while an event runs it names the event and says the dashboard and this page edit the same settings; with no event running it says the booth shoots photos. It holds the main choices, so a quick change can be made at the booth; **Mirror captured videos**, **Keep original clip**, the orientation and the intro and outro videos are set in the dashboard only:
+The operator menu has a **Capture** page whose only job is video and 360 slow-mo. A line at the top tells you whether it is live: while an event runs it names the event and says the dashboard and this page edit the same settings; with no event running it says the booth shoots photos. It holds the main choices, so a quick change can be made at the booth; **Mirror captured videos**, **Keep original clip**, the orientation and the intro and outro videos are set in the dashboard only:
 
-- Mode pills: **Photo**, **Video**, **360 Slow-mo**.
+- What the booth captures: **Photo**, **Video** or **360/Slow-mo**.
 - **Video** card: **Countdown**, **Video length**, **Quality**, **Size** (Rectangle 720p or 1080p), **Display text before recording**, **Image overlay**.
 - **360/Slow-mo** card: **Countdown**, **Quality**, **Size**, **Display text before recording**, **Preset**, **Recording duration**, **Reverse**, **Timeline** (the clip speeds), **Image overlay**.
-- **Back** and **Save**. Save confirms **Saved & synced** when an event is running; with no event it says the change was saved on this booth only.
+- **Back** and **Save**. Save confirms **Saved and synced** when an event is running; with no event it says **Saved here, no event is running**.
 
 A save at the booth is pushed back to the event, except overlays: the event's Overlays lists change only in the dashboard. A save in the dashboard reaches the booth on its next check-in. The photo Session Time and idle timeouts are not on this page; they are Pix Design page settings.
 
@@ -53,7 +53,7 @@ Home, Tutorial and Payment run as usual. Then, instead of Template Selection, th
 
 On an event with a start screen, the session then ends on the event's Share screen, as a photo session does: the video plays large beside **Scan QR**, with **Complete** in the corner, and nothing prints. Otherwise the booth shows "Your video is on its way!" with the QR code and **Done**. Either way the booth keeps the video mode for the next round. The guest's page for a Video or 360 session offers only the video: one **Video** button, no prints, GIF or **Download All**, and "Your video is still uploading. This page refreshes by itself when it's ready." while it uploads.
 
-The intro, outro, overlays and any soundtrack are downloaded once from the event and cached on the booth. A PNG chosen as **Image overlay** on the booth's Capture Settings page overrides the event's Overlays list on that computer.
+The intro, outro, overlays and any soundtrack are downloaded once from the event and cached on the booth. A PNG chosen as **Image overlay** on the booth's **Capture** page overrides the event's Overlays list on that computer.
 
 ## Portrait Recording
 

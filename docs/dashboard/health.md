@@ -67,7 +67,7 @@ Good to know:
 |---|---|---|
 | Camera | The booth cannot see or talk to the camera | Cable and power, then the setup page for your camera in [Supported Cameras](../reference/supported-cameras.md) |
 | Printer | The printer is out of paper, jammed, has its cover open, is off, paused, in error or missing, or the last print failed (app 1.2.41 or newer) | The printer itself, then [Printer Setup](../desktop-app/printer-setup.md) |
-| Paper | Media is low or out | Reload, then press **New roll loaded** (below) or **New roll** on the booth. The count updates after the next print |
+| Paper | Media is low or out | Reload, then press **New roll loaded** (below) or the **Paper** card on the booth. The count updates after the next print |
 | Uploads | Photo sessions are waiting to upload, usually on slow venue Wi-Fi | Nothing is lost; customers' QR links open once the queue clears. See [Offline Mode](../desktop-app/offline-mode.md) |
 | Disk | The computer is running out of space | Clear old files on the booth PC |
 | Memory | The computer is short of memory | Restart the Pixture Photobooth app |

@@ -68,18 +68,19 @@ PIN yang salah nampilin "Incorrect PIN". Setelah sekitar 20 percobaan dalam satu
 
 ## Langkah 4: Kenali isi menu {#step-4-find-your-way-around-the-menu}
 
-Menu terbuka dengan cek kesiapan di kiri ("Ready to start" kalau kamera dan printer aman) dan setelan di kanan.
+Menu terbuka dengan booth kamu di kiri dan daftar setelan di kanan. Tiga kartu nunjukin **Camera**, **Printer** dan **Paper**: centang hijau artinya aman, merah dengan tanda peringatan artinya perlu kamu cek, dan tap kartunya untuk buka solusinya. Di atasnya, strip paket nunjukin kapan Event Pass atau free trial habis, atau bahwa foto ada watermark-nya.
 
-1. **Camera Settings**: pilih kamera, exposure, zoom, rotasi dan flash.
-2. **Printer Settings**: pilih printer, kertas, orientasi, jumlah cetakan per sesi dan posisi cetak, plus pantau sisa kertas.
-3. **Capture Settings**: booth ngambil foto, video atau slow motion, plus kecepatan slow motion-nya.
+1. **Camera**: pilih kamera, exposure, zoom, **Turn**, **Mirror** dan flash.
+2. **Printer**: pilih printer, kertas, jumlah cetakan per sesi dan posisi cetak, plus pantau sisa kertas.
+3. **Capture**: booth ngambil foto, video atau slow motion, plus kecepatan slow motion-nya.
 4. **Hardware API**: coin acceptor, note acceptor, card reader dan perangkat lain yang terhubung ke booth.
 5. **Admin Panel**: upload, riwayat cetak, penyimpanan, dan apa yang dilakukan komputer saat nyala (langkah berikutnya).
-6. **Start Booth**: balik ke layar pelanggan.
+6. **Updates**: versi aplikasi, dan cek versi baru.
+7. **Start Booth**, di kanan atas: balik ke layar pelanggan.
 
 ![Menu operator dengan Camera Settings, Printer Settings, Capture Settings, Hardware API, Admin Panel dan Start Booth ditandai](/img/docs/steps/tutorials-operator-menu--menu.webp)
 
-Bar di atas nampilin **Internet**, **API** (server Pixture) dan **Uploads**. Hijau artinya aman. Merah nunjukin bagian mana yang perlu kamu cek sebelum pelanggan datang.
+Baris di bawah nampilin **Internet**, **API** (server Pixture) dan **Uploads**. Merah dengan tanda peringatan nunjukin bagian mana yang perlu kamu cek sebelum pelanggan datang.
 
 ## Langkah 5: Pakai Admin Panel {#step-5-use-the-admin-panel}
 
@@ -96,9 +97,9 @@ Tap **Start Booth** di menu (atau **Back to Menu**, terus **Start Booth**). Boot
 
 ### Keluar dari aplikasi booth {#leave-the-booth-app}
 
-Untuk masuk ke desktop komputer, misalnya buat install driver printer, tap **Exit** di menu, terus **Exit App**. Aplikasinya tertutup. Buka lagi dari desktop atau Dock kalau sudah selesai.
+Untuk masuk ke desktop komputer, misalnya buat install driver printer, tap **Exit** di menu, terus **Exit app**. Aplikasinya tertutup. Buka lagi dari desktop atau Dock kalau sudah selesai.
 
-**Logout** di kartu yang sama memutus komputer dari booth (double-tap, terus masukkan PIN). Pakai ini cuma kalau komputer ini gak lagi jadi booth tersebut.
+**Sign out** di popup yang sama memutus komputer dari booth (PIN diminta kalau ada). Pakai ini cuma kalau komputer ini gak lagi jadi booth tersebut.
 
 ## Cek Hasilnya {#check-it-worked}
 

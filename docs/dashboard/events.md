@@ -139,7 +139,7 @@ The toolbar has **Download all** (every photo as one zip), **Embed** (an iframe 
 
 ## Where Each Setting Lives
 
-Everything about an event is set on its event page: **Events**, then open the event. The booth's own menu only covers the camera, the printer and its Capture Settings page.
+Everything about an event is set on its event page: **Events**, then open the event. The booth's own menu only covers the camera, the printer and its **Capture** page.
 
 | To change | Go to |
 |---|---|
@@ -166,7 +166,7 @@ Everything about an event is set on its event page: **Events**, then open the ev
 | The public album link | The **Link Sharing** switch |
 | The computers running the event | **Computers** card > **+ Pair a computer** |
 
-On the booth, **Capture Settings** shows the running event's Video and 360/Slow-mo settings, and a save there changes them on the event too. It has no photo countdown, session time or print settings: those are only on the event page.
+On the booth, the **Capture** page shows the running event's Video and 360/Slow-mo settings, and a save there changes them on the event too. It has no photo countdown, session time or print settings: those are only on the event page.
 
 ## Tabs
 

@@ -44,7 +44,7 @@ The Home screen is also where the booth tells you about Pix Pro, without letting
 - **When a card payment for Pix Pro failed**, a payment-failed banner appears.
 - **When the computer is blocked** (a Pix Pro account with all its device places in use), the booth refuses to start sessions and shows a notice instead.
 
-These prompts are information only. Every action, including **Use an Event Pass on this computer**, sits behind the operator menu and its PIN. See [Pix Pro on the Booth](../licence-on-the-booth.md).
+These prompts are information only. Every action, such as using an Event Pass, sits behind the operator menu and its PIN. See [Pix Pro on the Booth](../licence-on-the-booth.md).
 
 ## Tap Guard After a Screen Change
 

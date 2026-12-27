@@ -94,13 +94,13 @@ A 4-second take at half speed is already 8 seconds; with **Reverse** it is 16. C
 
 ## Step 4: Check it at the booth
 
-The booth's operator menu has a **Capture Settings** page with the same settings, so you can change them on the day without a laptop.
+The booth's operator menu has a **Capture** page with the same settings, so you can change them on the day without a laptop.
 
-1. Open the operator menu (two taps in the top-right corner, then the PIN) and tap **Capture Settings**. Its subtitle names the event it is synced with.
-2. The pills on top show which mode the page edits: **Photo**, **Video** or **360/Slow-mo**.
+1. Open the operator menu (two taps in the top-right corner, then the PIN) and tap **Capture**. The line at the top names the event it is synced with.
+2. The choice on top shows which mode the page edits: **Photo**, **Video** or **360/Slow-mo**.
 3. Change what you need on the **Video** card (for example **Video length** or **Display text before recording**) or on the **360/Slow-mo** card (**Preset**, **Recording duration**, **Reverse**, **Timeline**).
 4. **Image overlay** > **Choose** puts a PNG from this computer over its clips (a transparent PNG, 1280 x 720). It replaces the event's overlays on this computer only.
-5. Tap **Save**. It reads **Saved & synced ✓**: the change is on the event too.
+5. Tap **Save**. It reads **Saved and synced**: the change is on the event too.
 
 ![Capture settings on the booth with the Video pill, Video length, Display text before recording, Choose and Save marked](/img/docs/steps/tutorials-video-and-360-sessions--capture-settings-video.webp)
 

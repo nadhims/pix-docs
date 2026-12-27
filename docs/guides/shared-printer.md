@@ -19,7 +19,7 @@ The full setup, with screenshots and the Mac and Windows steps side by side, is 
 
 1. **Host:** share the printer from the computer it is plugged into (Windows: **Printer properties > Sharing > Share this printer**; macOS: **System Settings > General > Sharing > Printer Sharing**).
 2. **Booths:** install the same driver, add the shared printer, and print a test page from the computer.
-3. **Booth app:** in **Printer Settings**, pick it under **PRINTER DEVICE**, match **MEDIA SIZE (LOADED PAPER)** to the host's paper, and save.
+3. **Booth app:** on the **Printer** page, pick it from the printer card at the top, match **Paper size** to the host's paper, and save.
 
 ## What to expect
 

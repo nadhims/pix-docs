@@ -15,7 +15,7 @@ Each tutorial takes one job from start to finish: when it is worth using, what t
 - [Make the Booth Start by Itself After a Power Cut](./start-after-a-power-cut.md). Set up a Mac or Windows booth computer so it powers on when electricity returns, signs in without a password, never sleeps, does not restart for updates mid-day, and opens the Pixture Photobooth app by itself.
 - [Lock the Screen to the Booth](./lock-the-screen.md). Stop the taskbar, notifications, widgets and edge swipes from appearing over the booth on a Windows touchscreen, and keep notifications, hot corners and the screen saver away on a Mac.
 - [Lock the Booth and Use the Operator Menu](./operator-menu.md). Set a menu PIN for every booth or one booth, open the hidden operator menu at the booth, find your way around its pages, and get back to customers. With the shortcuts staff use most during an event.
-- [Get a Bright Live View with Flash](./bright-live-view-with-flash.md). Light a booth with a flash or studio strobes and still give customers a bright live view. Camera settings for flash, a modelling light or the camera's exposure preview switch per brand, and EXTERNAL FLASH for Canon DSLRs.
+- [Get a Bright Live View with Flash](./bright-live-view-with-flash.md). Light a booth with a flash or studio strobes and still give customers a bright live view. Camera settings for flash, a modelling light or the camera's exposure preview switch per brand, and External flash for Canon DSLRs.
 
 ## Design
 

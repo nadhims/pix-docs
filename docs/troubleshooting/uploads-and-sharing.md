@@ -10,16 +10,16 @@ tags: [troubleshooting, uploads, sharing, offline]
 Start here when photos do not reach the Gallery or the customer's QR link. Every photo is saved on the booth computer first and uploads from a queue, so a photo that has not uploaded yet is almost always still on that computer. Problems are ordered by how often operators report them.
 
 :::caution
-Never reset, reinstall, unlink or switch off a booth computer while the operator menu footer reads **Uploads: N waiting**. Those photos exist only on that computer until they upload.
+Never reset, reinstall, unlink or switch off a booth computer while the operator menu reads **Uploads: N waiting**. Those photos exist only on that computer until they upload.
 :::
 
 ### Photos never upload although the booth is online
 
-**On screen:** The operator menu footer reads "Internet: Online" but "Uploads: N waiting" for a long time. The customer link stays on **Uploading Photo**. The logs show `getaddrinfo ENOTFOUND`.
+**On screen:** The operator menu reads "Internet: Online" but "Uploads: N waiting" for a long time. The customer link stays on **Uploading Photo**. The logs show `getaddrinfo ENOTFOUND`.
 
 **Also described as:** "foto yang sedang diupload retrying terus", "upload stuck", "QR loading lama sekali", "photos not in the gallery".
 
-**Check first:** The menu footer: **Internet** and **Uploads**. On the dashboard, the booth shows Online on **Booths**.
+**Check first:** **Internet** and **Uploads** at the bottom of the operator menu. On the dashboard, the booth shows Online on **Booths**.
 
 **Fix:**
 1. Connect the booth computer to a phone hotspot or another internet connection.
@@ -31,7 +31,7 @@ Never reset, reinstall, unlink or switch off a booth computer while the operator
 
 ### The customer's QR page keeps loading {#the-guests-qr-page-keeps-loading}
 
-**On screen:** On the booth's Sharing screen, "No connection — your photos will appear at this link once the booth reconnects." The menu footer reads "Internet: Offline".
+**On screen:** On the booth's Sharing screen, "No connection. Your photos appear at this link once the booth is back online." The operator menu reads "Internet: Offline".
 
 **Also described as:** "scan QR loading terus", "link foto tidak terbuka", "QR doesn't show my photos".
 
@@ -79,7 +79,7 @@ Never reset, reinstall, unlink or switch off a booth computer while the operator
 
 **Also described as:** "booth offline padahal nyala", "status offline".
 
-**Check first:** The booth's menu footer **Internet** line.
+**Check first:** **Internet** at the bottom of the booth's operator menu.
 
 **Fix:**
 1. The booth checks in every 5 minutes, and the dashboard shows Offline after 12 minutes without one. Check the booth's internet.
@@ -105,7 +105,7 @@ To prevent it, Pix Pro booths on 1.2.31 or newer can show an **Email** button so
 
 ### Photos are missing although uploads are up to date
 
-**On screen:** The menu footer reads "Uploads: up to date", but a session is not in the Gallery.
+**On screen:** The operator menu reads "Uploads: up to date", but a session is not in the Gallery.
 
 **Also described as:** "foto tidak ada di gallery", "session missing".
 

@@ -7,7 +7,7 @@ tags: [reference, cameras, hardware]
 
 # Supported Cameras
 
-The Pixture Photobooth app captures photos with a camera body connected by USB, on Mac and Windows. It controls the camera directly, so the live view appears on the booth screen and exposure settings such as aperture, shutter speed and ISO are controlled from the booth's **Camera Settings** page.
+The Pixture Photobooth app captures photos with a camera body connected by USB, on Mac and Windows. It controls the camera directly, so the live view appears on the booth screen and exposure settings such as aperture, shutter speed and ISO are controlled from the booth's **Camera** page.
 
 | Brand | Supported bodies | Setup |
 |---|---|---|
@@ -70,8 +70,8 @@ If the camera disconnects mid-session, the booth reconnects on its own. Capture 
 
 If the camera is mounted rotated, for example a portrait-mounted body in a tall booth:
 
-1. Open the operator menu and tap **Camera Settings**.
-2. Under **CAPTURE**, set **CAMERA ROTATION** to 90, 180 or 270.
+1. Open the operator menu and tap **Camera**.
+2. Under **Live view and photos**, set **Turn** to 90°, 180° or 270°.
 
 The live view, the crop guide and the captured photo all follow the rotation. From Pixture Photobooth 1.2.83 the live view shows the whole picture; see [Fill the Box or Whole Picture](../desktop-app/session-flow/capture-modes.md#camera-frame-ratio).
 
@@ -79,8 +79,8 @@ The live view, the crop guide and the captured photo all follow the rotation. Fr
 
 Without a supported camera body, the booth can use any built-in or external webcam, or a virtual camera such as OBS Virtual Camera on macOS. This is useful for testing your booth layout and flow before opening to customers, or for a lower-cost setup where DSLR quality is not required.
 
-1. Open the operator menu and tap **Camera Settings**.
-2. Under **CAMERA DEVICE**, pick the webcam instead of **Auto-detect**, and tap **Set as Default**.
+1. Open the operator menu and tap **Camera**.
+2. Tap the card at the top, pick the webcam instead of **Auto-detect**, and turn on **Always use this camera**.
 
 Webcam captures are limited to the webcam's native resolution. For professional output, a supported camera body is strongly recommended.
 

@@ -68,18 +68,19 @@ A wrong PIN shows "Incorrect PIN". After about 20 tries in a minute the booth re
 
 ## Step 4: Find your way around the menu
 
-The menu opens with a readiness check on the left ("Ready to start" when the camera and printer are fine) and the settings on the right.
+The menu opens with your booth on the left and the settings list on the right. Three cards show the **Camera**, the **Printer** and the **Paper**: a green check is fine, red with a warning sign needs you, and a tap opens the fix. Above them, the plan strip says when an Event Pass or trial ends, or that photos have a watermark.
 
-1. **Camera Settings**: choose the camera, its exposure, zoom, rotation and flash.
-2. **Printer Settings**: choose the printer, paper, orientation, copies per session and print alignment, and keep count of the paper left.
-3. **Capture Settings**: whether the booth takes photos, video or slow motion, and the slow-motion speeds.
+1. **Camera**: choose the camera, its exposure, zoom, turn, mirror and flash.
+2. **Printer**: choose the printer, paper, copies per session and the position of the print, and keep count of the paper left.
+3. **Capture**: whether the booth takes photos, video or slow motion, and the slow-motion speeds.
 4. **Hardware API**: coin and note acceptors, card readers and other devices that talk to the booth.
 5. **Admin Panel**: uploads, print history, storage and what the computer does when it starts (next step).
-6. **Start Booth**: back to the customer screens.
+6. **Updates**: the app version, and a check for a new one.
+7. **Start Booth**, at the top right: back to the customer screens.
 
 ![The operator menu with Camera Settings, Printer Settings, Capture Settings, Hardware API, Admin Panel and Start Booth marked](/img/docs/steps/tutorials-operator-menu--menu.webp)
 
-The bar at the top shows **Internet**, **API** (Pixture's servers) and **Uploads**. Green is fine; red tells you where to look before customers arrive.
+The line at the bottom shows **Internet**, **API** (Pixture's servers) and **Uploads**. Red with a warning sign tells you where to look before customers arrive.
 
 ## Step 5: Use the Admin Panel
 
@@ -96,9 +97,9 @@ Tap **Start Booth** in the menu (or **Back to Menu**, then **Start Booth**). The
 
 ### Leave the booth app
 
-To reach the computer's desktop, for example to install a printer driver, tap **Exit** in the menu, then **Exit App**. The app closes; open it again from the desktop or the Dock when you are done.
+To reach the computer's desktop, for example to install a printer driver, tap **Exit** in the menu, then **Exit app**. The app closes; open it again from the desktop or the Dock when you are done.
 
-**Logout** on the same card unlinks the computer from the booth (double-tap it, then enter the PIN). Use it only when this computer stops being this booth.
+**Sign out** in the same popup unlinks the computer from the booth (it asks for the PIN if one is set). Use it only when this computer stops being this booth.
 
 ## Check It Worked
 

@@ -25,7 +25,7 @@ Not needed when the venue is already evenly bright and your test photos look rig
 - Any plan: lighting works the same on Pix Starter, Pix Pro and an Event Pass.
 - A camera connected and picked on the booth. See [Connect a Camera](./connect-a-camera.md).
 - The lights: LED panels, a ring light or LED softboxes (continuous), or a speedlite or studio strobes with a wireless trigger (flash).
-- Pixture Photobooth 1.2.37 or newer if you use flash with a Canon DSLR (for **EXTERNAL FLASH**).
+- Pixture Photobooth 1.2.37 or newer if you use flash with a Canon DSLR (for **External flash**).
 
 ## Prepare
 
@@ -66,20 +66,20 @@ The booth takes a photo by pressing the camera's shutter for you. Whatever fires
 
 <!-- SHOT-NEEDED: hardware: camera with a wireless trigger on the hot shoe and a strobe in a softbox -->
 
-If the flash fires by hand but not from the booth, and the camera is a Canon DSLR, turn on **EXTERNAL FLASH** in Step 3.
+If the flash fires by hand but not from the booth, and the camera is a Canon DSLR, turn on **External flash** in Step 3.
 
 ## Step 3: Set the camera on the booth
 
-1. Open the operator menu and tap **Camera Settings**.
+1. Open the operator menu and tap **Camera**.
 2. Set **ISO**: 100 to 200 with flash or strong continuous light, 400 to 800 with weaker light.
-3. Set **SHUTTER**: with flash, at or below the sync speed (for example **1/125**). With continuous light, **1/125** or faster so moving customers are not blurred.
-4. Set **APERTURE**: f/5.6 to f/8 keeps a group sharp; f/2.8 to f/4 gives a softer background for one or two people.
-5. Set **WHITE BALANCE**: **Flash** with strobes, or a fixed setting that matches your LED lights. Avoid Auto when the venue light changes over the day.
-6. Tap **Save Camera Settings**.
+3. Set **Shutter Speed**: with flash, at or below the sync speed (for example **1/125**). With continuous light, **1/125** or faster so moving customers are not blurred.
+4. Set **Aperture**: f/5.6 to f/8 keeps a group sharp; f/2.8 to f/4 gives a softer background for one or two people.
+5. Set **White Balance**: **Flash** with strobes, or a fixed setting that matches your LED lights. Avoid Auto when the venue light changes over the day.
+6. Tap **Save**.
 
 ![Camera Settings with ISO, SHUTTER, APERTURE, WHITE BALANCE and Save Camera Settings marked](/img/docs/steps/tutorials-flash-and-lighting--camera-exposure.webp)
 
-The camera's mode dial must be on **M** for these to stick. A Canon DSLR with a non-Canon flash or a wireless trigger may not fire while live view runs: scroll to **CAPTURE** and turn on **EXTERNAL FLASH**, as shown in [Get a Bright Live View with Flash](./bright-live-view-with-flash.md#step-4-canon-dslr-only-turn-on-external-flash).
+The camera's mode dial must be on **M** for these to stick. A Canon DSLR with a non-Canon flash or a wireless trigger may not fire while live view runs: under **Live view and photos**, turn on **External flash**, as shown in [Get a Bright Live View with Flash](./bright-live-view-with-flash.md#step-4-canon-dslr-only-turn-on-external-flash).
 
 ## Step 4: Fix a dark live view (flash only)
 
@@ -110,12 +110,12 @@ With flash settings the live view can look almost black, because the scene is da
 | Problem | Why | Fix |
 |---|---|---|
 | The live view is black or very dark with flash | The camera previews the flash exposure | Modelling light, or exposure preview off: [Get a Bright Live View with Flash](./bright-live-view-with-flash.md) |
-| The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **EXTERNAL FLASH** under **CAPTURE** |
-| A dark band across the photo | The shutter is faster than the flash sync speed | Set **SHUTTER** to 1/125 or 1/160 |
+| The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **External flash** under **Live view and photos** |
+| A dark band across the photo | The shutter is faster than the flash sync speed | Set **Shutter Speed** to 1/125 or 1/160 |
 | Every other photo is dark | The flash is still recharging | Longer countdown between shots, or lower flash power |
-| Photos are yellow or blue | White balance does not match the light | Set **WHITE BALANCE** to **Flash** or to your LED's setting |
+| Photos are yellow or blue | White balance does not match the light | Set **White Balance** to **Flash** or to your LED's setting |
 | Photos look grainy | ISO too high for the light | More light, then lower **ISO** |
-| People moving come out blurred | Shutter too slow under continuous light | **SHUTTER** 1/125 or faster, with more light |
+| People moving come out blurred | Shutter too slow under continuous light | **Shutter Speed** 1/125 or faster, with more light |
 
 ## Related
 
