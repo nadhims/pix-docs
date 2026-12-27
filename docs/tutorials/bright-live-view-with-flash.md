@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Get a Bright Live View with Flash
-description: Light a booth with a flash or studio strobes and still give customers a bright live view. Camera settings for flash, a modelling light or the camera's exposure preview switch per brand, and EXTERNAL FLASH for Canon DSLRs.
+description: Light a booth with a flash or studio strobes and still give customers a bright live view. Camera settings for flash, a modelling light or the camera's exposure preview switch per brand, and External flash for Canon DSLRs.
 tags: [tutorials, camera, flash, lighting, live view]
 ---
 
@@ -26,7 +26,7 @@ Not needed with continuous light (LED panels, ring lights, softboxes): the live 
 
 - A camera body on USB: Canon, Sony, Nikon or Fujifilm. See [Supported Cameras](../reference/supported-cameras.md).
 - A flash: the camera's pop-up flash, a speedlite on the hot shoe, or studio strobes on a wireless trigger.
-- Pixture Photobooth 1.2.37 or newer for **EXTERNAL FLASH** (Canon DSLRs).
+- Pixture Photobooth 1.2.37 or newer for **External flash** (Canon DSLRs).
 - The menu PIN, if the booth has one. See [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 
 ## Prepare
@@ -47,12 +47,12 @@ If the flash fires, it will fire from the booth too: the booth presses the shutt
 
 ## Step 2: Set the camera for flash on the booth
 
-1. Open the operator menu and tap **Camera Settings**.
+1. Open the operator menu and tap **Camera**.
 2. Set **ISO** to 100 or 200.
-3. Set **SHUTTER** at or below the sync speed, for example **1/125**.
-4. Set **APERTURE** to f/5.6 to f/8, so a group stays sharp.
-5. Set **WHITE BALANCE** to **Flash**.
-6. Tap **Save Camera Settings**.
+3. Set **Shutter Speed** at or below the sync speed, for example **1/125**.
+4. Set **Aperture** to f/5.6 to f/8, so a group stays sharp.
+5. Set **White Balance** to **Flash**.
+6. Tap **Save**.
 
 ![Camera Settings with ISO, SHUTTER, APERTURE, WHITE BALANCE and Save Camera Settings marked](/img/docs/steps/tutorials-bright-live-view-with-flash--camera-exposure.webp)
 
@@ -101,12 +101,12 @@ In **SET UP > SCREEN SET-UP**, set **PREVIEW EXP./WB IN MANUAL MODE** to **OFF**
 
 With exposure preview off, the live view no longer shows how bright the photo will be. Judge the exposure from a test photo, not from the screen.
 
-## Step 4: Canon DSLR only: turn on EXTERNAL FLASH
+## Step 4: Canon DSLR only: turn on External flash
 
 Some Canon DSLRs do not fire a non-Canon flash or a wireless trigger while live view runs. Canon's EOS 600D manual says: "A non-Canon flash will not fire during Live View shooting." The booth can pause live view for each photo so the flash fires.
 
-1. In **Camera Settings**, scroll down to **CAPTURE** and turn on **EXTERNAL FLASH**.
-2. Tap **Save Camera Settings**.
+1. On the **Camera** page, under **Live view and photos**, turn on **External flash**.
+2. Tap **Save**.
 
 ![Camera Settings scrolled to CAPTURE with the EXTERNAL FLASH switch and Save Camera Settings marked](/img/docs/steps/tutorials-bright-live-view-with-flash--external-flash.webp)
 
@@ -136,10 +136,10 @@ Each photo now takes about 0.6 seconds longer and the preview blinks once. Leave
 | Problem | Why | Fix |
 |---|---|---|
 | The live view is black or very dark | The camera previews the flash exposure (low ISO, fast shutter) | Add a modelling light, or turn off exposure preview (Step 3) |
-| The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **EXTERNAL FLASH** (Step 4) |
-| A dark band across the photo | The shutter is faster than the flash sync speed | Set **SHUTTER** to 1/125 or 1/160 |
+| The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **External flash** (Step 4) |
+| A dark band across the photo | The shutter is faster than the flash sync speed | Set **Shutter Speed** to 1/125 or 1/160 |
 | Every other photo is dark | The flash is still recharging | Longer countdown between shots, or lower flash power |
-| People at the back of a group are soft | The aperture is too wide for the group's depth | Set **APERTURE** to f/8 |
+| People at the back of a group are soft | The aperture is too wide for the group's depth | Set **Aperture** to f/8 |
 | The photo is out of focus after a while | The camera refocused, or someone touched the lens | Focus on where customers stand and switch the lens to **MF** |
 
 ## Related

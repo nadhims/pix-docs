@@ -32,7 +32,7 @@ Two or more booths and only one printer? Do this tutorial on the computer the pr
 ## Prepare
 
 - **Dye-sub or inkjet?** Dye-sublimation printers (DNP, HiTi, Mitsubishi, Kodak, Canon Selphy) print dry in seconds and are what most booths use. Inkjets (Epson EcoTank, SureLab) are cheaper per print but slower, and prints need a moment to dry.
-- **Match three sizes:** the paper in the printer, the **MEDIA SIZE** on the booth, and the template's print size. A 4x6 template on 6x8 paper prints small with white edges.
+- **Match three sizes:** the paper in the printer, the **Paper size** on the booth, and the template's print size. A 4x6 template on 6x8 paper prints small with white edges.
 - **Plug the printer straight into the computer**, with a USB cable that stays in. Keep the printer on mains power, not a power strip that someone switches off.
 - **Keep spare paper and ribbon at the booth.** A printer can run out at any point in the day.
 
@@ -60,26 +60,26 @@ If the test page does not print here, the booth cannot print either. Fix the dri
 
 ## Step 2: Pick the printer and paper on the booth
 
-1. Open the operator menu (tap the top-right corner twice) and tap **Printer Settings**.
-2. Under **PRINTER DEVICE**, pick your printer. Plugged it in after opening the page? Tap **↻** to refresh the list.
-3. Under **MEDIA SIZE (LOADED PAPER)**, pick the paper that is really loaded. The list comes from the printer driver, so it only shows sizes your printer supports.
-4. Under **ORIENTATION**, pick **Landscape** for a dye-sub printer such as a DNP ("Use Landscape for dye-sub printers (e.g. DNP) that feed paper with the long edge first."). Most inkjets want **Portrait**.
-5. Tap **Save Printer Settings**.
+1. Open the operator menu (tap the top-right corner twice) and tap **Printer**.
+2. Tap the printer card at the top of the settings and pick your printer. Plugged it in after opening the page? Tap the round **Look again** button next to it first.
+3. Under **Paper size**, pick the paper that is really loaded. The list comes from the printer driver, so it only shows sizes your printer supports.
+4. Under **Goes in first**, pick **Long side** for a dye-sub printer such as a DNP (the page hints "DNP: long side"). Most inkjets want **Short side**.
+5. Tap **Save**.
 
 ![Printer Settings with PRINTER DEVICE, MEDIA SIZE, ORIENTATION and Save Printer Settings marked](/img/docs/steps/tutorials-set-up-a-printer--printer-device.webp)
 
-Until a printer is picked, **STATUS** reads "Guest printing is disabled until a printer is selected." and sessions finish without printing.
+The printer card now says "Ready to print". Until a printer is picked it reads "Guests cannot print until you choose a printer." and sessions finish without printing.
 
 ## Step 3: Set copies and line up a test print
 
-1. Set **COPIES PER SESSION** with **−** and **+** (1 to 10): the sheets each session prints when the package the customer bought does not set its own number of prints. Extra prints a customer buys are added on top.
-2. Under the preview, pick **Test Card (default)** or one of your templates, and tap **Test Print**. The test uses what is on screen now, saved or not, and prints one sheet.
-3. Look at the sheet. If it is off-centre or cut at an edge, adjust **PRINT ALIGNMENT**: **Scale** (85% to 115%) to add or remove margin, **Horizontal Offset** and **Vertical Offset** (-10 mm to +10 mm) to shift it. Print again until the borders match.
-4. Tap **Save Printer Settings**.
+1. Set **Copies per session** with **−** and **+** (1 to 10): the sheets each session prints when the package the customer bought does not set its own number of prints. Extra prints a customer buys are added on top.
+2. Under the preview, pick **Test card** or one of your templates, and tap **Test Print**. The test uses what is on screen now, saved or not, and prints one sheet.
+3. Look at the sheet. If it is off-centre or cut at an edge, adjust **If the print is cut off or not centered**: **Size** (85% to 115%) to add or remove margin, **Left or right** and **Up or down** (-10 mm to +10 mm) to shift it. Print again until the borders match.
+4. Tap **Save**.
 
 ![Printer Settings scrolled to COPIES PER SESSION and PRINT ALIGNMENT, with Test Print and Save Printer Settings marked](/img/docs/steps/tutorials-set-up-a-printer--printer-alignment.webp)
 
-Driver options such as colour density or borderless printing are under **ADVANCED SETTINGS > Open Printer Properties**.
+Driver options such as colour density or borderless printing are under **Printer's own settings**.
 
 ## Step 4: Cut 4x6 sheets into 2x6 strips (DNP, optional)
 
@@ -90,14 +90,14 @@ DNP printers with a cutter (DS620, DS-RX1, DS820, DS40) can cut each 4x6 sheet i
 <Tabs groupId="os">
 <TabItem value="mac" label="Mac">
 
-On **Printer Settings**, set **2-INCH CUT** to **On** ("Cuts each 4x6 print into two 2x6 strips."). It shows only when the printer's driver has a 2-inch cut. The change applies at once and is saved as the printer's own setting.
+On the **Printer** page, turn on **Cut into 2 strips** ("One 4x6 becomes two 2x6"). It shows only when the printer's driver has a 2-inch cut. The change applies at once and is saved as the printer's own setting.
 
 ![Printer Settings with the 2-INCH CUT Off and On buttons marked](/img/docs/steps/tutorials-set-up-a-printer--two-inch-cut.webp)
 
 </TabItem>
 <TabItem value="windows" label="Windows">
 
-Tap **ADVANCED SETTINGS > Open Printer Properties** on **Printer Settings**. The driver's printing preferences open: tick **2inch cut** and click **OK**. The booth app goes back to full screen when you tap it again.
+Tap **Printer's own settings** on the **Printer** page. The driver's printing preferences open: tick **2inch cut** and click **OK**. The booth app goes back to full screen when you tap it again.
 
 <!-- SHOT-NEEDED: windows: DNP Printing preferences with the 2inch cut option marked -->
 
@@ -117,7 +117,7 @@ Last, in the dashboard, open **Products**, edit the booth and set **Print format
 Most printers never tell the computer how much paper is left. The booth counts it for you.
 
 1. Load a new roll.
-2. On **Printer Settings**, tap **New roll loaded** on the **PAPER** card (or, in the operator menu, **New roll** on the **Paper** row).
+2. On the **Printer** page, under **Paper**, tap **New roll loaded** (**Set count** the first time). Or tap the **Paper** card in the operator menu.
 3. Pick the roll size for your printer, for example **4x6 700 prints** on a DS-RX1, or type a **Custom amount** (1 to 5,000 prints) from the box.
 4. Tap **Start counting**.
 
@@ -125,7 +125,7 @@ Most printers never tell the computer how much paper is left. The booth counts i
 
 ![New roll loaded popup with the roll sizes and Start counting marked](/img/docs/steps/tutorials-set-up-a-printer--new-roll-popup.webp)
 
-Every printed sheet takes one off the count. The booth keeps counting offline, remembers the roll size for next time, and never stops a print because of the count. A DNP on a Mac with DNP's own driver reports its paper itself: the card then says "from printer" and the booth does not count.
+Every printed sheet takes one off the count. The booth keeps counting offline, remembers the roll size for next time, and never stops a print because of the count. A DNP on a Mac with DNP's own driver reports its paper itself: the page then says "The printer counts this itself" and the booth does not count.
 
 ## Check It Worked
 
@@ -138,9 +138,9 @@ Every printed sheet takes one off the count. The booth keeps counting offline, r
 ## Tips
 
 - **Reprint fast at an event:** operator menu, **Admin Panel**, **Print history**, **Print again**. When a print fails, the customer reads "Print issue, photo saved. Staff: reprint from Admin Panel → Print History". From booth 1.2.51 a reprint is cut like the original print and comes out as one sheet.
-- **The count wrong?** On the **PAPER** card, tap **Fix the count** and type how many prints are really left.
+- **The count wrong?** On the **Printer** page, under **Paper**, tap **Fix the count** and type how many prints are really left.
 - **Load paper from the dashboard:** on **Health**, open the booth and click **New roll loaded**. The booth picks it up on its next check-in. Handy when staff at the venue change the roll and tell you by chat.
-- **Paper running low** shows at 20% left, and **Paper is probably out** at 0. When the printer itself reports it is out of paper, the menu asks "New roll loaded?" with a **Yes** button for the last roll size.
+- The **Paper** card in the menu turns red at 20% left, and reads "Probably out" at 0. When the printer itself reports it is out of paper, it says "The printer ran out": load a roll, tap **New roll**, then **Start counting**.
 - **Counts are sheets.** Everything the booth counts, and every price for prints, is a sheet of paper, even when the sheet is cut into strips.
 
 ## Troubleshooting
@@ -148,14 +148,14 @@ Every printed sheet takes one off the count. The booth keeps counting offline, r
 | Problem | Why | Fix |
 |---|---|---|
 | Sessions finish but nothing prints | No printer picked, or **Print** is off for the booth | Pick the printer (Step 2); check **Booths > booth > Settings > Photos & sharing > Print** in the dashboard |
-| **STATUS** next to **Printer** reads **Not Found** | The printer is off, unplugged, or was renamed | Turn it on, plug it in, tap **↻**, and pick it again |
-| The printer is not in **PRINTER DEVICE** | The driver is not installed | Install the driver and print a test page from the computer (Step 1) |
-| Prints are small with white edges | **MEDIA SIZE** or the template does not match the paper | Match the paper, **MEDIA SIZE** and the template's print size |
-| The picture is turned on the paper | Wrong **ORIENTATION** | **Landscape** for a DNP and most dye-subs |
-| Prints are slightly off-centre | Every driver crops a little differently | **PRINT ALIGNMENT** (Step 3) |
-| The 2-inch cut does not happen | The printer has no cutter, or the cut is off for it and the template is not tagged | Turn on **2-INCH CUT** (Mac) or **2inch cut** in the driver (Windows), or use the **2 inch cut (4R)** media type |
+| The printer card reads "Not found" or "Offline" | The printer is off, unplugged, or was renamed | Turn it on, plug it in, tap **Look again**, and pick it again |
+| The printer is not in the list | The driver is not installed | Install the driver and print a test page from the computer (Step 1) |
+| Prints are small with white edges | **Paper size** or the template does not match the paper | Match the paper, **Paper size** and the template's print size |
+| The picture is turned on the paper | Wrong **Goes in first** | **Long side** for a DNP and most dye-subs |
+| Prints are slightly off-centre | Every driver crops a little differently | **Left or right** and **Up or down** (Step 3) |
+| The 2-inch cut does not happen | The printer has no cutter, or the cut is off for it and the template is not tagged | Turn on **Cut into 2 strips** (Mac) or **2inch cut** in the driver (Windows), or use the **2 inch cut (4R)** media type |
 | The two strips are different | The design is not two identical halves | Repeat the same strip on both halves of the 4x6 template |
-| **Paper** reads "Not counted yet" | No roll was started | Tap **New roll**, pick the size, **Start counting** |
+| **Paper** reads "Not counted yet" | No roll was started | Tap **Set count**, pick the size, **Start counting** |
 
 More cases: [Printer Problems](../troubleshooting/printer.md).
 

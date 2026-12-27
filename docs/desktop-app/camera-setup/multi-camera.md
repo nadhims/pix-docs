@@ -32,13 +32,13 @@ The booth picks up the list the next time it checks its prices while online, usu
 
 ## Step 2: Choose a Camera for Each Row on the Booth
 
-1. On the booth, open the operator menu (two taps on the top-right corner) and tap **Camera Settings**.
-2. Under **CAMERA ANGLES** there is one row per camera from the dashboard. On each row, open **Choose a camera** and pick the camera that should take that angle.
-3. Tap a row to see its camera in the preview. Zoom, rotation and exposure are saved for each camera on its own, so set them row by row.
+1. On the booth, open the operator menu (two taps on the top-right corner) and tap **Camera**.
+2. Under **Camera angles** there is one row per camera from the dashboard. On each row, open **Choose a camera** and pick the camera that should take that angle.
+3. Tap a row to see its camera in the preview. Zoom, turn and exposure are saved for each camera on its own, so set them row by row.
 
 The first row is the booth's default camera: the one that is on at the Home screen and at the start of every session.
 
-A row marked **not connected** means its camera is unplugged or switched off. The booth's startup check shows a line for each camera too, for example "Angle 1: Front".
+A row that reads "Not connected" means its camera is unplugged or switched off. The booth's startup check shows a line for each camera too, for example "Angle 1: Front".
 
 ### Two Cameras of the Same Model
 

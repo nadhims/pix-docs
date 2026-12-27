@@ -36,7 +36,7 @@ Ini bukan pengganti internet kalau kamu jual sesi dengan pembayaran QR: pelangga
 ## Langkah 1: Cek booth sudah up to date {#step-1-check-the-booth-is-up-to-date}
 
 1. Buka menu operator (tap sudut kanan atas dua kali).
-2. Lihat bar di atas: **Internet: Online**, dan **Uploads: up to date**.
+2. Lihat baris di paling bawah: **Internet: Online**, dan **Uploads: up to date**.
 3. Tap **Start Booth**.
 
 Kalau **Uploads** nampilin angka yang nunggu, tunggu sampai **up to date** sebelum dicabut dan dibawa jalan.
@@ -56,8 +56,8 @@ Saat internet putus, booth tetap jalan:
 
 ## Langkah 3: Pantau foto yang nunggu di-upload {#step-3-watch-the-photos-waiting-to-upload}
 
-1. Di menu operator, bar atas nampilin **Uploads** dengan jumlah yang nunggu selama foto masih nunggu internet.
-2. Tap **Admin Panel**. Di **Uploads**, tiap baris adalah satu sesi dengan statusnya: **Uploaded**, **Uploading**, **Waiting** atau **Failed**. Tap salah satu status untuk nampilin sesi itu saja, dan **Today**, **Yesterday**, **Last 7 days** atau **All** untuk milih harinya.
+1. Di menu operator, baris di paling bawah nampilin **Uploads** dengan jumlah yang nunggu selama foto masih nunggu internet.
+2. Tap **Admin Panel**. Di **Uploads**, tiap baris adalah satu sesi dengan statusnya: **Uploaded**, **Uploading**, **Waiting** atau **Failed**. Tap salah satu status untuk nampilin sesi itu saja, dan **Today**, **Yesterday**, **Last 7 days** atau **All time** untuk milih harinya.
 3. Begitu internet balik, booth ngirim sendiri. Mau kirim sekarang juga? Tap **Upload now**.
 
 ![Admin Settings dengan Uploads, jumlah Waiting dan Upload now ditandai](/img/docs/steps/tutorials-keep-running-offline--uploads.webp)
@@ -69,7 +69,7 @@ Gangguan jaringan gak pernah ngabisin jatah percobaan sebuah sesi: booth terus n
 Foto yang nunggu cuma ada di komputer itu. Sebelum ada yang reset Windows, install ulang aplikasi, logout booth atau ganti komputer:
 
 1. Sambungkan booth ke internet.
-2. Buka **Admin Panel** dan pilih **All** di **Uploads**.
+2. Buka **Admin Panel** dan pilih **All time** di **Uploads**.
 3. Pastikan **Waiting**, **Uploading** dan **Failed** semuanya 0, dan judulnya bilang "All uploaded". Kalau belum, tap **Upload now** (atau **Retry failed**) dan tunggu.
 4. Baru setelah itu reset atau ganti komputernya.
 

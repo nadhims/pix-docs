@@ -32,7 +32,7 @@ You grade on a real, ungraded photo from the booth's own camera, so what you see
 
 | Picture | Where it comes from |
 |---|---|
-| **Test shot** | In **Camera Settings** on the booth, take a test shot and tap **Use for Color grades**. The last 20 per booth are kept |
+| **Test shot** | On the booth's **Camera** page, take a test shot and tap **Use for Color grades**. The last 20 per booth are kept |
 | **Session picture** | The first shot of each session, a small copy kept before any grade or Filter. The last 20 per booth are kept |
 | **Upload a photo** | Any JPEG or PNG from your computer, for when no booth has shot anything yet |
 | **Sample photo** | A Pixture sample, as a last resort |
@@ -96,13 +96,13 @@ On the booth, editing the grade of a **running event** asks **Change it for the 
 
 The operator can grade without the dashboard.
 
-1. In **Camera Settings**, press the shutter for a test shot. It shows with the grade applied.
+1. On the **Camera** page, press the shutter for a test shot. It shows with the grade applied.
 2. Tap **Use for Color grades**. The booth says **Sent. It's in Color grades here and on the dashboard.**
 3. Tap **Edit grade now**, or later open **Menu > Color grades**.
 
 <!-- screenshot: booth test shot with Close and Use for Color grades -->
 
-**Camera Settings** also has a **Color grade** card with the grade in use and **Edit color grade**. With graphics acceleration on, the live view carries a small tag, for example "Soft film on live view".
+The **Camera** page also has a **Color grade** section with the grade in use and **Edit**. With graphics acceleration on, the live view carries a small tag, for example "Soft film on live view".
 
 The **Color grades** screen on the booth has the same editor as the dashboard, with a picture strip of this booth's own test shots and sessions. At the top of the right panel, **Grade on this booth** lets the operator pick another grade for the booth, or **No grade**. During an event whose grade applies, a note takes its place: "The event is running. Its grade is used on this booth until the event ends."
 

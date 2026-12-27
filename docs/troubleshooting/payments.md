@@ -43,7 +43,7 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 
 **Also described as:** "halaman pembayaran tidak muncul", "booth is free but should charge".
 
-**Check first:** The operator menu checklist: **Session price** "No price set, so sessions run free." or **Payments** "No payment gateway is connected, so paid sessions cannot charge." And the menu badge: **Watermarked** means Pix Starter or Pix Pro ended.
+**Check first:** The operator menu, under the cards: **Session price** "No price set, so sessions run free." or **Payments** "No payment gateway is connected, so paid sessions cannot charge." And the menu badge: **Pix Starter** means no Pix Pro on this computer, or Pix Pro ended.
 
 **Fix:**
 1. Turn on **Payment on this booth** under **Booths > booth > Configure > Payment** and set a Single price on **Products**.

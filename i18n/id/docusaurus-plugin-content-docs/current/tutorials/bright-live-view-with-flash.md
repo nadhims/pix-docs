@@ -26,7 +26,7 @@ Gak perlu kalau pakai lampu continuous (panel LED, ring light, softbox): live vi
 
 - Body kamera yang tersambung lewat USB: Canon, Sony, Nikon atau Fujifilm. Lihat [Kamera yang Didukung](../reference/supported-cameras.md).
 - Flash: pop-up flash bawaan kamera, speedlite di hot shoe, atau studio strobe dengan trigger wireless.
-- Pixture Photobooth 1.2.37 atau lebih baru untuk **EXTERNAL FLASH** (DSLR Canon).
+- Pixture Photobooth 1.2.37 atau lebih baru untuk **External flash** (DSLR Canon).
 - PIN menu, kalau booth-nya pakai PIN. Lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 
 ## Persiapan {#prepare}
@@ -47,12 +47,12 @@ Kalau flash-nya nyala, flash juga bakal nyala dari booth, soalnya booth mencet s
 
 ## Langkah 2: Atur kamera untuk flash di booth {#step-2-set-the-camera-for-flash-on-the-booth}
 
-1. Buka menu operator dan tap **Camera Settings**.
+1. Buka menu operator dan tap **Camera**.
 2. Ubah **ISO** ke 100 atau 200.
-3. Ubah **SHUTTER** ke sync speed atau lebih lambat, misalnya **1/125**.
-4. Ubah **APERTURE** ke f/5.6 sampai f/8, biar satu grup tetap tajam.
-5. Ubah **WHITE BALANCE** ke **Flash**.
-6. Tap **Save Camera Settings**.
+3. Ubah **Shutter Speed** ke sync speed atau lebih lambat, misalnya **1/125**.
+4. Ubah **Aperture** ke f/5.6 sampai f/8, biar satu grup tetap tajam.
+5. Ubah **White Balance** ke **Flash**.
+6. Tap **Save**.
 
 ![Camera Settings dengan ISO, SHUTTER, APERTURE, WHITE BALANCE dan Save Camera Settings ditandai](/img/docs/steps/tutorials-bright-live-view-with-flash--camera-exposure.webp)
 
@@ -101,12 +101,12 @@ Di **SET UP > SCREEN SET-UP**, ubah **PREVIEW EXP./WB IN MANUAL MODE** ke **OFF*
 
 Kalau preview exposure mati, live view gak lagi nunjukin seberapa terang hasil fotonya. Nilai exposure dari foto tes, bukan dari layar.
 
-## Langkah 4: Khusus DSLR Canon: nyalain EXTERNAL FLASH {#step-4-canon-dslr-only-turn-on-external-flash}
+## Langkah 4: Khusus DSLR Canon: nyalain External flash {#step-4-canon-dslr-only-turn-on-external-flash}
 
 Beberapa DSLR Canon gak mau nyalain flash non-Canon atau trigger wireless selama live view jalan. Manual Canon EOS 600D bilang: "A non-Canon flash will not fire during Live View shooting." (flash non-Canon gak akan nyala saat motret dengan Live View). Booth bisa menjeda live view untuk setiap foto biar flash-nya nyala.
 
-1. Di **Camera Settings**, scroll ke bawah ke **CAPTURE** dan nyalain **EXTERNAL FLASH**.
-2. Tap **Save Camera Settings**.
+1. Di halaman **Camera**, di bagian **Live view and photos**, nyalain **External flash**.
+2. Tap **Save**.
 
 ![Camera Settings di-scroll ke CAPTURE dengan switch EXTERNAL FLASH dan Save Camera Settings ditandai](/img/docs/steps/tutorials-bright-live-view-with-flash--external-flash.webp)
 
@@ -136,10 +136,10 @@ Sekarang setiap foto butuh sekitar 0,6 detik lebih lama dan preview berkedip sek
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Live view hitam atau gelap banget | Kamera nampilin preview exposure untuk flash (ISO rendah, shutter cepat) | Tambah modelling light, atau matiin preview exposure (Langkah 3) |
-| Flash nyala kalau motret manual tapi gak dari booth | DSLR Canon gak nyalain flash atau trigger non-Canon selama live view | Nyalain **EXTERNAL FLASH** (Langkah 4) |
-| Ada pita gelap melintang di foto | Shutter lebih cepat dari flash sync speed | Ubah **SHUTTER** ke 1/125 atau 1/160 |
+| Flash nyala kalau motret manual tapi gak dari booth | DSLR Canon gak nyalain flash atau trigger non-Canon selama live view | Nyalain **External flash** (Langkah 4) |
+| Ada pita gelap melintang di foto | Shutter lebih cepat dari flash sync speed | Ubah **Shutter Speed** ke 1/125 atau 1/160 |
 | Foto gelap selang-seling | Flash masih ngisi ulang | Countdown antar-jepretan lebih lama, atau power flash diturunkan |
-| Orang di barisan belakang grup kurang tajam | Aperture terlalu lebar untuk kedalaman grup | Ubah **APERTURE** ke f/8 |
+| Orang di barisan belakang grup kurang tajam | Aperture terlalu lebar untuk kedalaman grup | Ubah **Aperture** ke f/8 |
 | Foto jadi gak fokus setelah beberapa lama | Kamera fokus ulang, atau ada yang nyentuh lensa | Fokuskan ke tempat pelanggan berdiri dan ubah lensa ke **MF** |
 
 ## Terkait {#related}

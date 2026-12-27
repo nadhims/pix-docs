@@ -11,7 +11,7 @@ Venue internet is the least reliable part of a booth, so the Pixture Photobooth 
 
 ## During a Session
 
-Nothing stops. Capture, review, filters and printing run entirely on the booth, and the booth's screen design, templates and branding are cached on the computer, so the booth runs with its last synced setup. Every photo is saved locally first and placed in the upload queue. On the Sharing screen the QR code still appears; if nothing has uploaded after 15 seconds the customer reads "No connection — your photos will appear at this link once the booth reconnects." The link works as soon as the booth catches up.
+Nothing stops. Capture, review, filters and printing run entirely on the booth, and the booth's screen design, templates and branding are cached on the computer, so the booth runs with its last synced setup. Every photo is saved locally first and placed in the upload queue. On the Sharing screen the QR code still appears; if nothing has uploaded after 15 seconds the customer reads "No connection. Your photos appear at this link once the booth is back online." The link works as soon as the booth catches up.
 
 ## The Upload Queue
 
@@ -26,9 +26,9 @@ Completed items are pruned after 7 days, failed items after 30. Photos that have
 
 ## Watching the Queue
 
-The operator menu's top bar shows a status line: "Internet: Online/Offline · API: Nms · Uploads: N waiting / up to date". For detail, open **Admin Panel** and look at **Uploads**:
+The line at the bottom of the operator menu shows "Internet: Online" or "Offline", "API: Nms" and "Uploads: N waiting" or "up to date". For detail, open **Admin Panel** and look at **Uploads**:
 
-- The tabs **Today**, **Yesterday**, **Last 7 days** and **All** pick the period; the pills **Uploaded**, **Uploading**, **Waiting** and **Failed** count the sessions in it.
+- The tabs **Today**, **Yesterday**, **Last 7 days** and **All time** pick the period; the pills **Uploaded**, **Uploading**, **Waiting** and **Failed** count the sessions in it.
 - **Upload now** sends what is waiting immediately instead of waiting for the next retry.
 - **Retry failed** puts every failed item back in the line; **Clear failed** discards them. Both appear only when something has failed.
 - **Clean storage** removes the photo files kept on this computer. **Print again** no longer works for the sessions you clean.

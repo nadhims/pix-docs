@@ -82,10 +82,10 @@ Unlink dulu dari booth hariannya di dashboard. Komputernya logout dan Pix Pro-ny
 Komputer yang sudah ter-pairing terbuka di daftar event, dengan event ini sudah terpilih.
 
 1. Klik **Launch event**. Kalau akun kamu punya PIN menu, ketik dulu PIN-nya, jadi tamu gak bisa memulai atau mengganti event. Tombolnya abu-abu? Event-nya belum punya template (Langkah 6).
-2. Menu operator terbuka dan mengecek kamera, printer dan lainnya. Bereskan yang berwarna oranye sebelum tamu datang.
-3. Tap **Start Booth**. Kalau ada Event Pass yang belum terpakai, kartu **Use 1 Event Pass** nampilin sampai jam berapa pass jalan, 24 jam dari sekarang, dan berapa pass yang tersisa. Tap **Start Booth** di kartu itu cuma kalau kamu sudah siap: hitungan 24 jam mulai sekarang. **Not yet** menutup kartunya.
+2. Menu operator terbuka dan mengecek kamera, printer dan lainnya. Bereskan yang berwarna merah sebelum tamu datang.
+3. Tap **Start Booth**. Kalau ada Event Pass yang belum terpakai, popup "Start with an Event Pass?" nampilin sampai jam berapa pass jalan, 24 jam dari sekarang, dan berapa pass yang kamu punya. Tap **Start Booth** di popup itu cuma kalau kamu sudah siap: hitungan 24 jam mulai sekarang. **Not yet** menutup popup-nya.
 
-Komputer yang sudah punya Pix Pro gak nampilin kartu ini. Pix Pro cadangan di akun kamu masuk ke komputer dengan sendirinya. Kalau gak ada yang bisa dipakai, booth nampilin **No Event Pass or Pix Pro** dengan QR: scan pakai HP, beli satu, dan booth lanjut sendiri. Selengkapnya di [Event Mode](../desktop-app/event-mode.md#start-booth).
+Komputer yang sudah punya Pix Pro gak nampilin popup ini. Pix Pro cadangan di akun kamu masuk ke komputer dengan sendirinya. Kalau gak ada yang bisa dipakai, booth nampilin "Scan to get an Event Pass" dengan QR: scan pakai HP, beli satu, dan booth lanjut sendiri. Selengkapnya di [Event Mode](../desktop-app/event-mode.md#start-booth).
 
 Di dashboard, baris komputer itu sekarang nampilin **Event Pass** dengan hitung mundur.
 
@@ -124,7 +124,7 @@ Set template event itu eksklusif. Selama event jalan, booth cuma menawarkan temp
 
 ## Langkah 8: Pantau Event dan Perpanjang Pass {#step-8-watch-the-event-and-extend-the-pass}
 
-1. Pantau kartu **Computers**: tiap Event Pass nampilin sisa waktunya. Untuk nambah 24 jam dari pass yang belum terpakai, klik **Extend 24h** di baris komputer, atau di booth buka menu operator dan tap **Extend Event Pass 24h** (ada info berapa pass tersisa).
+1. Pantau kartu **Computers**: tiap Event Pass nampilin sisa waktunya. Untuk nambah 24 jam dari pass yang belum terpakai, klik **Extend 24h** di baris komputer, atau di booth buka menu operator dan tap **Add 24 hours** (popup-nya nampilin berapa pass yang kamu punya).
 2. Kalau pass habis padahal tamu masih datang, tamu berikutnya yang mulai sesi gak bakal nyangkut: booth masang Pix Pro cadangan ke komputer, atau mulai Event Pass cadangan, dan nampilin "New Event Pass started". Ini butuh internet dan pass atau Pix Pro yang belum terpakai di akun; tanpa keduanya, booth berhenti memulai sesi.
 3. Di **Transactions**, sesi yang diambil selama event punya chip event.
 4. Buka tab **Report** untuk kamera, printer, sisa kertas, suhu CPU, memori, sisa storage, latensi API, monitor, sesi, cetakan, jam aktif, insiden dan unit printer di tiap komputer, plus **Incidents during the event**.
@@ -165,7 +165,7 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 |---|---|---|
 | **Pair a computer** bilang "Get Pix Pro or an Event Pass first" | Gak ada Event Pass yang belum terpakai dan gak ada Pix Pro yang lagi gak dipakai komputer mana pun | Klik **Get Pix Pro or an Event Pass**, atau unlink komputer Pix Pro dari booth-nya untuk membebaskan Pix Pro-nya |
 | Komputer nampilin **Needs Pix Pro or Event Pass** | Belum ada yang memulai pass di komputer itu | Di booth, tap **Start Booth**; atau klik **Use Pix Pro** di barisnya kalau ada Pix Pro yang nganggur |
-| Booth nampilin **No Event Pass or Pix Pro** | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Scan QR-nya pakai HP dan beli satu; booth lanjut sendiri |
+| Booth nampilin "Scan to get an Event Pass" | Akun gak punya pass yang belum terpakai dan gak ada Pix Pro cadangan | Scan QR-nya pakai HP dan beli satu; booth lanjut sendiri |
 | Tamu gak bisa mulai sesi di malam hari | Pass 24 jam habis dan gak ada pass cadangan, atau booth offline | Beli pass, lalu **Extend 24h** di baris komputer atau di menu operator; cek internetnya |
 | Booth masih nampilin template hariannya | Komputer gak ter-pairing ke event, atau tanggal event gak mencakup hari ini | Cek kartu **Computers** dan tanggal di **Edit** |
 | Booth tampil Darkroom | Booth jalan di Pixture Photobooth lebih lama dari 1.2.63 | Update aplikasinya ke 1.2.63 atau lebih baru |

@@ -7,7 +7,7 @@ tags: [troubleshooting, desktop-app, installation, computer]
 
 # App and Computer Problems
 
-Start here when the problem is the app or the computer rather than the camera, printer or uploads. Problems are ordered by how often operators report them. The operator menu lists most of these under **Before you start** when it opens.
+Start here when the problem is the app or the computer rather than the camera, printer or uploads. Problems are ordered by how often operators report them. The operator menu shows most of these under its cards when it opens.
 
 ### The app will not download or install
 
@@ -34,7 +34,7 @@ Start here when the problem is the app or the computer rather than the camera, p
 
 **Fix:**
 1. Pair the computer. The booth goes full screen once it is in use.
-2. A paired booth still in a window: operator menu, **Exit**, **Exit App**, then open Pixture Photobooth again.
+2. A paired booth still in a window: operator menu, **Exit**, **Exit app**, then open Pixture Photobooth again.
 3. A design that looks cut off or banded is a UI project setting. See [Templates and Screens Problems](./templates-and-screens.md#the-booth-screen-looks-cut-off-or-is-not-full-screen).
 
 **Still stuck:** Send support the app version and a photo of the screen.
@@ -59,7 +59,7 @@ Start here when the problem is the app or the computer rather than the camera, p
 
 **Also described as:** "storage penuh", "disk full".
 
-**Check first:** The menu footer **Uploads** line. Photos that have not uploaded are never cleaned away.
+**Check first:** **Uploads** at the bottom of the operator menu. Photos that have not uploaded are never cleaned away.
 
 **Fix:**
 1. Tap **Free Up Space**, then **Clean storage** in the Admin Panel. It removes local copies of photos that have already uploaded.
@@ -77,9 +77,9 @@ Start here when the problem is the app or the computer rather than the camera, p
 **Check first:** Free disk space, other programs running, and the app version.
 
 **Fix:**
-1. Restart the app: operator menu, **Exit**, **Exit App**, then open it again. If the menu does not open, restart the computer.
+1. Restart the app: operator menu, **Exit**, **Exit app**, then open it again. If the menu does not open, restart the computer.
 2. Close other programs, and check free disk space.
-3. Update to the current version with **Check for Updates** in the menu footer.
+3. Update to the current version with **Updates** in the operator menu.
 4. Check the computer meets the [System Requirements](../reference/system-requirements.md): 8 GB of RAM at least.
 
 **Still stuck:** Send support the time it happened, the app version and the logs. See [Where the Logs Are](../desktop-app/troubleshooting.md#where-the-logs-are).

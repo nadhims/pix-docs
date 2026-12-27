@@ -139,7 +139,7 @@ Windows gak punya hot corner. Setelan sleep dan layar ada di [Bikin Booth Nyala 
 
 - **Hapus aplikasi yang gak dibutuhkan booth.** Setiap aplikasi chat, cloud atau updater berarti satu hal lagi yang bisa muncul tiba-tiba. Komputer booth cukup jalanin Pixture Photobooth plus driver printer dan kamera.
 - **Setelan sleep dan layar mati** ada di [Bikin Booth Nyala Sendiri Setelah Listrik Padam](./start-after-a-power-cut.md): layar yang mati sendiri kelihatan kayak booth rusak.
-- **Perlu pakai komputernya di tengah hari?** Buka menu operator, tap **Exit**, terus **Exit App**. Lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
+- **Perlu pakai komputernya di tengah hari?** Buka menu operator, tap **Exit**, terus **Exit app**. Lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 
 ## Kalau Ada Masalah {#troubleshooting}
 

@@ -15,7 +15,7 @@ Di tutorial ini kamu nambah kamera kedua di booth Kiosk, misalnya satu sejajar m
 - **Studio multi-booth** dengan satu set besar: kamera lebar untuk rombongan dan kamera rapat untuk pasangan, di komputer yang sama.
 - **Photobox pop-up dengan webcam di atas** di samping DSLR utama, untuk foto top-down yang seru.
 
-Bukan untuk event: Multi camera cuma jalan di booth Kiosk. Kalau kamu cuma mau kamera diputar atau di-zoom, satu kamera dengan **CAMERA ROTATION** atau **DIGITAL ZOOM** sudah cukup.
+Bukan untuk event: Multi camera cuma jalan di booth Kiosk. Kalau kamu cuma mau kamera diputar atau di-zoom, satu kamera dengan **Turn** atau **Zoom** sudah cukup.
 
 ## Sebelum Mulai {#before-you-start}
 
@@ -47,14 +47,14 @@ Kamera pertama di daftar jadi kamera utama booth: kamera yang nyala di layar Hom
 
 Booth ngambil daftar baru saat online, paling lambat waktu balik ke layar Home.
 
-1. Di booth, buka menu operator dan tap **Camera Settings**. Daftar **CAMERA ANGLES** sekarang muncul di atas **CAMERA DEVICE**, satu baris per kamera dari dashboard.
+1. Di booth, buka menu operator dan tap **Camera**. Daftar **Camera angles** sekarang muncul, satu baris per kamera dari dashboard.
 2. Di baris pertama (di sini **Front**), buka **Choose a camera** dan pilih kamera untuk angle itu.
 3. Lakukan hal yang sama di baris lain. Kamera yang sudah dipakai di satu baris gak ditawarin di baris lain ("That camera is on another angle.").
-4. Tap satu baris untuk buka kameranya di preview, terus atur zoom, rotasi dan exposure-nya. Tiap kamera nyimpen setelannya sendiri. Tap **Save Camera Settings** setelah tiap kamera.
+4. Tap satu baris untuk buka kameranya di preview, terus atur zoom, **Turn** dan exposure-nya. Tiap kamera nyimpen setelannya sendiri. Tap **Save** setelah tiap kamera.
 
 ![Camera Settings dengan baris Front dan High angle di CAMERA ANGLES dan Save Camera Settings ditandai](/img/docs/steps/tutorials-multi-camera--camera-angles.webp)
 
-Baris bertanda **not connected** artinya kameranya kecabut atau mati. **Preflight Check** booth juga nampilin tiap angle.
+Baris yang nampilin "Not connected" artinya kameranya kecabut atau mati. **Preflight Check** booth juga nampilin tiap angle.
 
 ## Langkah 3: Coba sesi sebagai pelanggan {#step-3-run-a-session-as-a-customer}
 
@@ -66,7 +66,7 @@ Baris bertanda **not connected** artinya kameranya kecabut atau mati. **Prefligh
 
 ## Cek Hasilnya {#check-it-worked}
 
-- **Camera Settings > CAMERA ANGLES** nampilin semua baris dengan kamera, dan gak ada yang **not connected**.
+- **Camera > Camera angles** nampilin semua baris dengan kamera, dan gak ada yang "Not connected".
 - Kartu **Multi camera** di dashboard nampilin **Connected** di samping tiap kamera. Lihat [Check It From the Dashboard](../desktop-app/camera-setup/multi-camera.md#check-it-from-the-dashboard).
 - **Choose your angle** muncul sebelum setiap foto, dengan nama dan gambar kamu.
 - Tiap kartu mindahin live view ke kamera yang benar.
@@ -84,8 +84,8 @@ Baris bertanda **not connected** artinya kameranya kecabut atau mati. **Prefligh
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Switch **Multi camera** gak ada | Komputer booth masih Pix Starter | Pasang Pix Pro di komputernya: kartunya ada link ke **Perangkat** |
-| **CAMERA ANGLES** gak muncul di booth | Booth belum ngambil daftarnya, atau ini booth event atau HP | Biarkan booth online dan balik ke Home; cek booth-nya Kiosk di komputer |
-| **Choose your angle** gak pernah muncul | Kurang dari dua angle yang punya kamera tersambung, atau bukan sesi foto biasa | Kasih kamera di tiap baris (Langkah 2), cek gak ada yang **not connected**, dan pakai sesi mode Photo |
+| **Camera angles** gak muncul di booth | Booth belum ngambil daftarnya, atau ini booth event atau HP | Biarkan booth online dan balik ke Home; cek booth-nya Kiosk di komputer |
+| **Choose your angle** gak pernah muncul | Kurang dari dua angle yang punya kamera tersambung, atau bukan sesi foto biasa | Kasih kamera di tiap baris (Langkah 2), cek gak ada yang "Not connected", dan pakai sesi mode Photo |
 | "That camera is not ready. Pick another." | Booth gak bisa buka kamera itu | Cek kameranya nyala dan bangun; sesi balik ke kamera sebelumnya |
 | "Hmm, the camera didn't respond" setelah satu foto | Kamera tidur atau berhenti di pesan baterai | Pakai listrik dengan coupler resmi merek kamera, auto power off **Disable**, port USB langsung |
 | Dua kamera model sama ketuker angle-nya | Kabelnya ketuker port | Tap tiap baris, cek preview-nya, dan colok balik kabel ke port berlabelnya |

@@ -88,10 +88,10 @@ Di **Printers & scanners**, klik **Add device**. Kalau printernya gak muncul, pi
 
 ## Langkah 3: Pilih printer yang di-share di aplikasi booth {#step-3-pick-the-shared-printer-in-the-booth-app}
 
-1. Di booth, buka menu operator dan tap **Printer Settings**.
-2. Di **PRINTER DEVICE**, pilih printer yang di-share. Tap **↻** kalau belum muncul.
-3. Set **MEDIA SIZE (LOADED PAPER)** sesuai kertas di printer host, dan **ORIENTATION** ke **Landscape** untuk DNP.
-4. Tap **Test Print**, cek hasilnya, lalu tap **Save Printer Settings**.
+1. Di booth, buka menu operator dan tap **Printer**.
+2. Tap kartu printer di paling atas dan pilih printer yang di-share. Tap tombol bulat **Look again** kalau belum muncul.
+3. Set **Paper size** sesuai kertas di printer host, dan **Goes in first** ke **Long side** untuk DNP.
+4. Tap **Test Print**, cek hasilnya, lalu tap **Save**.
 
 ![Printer Settings dengan PRINTER DEVICE, MEDIA SIZE, ORIENTATION dan Save Printer Settings ditandai](/img/docs/steps/tutorials-set-up-a-printer--printer-device.webp)
 
@@ -120,10 +120,10 @@ Ulangi di setiap booth yang nyetak di printer ini.
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Printer gak ada di daftar **PRINTER DEVICE** booth | Belum ditambahkan di komputer itu, atau driver-nya belum ada | Tambahkan di setelan printer komputer, install driver, lalu tap **↻** |
-| **STATUS** di sebelah **Printer** nampilin **Not Found** | Host mati, tidur, atau sharing-nya dihapus | Bangunkan host dan cetak test page dari komputer booth |
+| Printer gak ada di daftar booth | Belum ditambahkan di komputer itu, atau driver-nya belum ada | Tambahkan di setelan printer komputer, install driver, lalu tap **Look again** |
+| Kartu printer nampilin "Not found" atau "Offline" | Host mati, tidur, atau sharing-nya dihapus | Bangunkan host dan cetak test page dari komputer booth |
 | Windows gak nemu `\\PRINT-HOST\DNP-RX1` | Jaringannya Public, atau nama host gak terbaca | Set jaringan ke **Private** di keduanya; ketik alamat IP host |
-| Ukuran cetak salah | **MEDIA SIZE** beda dengan kertas di printer host | Samakan **MEDIA SIZE (LOADED PAPER)** di semua booth |
+| Ukuran cetak salah | **Paper size** beda dengan kertas di printer host | Samakan **Paper size** di semua booth |
 | Cetakan telat atau hilang lewat Wi-Fi | Jaringan putus saat cetakan dikirim | Pakai Ethernet; cetak ulang dari **Admin Panel > Print history** |
 | Cetak berhenti untuk semua booth | Kertas nyangkut atau roll habis di host | Beresin error di host; cetakan yang nunggu lanjut sendiri |
 

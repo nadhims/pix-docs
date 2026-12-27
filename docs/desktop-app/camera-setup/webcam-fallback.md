@@ -27,16 +27,16 @@ The app uses the operating system's own camera list, so anything the system reco
 ## Setting Up
 
 1. Plug in the webcam, or use the built-in camera.
-2. Open the operator menu with two taps on the top-right corner and tap **Camera Settings**.
-3. Under **CAMERA DEVICE**, leave **Auto-detect** on, or pick the camera you want from the list.
-4. Tap **Set as Default** so the booth chooses the same camera after every restart.
-5. Check the **STATUS** block: **Camera Name** shows the device in use and **Live View** shows it is streaming.
+2. Open the operator menu with two taps on the top-right corner and tap **Camera**.
+3. Tap the card at the top. Leave **Auto-detect** on, or pick the camera you want from the list.
+4. Turn on **Always use this camera** so the booth chooses the same camera after every restart, then tap **Save**.
+5. Check the card shows the device in use with "Connected", and that the live view shows.
 
-With **Auto-detect** on, the app normally picks a connected camera body first and falls back to a webcam when there is none. **Set as Default** removes any guessing.
+With **Auto-detect** on, the app normally picks a connected camera body first and falls back to a webcam when there is none. **Always use this camera** removes any guessing.
 
 ## What Works the Same
 
-Everything in the photo session runs the same way on a webcam: countdown, per-photo adjust, filters, prints, GIF and live photo. Live photos taken on a webcam are mirrored the same way as the print, so the clip matches what the customer saw. **DIGITAL ZOOM**, **CAMERA ROTATION** and the live view aids on the Camera Settings page all apply to webcams too.
+Everything in the photo session runs the same way on a webcam: countdown, per-photo adjust, filters, prints, GIF and live photo. Live photos taken on a webcam are mirrored the same way as the print, so the clip matches what the customer saw. **Zoom**, **Turn** and the live view aids on the **Camera** page all apply to webcams too.
 
 ## Limitations
 
@@ -53,7 +53,7 @@ Webcam captures are frames from a video stream, so large prints look noticeably 
 
 ## Switching Back to a Camera Body
 
-Connect the camera over USB and either restart the app or pick it under **CAMERA DEVICE**, then tap **Set as Default**.
+Connect the camera over USB and either restart the app or pick it from the card at the top of the **Camera** page, then turn on **Always use this camera**.
 
 ## Related
 

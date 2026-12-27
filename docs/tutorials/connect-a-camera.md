@@ -21,7 +21,7 @@ In this tutorial you will check that your camera works with Pixture, set it up o
 - **A self-service mall booth** that shows "Camera Disconnected" to customers. Steps 4 and 5 find the cause.
 - **A webcam or capture card** for a low-cost pop-up box, a demo, or a backup when the main camera fails.
 
-Not needed when the camera already shows on the booth and **STATUS** reads **Connected** and **Active**: then go straight to [Set Up Flash and Lighting](./flash-and-lighting.md).
+Not needed when the camera already shows on the booth's **Camera** page with "Connected": then go straight to [Set Up Flash and Lighting](./flash-and-lighting.md).
 
 ## Before You Start
 
@@ -134,20 +134,20 @@ EOS Utility comes back every time a Canon is plugged in until it is told not to.
 
 ## Step 3: Pick the camera on the booth
 
-1. Open the operator menu (tap the top-right corner twice) and tap **Camera Settings**.
-2. Under **CAMERA DEVICE**, pick your camera from the list. **Auto-detect** takes the first camera it finds, which can be the laptop's built-in camera instead of your DSLR.
-3. Tap **Set as Default**. The list now shows "(default)" next to it, and the booth opens the same camera after every restart.
-4. Check **STATUS**: **Camera** reads **Connected** and **Live View** reads **Active**. The live view shows on the left.
+1. Open the operator menu (tap the top-right corner twice) and tap **Camera**.
+2. Tap the card at the top of the settings and pick your camera from the list. **Auto-detect** takes the first camera it finds, which can be the laptop's built-in camera instead of your DSLR.
+3. Turn on **Always use this camera**, then tap **Save**. The list now shows "(default)" next to it, and the booth opens the same camera after every restart.
+4. Check that the card reads "Connected". The live view shows on the left (above the settings on an upright screen).
 
 ![Camera Settings with CAMERA DEVICE, Set as Default, and the Camera and Live View status rows marked](/img/docs/steps/tutorials-connect-a-camera--camera-device.webp)
 
-**Sony on Windows:** if the Sony is not in the list, tap **Show Diagnostics**, then **Install Sony Driver**, approve the Windows prompt, and unplug and replug the camera. The button changes to **Sony Driver Installed**. Once per computer.
+**Sony on Windows:** if the Sony is not in the list, open **Camera details** at the bottom of the settings, tap **Install Sony driver**, approve the Windows prompt, and unplug and replug the camera. The button then says "Installed". Once per computer.
 
-With a camera body, **CAMERA SETTINGS** below shows ISO, aperture, shutter speed and white balance. The page reminds you to set the mode dial if they do nothing. Set them in [Set Up Flash and Lighting](./flash-and-lighting.md).
+With a camera body, **Picture** below shows ISO, aperture, shutter speed and white balance. If they cannot be changed, the page tells you how to set the mode dial. Set them in [Set Up Flash and Lighting](./flash-and-lighting.md).
 
 ## Step 4: Take a test photo
 
-1. Tap the round shutter button under the live view. The photo shows over the preview; tap it to close.
+1. Tap the round shutter button on the live view. The photo shows over the preview; tap it to close.
 2. Tap **Back to Menu**, then **Start Booth**, and run one full session to the print.
 
 ## Step 5: Turn it off and on again
@@ -159,8 +159,8 @@ The camera will be turned off, unplugged or go to sleep at some point. Make sure
 
 ## Check It Worked
 
-- **Camera Settings > STATUS**: **Camera** reads **Connected**, **Camera Name** is your camera, **Live View** is **Active**.
-- The operator menu's checklist shows **Camera** with "connected" next to your camera's name.
+- On the **Camera** page, the card at the top shows your camera with "Connected", and the live view shows.
+- The **Camera** card in the operator menu shows your camera's name with a green check.
 - After restarting the computer, the booth opens the same camera without you choosing it.
 
 ## Tips
@@ -169,21 +169,21 @@ The camera will be turned off, unplugged or go to sleep at some point. Make sure
 - **Label the cable.** A USB cable that once failed will fail again in the middle of an event. Keep a spare, tested one in the kit.
 - **Keep the USB run short.** Long or extended cables are a common cause of drop-outs during the day. If the camera must sit far from the computer, use an active (powered) USB extension.
 - **Windows PCs:** in the power plan, turn off **USB selective suspend**, so Windows does not cut power to an idle camera.
-- **Camera mounted sideways for a portrait booth?** Set **CAMERA ROTATION** under **CAPTURE** on the same page.
-- **Send us the log when asking for help:** **Camera Settings > Show Diagnostics > Copy Today's Logs**, then paste it in the chat.
+- **Camera mounted sideways for a portrait booth?** Set **Turn** under **Live view and photos** on the same page.
+- **Send us the log when asking for help:** **Camera > Camera details > Copy today's log**, then paste it in the chat.
 
 ## Troubleshooting
 
 | Problem | Why | Fix |
 |---|---|---|
-| The camera never appears in **CAMERA DEVICE** | The body is not supported (A6400, first ZV-E10, a Nikon D-series and others) | Check the table in Prepare. Use a supported body, or an HDMI capture card as a webcam |
-| A Canon does not appear, or **Error** shows `DEVICE_BUSY` or `COMM_PORT_IS_IN_USE` | EOS Utility or another app holds the camera | Quit it and stop it opening by itself (Step 2) |
-| The camera appears but **Live View** stays **Inactive** | Camera Wi-Fi is on, or the camera fell asleep | Turn Wi-Fi off, turn auto power off off, and turn the camera off and on |
+| The camera never appears in the list | The body is not supported (A6400, first ZV-E10, a Nikon D-series and others) | Check the table in Prepare. Use a supported body, or an HDMI capture card as a webcam |
+| A Canon does not appear, or the page shows `DEVICE_BUSY` or `COMM_PORT_IS_IN_USE` | EOS Utility or another app holds the camera | Quit it and stop it opening by itself (Step 2) |
+| The camera appears but there is no live view | Camera Wi-Fi is on, or the camera fell asleep | Turn Wi-Fi off, turn auto power off off, and turn the camera off and on |
 | A Sony shows up as a webcam | The camera is in **USB Streaming** mode | Set the USB mode to **PC Remote** |
-| A Sony is missing on Windows only | The Sony driver is not installed | **Show Diagnostics > Install Sony Driver**, then replug |
-| A Fujifilm is not found, or the **Error** names the USB connection mode | The connection mode is not tether shooting | Set **USB TETHER SHOOTING AUTO** (or **PC SHOOT AUTO**) |
-| The booth shows the laptop's own camera instead of the DSLR | **Auto-detect** took the first camera on the list | Pick the DSLR under **CAMERA DEVICE** and tap **Set as Default** |
-| The webcam is plugged in but the booth uses another camera | The webcam was never picked as the booth's camera | Pick the webcam under **CAMERA DEVICE** and tap **Set as Default** |
+| A Sony is missing on Windows only | The Sony driver is not installed | **Camera details > Install Sony driver**, then replug |
+| A Fujifilm is not found, or the message names the USB connection mode | The connection mode is not tether shooting | Set **USB TETHER SHOOTING AUTO** (or **PC SHOOT AUTO**) |
+| The booth shows the laptop's own camera instead of the DSLR | **Auto-detect** took the first camera on the list | Pick the DSLR from the card at the top and turn on **Always use this camera** |
+| The webcam is plugged in but the booth uses another camera | The webcam was never picked as the booth's camera | Pick the webcam from the card at the top and turn on **Always use this camera** |
 | The exposure lists do nothing | The mode dial is on Auto or a scene mode | Set **M**, **Av** or **Tv** (Canon), or **M**, **A** or **S** |
 | "Camera Disconnected" comes back during the day | Flat battery, sleeping camera, hub or loose cable | Mains power, auto power off off, a direct port and a good cable |
 

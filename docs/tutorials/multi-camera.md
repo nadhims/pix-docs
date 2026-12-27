@@ -15,7 +15,7 @@ In this tutorial you will add a second camera to a Kiosk booth, for example one 
 - **A multi-booth studio** with one big set: a wide camera for groups and a tight one for couples, on the same computer.
 - **A pop-up box with a webcam overhead** next to the main DSLR, for a fun top-down shot.
 
-Not for events: Multi camera runs on Kiosk booths only. If you only want the camera turned or zoomed, one camera with **CAMERA ROTATION** or **DIGITAL ZOOM** does it.
+Not for events: Multi camera runs on Kiosk booths only. If you only want the camera turned or zoomed, one camera with **Turn** or **Zoom** does it.
 
 ## Before You Start
 
@@ -47,14 +47,14 @@ The first camera in the list is the booth's default camera: the one that is on a
 
 The booth picks up the new list when it is online, by the time it is back on the Home screen.
 
-1. On the booth, open the operator menu and tap **Camera Settings**. A **CAMERA ANGLES** list now shows above **CAMERA DEVICE**, one row per camera from the dashboard.
+1. On the booth, open the operator menu and tap **Camera**. A **Camera angles** list now shows, one row per camera from the dashboard.
 2. On the first row (here **Front**), open **Choose a camera** and pick the camera for that angle.
 3. Do the same on every other row. A camera already on one row is not offered on another ("That camera is on another angle.").
-4. Tap a row to open its camera in the preview, then set its zoom, rotation and exposure. Each camera keeps its own settings. Tap **Save Camera Settings** after each camera.
+4. Tap a row to open its camera in the preview, then set its zoom, turn and exposure. Each camera keeps its own settings. Tap **Save** after each camera.
 
 ![Camera Settings with the Front and High angle rows of CAMERA ANGLES and Save Camera Settings marked](/img/docs/steps/tutorials-multi-camera--camera-angles.webp)
 
-A row marked **not connected** means its camera is unplugged or switched off. The booth's **Preflight Check** also lists each angle.
+A row that reads "Not connected" means its camera is unplugged or switched off. The booth's **Preflight Check** also lists each angle.
 
 ## Step 3: Run a session as a customer
 
@@ -66,7 +66,7 @@ A row marked **not connected** means its camera is unplugged or switched off. Th
 
 ## Check It Worked
 
-- **Camera Settings > CAMERA ANGLES** shows every row with a camera and none marked **not connected**.
+- **Camera > Camera angles** shows every row with a camera and none reads "Not connected".
 - The **Multi camera** card on the dashboard shows **Connected** next to every camera. See [Check It From the Dashboard](../desktop-app/camera-setup/multi-camera.md#check-it-from-the-dashboard).
 - **Choose your angle** appears before every photo, with your names and pictures.
 - Each card switches the live view to the right camera.
@@ -84,8 +84,8 @@ A row marked **not connected** means its camera is unplugged or switched off. Th
 | Problem | Why | Fix |
 |---|---|---|
 | The **Multi camera** switch is missing | The booth's computer is on Pix Starter | Put Pix Pro on the computer: the card links to **Devices** |
-| **CAMERA ANGLES** does not show on the booth | The booth has not picked up the list, or it is an event booth or a phone | Let the booth go online and back to Home; check it is a Kiosk booth on a computer |
-| **Choose your angle** never shows | Fewer than two angles have a connected camera, or it is not a normal photo session | Give every row a camera (Step 2), check none is **not connected**, and use a Photo mode session |
+| **Camera angles** does not show on the booth | The booth has not picked up the list, or it is an event booth or a phone | Let the booth go online and back to Home; check it is a Kiosk booth on a computer |
+| **Choose your angle** never shows | Fewer than two angles have a connected camera, or it is not a normal photo session | Give every row a camera (Step 2), check none reads "Not connected", and use a Photo mode session |
 | "That camera is not ready. Pick another." | The booth could not open that camera | Check the camera is on and awake; the session goes back to the camera before |
 | "Hmm, the camera didn't respond" after one photo | The camera slept or stopped on a battery message | Mains power with the maker's own coupler, auto power off **Disable**, direct USB port |
 | Two same-model cameras swapped angles | The cables were swapped between ports | Tap each row, check the preview, and put the cables back on their labelled ports |

@@ -82,10 +82,10 @@ Unlink it from its everyday booth on the dashboard first. That signs it out and 
 A paired computer opens on its list of events, with this event selected.
 
 1. Click **Launch event**. If your account has a menu PIN, type it first, so a guest can never start or change an event. Greyed out? The event has no template yet (Step 6).
-2. The operator menu opens and checks the camera, the printer and the rest. Fix anything orange before guests arrive.
-3. Tap **Start Booth**. With an unused Event Pass, the **Use 1 Event Pass** card shows the time it runs until, 24 hours from now, and how many passes are left. Tap **Start Booth** on the card only when you're ready: the 24 hours start now. **Not yet** closes it.
+2. The operator menu opens and checks the camera, the printer and the rest. Fix anything red before guests arrive.
+3. Tap **Start Booth**. With an unused Event Pass, "Start with an Event Pass?" shows the time it runs until, 24 hours from now, and how many passes you have. Tap **Start Booth** in the popup only when you're ready: the 24 hours start now. **Not yet** closes it.
 
-A computer that already has Pix Pro skips the card. A spare Pix Pro in your account goes on the computer by itself. With nothing to use, the booth shows **No Event Pass or Pix Pro** with a QR code: scan it with your phone, buy one, and the booth moves on by itself. More in [Event Mode](../desktop-app/event-mode.md#start-booth).
+A computer that already has Pix Pro skips the popup. A spare Pix Pro in your account goes on the computer by itself. With nothing to use, the booth shows "Scan to get an Event Pass" with a QR code: scan it with your phone, buy one, and the booth moves on by itself. More in [Event Mode](../desktop-app/event-mode.md#start-booth).
 
 In the dashboard, the computer's row now shows **Event Pass** with a countdown.
 
@@ -124,7 +124,7 @@ An event's template set is exclusive. While the event runs, the booth offers onl
 
 ## Step 8: Watch the Event and Extend the Pass
 
-1. Keep an eye on the **Computers** card: each Event Pass shows its time left. To add 24 hours from an unused pass, click **Extend 24h** on a computer's row, or on the booth open the operator menu and tap **Extend Event Pass 24h** (it shows how many passes are left).
+1. Keep an eye on the **Computers** card: each Event Pass shows its time left. To add 24 hours from an unused pass, click **Extend 24h** on a computer's row, or on the booth open the operator menu and tap **Add 24 hours** (the popup shows how many passes you have).
 2. If a pass runs out while guests are still coming, the next guest who starts a session does not get stuck: the booth puts a spare Pix Pro on the computer, or starts a spare Event Pass, and shows "New Event Pass started". This needs internet and an unused pass or Pix Pro on the account; without either, the booth stops starting sessions.
 3. On **Transactions**, sessions captured during the event carry an event chip.
 4. Open the **Report** tab for each computer's camera, printer, paper remaining, CPU temperature, memory, free storage, API latency, monitor, sessions, prints, active hours, incidents and printer unit, plus **Incidents during the event**.
@@ -165,7 +165,7 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 |---|---|---|
 | **Pair a computer** says "Get Pix Pro or an Event Pass first" | No unused Event Pass and no Pix Pro that is on no computer | Click **Get Pix Pro or an Event Pass**, or unlink a Pix Pro computer from its booth to free its Pix Pro |
 | A computer shows **Needs Pix Pro or Event Pass** | Nobody has started a pass on it yet | On the booth, tap **Start Booth**; or click **Use Pix Pro** on its row if a Pix Pro is free |
-| The booth shows **No Event Pass or Pix Pro** | The account has no unused pass and no spare Pix Pro | Scan the QR with your phone and buy one; the booth moves on by itself |
+| The booth shows "Scan to get an Event Pass" | The account has no unused pass and no spare Pix Pro | Scan the QR with your phone and buy one; the booth moves on by itself |
 | Guests cannot start a session in the evening | The 24-hour pass ran out and there was no spare pass, or the booth was offline | Buy a pass, then **Extend 24h** on the row or in the operator menu; check the internet |
 | The booth still shows its everyday templates | The computer is not paired to the event, or the event's dates do not include today | Check the **Computers** card and the dates under **Edit** |
 | A booth shows Darkroom | The booth runs Pixture Photobooth older than 1.2.63 | Update the app to 1.2.63 or newer |

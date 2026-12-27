@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Pairing and Pix Pro Problems
-description: "Fixes for pairing and licence problems: Pair a computer refused, \"Invalid pairing code\", an expired or used code, the old computer still on the booth after Logout, an Event Pass bought but the booth still watermarked, \"Device limit reached\", a popup saying Pix Pro or the pass ended, \"Pix Pro ended, reconnect to check\", and a Google or Apple account that has no password on the booth."
+description: "Fixes for pairing and licence problems: Pair a computer refused, \"Invalid pairing code\", an expired or used code, the old computer still on the booth after signing out, an Event Pass bought but the booth still watermarked, \"Device limit reached\", a popup saying Pix Pro or the pass ended, \"Pix Pro ended, reconnect to check\", and a Google or Apple account that has no password on the booth."
 tags: [troubleshooting, pairing, pix-pro, event-pass]
 ---
 
@@ -51,7 +51,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 1. Pair with a code instead: click **Pair a computer** on the booth's **Computer** tab and type the code on Pixture Photobooth's **Pair this booth** screen.
 2. Or set a password: use **Forgot password** on pixture.io, then sign in on the booth with your email and the new password.
 
-### The old computer is still on the booth after Logout
+### The old computer is still on the booth after signing out {#the-old-computer-is-still-on-the-booth-after-logout}
 
 **On screen:** The booth's **Computer** tab still lists the old computer instead of **Pair a computer**.
 
@@ -60,23 +60,23 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** **Booths > booth > Configure > Computer**.
 
 **Fix:**
-1. Logout on the booth unlinks the computer only when the booth reaches Pixture at that moment. A computer that was offline, switched off or reset never told the dashboard.
+1. **Sign out** on the booth unlinks the computer only when the booth reaches Pixture at that moment. A computer that was offline, switched off or reset never told the dashboard.
 2. Click **Unlink** on the Computer tab, then **Pair a computer** for the new computer. Or use **⋯** > **Pair a different computer** straight away.
-3. Before you reset, reinstall or hand over a computer, check the menu footer reads **Uploads: up to date**. See [Photos are missing after the computer was reset](./uploads-and-sharing.md).
+3. Before you reset, reinstall or hand over a computer, check the operator menu reads **Uploads: up to date**. See [Photos are missing after the computer was reset](./uploads-and-sharing.md).
 
 **Still stuck:** Send support the booth name and the old computer's name.
 
 ### I bought an Event Pass but the booth is still watermarked
 
-**On screen:** The menu badge reads **Watermarked**, and photos carry the Pixture watermark. Starting a pass on a computer that never paired shows "This device is not registered with Pixture yet. Pair it to a booth first, then try again."
+**On screen:** The operator menu says "Photos have a watermark" and the badge reads **Pix Starter**, and photos carry the Pixture watermark. Starting a pass on a computer that never paired shows "This device is not registered with Pixture yet. Pair it to a booth first, then try again."
 
 **Also described as:** "sudah bayar, cara klaimnya gimana", "event pass sudah dibeli tapi masih watermark", "how do I use my pass", "pass belum terpakai", "I paid but nothing changed".
 
 **Check first:** You are standing at the booth computer, not the computer you use for the dashboard. The booth is paired and online.
 
 **Fix:**
-1. An Event Pass never starts by itself. On the booth computer, open the operator menu and tap **Use an Event Pass on this computer**. Its 24 hours start now.
-2. On an event, the booth shows "Use an Event Pass for today?" instead: tap **Use Event Pass**.
+1. An Event Pass never starts by itself. On the booth computer, open the operator menu, tap **Get Pix Pro**, then the small link **Use an Event Pass (N left)**, then **Use 1 Event Pass**. Its 24 hours start now.
+2. On an event, the menu has **Use an Event Pass**, or the booth shows "Use an Event Pass for today?": tap **Use Event Pass**.
 3. Check the badge now reads **Event Pass until HH:mm**.
 4. **Bought it during the free trial?** A computer on its trial cannot take a pass, so the pass is still waiting in your account. That is expected: start it at your next event, the same way.
 
@@ -84,7 +84,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 ### "Device limit reached"
 
-**On screen:** On the booth, "Device limit reached". Customers see "Please call the operator." The menu badge reads "Blocked, all N devices active".
+**On screen:** On the booth, "Device limit reached". Customers see "Please call the operator." The operator menu says "This booth can't start", and its badge reads "Blocked, all N devices active".
 
 **Also described as:** "what does device limit mean", "booth blocked", "tidak bisa mulai sesi".
 
@@ -93,7 +93,8 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Fix:**
 1. **Unlink** a computer you no longer use on **Devices** (its **Manage** menu), or add a computer to your subscription.
 2. The blocked computer picks up Pix Pro on its next check-in, within a few minutes.
-3. For one day, an Event Pass also unblocks it: **Use an Event Pass on this computer** in the operator menu.
+3. Standing at the booth? In the operator menu, tap **Fix this** and scan the code with your phone.
+4. For one day, an Event Pass also unblocks it: tap **Fix this**, then **Use an Event Pass (N left)**.
 
 **Still stuck:** Send support the booth name and a screenshot of the Devices page.
 
@@ -107,7 +108,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Fix:**
 1. Tap **Manage devices** and scan the QR code to open the Devices page on your phone.
-2. Start another Event Pass with **Use an Event Pass on this computer**, or renew Pix Pro. A session already running finishes clean.
+2. Start another Event Pass, or renew Pix Pro, from the operator menu. See [Start a Trial, an Event Pass or Pix Pro at the Booth](../desktop-app/licence-on-the-booth.md#use-an-event-pass-on-this-computer). A session already running finishes clean.
 3. From booth 1.2.60, a computer in Kiosk mode whose free trial ended with nothing else to use shows "Your free trial has ended" once, with "Get an Event Pass or Pix Pro on the Devices page of your dashboard." An event computer whose Event Pass or trial ended stops starting sessions and asks for an Event Pass.
 
 **Still stuck:** Send support the booth name and the time the popup appeared.
@@ -118,7 +119,7 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Also described as:** "pix pro ended", "watermark padahal sudah langganan".
 
-**Check first:** The menu footer line **Internet**.
+**Check first:** **Internet** at the bottom of the operator menu.
 
 **Fix:**
 1. Pix Pro expired while the booth was offline, so it turned watermarked. Get the booth online.
@@ -126,17 +127,17 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 
 **Still stuck:** Send support the booth name and the app version.
 
-### Cannot re-pair after Logout
+### Cannot re-pair after signing out {#cannot-re-pair-after-logout}
 
-**On screen:** Pairing is refused although the computer was logged out.
+**On screen:** Pairing is refused although the computer was signed out.
 
 **Also described as:** "tidak bisa pairing lagi setelah logout".
 
-**Check first:** The app version in the menu footer.
+**Check first:** The app version at the bottom of the operator menu.
 
 **Fix:**
-1. Update the app. Older versions left Pix Pro on the computer at Logout; current versions return Pix Pro and the trial to your account.
-2. A running Event Pass leaves the computer at Logout but keeps running with the same end time. The next event computer that starts its booth continues it; a computer in Kiosk mode cannot.
+1. Update the app. Older versions left Pix Pro on the computer when it signed out; current versions return Pix Pro and the trial to your account.
+2. A running Event Pass leaves the computer when it signs out but keeps running with the same end time. The next event computer that starts its booth continues it; a computer in Kiosk mode cannot.
 
 **Still stuck:** Send support the app version and the booth name.
 

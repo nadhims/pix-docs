@@ -7,7 +7,7 @@ tags: [desktop-app, camera, nikon]
 
 # Nikon Z Camera Setup
 
-The Pixture Photobooth app drives Nikon Z mirrorless bodies over USB, on both Mac and Windows. You get the camera's live view on the booth screen, full-resolution stills, and exposure control from the booth's **Camera Settings** page. By the end of this page your Nikon is connected and ready for a full day.
+The Pixture Photobooth app drives Nikon Z mirrorless bodies over USB, on both Mac and Windows. You get the camera's live view on the booth screen, full-resolution stills, and exposure control from the booth's **Camera** page. By the end of this page your Nikon is connected and ready for a full day.
 
 ## Supported Models
 
@@ -27,16 +27,16 @@ The computer needs **Windows 11 (64-bit)** or **macOS 13 or newer**.
 
 ## Connecting the Camera
 
-1. Set the mode dial (or the photo mode) to **M**, **A** or **S**. The app can only drive exposure in one of these modes; the Camera Settings page reminds you with "Set camera to M / A / S mode for manual control".
+1. Set the mode dial (or the photo mode) to **M**, **A** or **S**. The app can only drive exposure in one of these modes; the **Camera** page reminds you with "To change these here, turn the camera dial to M, A or S."
 2. Connect the camera to the computer with the USB cable and turn it on.
 3. Open the Pixture Photobooth app. The camera is detected and its live view appears.
-4. Open the operator menu (two taps on the top-right corner), tap **Camera Settings**, and check the **STATUS** block: **Camera** should read **Connected** and **Live View** **Active**. If more than one camera is plugged in, pick the Nikon under **CAMERA DEVICE** and tap **Set as Default**.
+4. Open the operator menu (two taps on the top-right corner), tap **Camera**, and check the card at the top: it should read "Connected", and the live view should show. If more than one camera is plugged in, tap that card, pick the Nikon and turn on **Always use this camera**.
 
 The app only loads Nikon's software when a Nikon camera is plugged in, so a booth with a Canon or Sony is not affected by it.
 
 ## Camera Settings
 
-With a Nikon connected, **CAMERA SETTINGS** on the Camera Settings page shows ISO, aperture, shutter speed and white balance, plus a **COLOR TEMPERATURE** slider when white balance is set to a Kelvin value. Your settings are remembered by their real values, so changing the lens or the exposure mode never shifts a saved aperture or ISO to a different one. Mirror, rotation, digital zoom, hand sign detection, GIFs and live photos work the same as with any other camera. See [Camera Settings](./camera-settings.md).
+With a Nikon connected, **Picture** on the **Camera** page shows ISO, aperture, shutter speed and white balance, plus a **Color temperature** slider when white balance is set to a Kelvin value. Your settings are remembered by their real values, so changing the lens or the exposure mode never shifts a saved aperture or ISO to a different one. Mirror, turn, zoom, hand signs, GIFs and live photos work the same as with any other camera. See [Camera Settings](./camera-settings.md).
 
 ## Tips for a Full Day
 
@@ -54,7 +54,7 @@ With a Nikon connected, **CAMERA SETTINGS** on the Camera Settings page shows IS
 | A D-series DSLR is not detected | Nikon DSLRs are not supported. Use [Webcam Fallback](./webcam-fallback.md) |
 | Exposure controls are greyed out | Set the camera to **M**, **A** or **S** |
 
-The **CAMERA LOG** at the bottom of the Camera Settings page shows what the app sees. See [Troubleshooting](../troubleshooting.md) for more.
+The log under **Camera details**, at the bottom of the **Camera** page, shows what the app sees. See [Troubleshooting](../troubleshooting.md) for more.
 
 ## Related
 

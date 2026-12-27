@@ -74,7 +74,7 @@ You are retiring a booth PC and want its Pix Pro on the replacement. Nothing is 
 
 3. Pair the new computer (Step 2). If it is already paired and Blocked, just leave the Pixture Photobooth app running: the next computer that checks in takes the place.
 
-**Unlink** on the booth's **Computer** tab does the same, and so does logging the booth out (operator menu > **Logout**). Both return Pix Pro, or the free trial, to your account, and the next computer to check in takes it. To swap the computer on one booth in one go, use **⋯** > **Pair a different computer** on its **Computer** tab. A running Event Pass follows its own rule; see Step 5.
+**Unlink** on the booth's **Computer** tab does the same, and so does signing the booth out (operator menu > **Exit** > **Sign out**). Both return Pix Pro, or the free trial, to your account, and the next computer to check in takes it. To swap the computer on one booth in one go, use **⋯** > **Pair a different computer** on its **Computer** tab. A running Event Pass follows its own rule; see Step 5.
 
 :::caution The place goes to whoever checks in first
 If several Blocked computers are online, the first one to connect after you unlink takes the freed place. Unlink while only the intended computer is running the Pixture Photobooth app.
@@ -96,7 +96,7 @@ An Event Pass is 24 hours of Pix Pro on one computer, starting from the moment y
 
 ![The booth asking Use an Event Pass for today? with the title, the number of Event Passes left and Use Event Pass marked](/img/docs/steps/tutorials-add-or-move-a-computer--use-event-pass.webp)
 
-On a computer that is not on an event, open the operator menu instead (tap the top-right corner twice within 3 seconds and enter the PIN if one is set) and tap **Use an Event Pass on this computer**. The button appears only while the computer has no Pix Pro. Either way, the booth must be online at that moment.
+On a computer that is not on an event, open the operator menu instead (tap the top-right corner twice within 3 seconds and enter the PIN if one is set) and tap **Get Pix Pro**, then the small link **Use an Event Pass (N left)**, then **Use 1 Event Pass**. The link appears only while the computer has no Pix Pro and you have an unused pass. Either way, the booth must be online at that moment.
 
 4. The operator menu badge now reads **Event Pass until** a time. The booth warns on its idle screen 60 and 15 minutes before the Event Pass ends; when it ends, a popup says "Your Event Pass has ended" and guests see "Please call the operator."
 
@@ -132,7 +132,7 @@ Pix Starter has no subscription. The **Computers** card reads "No computers yet"
 | Problem | Why | Fix |
 |---|---|---|
 | Pairing shows "All N computers are in use" or "Pix Starter runs on one computer" | Every place is taken and there is no unused Event Pass, or this is a second computer on Pix Starter | Unlink a computer, add a computer or buy an Event Pass. Pix Starter runs one computer |
-| The new computer is paired but Blocked, or reads **Needs a pass** | No free place, or you hold unused Event Passes and none is used on it yet | Unlink another computer or add a computer; or **Use an Event Pass on this computer** |
+| The new computer is paired but Blocked, or reads **Needs a pass** | No free place, or you hold unused Event Passes and none is used on it yet | Unlink another computer or add a computer; or use an Event Pass on this computer (Step 5) |
 | Unlink freed a place but the new computer is still Blocked | It has not checked in yet, or another computer took the place | Make sure the Pixture Photobooth app is running and online; check the table on the **Devices** page |
 | An Event Pass disappeared after Unlink | The running Event Pass was set aside, waiting for the next event computer | Start the booth on an event computer: it continues the Event Pass with the same end time. A Kiosk-mode computer cannot pick it up |
 | **Plan** reads **Pix Pro, payment failed** | The renewal charge failed | Update the card under **Settings > Pixture billing** within 3 days |

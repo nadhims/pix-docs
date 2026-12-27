@@ -15,7 +15,7 @@ Tiap tutorial ngerjain satu pekerjaan dari awal sampai selesai: kapan worth dipa
 - [Bikin Booth Nyala Sendiri Setelah Listrik Padam](./start-after-a-power-cut.md). Atur komputer booth Mac atau Windows biar nyala sendiri saat listrik balik, login tanpa password, gak pernah sleep, gak restart untuk update di tengah hari, dan buka aplikasi Pixture Photobooth sendiri.
 - [Kunci Layar ke Booth](./lock-the-screen.md). Cegah taskbar, notifikasi, widget dan swipe dari tepi layar muncul di atas booth di layar sentuh Windows, dan jauhkan notifikasi, hot corner dan screen saver di Mac.
 - [Kunci Booth dan Pakai Menu Operator](./operator-menu.md). Pasang PIN menu untuk semua booth atau satu booth, buka menu operator tersembunyi di booth, kenali halaman-halamannya, terus balikin booth ke pelanggan. Lengkap dengan shortcut yang paling sering dipakai crew saat event.
-- [Live View Tetap Terang Saat Pakai Flash](./bright-live-view-with-flash.md). Pakai flash atau studio strobe di booth dan tetap kasih pelanggan live view yang terang. Setelan kamera untuk flash, modelling light atau switch preview exposure kamera per merek, plus EXTERNAL FLASH untuk DSLR Canon.
+- [Live View Tetap Terang Saat Pakai Flash](./bright-live-view-with-flash.md). Pakai flash atau studio strobe di booth dan tetap kasih pelanggan live view yang terang. Setelan kamera untuk flash, modelling light atau switch preview exposure kamera per merek, plus External flash untuk DSLR Canon.
 
 ## Desain
 

@@ -26,17 +26,17 @@ If your model is not listed it will most likely still work. Connect it and the a
 
 ## Connecting the Camera
 
-1. Turn the camera on and set the mode dial to **M**, **Av** or **Tv**. The app can only drive exposure in one of these modes; the Camera Settings page reminds you with "Set camera to M / Av / Tv mode for manual control".
+1. Turn the camera on and set the mode dial to **M**, **Av** or **Tv**. The app can only drive exposure in one of these modes; the **Camera** page reminds you with "To change these here, turn the camera dial to M, Av or Tv."
 2. Set focus on the camera body. Focus mode is not controlled from the app, so switch the lens to manual focus (MF) if the shooting distance is fixed.
 3. Connect the camera to the computer with the USB cable.
 4. Open the Pixture Photobooth app. The camera is detected automatically and the live view appears on the Start screen preview or the Capture screen.
-5. Open the operator menu (two taps on the top-right corner) and tap **Camera Settings** to check the **STATUS** block: **Camera** should read **Connected** and **Live View** **Active**.
+5. Open the operator menu (two taps on the top-right corner) and tap **Camera**. The card at the top should read "Connected", and the live view should show.
 
 If the camera drops out during the day the app reconnects on its own. See [Camera Settings](./camera-settings.md) for the exposure controls and live view aids.
 
 ## Mounting Sideways or Upside Down
 
-Portrait booths often mount the camera on its side. Since version 1.1.107 a vertically mounted Canon no longer produces sideways stills, and the crop guide on screen follows the real camera frame. If the picture still comes out turned, set **CAMERA ROTATION** on the Camera Settings page to 90, 180 or 270 degrees. The rotation applies to the live view, the stills, the previews and the live photo.
+Portrait booths often mount the camera on its side. Since version 1.1.107 a vertically mounted Canon no longer produces sideways stills, and the crop guide on screen follows the real camera frame. If the picture still comes out turned, set **Turn** on the **Camera** page to 90°, 180° or 270°. It applies to the live view, the stills, the previews and the live photo.
 
 ## Tips for a Full Day
 
@@ -56,7 +56,7 @@ If the camera is not detected:
 4. Restart the app.
 5. On macOS, check **System Settings > Privacy & Security > Camera** and make sure Pixture Photobooth is allowed.
 
-The **CAMERA LOG** at the bottom of the Camera Settings page shows what the app sees. See [Troubleshooting](../troubleshooting.md) for more.
+The log under **Camera details**, at the bottom of the **Camera** page, shows what the app sees. See [Troubleshooting](../troubleshooting.md) for more.
 
 ## Related
 

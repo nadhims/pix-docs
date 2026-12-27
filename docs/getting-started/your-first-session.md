@@ -12,8 +12,8 @@ By the end of this page you have run one photo session on your paired booth, see
 ## Before You Start
 
 - The booth is [paired](./pair-your-first-booth.md) and showing its start screen.
-- A camera is connected. Open the operator menu on the booth (tap the top-right corner twice within three seconds), then **Camera Settings**, and check the **STATUS** section shows your camera. A webcam works for a first test.
-- Optional: a printer is selected under **Printer Settings**. Until one is, the booth says "Guest printing is disabled until a printer is selected." and customers share by QR code only.
+- A camera is connected. Open the operator menu on the booth (tap the top-right corner twice within three seconds), and check the **Camera** card shows your camera with a green check. A webcam works for a first test.
+- Optional: a printer is selected under **Printer**. Until one is, the **Printer** card in the operator menu says "Not selected" and customers share by QR code only.
 - The booth has at least one template. Open the booth in the dashboard and check its **Templates** tab. A new account ships with two ready-made 4x6 templates.
 
 ## The Customer Flow {#the-guest-flow}
@@ -51,7 +51,7 @@ The dashboard home also shows a "Your booth is live" banner with a **View galler
 - **Run a few test sessions** before opening. Watch the countdown length, the filter step and the sharing screen, and change what you do not like in the UI Editor.
 - **Expect the watermark on Pix Starter.** Every photo, print, GIF and video carries the Pixture watermark until the computer holds Pix Pro, an Event Pass or the free trial.
 - **Free sessions skip Payment.** If you want to rehearse the payment step, put Pix Pro on the computer, turn **Payment on this booth** on under the booth's **Payment** tab, and connect a gateway under **Settings > Payment Gateway**.
-- **Lock the operator menu** before customers arrive: set a PIN under the booth's **Settings** tab (**Menu PIN**). Customers then cannot reach Camera Settings, Printer Settings or Logout.
+- **Lock the operator menu** before customers arrive: set a PIN under the booth's **Settings** tab (**Menu PIN**). Customers then cannot change the camera or printer, or sign the booth out.
 
 ## Related
 

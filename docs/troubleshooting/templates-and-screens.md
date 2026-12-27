@@ -61,11 +61,11 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Also described as:** "kamera diputar jadi portrait tapi hasilnya masih landscape", "foto miring", "photo is rotated".
 
-**Check first:** The app version in the menu footer, and **Camera Settings > CAMERA ROTATION**.
+**Check first:** The app version at the bottom of the operator menu, and **Camera > Turn**.
 
 **Fix:**
 1. Update the app. Versions before 1.1.107 could turn photos from some cameras twice.
-2. On **Camera Settings**, set **CAMERA ROTATION** to 90, 180 or 270 until the preview stands the right way up. It applies to the live view, the photos and the prints.
+2. On the **Camera** page, set **Turn** to 90°, 180° or 270° until the preview stands the right way up. It applies to the live view, the photos and the prints.
 3. For a portrait booth screen, use a portrait UI project too. See [The booth screen looks cut off](#the-booth-screen-looks-cut-off-or-is-not-full-screen).
 
 **Still stuck:** Send support the camera model, the app version and a sample print.
@@ -76,7 +76,7 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Also described as:** "live view kepotong", "live view is cropped".
 
-**Check first:** The app version in the menu footer, and **Camera Settings > CAMERA ROTATION**.
+**Check first:** The app version at the bottom of the operator menu, and **Camera > Turn**.
 
 **Fix:**
 1. Update the app to 1.2.83 or newer. The live view then shows the whole picture, with bars at the sides.
@@ -90,11 +90,11 @@ Start here when the booth shows the wrong design, the wrong screens, or photos t
 
 **Also described as:** "kenapa hasilnya jadi terbalik", "foto kebalik", "prints are mirrored".
 
-**Check first:** **Camera Settings > MIRROR LIVE VIEW**. It is the same switch as **Pix Design > UI Editor > Capture > Live View > Mirror**, and it is on by default.
+**Check first:** **Camera > Mirror**. It is the same switch as **Pix Design > UI Editor > Capture > Live View > Mirror**, and it is on by default.
 
 **Fix:**
-1. With **Mirror live view** on, customers see themselves like a mirror and the saved photo is mirrored the same way, like a selfie. Turn it off for photos that read the right way round, as the camera sees them.
-2. Change it on Camera Settings or in Pix Design. It is a UI project setting, so every booth on that UI project follows.
+1. With **Mirror** on, customers see themselves like a mirror and the saved photo is mirrored the same way, like a selfie. Turn it off for photos that read the right way round, as the camera sees them.
+2. Change it on the **Camera** page or in Pix Design. It is a UI project setting, so every booth on that UI project follows.
 3. On an event, the event's **Mirror** setting ("Mirror captured photos") decides instead. See [Events](../dashboard/events.md).
 4. Only one photo flipped? The customer tapped **Mirror** on the Review screen for that photo. See [Review and Adjust](../desktop-app/session-flow/review-and-adjust.md).
 
@@ -152,7 +152,7 @@ In **Kiosk mode** these steps come from the booth's UI project instead: the Adju
 1. On a booth (no**Fix:**
 1. On a booth (not an event), switch **Payment on this booth** off on the booth's Payment tab. From app 1.2.21 the booth then skips the Payment screen, whatever payment methods its UI project has.
 2. On app 1.2.20 or older, the Payment screen still shows while the Payment page has the **Voucher** method on (it is on by default). Update the app from [pixture.io/download](https://pixture.io/download). If you can't update right now, open **Pix Design > UI Editor > Payment Screen** and untick **Enabled in session flow** under **Payment Page Settings**.
-3. Save any change, then restart the booth app: operator menu, **Exit**, **Exit App**, and open it again.
+3. Save any change, then restart the booth app: operator menu, **Exit**, **Exit app**, and open it again.
 s **Pay Per Session** switch decides: off, every session is free. Run a one-off free event from the **Events** page. See [Events](../dashboard/events.md) and [Run an Event](../tutorials/run-an-event.md).
 
 **Still stuck:** Send support the booth name and the name of its UI project.
@@ -163,7 +163,7 @@ s **Pay Per Session** switch decides: off, every session is free. Run a one-off 
 
 **Also described as:** "sudah diubah countdown ke 5, tapi masih mulai dari 3 detik", "countdown setting not working".
 
-**Check first:** Which mode is the booth in? The booth's **Capture Settings** page (Photo, Video and 360/Slow-mo cards, "No ongoing event — this booth shoots photos") and the event's **Video** and **360/Slow-mo** tabs apply only in **Event mode**. In **Kiosk mode** the countdown comes from the booth's UI project.
+**Check first:** Which mode is the booth in? The booth's **Capture** page (Photo, Video and 360/Slow-mo, "No event is running, so this booth shoots photos.") and the event's **Video** and **360/Slow-mo** tabs apply only in **Event mode**. In **Kiosk mode** the countdown comes from the booth's UI project.
 
 **Fix:**
 1. **Kiosk mode:** open **Pix Design > UI Editor**, open the UI project the booth uses, go to the **Capture** page and set the **countdown** in its page settings. **Session Time** and the **Camera trigger** are set there too.
@@ -199,7 +199,7 @@ s **Pay Per Session** switch decides: off, every session is free. Run a one-off 
 **Fix:**
 1. The booth scales the whole design to fit the screen and keeps its shape, so a landscape design on a portrait screen, or the other way round, shows small with bands. Use a UI project whose orientation matches the screen. See [UI Editor](../dashboard/pix-design/ui-editor.md).
 2. The login and pairing screen is a normal window by design. The booth goes full screen once it is paired.
-3. A paired booth still in a window: operator menu, **Exit**, **Exit App**, and open it again.
+3. A paired booth still in a window: operator menu, **Exit**, **Exit app**, and open it again.
 
 **Still stuck:** Send support a photo of the booth screen, the screen's resolution and the UI project name.
 

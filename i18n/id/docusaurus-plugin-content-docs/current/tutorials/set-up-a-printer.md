@@ -32,7 +32,7 @@ Dua booth atau lebih tapi printernya cuma satu? Kerjakan tutorial ini di kompute
 ## Persiapan {#prepare}
 
 - **Dye-sub atau inkjet?** Printer dye-sublimation (DNP, HiTi, Mitsubishi, Kodak, Canon Selphy) hasilnya langsung kering dalam hitungan detik, dan ini yang dipakai kebanyakan booth. Inkjet (Epson EcoTank, SureLab) lebih murah per lembar tapi lebih lambat, dan hasilnya perlu waktu sebentar untuk kering.
-- **Samakan tiga ukuran:** kertas di printer, **MEDIA SIZE** di booth, dan ukuran cetak template. Template 4x6 di kertas 6x8 bakal kecetak kecil dengan pinggiran putih.
+- **Samakan tiga ukuran:** kertas di printer, **Paper size** di booth, dan ukuran cetak template. Template 4x6 di kertas 6x8 bakal kecetak kecil dengan pinggiran putih.
 - **Colok printer langsung ke komputer**, dengan kabel USB yang gak gampang lepas. Printer pakai listrik langsung, jangan di stop kontak yang bisa dimatikan orang.
 - **Simpan kertas dan ribbon cadangan di booth.** Printer bisa habis kapan saja di tengah hari.
 
@@ -60,26 +60,26 @@ Kalau test page gak keluar di sini, booth juga gak bakal bisa cetak. Beresin dri
 
 ## Langkah 2: Pilih printer dan kertas di booth {#step-2-pick-the-printer-and-paper-on-the-booth}
 
-1. Buka menu operator (tap sudut kanan atas dua kali) dan tap **Printer Settings**.
-2. Di **PRINTER DEVICE**, pilih printermu. Baru dicolok setelah halaman dibuka? Tap **↻** untuk refresh daftarnya.
-3. Di **MEDIA SIZE (LOADED PAPER)**, pilih kertas yang benar-benar terpasang. Daftarnya dari driver printer, jadi cuma ukuran yang didukung printermu yang muncul.
-4. Di **ORIENTATION**, pilih **Landscape** untuk printer dye-sub kayak DNP ("Use Landscape for dye-sub printers (e.g. DNP) that feed paper with the long edge first."). Kebanyakan inkjet pakai **Portrait**.
-5. Tap **Save Printer Settings**.
+1. Buka menu operator (tap sudut kanan atas dua kali) dan tap **Printer**.
+2. Tap kartu printer di paling atas setelan dan pilih printermu. Baru dicolok setelah halaman dibuka? Tap dulu tombol bulat **Look again** di sebelahnya.
+3. Di **Paper size**, pilih kertas yang benar-benar terpasang. Daftarnya dari driver printer, jadi cuma ukuran yang didukung printermu yang muncul.
+4. Di **Goes in first**, pilih **Long side** untuk printer dye-sub kayak DNP (di halamannya ada petunjuk "DNP: long side"). Kebanyakan inkjet pakai **Short side**.
+5. Tap **Save**.
 
 ![Printer Settings dengan PRINTER DEVICE, MEDIA SIZE, ORIENTATION dan Save Printer Settings ditandai](/img/docs/steps/tutorials-set-up-a-printer--printer-device.webp)
 
-Selama printer belum dipilih, **STATUS** nampilin "Guest printing is disabled until a printer is selected." dan sesi selesai tanpa cetak.
+Kartu printer sekarang nampilin "Ready to print". Selama printer belum dipilih, tulisannya "Guests cannot print until you choose a printer." dan sesi selesai tanpa cetak.
 
 ## Langkah 3: Atur jumlah cetak dan rapikan lewat test print {#step-3-set-copies-and-line-up-a-test-print}
 
-1. Atur **COPIES PER SESSION** pakai **−** dan **+** (1 sampai 10): jumlah lembar yang dicetak tiap sesi kalau paket yang dibeli pelanggan gak punya jumlah cetak sendiri. Cetak tambahan yang dibeli pelanggan ditambahkan di atasnya.
-2. Di bawah preview, pilih **Test Card (default)** atau salah satu template kamu, lalu tap **Test Print**. Test print pakai setelan yang ada di layar sekarang, sudah disimpan atau belum, dan nyetak satu lembar.
-3. Lihat hasilnya. Kalau miring atau kepotong di pinggir, atur **PRINT ALIGNMENT**: **Scale** (85% sampai 115%) untuk nambah atau ngurangin margin, **Horizontal Offset** dan **Vertical Offset** (-10 mm sampai +10 mm) untuk geser posisi. Cetak lagi sampai pinggirannya pas.
-4. Tap **Save Printer Settings**.
+1. Atur **Copies per session** pakai **−** dan **+** (1 sampai 10): jumlah lembar yang dicetak tiap sesi kalau paket yang dibeli pelanggan gak punya jumlah cetak sendiri. Cetak tambahan yang dibeli pelanggan ditambahkan di atasnya.
+2. Di bawah preview, pilih **Test card** atau salah satu template kamu, lalu tap **Test Print**. Test print pakai setelan yang ada di layar sekarang, sudah disimpan atau belum, dan nyetak satu lembar.
+3. Lihat hasilnya. Kalau miring atau kepotong di pinggir, atur **If the print is cut off or not centered**: **Size** (85% sampai 115%) untuk nambah atau ngurangin margin, **Left or right** dan **Up or down** (-10 mm sampai +10 mm) untuk geser posisi. Cetak lagi sampai pinggirannya pas.
+4. Tap **Save**.
 
 ![Printer Settings di-scroll ke COPIES PER SESSION dan PRINT ALIGNMENT, dengan Test Print dan Save Printer Settings ditandai](/img/docs/steps/tutorials-set-up-a-printer--printer-alignment.webp)
 
-Opsi driver kayak kepekatan warna atau cetak tanpa border ada di **ADVANCED SETTINGS > Open Printer Properties**.
+Opsi driver kayak kepekatan warna atau cetak tanpa border ada di **Printer's own settings**.
 
 ## Langkah 4: Potong lembar 4x6 jadi strip 2x6 (DNP, opsional) {#step-4-cut-4x6-sheets-into-2x6-strips-dnp-optional}
 
@@ -90,14 +90,14 @@ Printer DNP yang punya cutter (DS620, DS-RX1, DS820, DS40) bisa motong tiap lemb
 <Tabs groupId="os">
 <TabItem value="mac" label="Mac">
 
-Di **Printer Settings**, set **2-INCH CUT** ke **On** ("Cuts each 4x6 print into two 2x6 strips."). Bagian ini cuma muncul kalau driver printernya punya potong 2 inch. Perubahannya langsung berlaku dan disimpan sebagai setelan printer itu sendiri.
+Di halaman **Printer**, nyalakan **Cut into 2 strips** ("One 4x6 becomes two 2x6"). Bagian ini cuma muncul kalau driver printernya punya potong 2 inch. Perubahannya langsung berlaku dan disimpan sebagai setelan printer itu sendiri.
 
 ![Printer Settings dengan tombol Off dan On di 2-INCH CUT ditandai](/img/docs/steps/tutorials-set-up-a-printer--two-inch-cut.webp)
 
 </TabItem>
 <TabItem value="windows" label="Windows">
 
-Tap **ADVANCED SETTINGS > Open Printer Properties** di **Printer Settings**. Printing preferences dari driver kebuka: centang **2inch cut** dan klik **OK**. Aplikasi booth balik ke layar penuh saat kamu tap lagi.
+Tap **Printer's own settings** di halaman **Printer**. Printing preferences dari driver kebuka: centang **2inch cut** dan klik **OK**. Aplikasi booth balik ke layar penuh saat kamu tap lagi.
 
 <!-- SHOT-NEEDED: windows: DNP Printing preferences with the 2inch cut option marked -->
 
@@ -117,7 +117,7 @@ Terakhir, di dashboard buka **Products**, edit booth-nya dan set **Print format*
 Kebanyakan printer gak pernah ngasih tahu komputer berapa sisa kertasnya. Booth yang ngitungin untuk kamu.
 
 1. Pasang roll baru.
-2. Di **Printer Settings**, tap **New roll loaded** di kartu **PAPER** (atau di menu operator, **New roll** di baris **Paper**).
+2. Di halaman **Printer**, di bagian **Paper**, tap **New roll loaded** (**Set count** untuk pertama kali). Atau tap kartu **Paper** di menu operator.
 3. Pilih ukuran roll untuk printermu, misalnya **4x6 700 prints** di DS-RX1, atau ketik **Custom amount** (1 sampai 5.000 cetak) sesuai yang tertulis di kotaknya.
 4. Tap **Start counting**.
 
@@ -125,7 +125,7 @@ Kebanyakan printer gak pernah ngasih tahu komputer berapa sisa kertasnya. Booth 
 
 ![Popup New roll loaded dengan pilihan ukuran roll dan Start counting ditandai](/img/docs/steps/tutorials-set-up-a-printer--new-roll-popup.webp)
 
-Setiap lembar yang dicetak ngurangin satu dari hitungan. Booth tetap ngitung saat offline, ingat ukuran roll untuk berikutnya, dan gak pernah nahan cetak gara-gara hitungannya. DNP di Mac dengan driver resmi DNP ngelaporin sisa kertasnya sendiri: kartunya nampilin "from printer" dan booth gak ngitung.
+Setiap lembar yang dicetak ngurangin satu dari hitungan. Booth tetap ngitung saat offline, ingat ukuran roll untuk berikutnya, dan gak pernah nahan cetak gara-gara hitungannya. DNP di Mac dengan driver resmi DNP ngelaporin sisa kertasnya sendiri: halamannya nampilin "The printer counts this itself" dan booth gak ngitung.
 
 ## Cek Hasilnya {#check-it-worked}
 
@@ -138,9 +138,9 @@ Setiap lembar yang dicetak ngurangin satu dari hitungan. Booth tetap ngitung saa
 ## Tips {#tips}
 
 - **Cetak ulang cepat saat event:** menu operator, **Admin Panel**, **Print history**, **Print again**. Kalau cetak gagal, pelanggan baca "Print issue, photo saved. Staff: reprint from Admin Panel → Print History". Mulai booth 1.2.51, cetak ulang dipotong sama seperti cetakan aslinya dan keluar satu lembar.
-- **Hitungannya salah?** Di kartu **PAPER**, tap **Fix the count** dan ketik sisa cetak yang sebenarnya.
+- **Hitungannya salah?** Di halaman **Printer**, di bagian **Paper**, tap **Fix the count** dan ketik sisa cetak yang sebenarnya.
 - **Catat roll baru dari dashboard:** di **Health**, buka booth-nya dan klik **New roll loaded**. Booth ngambil info itu waktu check-in berikutnya. Praktis kalau crew di venue ganti roll dan ngabarin kamu lewat chat.
-- **Paper running low** muncul saat sisa 20%, dan **Paper is probably out** di angka 0. Kalau printer sendiri ngelaporin kertas habis, menu nanya "New roll loaded?" dengan tombol **Yes** untuk ukuran roll terakhir.
+- Kartu **Paper** di menu jadi merah saat sisa 20%, dan nampilin "Probably out" di angka 0. Kalau printer sendiri ngelaporin kertas habis, tulisannya "The printer ran out": pasang roll, tap **New roll**, terus **Start counting**.
 - **Hitungan itu lembar.** Semua yang dihitung booth, dan semua harga cetak, dihitung per lembar kertas, walaupun lembarnya dipotong jadi strip.
 
 ## Kalau Ada Masalah {#troubleshooting}
@@ -148,14 +148,14 @@ Setiap lembar yang dicetak ngurangin satu dari hitungan. Booth tetap ngitung saa
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Sesi selesai tapi gak ada yang kecetak | Printer belum dipilih, atau **Print** booth mati | Pilih printer (Langkah 2); cek **Booths > booth > Settings > Photos & sharing > Print** di dashboard |
-| **STATUS** di sebelah **Printer** nampilin **Not Found** | Printer mati, kecabut, atau namanya berubah | Nyalakan, colok, tap **↻**, dan pilih lagi |
-| Printer gak ada di **PRINTER DEVICE** | Driver belum terpasang | Install driver dan cetak test page dari komputer (Langkah 1) |
-| Hasil cetak kecil dengan pinggiran putih | **MEDIA SIZE** atau template gak cocok dengan kertasnya | Samakan kertas, **MEDIA SIZE** dan ukuran cetak template |
-| Gambar kebalik arah di kertas | **ORIENTATION** salah | **Landscape** untuk DNP dan kebanyakan dye-sub |
-| Hasil cetak agak miring dari tengah | Tiap driver motong sedikit beda | **PRINT ALIGNMENT** (Langkah 3) |
-| Potong 2 inch gak jalan | Printernya gak punya cutter, atau potongnya mati dan template-nya bukan media 2 inch cut | Nyalakan **2-INCH CUT** (Mac) atau **2inch cut** di driver (Windows), atau pakai media type **2 inch cut (4R)** |
+| Kartu printer nampilin "Not found" atau "Offline" | Printer mati, kecabut, atau namanya berubah | Nyalakan, colok, tap **Look again**, dan pilih lagi |
+| Printer gak ada di daftar | Driver belum terpasang | Install driver dan cetak test page dari komputer (Langkah 1) |
+| Hasil cetak kecil dengan pinggiran putih | **Paper size** atau template gak cocok dengan kertasnya | Samakan kertas, **Paper size** dan ukuran cetak template |
+| Gambar kebalik arah di kertas | **Goes in first** salah | **Long side** untuk DNP dan kebanyakan dye-sub |
+| Hasil cetak agak miring dari tengah | Tiap driver motong sedikit beda | **Left or right** dan **Up or down** (Langkah 3) |
+| Potong 2 inch gak jalan | Printernya gak punya cutter, atau potongnya mati dan template-nya bukan media 2 inch cut | Nyalakan **Cut into 2 strips** (Mac) atau **2inch cut** di driver (Windows), atau pakai media type **2 inch cut (4R)** |
 | Dua strip-nya beda | Desainnya bukan dua separuh yang kembar | Ulangi strip yang sama di kedua separuh template 4x6 |
-| **Paper** nampilin "Not counted yet" | Belum ada roll yang dimulai | Tap **New roll**, pilih ukuran, **Start counting** |
+| **Paper** nampilin "Not counted yet" | Belum ada roll yang dimulai | Tap **Set count**, pilih ukuran, **Start counting** |
 
 Kasus lain: [Masalah Printer](../troubleshooting/printer.md).
 

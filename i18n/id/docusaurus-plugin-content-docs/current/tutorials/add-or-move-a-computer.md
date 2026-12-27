@@ -72,7 +72,7 @@ Kamu mau pensiunin PC booth lama dan mindahin Pix Pro-nya ke pengganti. Gak ada 
 
 3. Pairing komputer baru (Langkah 2). Kalau sudah ter-pairing dan Blocked, biarkan saja aplikasi Pixture Photobooth jalan: komputer berikutnya yang check-in ngambil tempat itu.
 
-**Unlink** di tab **Computer** booth hasilnya sama, begitu juga logout booth (menu operator > **Logout**). Keduanya mengembalikan Pix Pro, atau free trial, ke akun kamu, dan komputer berikutnya yang check-in ngambil tempat itu. Mau ganti komputer di satu booth sekaligus? Pakai **⋯** > **Pair a different computer** di tab **Computer**-nya. Event Pass yang sedang jalan punya aturannya sendiri; lihat Langkah 5.
+**Unlink** di tab **Computer** booth hasilnya sama, begitu juga keluar dari booth (menu operator > **Exit** > **Sign out**). Keduanya mengembalikan Pix Pro, atau free trial, ke akun kamu, dan komputer berikutnya yang check-in ngambil tempat itu. Mau ganti komputer di satu booth sekaligus? Pakai **⋯** > **Pair a different computer** di tab **Computer**-nya. Event Pass yang sedang jalan punya aturannya sendiri; lihat Langkah 5.
 
 :::caution Tempatnya jatuh ke yang check-in duluan
 Kalau ada beberapa komputer Blocked yang online, komputer pertama yang terhubung setelah kamu unlink yang dapat tempat kosong itu. Unlink saat cuma komputer yang kamu mau yang lagi jalanin aplikasi Pixture Photobooth.
@@ -94,7 +94,7 @@ Event Pass adalah 24 jam Pix Pro di satu komputer, mulai dari saat kamu memakain
 
 ![Booth bertanya Use an Event Pass for today? dengan judul, jumlah Event Pass dan Use Event Pass ditandai](/img/docs/steps/tutorials-add-or-move-a-computer--use-event-pass.webp)
 
-Di komputer yang gak lagi dipakai untuk event, buka menu operator (tap sudut kanan atas dua kali dalam 3 detik dan masukkan PIN kalau ada) dan tap **Use an Event Pass on this computer**. Tombol ini cuma muncul selama komputer belum punya Pix Pro. Apa pun caranya, booth harus online saat itu.
+Di komputer yang gak lagi dipakai untuk event, buka menu operator (tap sudut kanan atas dua kali dalam 3 detik dan masukkan PIN kalau ada) dan tap **Get Pix Pro**, terus link kecil **Use an Event Pass (N left)**, terus **Use 1 Event Pass**. Link ini cuma muncul selama komputer belum punya Pix Pro dan kamu punya pass yang belum terpakai. Apa pun caranya, booth harus online saat itu.
 
 4. Badge di menu operator sekarang bertuliskan **Event Pass until** dan jamnya. Booth ngasih peringatan di layar idle 60 dan 15 menit sebelum Event Pass habis. Begitu habis, muncul popup "Your Event Pass has ended" dan tamu lihat "Please call the operator."
 
@@ -130,7 +130,7 @@ Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers y
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Pairing nampilin "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Unlink satu komputer, tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
-| Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Unlink komputer lain atau tambah komputer; atau **Use an Event Pass on this computer** |
+| Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Unlink komputer lain atau tambah komputer; atau pakai Event Pass di komputer ini (Langkah 5) |
 | Unlink sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Perangkat** |
 | Event Pass hilang setelah Unlink | Event Pass yang sedang jalan disimpan, nunggu komputer event berikutnya | Mulai booth di komputer event: Event Pass-nya lanjut dengan jam habis yang sama. Komputer mode Kiosk gak bisa ngambil |
 | **Plan** bertuliskan **Pix Pro, payment failed** | Tagihan perpanjangan gagal | Ganti kartu di **Settings > Pixture billing** dalam 3 hari |
