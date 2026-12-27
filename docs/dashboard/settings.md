@@ -22,7 +22,8 @@ The **Organization** card: the name with **Save**, the logo (**Upload Logo** or 
 | Setting | What it does |
 |---|---|
 | **Language** | One of [15 languages](../tutorials/country-currency-language.md#step-4-pick-your-dashboard-language) for the dashboard, for you only, saved to your account |
-| **Booth language** | The language of the customer-facing prompts on every booth, such as the consent question. One setting for the whole organization |
+| **Booth language** | The language guests and staff see on every booth, one of 15. One setting for the whole organization |
+| **Let guests choose** | Puts a language button on the booths' start screen. Off until you switch it on. See [Let guests choose their language](../tutorials/country-currency-language.md#let-guests-choose) |
 | **Timezone** | Any timezone. Reports, daily limits and event dates follow it |
 | **Default currency** | Any currency. Booths inherit it unless they set their own |
 | **Tour & Onboarding** | **Replay Tour** walks you through the dashboard again |

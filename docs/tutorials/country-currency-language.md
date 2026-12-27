@@ -1,7 +1,7 @@
 ---
 sidebar_position: 67
 title: Set Your Country, Currency and Language
-description: Set the time zone and currency your account reports in, give a booth in another country its own currency and clock, and choose the language of your dashboard and the pixture.io website (15 languages) and of the booth screens guests see.
+description: Set the time zone and currency your account reports in, give a booth in another country its own currency and clock, and choose the language of your dashboard and the pixture.io website (15 languages) and of the booth screens guests see (the same 15), or let guests choose their own language on the booth.
 tags: [tutorials, settings, currency, timezone, language]
 ---
 
@@ -12,8 +12,9 @@ In this tutorial you will set your account's time zone and default currency, pic
 ## When to Use It
 
 - **Right after you sign up.** Pixture fills in a time zone and a currency for you. Check both before you set any price: prices are typed in the currency, and reports count days in the time zone.
+- **Guests from many countries.** At a mall, hotel or wedding with visitors from abroad, let guests pick their own language on the start screen.
 - **A booth in another country.** Your account is in Indonesia (IDR) and you put a self-service booth in a Kuala Lumpur mall. Give that booth MYR and the Malaysian time zone; the rest stay in IDR.
-- **An Indonesian crew or guests.** Set the booth language to Bahasa Indonesia so the prompts guests read at the booth are in Indonesian, and let each team member pick their own dashboard language.
+- **An Indonesian crew or guests.** Set the booth language to Bahasa Indonesia so the booth speaks Indonesian to your guests, and let each team member pick their own dashboard language.
 
 Do not change the default currency to "convert" your prices: Pixture never converts amounts. To move a whole business to another currency, plan to retype your prices (see the caution in Step 2).
 
@@ -51,12 +52,26 @@ Pixture refuses the switch when it would break something, and says why: your pay
 
 ## Step 3: Pick the booth language
 
-1. Under **Booth language**, pick **English** or **Bahasa Indonesia**.
+1. Under **Booth language**, pick one of the 15 languages. They are the same ones as for the dashboard (see Step 4).
 2. Click **Save**. The page says "Booth language updated. Kiosks pick it up on their next sync."
 
 ![Booth language with its list and Save marked](/img/docs/steps/tutorials-country-currency-language--booth-language.webp)
 
-One setting covers every booth on the account. It changes the prompts the booth app writes for you, such as the photo consent question, the warning before a session times out, "Time's up. No more retakes.", and the popup where guests email their photos. Text you typed yourself in Pix Design (buttons, titles, your own consent text) stays exactly as you wrote it, so write it in the language you want guests to read.
+One setting covers every booth on the account. It changes the words the booth app writes for you, from the start screen to payment, photos and sharing, and your staff's screens on the booth. Arabic reads from right to left. Text you typed yourself in Pix Design (buttons, titles, your own consent text) stays exactly as you wrote it, so write it in the language you want guests to read.
+
+A running booth changes by itself within about 5 minutes, while it is on the start screen. This needs Pixture Photobooth 1.2.89 or newer on the booth's computer. Older versions only know English and Bahasa Indonesia.
+
+The emails with guests' photos come in Bahasa Indonesia when the booth is in Bahasa Indonesia, otherwise in English.
+
+### Let guests choose their language {#let-guests-choose}
+
+1. Under **Booth language**, switch on **Let guests choose**. Every language is on.
+2. Click a language to take it away. Your booth language always stays.
+3. Click **Save**.
+
+The start screen now has a language button. A guest taps it and picks a language for their own session. The next guest starts in your booth language again.
+
+It is off until you switch it on. To change how the button looks, open the start screen in the [UI Editor](../dashboard/pix-design/ui-editor.md).
 
 ## Step 4: Pick your dashboard language
 
@@ -93,7 +108,7 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 
 - **Settings > Preferences** shows your time zone, currency and booth language after a reload.
 - The Dashboard's dates and today's numbers match your local day.
-- After the booth's next sync, run a test session: the consent question and other built-in prompts appear in the booth language.
+- After the booth's next sync, run a test session: the booth's own words appear in the booth language.
 - A booth with its own currency shows prices in that currency on **Products**, and its sessions appear under that currency in reports.
 
 ## Tips
@@ -101,7 +116,7 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 - **Several currencies, no mixing.** Once your booths trade in more than one currency, a **Showing** row of currency buttons appears at the top of the Dashboard, Transactions, Vouchers and Finance. Each currency has its own figures; nothing is added together or converted.
 - **Event prices are in the account currency.** A booth on a running or upcoming event cannot switch to another currency until that event is over.
 - **The dashboard labels move with the language.** In Bahasa Indonesia, **Settings** reads "Pengaturan", **Transactions** "Transaksi" and **Finance** "Keuangan". These docs use the English names.
-- **Booth language is account-wide.** If one booth needs another language, write that booth's own screens in Pix Design in that language and give it its own screen design.
+- **Booth language is account-wide.** If guests at one booth need another language, switch on **Let guests choose**.
 
 ## Troubleshooting
 
