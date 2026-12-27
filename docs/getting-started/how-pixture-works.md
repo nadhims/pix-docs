@@ -80,7 +80,7 @@ The facts everything else in these docs builds on:
 | Computer, device | A computer is the PC inside a booth. A device is any computer, phone or tablet that runs your booth. The dashboard's Devices page lists them |
 | Template, UI project | A **template** is what gets printed; a **UI project** is what the screen shows |
 | Share page, microsite, album | The **share page** is one customer's photos; the **microsite** is how every share page looks; the **album** is every photo of an event |
-| Pixture, Pix | **Pixture** is the company and the dashboard; the booth app is **Pixture Photobooth**; **Pix** names the other products: Pix Design, Pix Pro, Pix Starter, Pix AI |
+| Pixture, Pix | **Pixture** is the company and the dashboard; the booth app is **Pixture Photobooth** on a computer and **Pixture Mobile** on a phone or tablet; **Pix** names the other products: Pix Design, Pix Pro, Pix Starter, Pix AI |
 
 ## Where Things Are Set
 

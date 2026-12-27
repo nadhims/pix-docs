@@ -65,7 +65,7 @@ By comparison, LumaBooth's galleries carry no LumaBooth branding, but your logo 
 
 The Pixture Photobooth app runs on **Windows 10 and 11** and **macOS 13 or newer**, with Canon, Sony, Nikon and Fujifilm cameras or a webcam. A Pix Pro licence belongs to the computer slot, not the operating system: move it from a Windows PC to a Mac by unlinking one and pairing the other. See [System Requirements](../reference/system-requirements.md).
 
-**Pixture Photobooth for Android** phones and tablets is on [Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth), with the same account, templates, screen designs and payments. The app for **iPhone and iPad is coming soon**. See [Coming Soon](../reference/coming-soon.md).
+**Pixture Mobile**, the booth app for Android phones and tablets, is on [Google Play](https://play.google.com/store/apps/details?id=io.pixture.photobooth), with the same account, templates, screen designs and payments. The app for **iPhone and iPad is coming soon**. See [Coming Soon](../reference/coming-soon.md).
 
 ## Run the Business From Your Phone
 
