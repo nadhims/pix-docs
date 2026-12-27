@@ -60,7 +60,8 @@ On Pix Starter you can edit and save your screen design.
 
    <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Screen row and the Look choice, Light, Dark and Classic -->
 
-6. Click **Create Project**. It opens in the editor.
+6. Pick the **Language** guests read on this design. It starts as your account's **Booth language**. To change it later, open the **Start** page settings. Words you type yourself never change. Needs Pixture Photobooth 1.2.90 or newer. See [One design in another language](../../tutorials/country-currency-language.md#project-language).
+7. Click **Create Project**. It opens in the editor.
 
 ### The Light Look
 

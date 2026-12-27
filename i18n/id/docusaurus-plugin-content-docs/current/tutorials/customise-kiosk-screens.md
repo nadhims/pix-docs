@@ -40,7 +40,7 @@ Cuma mau warna dan logo kamu ada di mana-mana tanpa mendesain setiap layar? Atur
 
 ![Daftar UI Projects dengan kartu project, Manage UI Project dan New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Ketik **Project Name**, pilih **Screen** (**Computer** Landscape 1920×1080 atau Portrait 1080×1920, model **iPhone**, **iPad** atau **Android**, atau ukuran **Custom**), centang satu atau beberapa **Modes**. Project digambar pas sesuai bentuk layar itu, jadi HP atau tablet penuh tanpa pinggiran kosong.
+3. Ketik **Project Name**, pilih **Screen** (**Computer** Landscape 1920×1080 atau Portrait 1080×1920, model **iPhone**, **iPad** atau **Android**, atau ukuran **Custom**), pilih **Language** yang dibaca tamu, centang satu atau beberapa **Modes**. Lihat [Satu desain dalam bahasa lain](./country-currency-language.md#project-language). Project digambar pas sesuai bentuk layar itu, jadi HP atau tablet penuh tanpa pinggiran kosong.
 
 ![Jendela New UI Project dengan Project Name, Orientation dan pilihan mode](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 

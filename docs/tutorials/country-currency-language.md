@@ -73,6 +73,23 @@ The start screen now has a language button. A guest taps it and picks a language
 
 It is off until you switch it on. To change how the button looks, open the start screen in the [UI Editor](../dashboard/pix-design/ui-editor.md).
 
+### One design in another language {#project-language}
+
+A UI project can have its own language. Its guest screens then use that language, and your other designs keep the **Booth language**. Use it for a booth in a tourist area or an event with guests from another country.
+
+- **New design:** in **Pix Design > UI Editor**, click **New Project** and pick the **Language**. It starts as your booth language.
+- **A design you already have:** open it in the [UI Editor](../dashboard/pix-design/ui-editor.md), go to the **Start** page settings, pick the **Language** and click **Save**. **Same as account** follows the **Booth language** again.
+
+Words you typed yourself never change. With **Let guests choose** on, a guest can still pick another language for their own session.
+
+This needs Pixture Photobooth 1.2.90 or newer. Older versions show the design in your booth language.
+
+### Staff screens in another language {#staff-language}
+
+On the booth's computer, open the [operator menu](../desktop-app/admin-panel.md), then **Admin Panel > Language**, and pick a language. It changes the staff screens on that computer only. Guests keep the language of the design. **Same as your account** goes back to the **Booth language**.
+
+This needs Pixture Photobooth 1.2.90 or newer, on a Mac or Windows computer.
+
 ## Step 4: Pick your dashboard language
 
 1. Under **Language**, pick your language. The page reloads in that language.
@@ -89,7 +106,7 @@ Pix AI, role names such as Owner and Admin, and a few error messages are in Engl
 
 The website [pixture.io](https://pixture.io) opens in the language of your browser. To change it, click the globe at the top of the page. The homepage, Pricing, Download, sign-up and sign-in pages come in the same 15 languages as the dashboard.
 
-The blog, the Terms and the Privacy page are in English or Bahasa Indonesia. The guest screens on a booth follow the **Booth language** in Step 3.
+The blog, the Terms and the Privacy page are in English or Bahasa Indonesia. The guest screens on a booth follow the design's own language or the **Booth language**, see Step 3.
 
 ## Step 5: Give one booth its own currency and time zone
 
@@ -116,7 +133,7 @@ The booth's time zone runs its own clock for promo schedules and the queue line.
 - **Several currencies, no mixing.** Once your booths trade in more than one currency, a **Showing** row of currency buttons appears at the top of the Dashboard, Transactions, Vouchers and Finance. Each currency has its own figures; nothing is added together or converted.
 - **Event prices are in the account currency.** A booth on a running or upcoming event cannot switch to another currency until that event is over.
 - **The dashboard labels move with the language.** In Bahasa Indonesia, **Settings** reads "Pengaturan", **Transactions** "Transaksi" and **Finance** "Keuangan". These docs use the English names.
-- **Booth language is account-wide.** If guests at one booth need another language, switch on **Let guests choose**.
+- **Booth language is account-wide.** If guests at one booth need another language, [give its design its own language](#project-language) or switch on **Let guests choose**.
 
 ## Troubleshooting
 

@@ -7,6 +7,16 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.90 (28 December 2026, Mac and Windows)
+
+Every booth:
+
+- **A language for each design**: every UI project can have its own language for guests. Pick it when you create the project, or later in the UI Editor. Words you typed yourself never change. See [One design in another language](/docs/tutorials/country-currency-language#project-language).
+- **A language for one computer's staff screens**: open **Admin Panel > Language** on the booth. The other computers keep your account's language. See [Staff screens in another language](/docs/tutorials/country-currency-language#staff-language).
+- **Starter templates download and print**: Classic White, Classic Black and the other templates that come with Pixture could stay on "Designs downloading" and print without their design. They now download and print normally.
+- **Your real start screen in the operator menu**: the picture shows your own title, text and buttons, not only the background.
+- **Whole letters on the Start button**: letters such as "g" and "p" are no longer cut off at the bottom.
+
 ## 1.2.89 (27 December 2026, Mac and Windows)
 
 Every booth:
