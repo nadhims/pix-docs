@@ -73,6 +73,23 @@ Sekarang layar awal punya tombol bahasa. Tamu mengetuknya dan milih bahasa untuk
 
 Fitur ini mati sampai kamu nyalakan. Mau ubah tampilan tombolnya? Buka layar awal di [UI Editor](../dashboard/pix-design/ui-editor.md).
 
+### Satu desain dalam bahasa lain {#project-language}
+
+Satu UI project bisa punya bahasa sendiri. Layar tamunya pakai bahasa itu, sedangkan desain kamu yang lain tetap ikut **Booth language**. Cocok untuk booth di tempat wisata atau event dengan tamu dari negara lain.
+
+- **Desain baru:** di **Pix Design > UI Editor**, klik **New Project** dan pilih **Language**. Awalnya sama dengan bahasa booth kamu.
+- **Desain yang sudah ada:** buka di [UI Editor](../dashboard/pix-design/ui-editor.md), masuk ke setelan halaman **Start**, pilih **Language**, lalu klik **Save**. **Same as account** bikin desainnya ikut **Booth language** lagi.
+
+Tulisan yang kamu ketik sendiri gak pernah berubah. Kalau **Let guests choose** menyala, tamu tetap bisa milih bahasa lain untuk sesinya sendiri.
+
+Fitur ini butuh Pixture Photobooth 1.2.90 atau lebih baru. Versi lama menampilkan desainnya dalam bahasa booth kamu.
+
+### Layar staf dalam bahasa lain {#staff-language}
+
+Di komputer booth, buka [menu operator](../desktop-app/admin-panel.md), lalu **Admin Panel > Language**, dan pilih bahasanya. Yang berubah cuma layar staf di komputer itu. Layar tamu tetap ikut bahasa desainnya. **Same as your account** mengembalikannya ke **Booth language**.
+
+Fitur ini butuh Pixture Photobooth 1.2.90 atau lebih baru, di komputer Mac atau Windows.
+
 ## Langkah 4: Pilih bahasa dashboard kamu {#step-4-pick-your-dashboard-language}
 
 1. Di **Language**, pilih bahasa kamu. Halamannya dimuat ulang dalam bahasa itu.
@@ -116,7 +133,7 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 - **Beberapa mata uang, gak dicampur.** Begitu booth kamu jualan dalam lebih dari satu mata uang, baris tombol mata uang **Showing** muncul di atas Dashboard, Transactions, Vouchers dan Finance. Setiap mata uang punya angkanya sendiri, gak ada yang dijumlahkan atau dikonversi.
 - **Harga event pakai mata uang akun.** Booth yang ada di event yang lagi jalan atau akan datang gak bisa ganti ke mata uang lain sampai event-nya selesai.
 - **Label dashboard ikut bahasanya.** Dalam Bahasa Indonesia, **Settings** jadi "Pengaturan", **Transactions** jadi "Transaksi" dan **Finance** jadi "Keuangan". Dokumentasi ini pakai nama bahasa Inggrisnya.
-- **Bahasa booth berlaku untuk seluruh akun.** Kalau tamu di satu booth butuh bahasa lain, nyalakan **Let guests choose**.
+- **Bahasa booth berlaku untuk seluruh akun.** Kalau tamu di satu booth butuh bahasa lain, [kasih desainnya bahasa sendiri](#project-language) atau nyalakan **Let guests choose**.
 
 ## Kalau Ada Masalah {#troubleshooting}
 

@@ -42,7 +42,7 @@ Just want your colours and logo everywhere without designing each screen? Set up
 
 ![UI Projects list with project cards, Manage UI Project and New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Type a **Project Name**, pick the **Screen** (**Computer** Landscape 1920×1080 or Portrait 1080×1920, an **iPhone**, **iPad** or **Android** model, or a **Custom** size), tick one or more **Modes**.
+3. Type a **Project Name**, pick the **Screen** (**Computer** Landscape 1920×1080 or Portrait 1080×1920, an **iPhone**, **iPad** or **Android** model, or a **Custom** size), pick the **Language** guests read, tick one or more **Modes**. See [One design in another language](./country-currency-language.md#project-language).
 
 ![New UI Project modal with Project Name, Orientation and the mode tiles](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 

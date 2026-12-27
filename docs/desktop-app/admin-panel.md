@@ -69,7 +69,7 @@ At the bottom, a banner has a QR code for the Pixture Manager app, to see your b
 | **Color grades** | One color look for every photo. See [Color grades](../dashboard/pix-design/color-grades.md) |
 | **Capture** | Video and 360 slow-mo settings for a running event. See [Event Video Modes](./event-video-modes.md) |
 | **Hardware API** | Local API, CASH-Interface2 F13, keyboard coin input. See [Hardware Payments](./hardware-payments.md) |
-| **Admin Panel** | Start on boot, uploads, print history, preflight check. See below |
+| **Admin Panel** | Language, start on boot, uploads, print history, preflight check. See below |
 | **Pair with a code** | Moves this computer to another booth or event without signing out, so its Pix Pro moves with it. After the PIN, if one is set, type the 6-digit code on **Enter pairing code**. A wrong code shows "That code didn't work. Check it, or make a new one on the dashboard." The app then reloads on the new booth or event |
 | **Updates** | The version, and a check for a new one. See [Software Updates](./software-updates.md) |
 | **Exit** | The Exit popup, below |
@@ -93,7 +93,7 @@ At the bottom of the menu, left to right:
 - **API:** the server's response time, for example "API: 120ms", or "API: Offline".
 - **Uploads:** "N waiting" while photos are still queued, or "up to date". See [Offline Mode](./offline-mode.md).
 - The plan badge: **Pix Pro**, **Pix Starter**, **Trial until …**, **Event Pass until …**, **Blocked, all N devices active** or **Pix Pro ended, reconnect to check**. Shortly before a license ends it reads **Event Pass ends at …**, **Trial ends at …** or **Pix Pro ends …**; the last one also shows when the card payment for Pix Pro did not go through. See [Pix Pro on the Booth](./licence-on-the-booth.md).
-- The account email and the app version, for example "Version 1.2.89". Support will ask for that version.
+- The account email and the app version, for example "Version 1.2.90". Support will ask for that version.
 
 Something that is wrong is red with a warning sign.
 
@@ -102,6 +102,7 @@ Something that is wrong is red with a warning sign.
 From the top:
 
 - **Info strip**: the booth, organisation and device IDs. Support may ask for the device ID; it is also on the booth's Computer tab in the dashboard.
+- **Language**: the language of the staff screens on this computer, one of 15, or **Same as your account**. Guest screens keep the design's language. Needs Pixture Photobooth 1.2.90 or newer. See [Staff screens in another language](../tutorials/country-currency-language.md#staff-language).
 - **Start on boot**: launches the app when the computer starts, so a booth recovers from a power cut on its own. It is on by default. Turn it off here to stop the app opening at startup: the app writes this choice into the Windows Startup list or macOS Login Items every time it opens, so removing it there alone does not last.
 - **Graphics acceleration**: **Auto**, **On** or **Off**. Tap **Restart to apply** after a change.
 - **Uploads**: the sessions of **Today**, **Yesterday**, **Last 7 days** or **All time**, counted as **Uploaded**, **Uploading**, **Waiting** and **Failed**. **Upload now** sends what is waiting. **Clean storage** removes the photo files kept on this computer. **Retry failed** and **Clear failed** appear when anything has failed. See [Offline Mode](./offline-mode.md).
