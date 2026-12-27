@@ -84,7 +84,7 @@ When the event ends, the booths return to their own templates and design.
 
 ## Booth language
 
-Set the language customers see on the booth under **Settings > Preferences > Booth language** and tap **Save**. The dashboard language is set separately on the same page.
+Set the language customers see on the booth under **Settings > Preferences > Booth language** and tap **Save**. There are 15 languages. Guests can also pick their own: see [Let guests choose their language](../tutorials/country-currency-language.md#let-guests-choose). The dashboard language is set separately on the same page.
 
 ## Related
 

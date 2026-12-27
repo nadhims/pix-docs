@@ -12,8 +12,9 @@ Di tutorial ini kamu atur zona waktu dan mata uang utama akun kamu, pilih bahasa
 ## Kapan Dipakai {#when-to-use-it}
 
 - **Tepat setelah daftar.** Pixture sudah ngisiin zona waktu dan mata uang buat kamu. Cek keduanya sebelum pasang harga apa pun: harga diketik dalam mata uang itu, dan laporan ngitung hari pakai zona waktu itu.
+- **Tamu dari banyak negara.** Di mall, hotel atau nikahan dengan tamu luar negeri, biarkan tamu milih bahasanya sendiri di layar awal.
 - **Booth di negara lain.** Akun kamu di Indonesia (IDR) dan kamu naruh booth self-service di mall Kuala Lumpur. Kasih booth itu MYR dan zona waktu Malaysia, booth lain tetap IDR.
-- **Crew atau tamu orang Indonesia.** Set bahasa booth ke Bahasa Indonesia biar tulisan yang dibaca tamu di booth pakai bahasa Indonesia, dan biarkan setiap anggota tim milih bahasa dashboard-nya sendiri.
+- **Crew atau tamu orang Indonesia.** Set bahasa booth ke Bahasa Indonesia biar booth kamu pakai bahasa Indonesia ke tamu, dan biarkan setiap anggota tim milih bahasa dashboard-nya sendiri.
 
 Jangan ganti mata uang utama untuk "mengonversi" harga kamu: Pixture gak pernah mengonversi angka. Kalau mau mindahin seluruh bisnis ke mata uang lain, siap-siap ketik ulang harganya (lihat peringatan di Langkah 2).
 
@@ -51,12 +52,26 @@ Pixture menolak penggantian kalau bakal bikin sesuatu rusak, dan bilang alasanny
 
 ## Langkah 3: Pilih bahasa booth {#step-3-pick-the-booth-language}
 
-1. Di **Booth language**, pilih **English** atau **Bahasa Indonesia**.
+1. Di **Booth language**, pilih salah satu dari 15 bahasa. Pilihannya sama dengan bahasa dashboard (lihat Langkah 4).
 2. Klik **Save**. Halamannya bilang "Booth language updated. Kiosks pick it up on their next sync."
 
 ![Booth language dengan daftarnya dan Save ditandai](/img/docs/steps/tutorials-country-currency-language--booth-language.webp)
 
-Satu setelan ini berlaku untuk semua booth di akun. Yang berubah adalah tulisan bawaan aplikasi booth, misalnya pertanyaan izin pakai foto, peringatan sebelum sesi habis waktu, "Time's up. No more retakes." dan popup tempat tamu ngirim foto ke email. Tulisan yang kamu ketik sendiri di Pix Design (tombol, judul, teks izin kamu sendiri) tetap persis seperti yang kamu tulis, jadi tulis dalam bahasa yang mau dibaca tamu.
+Satu setelan ini berlaku untuk semua booth di akun. Yang berubah adalah tulisan bawaan aplikasi booth, dari layar awal sampai pembayaran, foto dan berbagi, juga layar untuk staf kamu di booth. Bahasa Arab dibaca dari kanan ke kiri. Tulisan yang kamu ketik sendiri di Pix Design (tombol, judul, teks izin kamu sendiri) tetap persis seperti yang kamu tulis, jadi tulis dalam bahasa yang mau dibaca tamu.
+
+Booth yang lagi nyala ganti bahasa sendiri dalam sekitar 5 menit, selama ada di layar awal. Komputer booth harus pakai Pixture Photobooth 1.2.89 atau lebih baru. Versi lama cuma kenal English dan Bahasa Indonesia.
+
+Email foto untuk tamu pakai Bahasa Indonesia kalau bahasa booth-nya Bahasa Indonesia, selain itu bahasa Inggris.
+
+### Biarkan tamu milih bahasanya {#let-guests-choose}
+
+1. Di bawah **Booth language**, nyalakan **Let guests choose**. Semua bahasa langsung aktif.
+2. Klik bahasa yang gak mau kamu tampilkan. Bahasa booth kamu selalu ada.
+3. Klik **Save**.
+
+Sekarang layar awal punya tombol bahasa. Tamu mengetuknya dan milih bahasa untuk sesinya sendiri. Tamu berikutnya mulai lagi dalam bahasa booth kamu.
+
+Fitur ini mati sampai kamu nyalakan. Mau ubah tampilan tombolnya? Buka layar awal di [UI Editor](../dashboard/pix-design/ui-editor.md).
 
 ## Langkah 4: Pilih bahasa dashboard kamu {#step-4-pick-your-dashboard-language}
 
@@ -93,7 +108,7 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 
 - **Settings > Preferences** nampilin zona waktu, mata uang dan bahasa booth kamu setelah halaman dimuat ulang.
 - Tanggal di Dashboard dan angka hari ini cocok dengan hari di tempat kamu.
-- Setelah sync berikutnya, jalankan sesi tes: pertanyaan izin dan tulisan bawaan lainnya muncul dalam bahasa booth.
+- Setelah sync berikutnya, jalankan sesi tes: tulisan bawaan booth muncul dalam bahasa booth.
 - Booth dengan mata uang sendiri nampilin harga dalam mata uang itu di **Products**, dan sesinya muncul di bawah mata uang itu di laporan.
 
 ## Tips {#tips}
@@ -101,7 +116,7 @@ Zona waktu booth menjalankan jamnya sendiri untuk jadwal promo dan queue line. U
 - **Beberapa mata uang, gak dicampur.** Begitu booth kamu jualan dalam lebih dari satu mata uang, baris tombol mata uang **Showing** muncul di atas Dashboard, Transactions, Vouchers dan Finance. Setiap mata uang punya angkanya sendiri, gak ada yang dijumlahkan atau dikonversi.
 - **Harga event pakai mata uang akun.** Booth yang ada di event yang lagi jalan atau akan datang gak bisa ganti ke mata uang lain sampai event-nya selesai.
 - **Label dashboard ikut bahasanya.** Dalam Bahasa Indonesia, **Settings** jadi "Pengaturan", **Transactions** jadi "Transaksi" dan **Finance** jadi "Keuangan". Dokumentasi ini pakai nama bahasa Inggrisnya.
-- **Bahasa booth berlaku untuk seluruh akun.** Kalau satu booth butuh bahasa lain, tulis layar booth itu di Pix Design dalam bahasa tersebut dan kasih booth itu desain layarnya sendiri.
+- **Bahasa booth berlaku untuk seluruh akun.** Kalau tamu di satu booth butuh bahasa lain, nyalakan **Let guests choose**.
 
 ## Kalau Ada Masalah {#troubleshooting}
 

@@ -14,6 +14,8 @@ Every booth:
 - **New look for your staff's screens**: the operator menu, Printer, Camera, Capture, Hardware API, Admin Panel, Color grades and pairing screens have a clearer design. The menu shows your templates, camera, printer and paper together, with problems in red. It fits wide, older and vertical monitors by itself. The screens your guests see keep your own design. Phones and tablets keep their menu. See [Operator Menu](/docs/desktop-app/admin-panel).
 - **Your plan on the menu**: see your free trial or Event Pass count down, and scan a QR code to buy Pix Pro or an Event Pass on your phone. The booth turns on by itself after you pay. If all your computers are in use, you can unlink one first. See [Pix Pro on the Booth](/docs/desktop-app/licence-on-the-booth).
 - **Keep one camera**: the **Always use this camera** switch replaces **Set as Default**. Switch it off to go back to auto-detect. See [Camera Settings](/docs/desktop-app/camera-setup/camera-settings).
+- **Your booth in 15 languages**: choose the booth language in **Settings > Preferences**. See [Pick the booth language](/docs/tutorials/country-currency-language#step-3-pick-the-booth-language).
+- **Guests choose their language**: switch on **Let guests choose** and the start screen gets a language button. The next guest starts in your booth language again. See [Let guests choose their language](/docs/tutorials/country-currency-language#let-guests-choose).
 - **Letters in 15 languages for notes**: guests tap the globe key on the on-screen keyboard to write in their own language.
 
 Events:
