@@ -16,6 +16,8 @@ The Review screen shows the shot just taken with two controls:
 - **Next** keeps the photo and moves to the next slot (or on to the next screen after the last slot).
 - **Retake** drops the photo and starts the countdown for the same slot again.
 
+The photo shows in the shape its slot prints. A tall slot, or a photo turned on its side in the template, shows a tall photo even when the camera shoots wide (Pixture Photobooth 1.2.92 or newer).
+
 A **Photo Counter** shows which shot this is, for example "2 of 4". Both the Retake button and the counter can be hidden in the Review settings in Pix Design; a design that hides Retake gives customers a faster, no-decisions session. When the Session Time reaches zero, Retake disappears on its own.
 
 On a Light project the customer can also tap any photo in the strip to see it big. **Retake** replaces that photo, and **Looks good** moves on to the next empty photo. A hint, "Tap a photo to retake it", shows under the strip. Studio sessions don't have this. When the review moves on by itself, the **Looks good** button empties as the time runs out.
