@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Products
-description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, paid digital files, merchandise with pickup codes, and stock for paper and products with filters by booth, region and status.
+description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, paid digital files, merchandise with pickup codes, and stock for paper and products with filters by booth, region and status, shared by the booths of a Multi-Booth.
 tags: [dashboard, pricing, payments, paper, digital files, merchandise, pickup]
 ---
 
@@ -93,6 +93,7 @@ Press **Add product** at the end of the cards:
 | Field | What it does |
 |---|---|
 | **Photo** and **Name** | What customers see. The same at every booth |
+| **Description** | Optional, up to 120 characters: what the customer gets, like its size or material. Customers see it on the booth and the share page, and your staff see it too |
 | **Sell it on** | **Booth and share page**, **Booth only** (its Payment and Sharing screens), **Share page only**, or **Not on sale** to stop selling without removing the product |
 | **Low stock alert at** | You get an alert when a booth has this many left. Empty means no low alert |
 | **Price** | Per booth, in the booth's currency. Empty means the booth doesn't sell it |
@@ -167,6 +168,14 @@ Each list has its own filter next to the order menu:
 | **History** | The kind of change (paper, sold, restocked, counted or order cancelled), and the last 7, 30 or 90 days |
 
 **Spare rolls** is a count you keep: type how many rolls you have for that booth and press **Save**. One roll comes off by itself when the booth reports a new roll, whether you press **New roll loaded** here, on the booth, or on the Health page. Leave the box empty to stop counting.
+
+### Stock of a Multi-Booth {#multi-booth-stock}
+
+The booths of a [Multi-Booth](../guides/multi-booth-setup.md) stand in one place, so they share one stock. They are one line in the lists, and the arrow opens each booth.
+
+- **Products and spare rolls are shared.** A sale, a restock or a count at one booth changes the number for all of them.
+- **Paper in the printer stays per booth**, with its own **New roll loaded** button.
+- **When a booth joins the group**, its stock is added to the shared stock. **When it leaves**, it starts at 0 and the others keep what is there.
 
 ### Merchandise Stock
 
