@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Staff
-description: The Staff page, a phone page for the people at your booths with booth problems, orders to hand over, a cashier for cash and scan to pay, check in with a photo, and the camera settings of each photo.
+description: The Staff page, a phone page for the people at your booths with booth problems, stock and spare paper rolls, orders to hand over, a cashier for cash and scan to pay, check in with a photo, and the camera settings of each photo.
 tags: [dashboard, staff, cashier, shifts]
 ---
 
@@ -26,9 +26,32 @@ Then give them the link: the **Settings** tab has the address of your staff page
 | Tab | What it does |
 |---|---|
 | **Booths** | The booths that need help come first, each with what to do about it. Open one to see its last photos and a check of the printer, paper, camera, internet and app |
+| **Stock** | Paper, spare rolls and products at their booths, the low ones first. See [Stock at the booth](#stock) |
 | **Hand over** | Type the customer's pickup code, check the items and press **Hand over**. It shows when you sell [products](./products.md#merchandise) |
 | **Cashier** | Sell sessions and products at the counter. It shows after you [switch it on](#cashier) |
 | **Shift** | **Start shift** and **End shift**, each with a photo from the phone's camera, and their hours of this week |
+
+A problem leaves the list by itself once it is fixed. Booths that weren't opened today, or haven't been used for 7 days, are listed apart, so they don't look broken.
+
+On a booth's page:
+
+- **Last photos** run in one row, newest first. Swipe sideways to see older ones.
+- **Last checked** shows when the booth last reported to Pixture.
+- **Session numbers are hidden.** Press and hold **Hold to show** to see them. They hide again when you let go.
+
+## Start a Shift
+
+After signing in, a window asks your staff to start their shift: they take a photo with the phone's camera and press **Start shift**. It asks once a day. **Not now** closes it, and a yellow bar with **Start shift** stays on top until they do.
+
+## Stock at the Booth {#stock}
+
+Open **Stock** and pick a booth.
+
+- **Spare rolls** and each product have two choices: add what just arrived, or count what is there.
+- **New roll loaded** tells the booth a new roll went into the printer. Its paper count starts again and one spare roll comes off.
+- **Last changes** shows who changed what.
+
+Booths of a [Multi-Booth](./products.md#multi-booth-stock) are one place in this list. They share the products and spare rolls, and each printer has its own **New roll loaded** button.
 
 ## Camera Settings of Each Photo {#camera-settings}
 

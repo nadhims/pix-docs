@@ -62,7 +62,7 @@ Which templates customers picked, most used first, with a search box for account
 
 ### Top Booth Revenue
 
-Your booths ranked by revenue in the period. Useful when you run several venues and want to know which one carries the month.
+Your booths ranked by revenue in the period. Useful when you run several venues and want to know which one carries the month. A [Multi-Booth](../guides/multi-booth-setup.md) is one line with its total, and the arrow opens its booths.
 
 ### Health
 

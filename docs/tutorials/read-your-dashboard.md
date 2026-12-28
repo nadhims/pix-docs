@@ -80,7 +80,7 @@ Revenue adds paid sessions, the value of sessions paid with a voucher you sold, 
 These cards sit below the session cards on the **Pixture Kiosk** Dashboard (the Pixture Event Dashboard keeps **Top Booth Revenue** and **Health**).
 
 1. **Templates Usage**: your templates ranked by sessions. Sort by **Most used**, **Least used**, **Recently used** or **Least recently used**, or search one by name.
-2. **Top Booth Revenue**: your booths ranked by revenue, with each one's share.
+2. **Top Booth Revenue**: your booths ranked by revenue, with each one's share. A Multi-Booth is one line; its arrow opens its booths.
 3. **Health**: "All clear" when every booth is fine, otherwise the booths that need a look. Click a booth to open **Booth Details**: today's sessions and revenue, **First Online** and **Last Online**, **Active Hours** and **Down Hours**, **Hourly Activity** and **Paper Level**.
 4. **Latest Session**: the last photo session, with its booth, template and time.
 

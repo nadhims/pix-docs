@@ -26,6 +26,17 @@ On the **Cashier** tab, **How guests pay** has two options.
 - **Pay at the booth**: each booth shows its own Payment screen. The pricing form below it saves the same prices to every booth in the group.
 - **Central cashier**: customers pay one person at a counter and receive a code. Add what the cashier sells under **Products** with **Add product**. Each sale produces an 8-character group code that works at any booth in the group. On a Central Cashier booth the booth opens the Payment screen straight on the code step, and the code box accepts codes of 6 to 8 characters.
 
+## One place on your dashboard
+
+A Multi-Booth counts as one place, with each booth one click away.
+
+- **Filters**: the booth menu on the Dashboard, Gallery, Transactions, Finance, Products and Marketing Studio has a line for the whole group, then one for each booth.
+- **Top Booth Revenue**: the group is one line with its total. The arrow opens its booths and its counter sales.
+- **Stock**: products and spare rolls are [shared by its booths](../dashboard/products.md#multi-booth-stock).
+- **Name**: click **Rename** next to the group in the Booths list.
+
+**Finance** can show less than the Dashboard for the same group, because sales at the central cashier belong to no single booth there.
+
 ## Regions for many locations
 
 If you run booths in several places, give each booth a region so you can filter by it.
