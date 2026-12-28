@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Pixture Academy
-description: Pixture Academy is a free video course on YouTube. Short lessons walk you through Pixture step by step, from signing up and taking payments to promos and events.
+description: Pixture Academy is a free video course on YouTube. Short lessons walk you through Pixture step by step, from signing up and taking payments to events, staff and profit.
 tags: [video, academy, youtube, lessons, getting-started]
 ---
 
@@ -54,10 +54,24 @@ Watch the whole course: [Pixture Academy on YouTube](https://www.youtube.com/pla
 ## Events
 
 - **Lesson 26: Set Up Your Photo Booth for a Wedding: Event, Pairing and the Big Day.** Create the event with its own frame, pair the booth to it with a 6-digit code and launch it on the day. [Watch Lesson 26](https://www.youtube.com/watch?v=pCJclhCPBmI&list=PLZTf3mqbG8po). Guide: [Run an Event](../tutorials/run-an-event.md). <!-- file https://cdn.pixture.io/academy/lesson-26-v1.mp4 --> <!-- pages events -->
+- **Lesson 27: Live Photo Booth Slideshow on a TV, Event Album and Paid Extra Prints.** Share the event's photo album, play it live on a TV at the venue, and sell extra prints at the booth. [Watch Lesson 27](https://www.youtube.com/watch?v=UpDWKDXFcdk&list=PLZTf3mqbG8po). Guide: [Share an Event Album and Slideshow](../tutorials/event-album-and-slideshow.md). <!-- file https://cdn.pixture.io/academy/lesson-27-v1.mp4 --> <!-- pages event-page -->
+- **Lesson 28: Mingle Photo Booth: Turn a Tablet into a Roaming Photo Booth.** Pair an Android tablet to your event, connect a Canon camera, and carry the booth to your guests. [Watch Lesson 28](https://www.youtube.com/watch?v=2W9tvhyKaYs&list=PLZTf3mqbG8po). Guide: [Take the Booth to the Guests](../tutorials/mingle-mode.md). <!-- file https://cdn.pixture.io/academy/lesson-28-v1.mp4 -->
+
+## Photo sessions
+
+- **Lesson 29: Find and Resend Guest Photos (Photo Booth Gallery).** Find a guest's photos by booth and day, send the link again, download a whole day, and delete a photo when a guest asks. [Watch Lesson 29](https://www.youtube.com/watch?v=tzA3TaMs5D0&list=PLZTf3mqbG8po). Guide: [Find a Photo or a Payment](../tutorials/gallery-and-transactions.md). <!-- file https://cdn.pixture.io/academy/lesson-29-v1.mp4 --> <!-- pages gallery -->
+- **Lesson 30: 3 Ways Guests Get Their Photo Booth Photos: QR, Email, Code.** See the QR code, the Email button and the Get my photos page, and what happens when the internet is down. [Watch Lesson 30](https://www.youtube.com/watch?v=eygDOEZjzgA&list=PLZTf3mqbG8po). Guide: [Let Customers Email Their Photos](../tutorials/email-my-photos.md). <!-- file https://cdn.pixture.io/academy/lesson-30-v1.mp4 -->
+
+## Run the business
+
+- **Lesson 31: Sell Photo Booth Sessions Online and Skip the Payment Line.** Share your online shop link, so guests pay on their phone while they wait and start with a code. [Watch Lesson 31](https://www.youtube.com/watch?v=uJoiz_odCOs&list=PLZTf3mqbG8po). Guide: [Sell Sessions Online](../tutorials/sell-sessions-online.md). <!-- file https://cdn.pixture.io/academy/lesson-31-v1.mp4 -->
+- **Lesson 32: Is Your Photo Booth Really Making Money? Sales, Costs, Profit.** Check a payment in Transactions, add your costs in Finance, and see the real profit of every booth. [Watch Lesson 32](https://www.youtube.com/watch?v=sGVPQK5pwUI&list=PLZTf3mqbG8po). Guide: [Track Profit and Loss](../tutorials/profit-and-loss.md). <!-- file https://cdn.pixture.io/academy/lesson-32-v1.mp4 --> <!-- pages transactions, finance -->
+- **Lesson 33: Manage Photo Booth Staff Without Sharing Your Password.** Give booth staff their own sign-in, see who worked and when, and make roles for your office team. [Watch Lesson 33](https://www.youtube.com/watch?v=xO-7YGYFg40&list=PLZTf3mqbG8po). Guide: [Staff](../dashboard/staff.md). <!-- file https://cdn.pixture.io/academy/lesson-33-v1.mp4 --> <!-- pages staff -->
+- **Lesson 34: Run Your Photo Booth from Your Phone (Free App).** Get Pixture Manager for iPhone or Android, choose your alerts, and fix a problem from anywhere. [Watch Lesson 34](https://www.youtube.com/watch?v=vfMfisf3j_0&list=PLZTf3mqbG8po). Guide: [Pixture Manager for iPhone and Android](../iphone-app/overview.md). <!-- file https://cdn.pixture.io/academy/lesson-34-v1.mp4 -->
 
 New lessons are added to the course as they come out.
 
 <!-- Hidden notes on a lesson line, read by the dashboard (no API deploy; it refreshes within 30 minutes):
 "file URL" = the same video on our CDN, played in the dashboard (thumbnail = same name .jpg). Re-recorded lesson: upload it as -v2 and change the note, never overwrite a file.
-"pages a, b" = dashboard pages that show "Watch Lesson N" for this lesson: setup (the setup video), booths, templates, brand, share-page, ui-editor, filters, gif-templates, color-grades, payment-gateway, products, vouchers, plans (Plans & billing), booth-settings (one booth), health, promos, consent-photos, frame-lab, campaigns, performance, events. Give each page to one lesson only.
+"pages a, b" = dashboard pages that show "Watch Lesson N" for this lesson: setup (the setup video), booths, templates, brand, share-page, ui-editor, filters, gif-templates, color-grades, payment-gateway, products, vouchers, plans (Plans & billing), booth-settings (one booth), health, promos, consent-photos, frame-lab, campaigns, performance, events, event-page (one event), gallery, transactions, finance, staff. Give each page to one lesson only.
 The playlist link comes from the list= in the lessons' YouTube links. -->
