@@ -7,6 +7,18 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.92 (28 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Turned photos look the same on every screen**: with a template whose photo slots are turned, the screens before the print showed the photos upright, and cut differently from the print. Capture, Review, Adjust and Assign photos now show the print as it comes out. Prints themselves don't change. See [Adjust Your Photos](/docs/desktop-app/session-flow/review-and-adjust#adjust-your-photos).
+- **Review shows what will print**: when a slot is tall and your camera shoots wide, **Keep this photo?** now shows the photo in the slot's shape, not the whole wide photo.
+- **Moving a turned photo**: on Adjust, a photo in a turned slot now follows the guest's finger.
+
+Events:
+
+- **The same on events**: Photo Booth, Studio and Photographer show turned photos the way they print, in Light and Dark.
+
 ## 1.2.91 (28 December 2026, Mac and Windows)
 
 Every booth:
