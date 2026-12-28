@@ -7,6 +7,14 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.91 (28 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Bahasa Indonesia everywhere**: the operator menu, the Exit popup and the Admin Panel still showed some English words on a booth set to Bahasa Indonesia. They are now translated.
+- **Clearer words for your guests**: we read every guest text again in 14 languages and corrected more than 300, mostly around vouchers, promos, copies and prints.
+- **Voucher messages in your booth's language**: messages such as "This voucher has expired." used to appear in English in every language.
+
 ## 1.2.90 (28 December 2026, Mac and Windows)
 
 Every booth:
