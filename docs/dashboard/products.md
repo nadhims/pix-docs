@@ -1,13 +1,15 @@
 ---
 sidebar_position: 4.5
 title: Products
-description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, paid digital files, merchandise with pickup codes, and stock for paper and products.
+description: The Products page, with a card for everything you sell and its price at every booth, one booth's prices with the kiosk preview, paid digital files, merchandise with pickup codes, and stock for paper and products with filters by booth, region and status.
 tags: [dashboard, pricing, payments, paper, digital files, merchandise, pickup]
 ---
 
 # Products
 
 **Products** in the sidebar, under Booths, is where you set what guests pay at each booth, sell digital files and merchandise, and keep an eye on stock. It has three tabs: **Prices**, **Stock** and **Pickups**.
+
+The **Staff page** button at the top right opens the page [your staff](./staff.md) sign in on, in a new tab. If you haven't added any staff yet, it opens **Staff > Team**, where you add them.
 
 ## Prices
 
@@ -144,9 +146,9 @@ If the booth also sells [Extra prints](./booth-pricing.md#extras), they are the 
 
 ## Stock
 
-![Stock tab, Paper list: search, region and order on top, then each booth's printer count, spare rolls and sessions left](/img/docs/products-stock-paper.webp)
+![Stock tab, Paper list: search, booth, region, status and order on top, then each booth's printer count, spare rolls and sessions left](/img/docs/products-stock-paper-filters.webp)
 
-Search by booth or product, or pick a region. The order menu puts what runs out first on top, or sorts by name, spare rolls or best sellers. Each list shows ten rows a page.
+Search by booth or product, or pick a **booth** or a **region**. The booth menu shows when you have two or more booths, the region menu when your booths have regions. The order menu puts what runs out first on top, or sorts by name, spare rolls or best sellers. Each list shows ten rows a page.
 
 | List | What it shows |
 |---|---|
@@ -155,11 +157,20 @@ Search by booth or product, or pick a region. The order menu puts what runs out 
 | **Merchandise** | Per booth: how many are left, the alert number, how many sold this week and how many paid items wait for pickup |
 | **History** | Paper and merchandise together: rolls, sales, restocks and counts, with who did it |
 
+Each list has its own filter next to the order menu:
+
+| List | What you can filter by |
+|---|---|
+| **Needs restock** | Paper or merchandise |
+| **Paper** | **Low** (the roll is low, or 1 spare roll or none), **Enough paper**, **Not reported** (the booth hasn't sent a paper count) or **Offline** |
+| **Merchandise** | **Low**, **Sold out**, **In stock** or **Waiting for pickup** |
+| **History** | The kind of change (paper, sold, restocked, counted or order cancelled), and the last 7, 30 or 90 days |
+
 **Spare rolls** is a count you keep: type how many rolls you have for that booth and press **Save**. One roll comes off by itself when the booth reports a new roll, whether you press **New roll loaded** here, on the booth, or on the Health page. Leave the box empty to stop counting.
 
 ### Merchandise Stock
 
-![Merchandise list on the Stock tab: left, alert at, sold this week, and the Count and Restock buttons](/img/docs/products-stock-merchandise-list.webp)
+![Merchandise list on the Stock tab: left, alert at, sold this week, and the Count and Restock buttons](/img/docs/products-stock-merchandise-filters.webp)
 
 - **+ Restock** adds new items to the count.
 - **Count** sets the number after you count the shelf by hand. Type everything on the shelf, including items that wait for pickup.
