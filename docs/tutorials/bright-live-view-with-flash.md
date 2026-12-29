@@ -94,14 +94,23 @@ Canon: "The image is displayed at standard brightness, so it is easy to see." If
 </TabItem>
 <TabItem value="nikon" label="Nikon Z">
 
-In the **Custom Settings menu**, set **Apply settings to live view** to **Off**. Its number differs by model (d6 on the Z30, d7 on the Zfc).
+Press **MENU** and open **Custom Settings**, then **d Shooting/display**. The name of the setting depends on the camera, and its number (d6 to d10) too:
+
+| Nikon camera | Setting | Set it to |
+|---|---|---|
+| Z5, Z6, Z7, Z6II, Z7II, Z50, Z30, Zfc | **Apply settings to live view** | **Off** |
+| Z5II, Z6III, Z8, Z9, Zf, Z50II, ZR | **View mode (photo Lv)** | **Adjust for ease of viewing** |
+
+Both work in photo mode only, not in video mode.
 
 <!-- SHOT-NEEDED: hardware: Nikon Z Custom Settings menu with Apply settings to live view set to Off -->
 
 </TabItem>
 <TabItem value="fujifilm" label="Fujifilm">
 
-In **SET UP > SCREEN SET-UP**, set **PREVIEW EXP./WB IN MANUAL MODE** to **OFF**. Fujifilm's manual recommends **OFF** "when using a flash".
+In **SET UP > SCREEN SET-UP**, set **PREVIEW EXP./WB IN MANUAL MODE** to **OFF**. Fujifilm's manual recommends **OFF** "when using a flash". It works when the camera is in manual exposure (shutter speed and aperture both set by hand).
+
+The X-T3, X-T4, X-Pro3, X-S10 and the older GFX bodies lock their buttons while the booth is connected: unplug the USB cable, change the setting, then plug it back in.
 
 <!-- SHOT-NEEDED: hardware: Fujifilm SCREEN SET-UP menu with PREVIEW EXP./WB IN MANUAL MODE set to OFF -->
 
