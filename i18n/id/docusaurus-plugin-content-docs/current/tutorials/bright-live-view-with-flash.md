@@ -94,14 +94,23 @@ Canon: "The image is displayed at standard brightness, so it is easy to see." (g
 </TabItem>
 <TabItem value="nikon" label="Nikon Z">
 
-Di **Custom Settings menu**, ubah **Apply settings to live view** ke **Off**. Nomornya beda-beda tiap model (d6 di Z30, d7 di Zfc).
+Tekan **MENU**, buka **Custom Settings**, terus **d Shooting/display**. Nama setelannya tergantung kameranya, nomornya (d6 sampai d10) juga:
+
+| Kamera Nikon | Setelan | Ubah ke |
+|---|---|---|
+| Z5, Z6, Z7, Z6II, Z7II, Z50, Z30, Zfc | **Apply settings to live view** | **Off** |
+| Z5II, Z6III, Z8, Z9, Zf, Z50II, ZR | **View mode (photo Lv)** | **Adjust for ease of viewing** |
+
+Dua-duanya cuma jalan di mode foto, bukan mode video.
 
 <!-- SHOT-NEEDED: hardware: Nikon Z Custom Settings menu with Apply settings to live view set to Off -->
 
 </TabItem>
 <TabItem value="fujifilm" label="Fujifilm">
 
-Di **SET UP > SCREEN SET-UP**, ubah **PREVIEW EXP./WB IN MANUAL MODE** ke **OFF**. Manual Fujifilm menyarankan **OFF** "when using a flash" (saat pakai flash).
+Di **SET UP > SCREEN SET-UP**, ubah **PREVIEW EXP./WB IN MANUAL MODE** ke **OFF**. Manual Fujifilm menyarankan **OFF** "when using a flash" (saat pakai flash). Setelan ini jalan kalau kamera di exposure manual (shutter speed dan aperture sama-sama diatur sendiri).
+
+X-T3, X-T4, X-Pro3, X-S10, dan body GFX lama mengunci tombolnya selama tersambung ke booth: cabut kabel USB, ubah setelannya, terus colokin lagi.
 
 <!-- SHOT-NEEDED: hardware: Fujifilm SCREEN SET-UP menu with PREVIEW EXP./WB IN MANUAL MODE set to OFF -->
 
