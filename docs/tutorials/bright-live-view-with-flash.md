@@ -69,8 +69,17 @@ Pick one of the two fixes.
 <Tabs groupId="camera-brand">
 <TabItem value="canon" label="Canon">
 
-- **DSLRs** (for example EOS 90D): in the shooting menu, set **Expo. simulation** to **Disable**. Canon: "The image is displayed at standard brightness, so it is easy to see."
-- **Newer EOS R mirrorless** (for example EOS R7, R10): in the shooting menu, set **Display simulation** to **Disable**.
+Turn the mode dial to **M**, press **MENU** and open the **Shooting** menu (camera icon). The name of the setting depends on the camera:
+
+| Canon camera | Setting | Set it to |
+|---|---|---|
+| EOS M50, M50 Mark II (Kiss M, Kiss M2), M200, M6 Mark II | **Expo. simulation** | **Disable** |
+| EOS R, RP, R5, R6, R100 | **Expo. simulation** | **Disable** |
+| EOS R5 Mark II, R6 Mark II, R7, R8, R10, R50 | **Display simulation** | **Disable** |
+| EOS 5D Mark III and IV, 6D, 6D Mark II, 7D, 7D Mark II, 60D, 70D, 80D, 90D | **Expo. simulation** | **Disable** |
+| EOS 77D and the entry DSLRs: 600D, 700D, 750D, 800D, 200D, 250D, 1300D, 1500D, 3000D and similar (Rebel, Kiss X) | No such setting | Use a modelling light |
+
+Canon: "The image is displayed at standard brightness, so it is easy to see." If the setting is missing from the menu, check that the mode dial is on **M**: it is hidden in the automatic modes.
 
 <!-- SHOT-NEEDED: hardware: Canon menu with Expo. simulation set to Disable -->
 
@@ -135,7 +144,7 @@ Each photo now takes about 0.6 seconds longer and the preview blinks once. Leave
 
 | Problem | Why | Fix |
 |---|---|---|
-| The live view is black or very dark | The camera previews the flash exposure (low ISO, fast shutter) | Add a modelling light, or turn off exposure preview (Step 3) |
+| The live view is black or very dark | The camera previews the flash exposure (low ISO, fast shutter) | Add a modelling light, or turn off exposure preview (Step 3). On an EOS M50 and most Canon cameras: **Expo. simulation** > **Disable** |
 | The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **External flash** (Step 4) |
 | A dark band across the photo | The shutter is faster than the flash sync speed | Set **Shutter Speed** to 1/125 or 1/160 |
 | Every other photo is dark | The flash is still recharging | Longer countdown between shots, or lower flash power |
