@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.93 (30 December 2026, Mac and Windows)
+
+Every booth:
+
+- **Help for a dark live view**: with a flash, the live view can look dark even when the photos come out fine. On the booth's **Camera** page, tap **Live view too dark?** to see which setting to change in your camera's menu. It covers Canon, Sony, Nikon and Fujifilm, and tells you when a camera has no such setting. Scan the QR code for the full guide. See [Get a Bright Live View with Flash](/docs/tutorials/bright-live-view-with-flash).
+- **2 inch cut on Perforated and Triple strip paper**: the booth can now cut these papers every 2 inches too, for small prints. A 4x6 Perforated sheet becomes four 2x3 prints. The switch for it comes to **Create Template Project** on the dashboard soon. Update your booths first, because older versions print these templates without the cut.
+
 ## 1.2.92 (28 December 2026, Mac and Windows)
 
 Every booth:
