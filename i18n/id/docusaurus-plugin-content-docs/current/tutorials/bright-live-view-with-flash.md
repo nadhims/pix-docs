@@ -69,8 +69,17 @@ Pilih salah satu dari dua cara ini.
 <Tabs groupId="camera-brand">
 <TabItem value="canon" label="Canon">
 
-- **DSLR** (misalnya EOS 90D): di shooting menu, ubah **Expo. simulation** ke **Disable**. Canon: "The image is displayed at standard brightness, so it is easy to see." (gambar tampil dengan kecerahan standar, jadi gampang dilihat).
-- **Mirrorless EOS R yang lebih baru** (misalnya EOS R7, R10): di shooting menu, ubah **Display simulation** ke **Disable**.
+Putar mode dial ke **M**, tekan **MENU**, terus buka menu **Shooting** (ikon kamera). Nama setelannya tergantung kameranya:
+
+| Kamera Canon | Setelan | Ubah ke |
+|---|---|---|
+| EOS M50, M50 Mark II (Kiss M, Kiss M2), M200, M6 Mark II | **Expo. simulation** | **Disable** |
+| EOS R, RP, R5, R6, R100 | **Expo. simulation** | **Disable** |
+| EOS R5 Mark II, R6 Mark II, R7, R8, R10, R50 | **Display simulation** | **Disable** |
+| EOS 5D Mark III dan IV, 6D, 6D Mark II, 7D, 7D Mark II, 60D, 70D, 80D, 90D | **Expo. simulation** | **Disable** |
+| EOS 77D dan DSLR pemula: 600D, 700D, 750D, 800D, 200D, 250D, 1300D, 1500D, 3000D, dan sejenisnya (Rebel, Kiss X) | Gak ada setelannya | Pakai modelling light |
+
+Canon: "The image is displayed at standard brightness, so it is easy to see." (gambar tampil dengan kecerahan standar, jadi gampang dilihat). Kalau setelannya gak kelihatan di menu, cek mode dial sudah di **M**: setelan ini disembunyikan di mode otomatis.
 
 <!-- SHOT-NEEDED: hardware: Canon menu with Expo. simulation set to Disable -->
 
@@ -135,7 +144,7 @@ Sekarang setiap foto butuh sekitar 0,6 detik lebih lama dan preview berkedip sek
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Live view hitam atau gelap banget | Kamera nampilin preview exposure untuk flash (ISO rendah, shutter cepat) | Tambah modelling light, atau matiin preview exposure (Langkah 3) |
+| Live view hitam atau gelap banget | Kamera nampilin preview exposure untuk flash (ISO rendah, shutter cepat) | Tambah modelling light, atau matiin preview exposure (Langkah 3). Di EOS M50 dan kebanyakan kamera Canon: **Expo. simulation** > **Disable** |
 | Flash nyala kalau motret manual tapi gak dari booth | DSLR Canon gak nyalain flash atau trigger non-Canon selama live view | Nyalain **External flash** (Langkah 4) |
 | Ada pita gelap melintang di foto | Shutter lebih cepat dari flash sync speed | Ubah **Shutter Speed** ke 1/125 atau 1/160 |
 | Foto gelap selang-seling | Flash masih ngisi ulang | Countdown antar-jepretan lebih lama, atau power flash diturunkan |
