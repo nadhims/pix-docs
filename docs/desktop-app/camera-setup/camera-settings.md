@@ -54,6 +54,7 @@ Sliders on this page (and on the Printer and Capture pages) accept a typed value
 - **Turn** (0°, 90°, 180° or 270°) turns the picture when the camera is mounted sideways or upside down. Leave it at 0° when you turn the camera by hand between portrait and landscape shots: each photo comes out upright (Pixture Photobooth 1.2.73 or newer). The test photo shows the turn and zoom you set.
 - **Mirror** flips the picture like a mirror, and the saved photo with it. It is part of the booth's screen design, so it is the same on every booth with that design. It saves right away.
 - **External flash** (Canon only, app 1.2.37 or newer) pauses the live view for each photo so a hot-shoe flash or a wireless trigger fires. The page says: "Live view pauses for each photo". Turn it on when the flash fires by hand but not from the booth, as on a Canon EOS 600D and other Canon DSLRs. Each photo takes about 0.6 seconds longer and the preview blinks once. See [Lighting & Flash](./lighting-and-flash.md).
+- **Live view too dark?** (Canon, Sony, Nikon and Fujifilm, app 1.2.93 or newer) shows which setting to change in your camera's own menu when the live view looks dark with a flash, and tells you when your camera has no such setting. A QR code opens [Get a Bright Live View with Flash](../../tutorials/bright-live-view-with-flash.md).
 
 ## Color grade
 
