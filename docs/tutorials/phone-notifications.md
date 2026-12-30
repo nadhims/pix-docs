@@ -53,11 +53,13 @@ On the website, as the owner or with **Manage members**:
 
 1. Click **Settings** in the sidebar, then **Members**, then **Manage Roles**.
 2. Click **Edit** on a role, for example Operations.
-3. Under **Booth Access**, untick **All booths** to limit the role. Tick whole **Regions** (each shows its booth count), and use **Choose** under **Single booths** for booths outside a region. A region stays up to date: a booth you add to the region later is covered without editing the role.
-4. Under **Notifications**, switch off the groups this role should not get. A dimmed switch reads "Needs a permission above": tick a permission that group needs and it comes alive.
+3. On the **Booths** tab, switch off **All booths** to limit the role. Tick whole **Regions** (each shows its booth count), and use **Choose** under **Single booths** for booths outside a region. A region stays up to date: a booth you add to the region later is covered without editing the role.
+4. On the **Notifications** tab, switch off the groups this role should not get. A dimmed switch reads "Needs a permission above": give the role that access on the **Permissions** tab and it comes alive.
 5. Click **Save Changes**.
 
-![Edit Role with Booth Access set to the East and West regions, and the Notifications switches below](/img/docs/steps/tutorials-phone-notifications--role.webp)
+![Edit Role on the Booths tab, set to the East and West regions](/img/docs/steps/tutorials-phone-notifications--role.webp)
+
+![Edit Role on the Notifications tab, with a switch for each alert group](/img/docs/steps/tutorials-phone-notifications--role-alerts.webp)
 
 The regions you give a role are its access everywhere, not only for alerts: Dashboard, Booths, Transactions, Gallery and Health show the same booths. The role editor in the Android app has the same **Notifications** section and region picker.
 

@@ -55,11 +55,13 @@ Di website, sebagai owner atau dengan **Manage members**:
 
 1. Klik **Settings** di sidebar, terus **Members**, terus **Manage Roles**.
 2. Klik **Edit** di satu role, misalnya Operations.
-3. Di **Booth Access**, hapus centang **All booths** untuk membatasi role-nya. Centang **Regions** (wilayah) yang utuh, masing-masing ada jumlah booth-nya, dan pakai **Choose** di **Single booths** untuk booth di luar wilayah. Wilayah selalu ikut perubahan: booth yang nanti kamu tambahkan ke wilayah itu langsung tercakup tanpa edit role.
-4. Di **Notifications**, matiin grup yang gak perlu didapat role ini. Switch yang redup bertuliskan "Needs a permission above": centang permission yang dibutuhkan grup itu, switch-nya langsung aktif.
+3. Di tab **Booths**, matiin **All booths** untuk membatasi role-nya. Centang **Regions** (wilayah) yang utuh, masing-masing ada jumlah booth-nya, dan pakai **Choose** di **Single booths** untuk booth di luar wilayah. Wilayah selalu ikut perubahan: booth yang nanti kamu tambahkan ke wilayah itu langsung tercakup tanpa edit role.
+4. Di tab **Notifications**, matiin grup yang gak perlu didapat role ini. Switch yang redup bertuliskan "Needs a permission above": kasih akses itu ke role-nya di tab **Permissions**, switch-nya langsung aktif.
 5. Klik **Save Changes**.
 
-![Edit Role dengan Booth Access ke wilayah East dan West, dan switch Notifications di bawahnya](/img/docs/steps/tutorials-phone-notifications--role.webp)
+![Edit Role di tab Booths, dengan wilayah East dan West](/img/docs/steps/tutorials-phone-notifications--role.webp)
+
+![Edit Role di tab Notifications, dengan satu switch per grup notifikasi](/img/docs/steps/tutorials-phone-notifications--role-alerts.webp)
 
 Wilayah yang kamu kasih ke role berlaku di mana-mana, bukan cuma untuk notifikasi: Dashboard, Booths, Transactions, Gallery dan Health nampilin booth yang sama. Editor role di aplikasi Android punya bagian **Notifications** dan pemilih wilayah yang sama.
 

@@ -38,7 +38,7 @@ Every account starts with five roles. Read them before you make your own; one of
 
 All five cover **All booths**. To limit someone to some booths, make a copy or your own role (Step 3).
 
-A role is built from permissions in groups that follow the sidebar: **Dashboard**, **Booths**, **Transactions**, **Vouchers**, **Marketing Studio**, **Gallery**, **Health**, **Billing**, **Pix Design**, **Users**, **Settings**, **Reports**, **Finance** and **Events**. Most groups have a **View** permission (opens the page) and a **Manage** permission (changes things on it). The Roles page lists them all under **Permission Reference**.
+A role sets the access for each part of the dashboard: **Dashboard**, **Booths**, **Transactions**, **Vouchers**, **Marketing Studio**, **Gallery**, **Health**, **Billing**, **Pix Design**, **Staff**, **Members**, **Settings**, **Reports**, **Finance** and **Events**. Each part is **No access**, **View** (opens the page) or **Manage** (changes things on it). The Roles page lists them all under **Permission Reference**.
 
 ## Step 1: Open Members
 
@@ -63,12 +63,12 @@ The preset roles on the page already work as they are. Make a copy when you want
 ## Step 3: Make a role for some booths only
 
 1. Click **Create Role** and type a **Role Name**, for example "Grand Mall manager". **Description (optional)** helps you remember what it is for.
-2. Under **Permissions**, tick what the person may see and do. For a venue partner: **View dashboard**, **Revenue and metric cards**, **View booths** and **View transactions**.
-3. Under **Booth Access**, untick **All booths**, then tick whole **Regions**, or click **Choose** under **Single booths**. A region also covers booths you add to it later.
-4. Under **Notifications**, switch off the alert groups this role should not get on their phones. See [Get the Right Alerts on Your Phone](./phone-notifications.md).
+2. On the **Permissions** tab, pick **No access**, **View** or **Manage** for each part. Some parts show extra choices under them, like the cards on the Dashboard or **Operate booths**. For a venue partner: **Dashboard**, **Booths** and **Transactions** on **View**, with only **Revenue and metric cards** picked.
+3. On the **Booths** tab, switch off **All booths**, then tick whole **Regions**, or click **Choose** under **Single booths**. A region also covers booths you add to it later.
+4. On the **Notifications** tab, switch off the alert groups this role should not get on their phones. See [Get the Right Alerts on Your Phone](./phone-notifications.md).
 5. Click **Create Role**.
 
-![Create Role with Role Name, the Permissions list, All booths under Booth Access and Create Role marked](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
+![Create Role with Role Name, the access choices, the Booths and Notifications tabs and Create Role marked](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
 
 A role limited to some booths sees only those booths on the Dashboard, Booths, Transactions, Gallery and Health, and can only pair those booths. Finance stays organization-wide for roles that can open it, because it is the books of the whole business.
 

@@ -136,9 +136,7 @@ def team():
     dashboard(p, "roles", "settings-roles.webp",
               [[2116, 164, 256, 52], [2432, 152, 400, 80, "below"], [2484, 668, 88, 48]],
               crop=[500, 120, 2380, 1150])
-    dashboard(p, "create-role", "settings-create-role-modal.webp",
-              [[700, 818, 724, 68, "above"], [700, 984, 716, 676, "above"], [1480, 1012, 200, 48, "right"], [1780, 1734, 400, 58, "right"]],
-              crop=[560, 600, 1760, 1260])
+    # create-role: marked on the live popup itself (2026-12-30), settings-create-role-modal.webp is the same shot without marks
     dashboard(p, "invite", "settings-invite-modal.webp",
               [[2432, 352, 400, 88, "below"], [1000, 780, 880, 68], [1000, 936, 880, 72], [1480, 1112, 400, 56, "right"]],
               crop=[880, 300, 2000, 940])

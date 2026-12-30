@@ -38,7 +38,7 @@ Setiap akun mulai dengan lima role. Baca dulu sebelum bikin sendiri, sering sala
 
 Kelimanya mencakup **All booths**. Untuk membatasi seseorang ke booth tertentu, bikin salinan atau role kamu sendiri (Langkah 3).
 
-Role tersusun dari permission yang dikelompokkan mengikuti sidebar: **Dashboard**, **Booths**, **Transactions**, **Vouchers**, **Marketing Studio**, **Gallery**, **Health**, **Billing**, **Pix Design**, **Users**, **Settings**, **Reports**, **Finance** dan **Events**. Kebanyakan grup punya permission **View** (membuka halamannya) dan **Manage** (mengubah isinya). Halaman Roles nampilin semuanya di **Permission Reference**.
+Role mengatur akses untuk tiap bagian dashboard: **Dashboard**, **Booths**, **Transactions**, **Vouchers**, **Marketing Studio**, **Gallery**, **Health**, **Billing**, **Pix Design**, **Staff**, **Members**, **Settings**, **Reports**, **Finance** dan **Events**. Tiap bagian bisa **No access**, **View** (membuka halamannya) atau **Manage** (mengubah isinya). Halaman Roles nampilin semuanya di **Permission Reference**.
 
 ## Langkah 1: Buka Members {#step-1-open-members}
 
@@ -63,12 +63,12 @@ Role preset di halaman itu sudah bisa langsung dipakai. Bikin salinan kalau kamu
 ## Langkah 3: Bikin role untuk booth tertentu saja {#step-3-make-a-role-for-some-booths-only}
 
 1. Klik **Create Role** dan ketik **Role Name**, misalnya "Manajer Grand Mall". **Description (optional)** membantu kamu ingat role ini buat apa.
-2. Di **Permissions**, centang apa yang boleh dilihat dan dikerjakan orang itu. Untuk partner venue: **View dashboard**, **Revenue and metric cards**, **View booths** dan **View transactions**.
-3. Di **Booth Access**, hapus centang **All booths**, terus centang **Regions** (wilayah) yang utuh, atau klik **Choose** di **Single booths**. Wilayah juga mencakup booth yang nanti kamu tambahkan ke situ.
-4. Di **Notifications**, matiin grup notifikasi yang gak perlu didapat role ini di HP mereka. Lihat [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
+2. Di tab **Permissions**, pilih **No access**, **View** atau **Manage** untuk tiap bagian. Beberapa bagian punya pilihan tambahan di bawahnya, misalnya kartu di Dashboard atau **Operate booths**. Untuk partner venue: **Dashboard**, **Booths** dan **Transactions** di **View**, dan pilih **Revenue and metric cards** saja.
+3. Di tab **Booths**, matiin **All booths**, terus centang **Regions** (wilayah) yang utuh, atau klik **Choose** di **Single booths**. Wilayah juga mencakup booth yang nanti kamu tambahkan ke situ.
+4. Di tab **Notifications**, matiin grup notifikasi yang gak perlu didapat role ini di HP mereka. Lihat [Atur Notifikasi yang Pas di HP](./phone-notifications.md).
 5. Klik **Create Role**.
 
-![Create Role dengan Role Name, daftar Permissions, All booths di Booth Access dan Create Role ditandai](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
+![Create Role dengan Role Name, pilihan akses, tab Booths dan Notifications, dan Create Role ditandai](/img/docs/steps/tutorials-team-and-roles--create-role.webp)
 
 Role yang dibatasi ke booth tertentu cuma lihat booth itu di Dashboard, Booths, Transactions, Gallery dan Health, dan cuma bisa pairing booth itu. Finance tetap untuk seluruh organisasi bagi role yang bisa membukanya, soalnya itu pembukuan seluruh bisnis.
 
