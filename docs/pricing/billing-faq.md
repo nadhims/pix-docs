@@ -13,7 +13,7 @@ Both. Pix Pro Monthly and Yearly run a Kiosk booth or an event on the same compu
 
 ## I have Pix Pro. Why does my event ask me to buy one?
 
-Your Pix Pro is on a computer that is paired to a booth or another event, so there is none free for a new computer. You do not need to buy anything to use that same computer. **Unlink** it on the **Devices** page, then open the event, click **+ Pair a computer** and enter the code on it. Buy an Event Pass or add a computer only if you want both running at the same time.
+Your Pix Pro is on a computer that is paired to a booth or another event, so there is none free for a new computer. You do not need to buy anything to use that same computer: open the event in the dashboard, click **+ Pair a computer** and enter the code on it. If you only see the buy screen, as in the Pixture Manager phone app, **Unlink** the computer on the **Devices** page first, then pair it. Buy an Event Pass or add a computer only if you want both running at the same time.
 
 ## How do I add a computer?
 
