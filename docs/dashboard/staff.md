@@ -120,4 +120,4 @@ Five wrong passwords lock the sign in for 15 minutes.
 
 ## Who Can Open This Page
 
-Members who may see your team can open **Staff**. Members who may manage your team can change it. A member who is limited to some booths only sees the staff of those booths.
+A member opens this page when their role has **Staff** on **View**, and can change it on **Manage**. Set it in **Settings > Members > Manage Roles**. It is separate from **Members**, which is about who can sign in to the dashboard. A member who is limited to some booths only sees the staff of those booths.
