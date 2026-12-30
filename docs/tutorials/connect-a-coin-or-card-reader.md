@@ -240,11 +240,15 @@ Every request must carry the token. The page lists the endpoints:
 
 | Endpoint | Use it to |
 |---|---|
-| `GET /api/v1/status` | Read the current screen, the payment state, and the amount due with its currency, so the bridge takes the price from the booth instead of holding its own copy |
-| `GET /api/v1/start` | Start a session, with the same guards as a customer tap. Refused (409) when the booth is not on the Start screen |
+| `GET /api/v1/status` | Read the current screen, the payment state, and the amount due with its currency, so the bridge takes the price from the booth instead of holding its own copy. `canStart` is `true` when a session can start now |
+| `GET /api/v1/start` | Start a session, with the same guards as a customer tap. Refused (409) when the booth is not on the Start screen, or with `not_ready` when the camera is not ready, the computer is blocked or only checked-in guests can start |
 | `GET /api/v1/payment-complete` | Mark the amount on the Payment screen as paid. Accepted only while the booth is waiting for a hardware payment; otherwise 409 |
 
-A typical bridge polls `/api/v1/status`, waits until the booth is on the Payment screen, charges the amount it reads there, and calls `/api/v1/payment-complete` once the reader confirms. A start-gate bridge charges a fixed price first and calls `/api/v1/start`. Check the status before taking money: a blocked computer refuses to start sessions.
+A typical bridge polls `/api/v1/status`, waits until the booth is on the Payment screen, charges the amount it reads there, and calls `/api/v1/payment-complete` once the reader confirms. A start-gate bridge charges a fixed price first and calls `/api/v1/start`. Take money only while `canStart` is `true`, and give it back if `/api/v1/start` answers anything other than 202.
+
+CASH-Interface2 gets the same protection without any setup: the window title is **Pix - START** only while a session can start, so the reader and the coin box stay closed when the camera is away.
+
+If a customer puts in part of the price and leaves, the booth writes the amount to its log as money to give back.
 
 ### Setup D: Cash at the Counter, as Voucher Codes
 

@@ -126,7 +126,7 @@ Run the test again after any change to keys or mode, and once more when you swit
 Payments are confirmed without a webhook: the booth keeps asking the gateway until the payment is through. A webhook lets the provider push the confirmation as well, which shaves a few seconds off the wait. Stripe, Razorpay and HitPay have one.
 
 1. On the gateway card, find **Webhook URL (optional)** and click **Copy**.
-2. In the Stripe Dashboard, go to **Developers > Webhooks > Add destination**, paste the URL and pick the `checkout.session` events. (Razorpay: **Account & Settings > Webhooks**, tick `qr_code.credited` and `qr_code.closed`, type a secret of your own. HitPay: **Developers > Webhook Endpoints**, tick `payment_request.completed` and `charge.created`.)
+2. In the Stripe Dashboard, go to **Developers > Webhooks > Add destination**, paste the URL and pick the `checkout.session` events, plus `payment_intent.succeeded` if you use a Stripe Terminal card reader. (Razorpay: **Account & Settings > Webhooks**, tick `qr_code.credited` and `qr_code.closed`, type a secret of your own. HitPay: **Developers > Webhook Endpoints**, tick `payment_request.completed` and `charge.created`.)
 3. Copy the signing secret the provider shows (`whsec_...` on Stripe, your own secret on Razorpay, the **Salt** on HitPay).
 4. Back in Pixture, click **Edit** on the card, paste the secret into the webhook field and save.
 

@@ -240,11 +240,15 @@ Setiap request harus membawa token. Halamannya nampilin endpoint-nya:
 
 | Endpoint | Dipakai untuk |
 |---|---|
-| `GET /api/v1/status` | Membaca layar saat ini, status pembayaran, dan nominal yang harus dibayar beserta mata uangnya, jadi bridge ngambil harga dari booth, bukan nyimpan salinannya sendiri |
-| `GET /api/v1/start` | Memulai sesi, dengan pengaman yang sama seperti tap pelanggan. Ditolak (409) kalau booth gak di layar Start |
+| `GET /api/v1/status` | Membaca layar saat ini, status pembayaran, dan nominal yang harus dibayar beserta mata uangnya, jadi bridge ngambil harga dari booth, bukan nyimpan salinannya sendiri. `canStart` bernilai `true` kalau sesi bisa dimulai sekarang |
+| `GET /api/v1/start` | Memulai sesi, dengan pengaman yang sama seperti tap pelanggan. Ditolak (409) kalau booth gak di layar Start, atau dengan `not_ready` kalau kamera belum siap, komputernya diblokir, atau cuma tamu yang sudah check-in yang bisa mulai |
 | `GET /api/v1/payment-complete` | Menandai nominal di layar Payment sebagai dibayar. Cuma diterima selama booth nunggu pembayaran hardware; selain itu 409 |
 
-Bridge yang umum polling `/api/v1/status`, nunggu sampai booth ada di layar Payment, menagih nominal yang terbaca di sana, lalu memanggil `/api/v1/payment-complete` begitu reader konfirmasi. Bridge start-gate menagih harga tetap dulu lalu memanggil `/api/v1/start`. Cek status sebelum terima uang: komputer yang diblokir menolak memulai sesi.
+Bridge yang umum polling `/api/v1/status`, nunggu sampai booth ada di layar Payment, menagih nominal yang terbaca di sana, lalu memanggil `/api/v1/payment-complete` begitu reader konfirmasi. Bridge start-gate menagih harga tetap dulu lalu memanggil `/api/v1/start`. Terima uang cuma selama `canStart` bernilai `true`, dan kembalikan uangnya kalau `/api/v1/start` menjawab selain 202.
+
+CASH-Interface2 dapat perlindungan yang sama tanpa pengaturan apa pun: judul jendelanya **Pix - START** cuma selama sesi bisa dimulai, jadi reader dan mesin koin tetap tertutup waktu kamera gak tersambung.
+
+Kalau pelanggan memasukkan sebagian uang lalu pergi, booth mencatat jumlahnya di log sebagai uang yang harus dikembalikan.
 
 ### Setup D: Tunai di Kasir, sebagai Kode Voucher {#setup-d-cash-at-the-counter-as-voucher-codes}
 
