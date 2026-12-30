@@ -99,7 +99,7 @@ Status berubah jadi **Live** dan halamanmu ada di `handle.pixture.io`. Handle-ny
 
 - Buka `handle.pixture.io` di HP, di luar Wi-Fi kamu. Poster pembuka (kalau nyala), profil, tombol-tombol dan pemilih booth muncul.
 - Tap **Buy a photo session**, pilih booth dan paket: harganya sama dengan harga booth itu di **Products**.
-- Halaman terbuka dalam bahasa Inggris atau Indonesia, mengikuti bahasa HP.
+- Halaman terbuka dalam bahasa HP-nya, dalam [15 bahasa](./country-currency-language.md).
 
 ## Tips {#tips}
 
