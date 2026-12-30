@@ -54,7 +54,7 @@ Setup mana yang cocok untuk bisnis kamu dibahas di [Setup Pembayaran per Model B
 Semua setup kecuali start-gate lewat layar Payment booth, dan apa yang ditawarkan layar itu diatur di UI Editor.
 
 1. Buka **Pix Design > UI Editor**, buka project booth dan klik **Payment** di daftar halaman.
-2. Di **Payment Methods**, nyalakan metode yang diterima booth: **QR Pay** (gateway), **Debit/Credit Card** (card reader: nampilin popup tap-to-pay sampai reader konfirmasi), **Coin Acceptor** (nampilin popup masukkan koin sampai cukup) dan **Voucher**. Metode terakhir yang nyala gak bisa dimatikan.
+2. Di **Payment Methods**, nyalakan metode yang diterima booth: **QR Pay** (gateway, dan reader Stripe Terminal), **Debit/Credit Card** (Nayax atau card reader lain dari Setup B atau C: nampilin popup tap-to-pay sampai reader konfirmasi), **Coin Acceptor** (nampilin popup masukkan koin sampai cukup) dan **Voucher**. Metode terakhir yang nyala gak bisa dimatikan.
 3. **Advanced mode** mengubah popup itu jadi layar penuh yang kamu desain sendiri, dengan halaman **Payment Success**. Biarkan mati untuk pakai popup bawaan.
 4. **Enabled in session flow** di Payment Page Settings adalah switch yang dimatikan setup start-gate. Klik **Save**.
 
@@ -73,8 +73,8 @@ Pelanggan tap atau masukkan kartu di reader di booth. Pembayarannya lewat akun S
 
    <!-- SHOT-NEEDED: hardware: a Stripe Terminal reader mounted beside a booth screen, cable-free, on the booth's Wi-Fi -->
 3. Di kartu gateway Stripe di **Settings > Payment Gateway**, buka **Card readers (Stripe Terminal)** dan pilih reader di dropdown booth. Tulisannya **No reader (QR payment)** sampai kamu pilih.
-4. Di UI Editor, nyalakan **Debit/Credit Card** di Payment Methods lalu **Save**.
-5. Mulai sesi di booth, tap metode kartu, dan tap kartu di reader. Booth lanjut ke template begitu Stripe konfirmasi.
+4. Di UI Editor, biarkan **QR Pay** nyala di Payment Methods lalu **Save**. Reader Stripe dibayar lewat switch ini: begitu reader dipilih, tombol di booth tulisannya **Kartu**, bukan QR Pay. Kamu gak perlu **Debit/Credit Card** untuk reader Stripe.
+5. Mulai sesi di booth, tap **Kartu**, dan tap kartu di reader. Booth lanjut ke template begitu Stripe konfirmasi.
 
 Paket jalan dengan setup ini: reader menarik nominal apa pun yang dipilih pelanggan di layar.
 

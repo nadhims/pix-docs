@@ -54,7 +54,7 @@ Which one fits your business is covered in [Payment Setups by Use Case](./paymen
 Every setup except the start-gate goes through the booth's Payment screen, and what that screen offers is set in the UI Editor.
 
 1. Open **Pix Design > UI Editor**, open the booth's project and click **Payment** in the page list.
-2. Under **Payment Methods**, turn on the methods the booth takes: **QR Pay** (the gateway), **Debit/Credit Card** (a card reader: it shows a tap-to-pay popup until the reader confirms), **Coin Acceptor** (it shows an insert-coins popup until enough is in) and **Voucher**. The last method on cannot be turned off.
+2. Under **Payment Methods**, turn on the methods the booth takes: **QR Pay** (the gateway, and a Stripe Terminal reader), **Debit/Credit Card** (a Nayax or another card reader from Setup B or C: it shows a tap-to-pay popup until the reader confirms), **Coin Acceptor** (it shows an insert-coins popup until enough is in) and **Voucher**. The last method on cannot be turned off.
 3. **Advanced mode** turns those popups into full screens you design yourself, with a **Payment Success** page. Leave it off to keep the built-in popups.
 4. **Enabled in session flow** under Payment Page Settings is the switch the start-gate setup turns off. Click **Save**.
 
@@ -73,8 +73,8 @@ Customers tap or insert a card on a reader at the booth. The payment goes throug
 
    <!-- SHOT-NEEDED: hardware: a Stripe Terminal reader mounted beside a booth screen, cable-free, on the booth's Wi-Fi -->
 3. On the Stripe gateway card under **Settings > Payment Gateway**, open **Card readers (Stripe Terminal)** and pick the reader in the booth's dropdown. It reads **No reader (QR payment)** until you do.
-4. In the UI Editor, turn on **Debit/Credit Card** under Payment Methods and **Save**.
-5. Start a session on the booth, tap the card method, and tap a card on the reader. The booth continues to the templates once Stripe confirms.
+4. In the UI Editor, keep **QR Pay** on under Payment Methods and **Save**. The Stripe reader is paid through this switch: once a reader is picked, the button on the booth says **Card** instead of QR Pay. You do not need **Debit/Credit Card** for a Stripe reader.
+5. Start a session on the booth, tap **Card**, and tap a card on the reader. The booth continues to the templates once Stripe confirms.
 
 Packages work with this setup: the reader charges whatever amount the customer picked on screen.
 
