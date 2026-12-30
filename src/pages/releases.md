@@ -14,6 +14,11 @@ Every booth:
 - **Help for a dark live view**: with a flash, the live view can look dark even when the photos come out fine. On the booth's **Camera** page, tap **Live view too dark?** to see which setting to change in your camera's menu. It covers Canon, Sony, Nikon and Fujifilm, and tells you when a camera has no such setting. Still dark after that? The room needs a light that stays on. Scan the QR code for the full guide. See [Get a Bright Live View with Flash](/docs/tutorials/bright-live-view-with-flash).
 - **2 inch cut on Perforated and Triple strip paper**: the booth can now cut these papers every 2 inches too, for small prints. A 4x6 Perforated sheet becomes four 2x3 prints. The switch for it comes to **Create Template Project** on the dashboard soon. Update your booths first, because older versions print these templates without the cut.
 - **Photo emails in the guest's language**: the email with a guest's photos now comes in the language they used on the booth, in all 15 languages. Before, it came in Bahasa Indonesia or English only. See [Email My Photos](/docs/desktop-app/session-flow/email-my-photos).
+- **Card readers don't lose a payment**: when a card is approved just as the guest taps Cancel or the time runs out, the guest now gets their session. If the internet drops while the reader waits, the booth keeps waiting for the card and doesn't show a QR code to pay again. See [Take Card, Coin and Cash Payments](/docs/tutorials/connect-a-coin-or-card-reader).
+- **A Stripe card reader says Card**: on a booth with a Stripe reader, the payment button now says **Card**, not QR Pay. Keep the **QR Pay** switch on in the UI Editor, because the reader uses it.
+- **Coin and card boxes wait for the camera**: if the camera is disconnected, a CASH-Interface2 box stays closed and takes no money until the booth can start a session.
+- **Part-paid coins are remembered**: a guest who closes the Cash popup and opens it again keeps the coins they already put in.
+- **Extra prints print once**: closing the popup just as the payment goes through no longer prints the photos twice.
 
 ## 1.2.92 (28 December 2026, Mac and Windows)
 
