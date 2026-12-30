@@ -1,11 +1,19 @@
 ---
 sidebar_position: 3
 title: Billing FAQ
-description: Answers on adding and moving computers, what happens when Pix Pro ends, cancelling, invoices, the free trial, Event Passes and AI credits.
+description: Answers on whether Pix Pro covers events, adding and moving computers, what happens when Pix Pro ends, cancelling, invoices, the free trial, Event Passes and AI credits.
 tags: [pricing, billing, faq]
 ---
 
 # Billing FAQ
+
+## Does Pix Pro cover events, or only Kiosk booths?
+
+Both. Pix Pro Monthly and Yearly run a Kiosk booth or an event on the same computer, one at a time, with no Event Pass on top. Pixture Kiosk and Pixture Event are workspaces in the dashboard, not separate subscriptions. See [What each plan covers](./plans.md#what-each-plan-covers).
+
+## I have Pix Pro. Why does my event ask me to buy one?
+
+Your Pix Pro is on a computer that is paired to a booth or another event, so there is none free for a new computer. You do not need to buy anything to use that same computer. **Unlink** it on the **Devices** page, then open the event, click **+ Pair a computer** and enter the code on it. Buy an Event Pass or add a computer only if you want both running at the same time.
 
 ## How do I add a computer?
 

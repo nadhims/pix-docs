@@ -20,6 +20,8 @@ Pixture is priced per computer, not per account or per booth. Booths are free pr
 | **Pix Pro Monthly** | Monthly | $39.99 per computer per month (Rp 850.000 in Indonesia). Cancel anytime | A computer that runs most days |
 | **Pix Pro Yearly** | Yearly | $299.99 per computer per year, about $25 per month (Rp 6.500.000 in Indonesia). The checkout marks it **Best value** | The same computer, paying yearly |
 
+The three paid plans are the same Pix Pro for different lengths of time, and each covers Kiosk booths and events. Only two features depend on the plan: publishing a Website needs Monthly or Yearly, and hiding the Pixture footer needs Yearly. See [What each plan covers](../pricing/plans.md#what-each-plan-covers).
+
 Several Pix Pro computers in one purchase get a volume discount; the checkout shows the price per computer before you pay. Visitors from Indonesia see rupiah prices and prepaid plans instead of the card subscription, and sometimes a limited-time sale. Full detail in [Plans & Pricing](../pricing/plans.md) and [Feature Comparison](../pricing/feature-comparison.md).
 
 ## Pix Starter: One Computer, Watermarked
