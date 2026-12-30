@@ -267,7 +267,7 @@ To design it with your own artwork, make two pictures of 1920 x 1080 pixels: one
 6. On **Capture**, set **Starts with** to **Auto**. On **Review**, a **Duration** of 3 seconds keeps the line moving. Switch **Adjust** off if guests don't need it.
 7. Click **Save**, then **Add Frame Template**, pick one template, and assign the project to your booth.
 
-When a guest picks black and white, the camera picture, the photos on the screen and the print are all black and white. The single photos on the share page stay in colour, like in every mode. A guest who doesn't pick within the **Auto Timeout** (45 seconds unless you change it) gets colour.
+When a guest picks black and white, the camera picture, the photos on the screen and the print are all black and white. The single photos on the share page stay in colour, like in every mode. If a guest walks away without picking, the booth goes back to the start screen after the **Idle Timeout** you set on **Start**. A guest who has already paid keeps their place. To move guests on automatically, set a **Timer** on the **Filter** page with **Next Button** under **On timeout**: they then get colour.
 
 ### Decor
 
