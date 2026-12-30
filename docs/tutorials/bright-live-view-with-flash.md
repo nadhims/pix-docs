@@ -64,7 +64,7 @@ Pick one of the two fixes.
 
 **A modelling light.** Turn on the strobe's built-in modelling lamp, or add a small continuous light pointed at where customers stand. The preview brightens and the flash still does the real lighting. This works on every camera.
 
-**Or turn off the camera's exposure preview.** The camera then shows a bright live view whatever the settings are. Find the setting in the camera's own menu:
+**Or turn off the camera's exposure preview.** The camera then shows the room at its own normal brightness, whatever your ISO and shutter are. Find the setting in the camera's own menu:
 
 <Tabs groupId="camera-brand">
 <TabItem value="canon" label="Canon">
@@ -119,6 +119,10 @@ The X-T3, X-T4, X-Pro3, X-S10 and the older GFX bodies lock their buttons while 
 
 With exposure preview off, the live view no longer shows how bright the photo will be. Judge the exposure from a test photo, not from the screen.
 
+:::tip Still dark?
+The room needs a light that stays on. Turning off exposure preview adds no light, so a dim booth still looks dim, and grainy. The same goes for **Live Photo**: its clip is recorded from the live view just before the flash fires, so it can look dark next to a bright photo.
+:::
+
 ## Step 4: Canon DSLR only: turn on External flash
 
 Some Canon DSLRs do not fire a non-Canon flash or a wireless trigger while live view runs. Canon's EOS 600D manual says: "A non-Canon flash will not fire during Live View shooting." The booth can pause live view for each photo so the flash fires.
@@ -154,6 +158,7 @@ Each photo now takes about 0.6 seconds longer and the preview blinks once. Leave
 | Problem | Why | Fix |
 |---|---|---|
 | The live view is black or very dark | The camera previews the flash exposure (low ISO, fast shutter) | Add a modelling light, or turn off exposure preview (Step 3). On an EOS M50 and most Canon cameras: **Expo. simulation** > **Disable** |
+| Still dark after turning off exposure preview, or the Live Photo clip is dark but the photos are bright | The room is dim, and only the flash lights the photo | Add a light that stays on, pointed at where customers stand |
 | The flash fires by hand but not from the booth | Canon DSLRs do not fire a non-Canon flash or trigger during live view | Turn on **External flash** (Step 4) |
 | A dark band across the photo | The shutter is faster than the flash sync speed | Set **Shutter Speed** to 1/125 or 1/160 |
 | Every other photo is dark | The flash is still recharging | Longer countdown between shots, or lower flash power |
