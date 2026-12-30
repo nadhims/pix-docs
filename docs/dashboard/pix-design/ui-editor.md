@@ -46,7 +46,7 @@ On Pix Starter you can edit and save your screen design.
    | **Simple** | "No layout. Guests pick black and white or colour." | Start > Pay > B&W or colour > Shoot > Share |
    | **Newspaper** | "Guests see themselves in the newspaper, pay, then shoot." | Start > Pay > Newspaper > Shoot > Share |
 
-   The modal reads "Pick one or more. Photo, Studio and Decor can change later in the editor; Simple and Newspaper can't be combined." Photo is the classic booth: one photo per template slot. Studio lets the customer take free shots for a set time, then place the ones they like into the template; it needs Pixture Photobooth 1.1.98 or newer (see [Studio sessions](../../desktop-app/studio-sessions.md)). Decor lets the customer draw on the print. Simple is a colour choice and a shot. Newspaper puts the customer's photo into a newspaper page: it is portrait only, so ticking it sets the project to portrait. It uses the templates whose **Media Type** is **Newspaper** (see [Creating Templates](./creating-templates.md)) and needs Pixture Photobooth 1.2.19 or newer; an older booth runs it as a normal photobooth.
+   The modal reads "Pick one or more. Photo, Studio and Decor can change later in the editor; Simple and Newspaper can't be combined." Photo is the classic booth: one photo per template slot. Studio lets the customer take free shots for a set time, then place the ones they like into the template; it needs Pixture Photobooth 1.1.98 or newer (see [Studio sessions](../../desktop-app/studio-sessions.md)). Decor lets the customer draw on the print. Simple is a colour choice and a shot, on Pixture Photobooth 1.2.94 or newer (see [Simple mode with your own pictures](#simple-mode-with-your-own-pictures)). Newspaper puts the customer's photo into a newspaper page: it is portrait only, so ticking it sets the project to portrait. It uses the templates whose **Media Type** is **Newspaper** (see [Creating Templates](./creating-templates.md)) and needs Pixture Photobooth 1.2.19 or newer; an older booth runs it as a normal photobooth.
 
    With two or more modes ticked, the Start Screen gets a **Mode buttons** block: one button per mode, and the customer's tap picks the mode and starts the session. A choice of modes needs Pixture Photobooth 1.2.4 or newer.
 
@@ -252,6 +252,22 @@ The screen where a Studio customer places pool shots into the template: a **Temp
 ### Filter
 
 The **Filter Strip** block lists the booth's filters with the same grid options as Template Cards, plus a **card ratio** from 16:9 to 1:1 (square by default). The **Filter Preview** block shows the customer's photo with the chosen filter and has its own Camera Frame ratio. Which filters appear is set on the booth's Filters tab; see [Photo Filters and Overlays](./filters-and-overlays.md).
+
+### Simple mode with your own pictures
+
+A **Simple** project is the shortest booth there is: guests tap to start, pick black and white or colour, and get their photos. There is no template to choose and no filter page after the photos. The booth uses the one frame template you add, and starts each photo by itself. It needs Pixture Photobooth 1.2.94 or newer.
+
+To design it with your own artwork, make two pictures of 1920 x 1080 pixels: one for the start screen, and one with the question and two big pictures to pick from. Then put invisible click areas on top:
+
+1. **New Project**, tick **Simple** under **Modes**, then **Create Project**.
+2. On **Start**, select each block under **Layers** and press Delete. In the page's settings, switch **Show live view** off, or the camera hides your picture.
+3. Under **Page Background**, set **Type** to **Image** and click **Upload Image**.
+4. Click **Click Area** in the bar under the canvas. To cover the whole screen, set X and Y to 0, W to 1920 and H to 1080. Its action, under **Block settings**, is already **Start Button**. Keep one on the page: an empty Start page gets the booth's own start button back.
+5. On **Filter**, upload the second picture the same way. Delete the title and the two sample photos, but keep the two click areas. Drag one over each picture. Their actions are **Choose Black & White + continue** and **Choose Colour + continue**.
+6. On **Capture**, set **Starts with** to **Auto**. On **Review**, a **Duration** of 3 seconds keeps the line moving. Switch **Adjust** off if guests don't need it.
+7. Click **Save**, then **Add Frame Template**, pick one template, and assign the project to your booth.
+
+When a guest picks black and white, the camera picture, the photos on the screen and the print are all black and white. The single photos on the share page stay in colour, like in every mode. A guest who doesn't pick within the **Auto Timeout** (45 seconds unless you change it) gets colour.
 
 ### Decor
 
