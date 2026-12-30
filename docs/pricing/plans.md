@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Plans & Pricing
-description: Pix Starter (free, one computer, watermarked), Pix Pro at $39.99 per month or $299.99 per year per computer, and the Event Pass at $5 or Rp 85.000 for 24 hours of Pix Pro on one computer.
+description: What each plan covers. Event Pass, Pix Pro Monthly and Pix Pro Yearly are the same Pix Pro for Kiosk booths and events, and differ in how long they last. Pix Starter is free and watermarked. Pix Pro at $39.99 per month or $299.99 per year per computer, and the Event Pass at $5 or Rp 85.000 for 24 hours of Pix Pro on one computer.
 tags: [pricing, plans, starter, event-pass, pix-pro]
 ---
 
@@ -10,6 +10,39 @@ tags: [pricing, plans, starter, event-pass, pix-pro]
 Pixture is priced per computer, not per account. Booths are free profiles: create as many as you like in the Pixture dashboard. What you pay for is Pix Pro on each computer that runs the Pixture Photobooth app.
 
 Your account is **Pix Starter** while no computer has Pix Pro, and **Pix Pro** the moment one does, whether through a subscription, a running Event Pass or the free trial. An Event Pass you have not used yet also opens the Pix Pro features in the dashboard for 30 days after you buy it, so you can prepare. You buy and manage everything on the **Devices** page of the dashboard.
+
+## What each plan covers
+
+**There is one Pix Pro. The paid plans differ in how long it lasts.** An Event Pass, Pix Pro Monthly and Pix Pro Yearly all put the same Pix Pro on one computer, and all of them cover Kiosk booths **and** events.
+
+| | Free trial | Event Pass | Pix Pro Monthly | Pix Pro Yearly |
+|---|---|---|---|---|
+| **How long it lasts** | 3 days, once per account | 24 hours from when you use it | 1 month | 1 year |
+| **Price** | Free | $5 (Rp 85.000) | $39.99 (Rp 850.000) | $299.99 (Rp 6.500.000) |
+| **Computers** | 1 | 1 per pass | 1 per Pix Pro | 1 per Pix Pro |
+| **Kiosk booths** | Yes | Yes | Yes | Yes |
+| **Events** | Yes | Yes | Yes | Yes |
+| **No watermark, payments, unlimited templates, Frame Lab and the other Pix Pro features** | Yes | Yes | Yes | Yes |
+| **Publish a Website** | No | No | Yes | Yes |
+| **Hide the Powered by Pixture footer** | No | No | No | Yes |
+
+The last two rows are the only features that depend on which one you buy.
+
+**Pix Starter** is the free plan: one computer, no time limit, with the Pixture watermark and no payments. It runs Kiosk booths. You can set up an event on it, but a computer needs Pix Pro or an Event Pass to run one.
+
+### Kiosk and Event use the same Pix Pro
+
+Pixture Kiosk and Pixture Event are two workspaces in the dashboard, not two plans. There is no separate Kiosk subscription or Event subscription.
+
+- **You have Pix Pro Monthly or Yearly and want to run an event:** you do not need an Event Pass, a refund or another plan. Bring the same computer to the event.
+- **One computer does one job at a time.** While it runs an event, it is not running its Kiosk booth.
+- **Kiosk booth and event at the same time:** that is two computers, so the second one needs its own Pix Pro or an Event Pass.
+
+To move a Pix Pro computer from its booth to an event:
+
+1. On the [Devices](../dashboard/billing.md) page, open the computer's **Manage** menu and click **Unlink**. Pix Pro goes back to your account.
+2. Open the event and click **+ Pair a computer**.
+3. Enter the code in Pixture Photobooth on that computer. It takes the Pix Pro again.
 
 ## Pix Starter (free)
 
