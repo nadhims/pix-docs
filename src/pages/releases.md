@@ -7,6 +7,13 @@ description: What changed in recent versions of the Pixture Photobooth app.
 
 The Pixture Photobooth app updates itself in the background and asks to restart when the booth is idle. See [Software Updates](/docs/desktop-app/software-updates). The version a booth is running is shown at the bottom of its operator menu and on the dashboard's Health page.
 
+## 1.2.94 (Mac and Windows)
+
+Every booth:
+
+- **Simple mode**: guests tap to start, pick black and white or colour, and get their photos. There is no template to choose, because the booth uses the one you added. With black and white, the camera picture turns black and white too. You can design both screens with your own pictures and click areas. See [Simple mode with your own pictures](/docs/dashboard/pix-design/ui-editor#simple-mode-with-your-own-pictures).
+- **The right live photo**: when a guest finished very quickly, their live photo could show for a moment on the next guest's Sharing screen. Each guest now sees only their own.
+
 ## 1.2.93 (30 December 2026, Mac and Windows)
 
 Every booth:
