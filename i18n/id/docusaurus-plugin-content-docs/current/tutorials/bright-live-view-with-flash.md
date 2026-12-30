@@ -64,7 +64,7 @@ Pilih salah satu dari dua cara ini.
 
 **Modelling light.** Nyalain lampu modelling bawaan strobe, atau tambahin lampu continuous kecil yang diarahkan ke tempat pelanggan berdiri. Preview jadi terang dan flash tetap jadi sumber cahaya utamanya. Cara ini jalan di semua kamera.
 
-**Atau matiin preview exposure kamera.** Dengan begitu kamera nampilin live view yang terang apa pun setelannya. Cari setelannya di menu kamera itu sendiri:
+**Atau matiin preview exposure kamera.** Dengan begitu kamera nampilin ruangan dengan kecerahan normal versinya sendiri, apa pun ISO dan shutter-nya. Cari setelannya di menu kamera itu sendiri:
 
 <Tabs groupId="camera-brand">
 <TabItem value="canon" label="Canon">
@@ -119,6 +119,10 @@ X-T3, X-T4, X-Pro3, X-S10, dan body GFX lama mengunci tombolnya selama tersambun
 
 Kalau preview exposure mati, live view gak lagi nunjukin seberapa terang hasil fotonya. Nilai exposure dari foto tes, bukan dari layar.
 
+:::tip Masih gelap?
+Ruangannya butuh lampu yang nyala terus. Matiin preview exposure gak nambah cahaya, jadi booth yang redup tetap kelihatan redup dan berbintik. Sama juga dengan **Live Photo**: klipnya direkam dari live view tepat sebelum flash nyala, jadi bisa kelihatan gelap di sebelah foto yang terang.
+:::
+
 ## Langkah 4: Khusus DSLR Canon: nyalain External flash {#step-4-canon-dslr-only-turn-on-external-flash}
 
 Beberapa DSLR Canon gak mau nyalain flash non-Canon atau trigger wireless selama live view jalan. Manual Canon EOS 600D bilang: "A non-Canon flash will not fire during Live View shooting." (flash non-Canon gak akan nyala saat motret dengan Live View). Booth bisa menjeda live view untuk setiap foto biar flash-nya nyala.
@@ -154,6 +158,7 @@ Sekarang setiap foto butuh sekitar 0,6 detik lebih lama dan preview berkedip sek
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Live view hitam atau gelap banget | Kamera nampilin preview exposure untuk flash (ISO rendah, shutter cepat) | Tambah modelling light, atau matiin preview exposure (Langkah 3). Di EOS M50 dan kebanyakan kamera Canon: **Expo. simulation** > **Disable** |
+| Masih gelap setelah preview exposure dimatiin, atau klip Live Photo gelap padahal fotonya terang | Ruangannya redup, dan cuma flash yang nerangin fotonya | Tambah lampu yang nyala terus, arahkan ke tempat pelanggan berdiri |
 | Flash nyala kalau motret manual tapi gak dari booth | DSLR Canon gak nyalain flash atau trigger non-Canon selama live view | Nyalain **External flash** (Langkah 4) |
 | Ada pita gelap melintang di foto | Shutter lebih cepat dari flash sync speed | Ubah **Shutter Speed** ke 1/125 atau 1/160 |
 | Foto gelap selang-seling | Flash masih ngisi ulang | Countdown antar-jepretan lebih lama, atau power flash diturunkan |
