@@ -56,8 +56,8 @@ The page lists the endpoints:
 
 | Endpoint | What it does |
 |---|---|
-| `/api/v1/status` | The current screen, the payment state, and the amount due with its currency, so a bridge reads the price instead of having it configured twice |
-| `/api/v1/start` | Starts a session, with the same guards as a customer tap. Refused off the Start screen |
+| `/api/v1/status` | The current screen, the payment state, and the amount due with its currency, so a bridge reads the price instead of having it configured twice. `canStart` says whether a session can start now |
+| `/api/v1/start` | Starts a session, with the same guards as a customer tap. Refused off the Start screen, and when the booth cannot run a session (`not_ready`) |
 | `/api/v1/payment-complete` | Marks the amount on the Payment screen as paid. Only accepted while the booth is waiting for a hardware payment |
 
 ## Which Method to Choose

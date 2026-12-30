@@ -124,7 +124,7 @@ Jalankan tes lagi setiap kali ganti key atau mode, dan sekali lagi waktu pindah 
 Pembayaran tetap terkonfirmasi tanpa webhook: booth terus nanya ke gateway sampai pembayaran masuk. Webhook bikin penyedia ngirim konfirmasi sendiri, jadi nunggunya lebih cepat beberapa detik. Stripe, Razorpay dan HitPay punya webhook.
 
 1. Di kartu gateway, cari **Webhook URL (optional)** dan klik **Copy**.
-2. Di Stripe Dashboard, buka **Developers > Webhooks > Add destination**, tempel URL-nya dan pilih event `checkout.session`. (Razorpay: **Account & Settings > Webhooks**, centang `qr_code.credited` dan `qr_code.closed`, ketik secret kamu sendiri. HitPay: **Developers > Webhook Endpoints**, centang `payment_request.completed` dan `charge.created`.)
+2. Di Stripe Dashboard, buka **Developers > Webhooks > Add destination**, tempel URL-nya dan pilih event `checkout.session`, ditambah `payment_intent.succeeded` kalau kamu pakai card reader Stripe Terminal. (Razorpay: **Account & Settings > Webhooks**, centang `qr_code.credited` dan `qr_code.closed`, ketik secret kamu sendiri. HitPay: **Developers > Webhook Endpoints**, centang `payment_request.completed` dan `charge.created`.)
 3. Salin signing secret yang ditampilkan penyedia (`whsec_...` di Stripe, secret kamu sendiri di Razorpay, **Salt** di HitPay).
 4. Balik ke Pixture, klik **Edit** di kartu, tempel secret-nya di kolom webhook dan simpan.
 
