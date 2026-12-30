@@ -70,7 +70,7 @@ Buka inbox yang tadi kamu pakai. Email-nya:
 - Dikirim dari "*nama bisnis kamu* (via Pixture)", dengan subjek "Your photos from *nama bisnis kamu*" (atau "Foto kamu dari *nama bisnis kamu*" dalam Bahasa Indonesia).
 - Nampilin logo kamu, judul "Your photos are ready" dan tombol **See my photos** yang membuka halaman share yang sama dengan QR code.
 - Nyebutin sampai kapan foto tersedia: 60 hari setelah sesi.
-- Pakai Bahasa Indonesia kalau bahasa pelanggan di booth itu Bahasa Indonesia, selain itu Bahasa Inggris.
+- Pakai bahasa yang dipilih pelanggan di booth (aplikasi 1.2.93 ke atas). Versi lama cuma pakai Bahasa Inggris atau Bahasa Indonesia.
 - Diakhiri footer **Powered by Pixture**, atau nama bisnis kamu kalau pakai Pix Pro Yearly dan footer-nya dimatikan (lihat [Atur Halaman Share](./share-page.md)).
 
 <!-- SHOT-NEEDED: phone: the "Your photos from Sunny Side Booths" email in a phone mail app with the See my photos button -->
@@ -98,7 +98,7 @@ Buka inbox yang tadi kamu pakai. Email-nya:
 | "Email gagal dikirim." / "We couldn't send that email." | Jatah 500 email sehari atau 3 alamat per sesi sudah habis, atau Pixture gak bisa dihubungi | Tap **Coba lagi** / **Try again**, atau minta pelanggan scan QR-nya |
 | "Sent to ..." tapi email gak datang | Alamatnya salah ketik, email masuk spam, atau booth lagi offline waktu pelanggan tap **Send** (penolakan yang datang belakangan gak bisa ngasih tahu pelanggan) | Cek folder spam, cek internet booth, kirim link share ke pelanggan lewat cara lain |
 | **Send** tetap abu-abu | Alamatnya belum lengkap | Ketik alamat lengkap, dengan **@** dan akhiran seperti **.com** |
-| Email-nya Bahasa Inggris untuk pelanggan Indonesia | Bahasa pelanggan di booth bukan Bahasa Indonesia | Ganti bahasa booth-nya |
+| Bahasa email-nya salah | Pelanggan pakai booth dalam bahasa lain, atau aplikasinya di bawah 1.2.93 | Ganti bahasa booth-nya, nyalakan **Let guests choose**, atau update aplikasinya |
 
 ## Terkait {#related}
 

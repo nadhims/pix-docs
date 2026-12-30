@@ -61,7 +61,7 @@ Satu setelan ini berlaku untuk semua booth di akun. Yang berubah adalah tulisan 
 
 Booth yang lagi nyala ganti bahasa sendiri dalam sekitar 5 menit, selama ada di layar awal. Komputer booth harus pakai Pixture Photobooth 1.2.89 atau lebih baru. Versi lama cuma kenal English dan Bahasa Indonesia.
 
-Email foto untuk tamu pakai Bahasa Indonesia kalau bahasa booth-nya Bahasa Indonesia, selain itu bahasa Inggris.
+Email foto untuk tamu pakai bahasa yang mereka pakai di booth. Ini butuh Pixture Photobooth 1.2.93 atau lebih baru. Versi lama cuma pakai Bahasa Indonesia atau bahasa Inggris.
 
 ### Biarkan tamu milih bahasanya {#let-guests-choose}
 
@@ -99,7 +99,7 @@ Tombol yang sama ada di menu akun: klik inisial kamu di kanan atas, terus **Lang
 Pilihannya English, Bahasa Indonesia, Bahasa Melayu, Spanyol, Portugis (Brasil), Prancis, Jerman, Italia, Rusia, Mandarin, Jepang, Korea, Thailand, Hindi dan Arab. Dalam bahasa Arab, seluruh dashboard dibaca dari kanan ke kiri.
 
 :::info Yang tetap bahasa Inggris
-Pix AI, nama role seperti Owner dan Admin, dan beberapa pesan error tetap bahasa Inggris di semua bahasa. PDF laba rugi tersedia dalam bahasa Inggris atau Bahasa Indonesia. Nama yang kamu ketik sendiri gak pernah berubah.
+Nama fitur seperti Pix AI dan Pix Design, nama role seperti Owner dan Admin, dan beberapa pesan error tetap bahasa Inggris di semua bahasa. PDF laba rugi dan email laporannya tersedia dalam bahasa Inggris atau Bahasa Indonesia. Nama yang kamu ketik sendiri gak pernah berubah.
 :::
 
 ### Website dalam 15 bahasa {#website-languages}
