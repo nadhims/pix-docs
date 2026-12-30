@@ -61,7 +61,7 @@ One setting covers every booth on the account. It changes the words the booth ap
 
 A running booth changes by itself within about 5 minutes, while it is on the start screen. This needs Pixture Photobooth 1.2.89 or newer on the booth's computer. Older versions only know English and Bahasa Indonesia.
 
-The emails with guests' photos come in Bahasa Indonesia when the booth is in Bahasa Indonesia, otherwise in English.
+The emails with guests' photos come in the language the guest used on the booth. This needs Pixture Photobooth 1.2.93 or newer. Older versions send them in Bahasa Indonesia or English.
 
 ### Let guests choose their language {#let-guests-choose}
 
@@ -99,7 +99,7 @@ The same switch is in the account menu: click your initials at the top right, th
 The choices are English, Bahasa Indonesia, Bahasa Melayu, Spanish, Portuguese (Brazil), French, German, Italian, Russian, Simplified Chinese, Japanese, Korean, Thai, Hindi and Arabic. In Arabic the whole dashboard reads from right to left.
 
 :::info What stays in English
-Pix AI, role names such as Owner and Admin, and a few error messages are in English in every language. Profit and Loss PDFs come in English or Bahasa Indonesia. Names you typed yourself never change.
+Feature names such as Pix AI and Pix Design, role names such as Owner and Admin, and a few error messages are in English in every language. Profit and Loss PDFs and statement emails come in English or Bahasa Indonesia. Names you typed yourself never change.
 :::
 
 ### The website in the same 15 languages {#website-languages}

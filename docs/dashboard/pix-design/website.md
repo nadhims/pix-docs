@@ -91,7 +91,7 @@ A customer who opens your page sees, in order:
 3. Your **link buttons**.
 4. A **booth picker**: **Choose a booth** with a search box (**Search a booth or city**), a map link for each branch, your opening hours and WhatsApp, and, if you use a [Multi-Booth](../../guides/multi-booth-setup.md) group, the booths grouped together. When the [queue line](../../guides/queue-line.md) is on, each booth shows how many people are in line.
 
-The page opens in English or Indonesian, following the customer's phone.
+The page opens in the language of the customer's phone, in any of the [15 languages](../../tutorials/country-currency-language.md).
 
 An **event album** on the page appears as a cover card with a link to the album. Guest photos are never shown on the page itself. See [Public links](../../reference/public-links.md#event-album).
 

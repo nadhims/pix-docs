@@ -99,7 +99,7 @@ The status changes to **Live** and your page is at `handle.pixture.io`. The hand
 
 - Open `handle.pixture.io` on your phone, outside your Wi-Fi. The home poster (if on), your profile, the buttons and the booth picker appear.
 - Tap **Buy a photo session**, pick a booth and a package: the prices match the booth's prices on **Products**.
-- The page opens in English or Indonesian, following the phone's language.
+- The page opens in the phone's language, in any of the [15 languages](./country-currency-language.md).
 
 ## Tips
 

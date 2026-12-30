@@ -38,7 +38,7 @@ A guest can email up to 3 different addresses per session, for example themselve
 - It comes from "*your business name* (via Pixture)", with the subject "Your photos from *your business name*".
 - It shows your logo and a **See my photos** button. The button opens the same page as the QR code.
 - It tells the guest the date their photos stay available, which is 60 days after the session.
-- It is in English or Indonesian, following the booth's language.
+- It is in the language the guest used on the booth, in any of the [15 languages](../../tutorials/country-currency-language.md#step-3-pick-the-booth-language) (app 1.2.93 or newer). Older versions send it in English or Bahasa Indonesia.
 
 ## No Internet at the Booth
 

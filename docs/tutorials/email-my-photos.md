@@ -70,7 +70,7 @@ Open the inbox you sent to. The email:
 - Comes from "*your business name* (via Pixture)", with the subject "Your photos from *your business name*".
 - Shows your logo, "Your photos are ready" and a **See my photos** button that opens the same share page as the QR code.
 - Says until when the photos are available: 60 days after the session.
-- Is in Indonesian when the booth's customer language is Bahasa Indonesia, otherwise in English.
+- Is in the language the customer used on the booth (app 1.2.93 or newer). Older versions send it in English or Bahasa Indonesia.
 - Ends with the **Powered by Pixture** footer, or your business name on Pix Pro Yearly with the footer switched off (see [Set Up the Share Page](./share-page.md)).
 
 <!-- SHOT-NEEDED: phone: the "Your photos from Sunny Side Booths" email in a phone mail app with the See my photos button -->
@@ -98,7 +98,7 @@ Open the inbox you sent to. The email:
 | "We couldn't send that email." | The day's 500 emails or the session's 3 addresses are used up, or Pixture could not be reached | Tap **Try again**, or let the customer scan the QR instead |
 | "Sent to ..." but no email | The address has a typo, the email is in spam, or the booth was offline when the customer tapped **Send** (a send refused later cannot warn them) | Check the spam folder; check the booth's internet; send the customer the share link another way |
 | **Send** stays grey | The address is not complete yet | Type the full address, with **@** and the ending, such as **.com** |
-| The email is in English for an Indonesian customer | The booth's customer language is not Bahasa Indonesia | Change the booth's language |
+| The email is in the wrong language | The customer used the booth in another language, or the app is older than 1.2.93 | Change the booth's language, switch on **Let guests choose**, or update the app |
 
 ## Related
 

@@ -13,6 +13,7 @@ Every booth:
 
 - **Help for a dark live view**: with a flash, the live view can look dark even when the photos come out fine. On the booth's **Camera** page, tap **Live view too dark?** to see which setting to change in your camera's menu. It covers Canon, Sony, Nikon and Fujifilm, and tells you when a camera has no such setting. Scan the QR code for the full guide. See [Get a Bright Live View with Flash](/docs/tutorials/bright-live-view-with-flash).
 - **2 inch cut on Perforated and Triple strip paper**: the booth can now cut these papers every 2 inches too, for small prints. A 4x6 Perforated sheet becomes four 2x3 prints. The switch for it comes to **Create Template Project** on the dashboard soon. Update your booths first, because older versions print these templates without the cut.
+- **Photo emails in the guest's language**: the email with a guest's photos now comes in the language they used on the booth, in all 15 languages. Before, it came in Bahasa Indonesia or English only. See [Email My Photos](/docs/desktop-app/session-flow/email-my-photos).
 
 ## 1.2.92 (28 December 2026, Mac and Windows)
 
