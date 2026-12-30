@@ -40,9 +40,8 @@ Pixture Kiosk and Pixture Event are two workspaces in the dashboard, not two pla
 
 To move a Pix Pro computer from its booth to an event:
 
-1. On the [Devices](../dashboard/billing.md) page, open the computer's **Manage** menu and click **Unlink**. Pix Pro goes back to your account.
-2. Open the event and click **+ Pair a computer**.
-3. Enter the code in Pixture Photobooth on that computer. It takes the Pix Pro again.
+1. In the dashboard, open the event and click **+ Pair a computer**.
+2. Enter the code in Pixture Photobooth on that computer. Its Pix Pro comes along, and it leaves its booth.
 
 ## Pix Starter (free)
 
