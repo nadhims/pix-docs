@@ -34,7 +34,7 @@ Pembayaran langsung dari pelanggan ke akun gateway kamu sendiri. Pixture gak per
 Belum punya akun merchant, atau bingung letak setiap key di dashboard penyedia? [Bikin Payment Gateway](./create-a-payment-gateway.md) ngebahas itu duluan; balik ke sini setelah kartu gateway muncul di halaman Settings kamu.
 
 1. Buka **Settings > Payment Gateway** dan klik **Add Payment Gateway**.
-2. Pilih penyedia: **DOKU**, **Midtrans** atau **Xendit** untuk QRIS di Indonesia, **Razorpay** di India, **Kashier** di Mesir, **HitPay** di Malaysia dan Singapura, **Stripe** untuk pembayaran kartu di tempat lain.
+2. Pilih penyedia: **DOKU**, **Midtrans** atau **Xendit** untuk QRIS di Indonesia, **Razorpay** di India, **Kashier** di Mesir, **HitPay** di Malaysia, Singapura dan Filipina, **Stripe** untuk pembayaran kartu di tempat lain.
 
    ![Modal Add Payment Gateway, langkah 1, Choose your payment provider: Midtrans, Xendit, DOKU, Stripe, Razorpay (India), Kashier (Egypt), HitPay (Malaysia, Singapore)](/img/docs/steps/tutorials-accept-payments--settings-gateway-providers.webp)
 
