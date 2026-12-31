@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Pixture Academy
-description: Pixture Academy is a free video course on YouTube. Short lessons walk you through Pixture step by step, from signing up and taking payments to events, staff and profit.
+description: Pixture Academy is a free video course on YouTube. Short lessons walk you through Pixture step by step, from signing up and taking payments to events, staff and profit. Plus a 14-minute guide on how to start a photo booth business, with the equipment, the costs and what a booth can make.
 tags: [video, academy, youtube, lessons, getting-started]
 ---
 
@@ -10,6 +10,8 @@ tags: [video, academy, youtube, lessons, getting-started]
 Pixture Academy is a free video course on YouTube. Each lesson is a few minutes long and shows one job in the real Pixture dashboard and the real Pixture Photobooth app, step by step. Watch them in order, or jump to the one you need. Every lesson also has a written guide.
 
 Watch the whole course: [Pixture Academy on YouTube](https://www.youtube.com/playlist?list=PLZTf3mqbG8po).
+
+**New to the photo booth business?** Watch [How to Start a Photo Booth Business in 2027 (Real Costs and Profit)](https://www.youtube.com/watch?v=sfIrxUcQ1QA) first. In 14 minutes it covers the whole start: why people open a booth now, the equipment you need, what it costs (US prices), a tour of a self-service booth, connecting the camera and printer to Pixture, the first photos, taking payments with Stripe, and what one booth can make in a month. The video is in English, with subtitles in 15 languages.
 
 ## Start here
 
