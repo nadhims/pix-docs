@@ -42,10 +42,10 @@ Do you only rent booths for events where the client pays you a flat fee and gues
 | India | **Razorpay** | UPI QR from any UPI app (Google Pay, PhonePe, Paytm, BHIM) |
 | Egypt | **Kashier** | Card, mobile wallet or InstaPay on Kashier's payment page, opened from a QR |
 | Philippines, Thailand, Singapore | **Xendit** | QR Ph, PromptPay or PayNow QR, from any local banking or wallet app |
-| Malaysia, Singapore | **HitPay** | DuitNow QR (MYR) or PayNow QR (SGD), from any local banking or wallet app. DuitNow needs a verified Malaysian business account |
+| Malaysia, Singapore, Philippines | **HitPay** | DuitNow QR (MYR), PayNow QR (SGD) or QR Ph (PHP, ₱20 or more), from any local banking or wallet app. DuitNow needs a verified Malaysian business account |
 | Anywhere else | **Stripe** | A card on their phone through a QR code, or a tap on a Stripe Terminal reader at the booth |
 
-Midtrans and Xendit are also on the list for Indonesian merchants who already have an account there. Midtrans and DOKU charge in rupiah only; Xendit charges IDR, PHP, THB and SGD, HitPay MYR and SGD, Razorpay INR and Kashier EGP. A booth priced in any other currency needs Stripe. Setup fields for each provider are also in the [Payment Gateway Reference](../guides/payment-gateway-setup.md#connecting-a-gateway).
+Midtrans and Xendit are also on the list for Indonesian merchants who already have an account there. Midtrans and DOKU charge in rupiah only; Xendit charges IDR, PHP, THB and SGD, HitPay MYR, SGD and PHP, Razorpay INR and Kashier EGP. A booth priced in any other currency needs Stripe. Setup fields for each provider are also in the [Payment Gateway Reference](../guides/payment-gateway-setup.md#connecting-a-gateway).
 
 ## Step 2: Open the Merchant Account
 

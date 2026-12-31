@@ -129,7 +129,7 @@ Any change shows the save bar: "Unsaved changes" with **Cancel** and **Save chan
 
 ## Currency
 
-Prices are in the booth's currency, set under **Settings > Booth > Currency** on the booth page: the organization default, or a different one for this booth. Reports keep each currency apart and never convert. Fixed-amount vouchers work only at booths in their own currency. The gateway must charge that currency: rupiah works with every Indonesian gateway, INR needs Razorpay, EGP needs Kashier, PHP, THB and SGD work with Xendit, and any other currency needs Stripe.
+Prices are in the booth's currency, set under **Settings > Booth > Currency** on the booth page: the organization default, or a different one for this booth. Reports keep each currency apart and never convert. Fixed-amount vouchers work only at booths in their own currency. The gateway must charge that currency: rupiah works with every Indonesian gateway, INR needs Razorpay, EGP needs Kashier, PHP and SGD work with HitPay or Xendit, THB with Xendit, MYR with HitPay, and any other currency needs Stripe.
 
 :::tip Test with a voucher
 Create a **Staff pass** voucher and run a real photo session to check the payment screen, the print count and the sharing screen before customers do.
