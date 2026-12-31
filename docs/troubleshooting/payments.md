@@ -90,8 +90,9 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 **Check first:** **Transactions**, filtered to the booth and the time.
 
 **Fix:**
-1. **Contact support now.**
-2. If the booth was offline at that moment, the payment may arrive late: **Sync with payment gateway** on Transactions pulls missing payments for a date range.
+1. If the booth was offline at that moment, the payment may arrive late: **Sync with payment gateway** on Transactions pulls missing payments for a date range.
+2. If the photo is in the Gallery but did not print, print it again on the booth: operator menu > **Admin Panel** > **Print history** > **Print again**.
+3. To give the money back, refund the payment in your own payment gateway. See [Refund a Customer](../tutorials/refund-a-customer.md).
 
 **Still stuck:** Send support the booth name, the time, the amount and the gateway's transaction reference.
 

@@ -97,7 +97,7 @@ The booth's currency picks the QR, so a HitPay or Xendit booth priced in PHP sho
 Both are set up from the same Stripe gateway.
 
 - **QR payment:** no hardware. The booth shows a Stripe QR code on its Payment screen; the customer scans it and pays on their phone.
-- **Stripe Terminal:** a card reader at the booth, so customers tap or insert a card. Readers are assigned per booth in Settings. Recommended reader: **UX700**.
+- **Stripe Terminal:** a card reader at the booth, so customers tap or insert a card. Readers are assigned per booth in Settings. Recommended reader: **UX700**. Stripe offers card readers only in some countries, and the models depend on the country of your Stripe account: check [Stripe's country list](https://docs.stripe.com/terminal/payments/collect-card-payment/supported-card-brands) before you buy one. The QR payment needs no reader.
 
 ## Cash, coins and other card terminals
 

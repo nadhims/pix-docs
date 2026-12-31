@@ -141,6 +141,7 @@ const sidebars: SidebarsConfig = {
             'tutorials/booth-health-alerts',
             'tutorials/phone-notifications',
             'tutorials/gallery-and-transactions',
+            'tutorials/refund-a-customer',
             'tutorials/profit-and-loss',
             'tutorials/share-revenue-and-profit',
             'tutorials/team-and-roles',
