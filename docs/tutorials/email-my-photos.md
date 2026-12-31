@@ -35,15 +35,15 @@ Where the button shows:
 - **On a video session:** on the screen that shows the video's QR code.
 - **On a booth with your own screen design:** on the Sharing page's **Share buttons** row.
 
-A Sharing page built only from a **QR Code** block, with no **Share buttons** row, has no place for the button. To add the row:
+A Sharing page built only from a **QR Code** block, with no **Share buttons** row, has no place for the button. New Light designs already have the row. To check it or add it:
 
 1. Open **Pix Design > UI Editor** and open the booth's UI project.
 2. Open the **Sharing** page.
-3. From the block bar at the bottom of the canvas, add **Share buttons (QR, AirDrop, Print)**.
-4. In the block's settings, keep **Scan QR** ticked. Tick **Show the QR code** if you want the QR on the screen itself, with no tap first.
+3. Open **Layers** at the bottom left and click **Share buttons (QR, AirDrop, Print)**. If it is not there, add it from the block bar at the bottom of the canvas.
+4. On the right, open **Block settings** and keep **Email** on. If the row also has **Scan QR**, keep that on too, and turn on **Show the QR code** if you want the QR on the screen itself, with no tap first.
 5. Click **Save**. Booths running the project pick it up between sessions.
 
-![UI Editor Sharing tab with the Share buttons block added from the block bar and its Scan QR and Show the QR code settings marked](/img/docs/steps/tutorials-email-my-photos--ui-editor-share-buttons.webp)
+![UI Editor Sharing page with the Share buttons block picked in Layers and its Email switch marked](/img/docs/steps/tutorials-email-my-photos--ui-editor-share-buttons.webp)
 
 See [Customise the Booth Screens](./customise-kiosk-screens.md) for working in the UI Editor.
 

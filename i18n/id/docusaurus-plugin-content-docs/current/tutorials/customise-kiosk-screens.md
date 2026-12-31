@@ -40,9 +40,9 @@ Cuma mau warna dan logo kamu ada di mana-mana tanpa mendesain setiap layar? Atur
 
 ![Daftar UI Projects dengan kartu project, Manage UI Project dan New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Ketik **Project Name**, pilih **Screen** (**Computer** Landscape 1920×1080 atau Portrait 1080×1920, model **iPhone**, **iPad** atau **Android**, atau ukuran **Custom**), pilih **Language** yang dibaca tamu, centang satu atau beberapa **Modes**. Lihat [Satu desain dalam bahasa lain](./country-currency-language.md#project-language). Project digambar pas sesuai bentuk layar itu, jadi HP atau tablet penuh tanpa pinggiran kosong.
+3. Ketik **Name**, pilih **Screen** (**Computer** Landscape 1920×1080 atau Portrait 1080×1920, model **iPhone**, **iPad** atau **Android**, atau ukuran **Custom**), pilih **Language** yang dibaca tamu, biarkan **Look** di **Light** (atau pilih **Dark** atau **Classic**), centang satu atau beberapa **Modes**. Lihat [Satu desain dalam bahasa lain](./country-currency-language.md#project-language). Project digambar pas sesuai bentuk layar itu, jadi HP atau tablet penuh tanpa pinggiran kosong.
 
-![Jendela New UI Project dengan Project Name, Orientation dan pilihan mode](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
+![Jendela New UI Project dengan Name, Screen, Language, Look dan Modes](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 
 Setiap mode menentukan alur sesinya:
 
@@ -78,7 +78,7 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 ## Langkah 3: Desain Start Screen {#step-3-design-the-start-screen}
 
 1. Di halaman **Start**, atur **PAGE BACKGROUND > Type** ke **Image** dan upload artwork kamu, atau **Video** untuk klip looping. **Solid Color** dan **Gradient** juga bisa.
-2. Di **SESSION TRIGGER**, centang cara sesi dimulai: **Touch Screen** (tap di mana saja), **Start Button** (nambah blok tombol yang bisa kamu atur gayanya), **F13** (untuk sistem kas atau tombol remote) dan **Space, S, Page Up, Page Down Keys**.
+2. Di **SESSION TRIGGER**, centang cara sesi dimulai: **Touch Screen** (tap di mana saja), **Start Button** (cuma di desain Classic, nambah blok tombol yang bisa kamu atur gayanya; Light dan Dark selalu punya **Touch to start**), **F13** (untuk tombol remote) dan **Space, S, Page Up, Page Down Keys**.
 3. Di setelan halaman **Start**, biarkan **Enabled in session flow** nyala dan atur **Idle Timeout**, jumlah detik sebelum booth balik ke awal.
 
 ![UI Editor di Start Screen dengan Page Background, Session Trigger dan Idle Timeout ditandai](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
@@ -89,9 +89,9 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 
 1. Buka halaman **Payment**. Di project Light, halaman-halamannya ada di bawahnya di daftar halaman: **Choose your print**, **How many?**, **Pay with** dan **QR Pay**. **Advanced** menambah **Voucher**, **Coin**, **Card** dan **Payment Success**. Selain layar utama dengan pembayaran QR, ada sub-layar untuk **voucher**, **coins**, **card** dan **success**. Desain yang bakal ditemui pelanggan kamu; sub-layar yang cuma punya background dihitung sudah didesain.
 2. Tambahkan blok yang dibutuhkan: **Payment QR** nampilin QR code dari gateway; **Voucher Input** punya judul, subjudul dan warna tombol yang bisa diubah (judul kosong menyembunyikan barisnya), atau pakai kotak kode **Voucher Field** yang polos untuk artwork kamu sendiri; **Payment Status** nampilin posisi pembayaran.
-3. Di **Timeout**, pakai atau ubah default-nya: layar balik ke awal setelah 120 detik diam (0 = gak pernah), langkah voucher, koin atau kartu balik ke pilihan metode setelah 60 detik, dan layar success tampil 3 detik (0 = tunggu tap).
+3. Di **Inactivity** dan **Timeout**, pakai atau ubah default-nya: layar balik ke awal setelah 120 detik diam (0 = gak pernah), langkah voucher, koin atau kartu balik ke pilihan metode setelah 60 detik, dan layar success tampil 3 detik (0 = tunggu tap).
 
-![UI Editor di Payment Screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-payment.webp)
+![UI Editor di halaman Payment desain Light, dengan Inactivity dan Timeout ditandai](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-payment.webp)
 
 Di Light, kalau waktu **Pay with** habis, booth balik ke Start dan gak ada yang ditagih. Templates lanjut dengan frame yang disorot, Filter dengan filter yang sedang dipakai, dan Choose your photos mengisi slot kosong lalu lanjut. Gak ada timer yang jalan selama pembayaran berlangsung.
 
@@ -138,8 +138,8 @@ Di project Light, tamu juga bisa tap satu foto di strip untuk foto ulang foto it
 
 Menu kartu juga punya **Duplicate** (mulai varian untuk klien lain), **Rename**, **Add frame template to this project** dan **Delete**.
 
-:::caution Sistem kas butuh F13 saja
-Kalau coin acceptor atau card reader memulai sesi dengan menekan F13, centang **F13** sebagai satu-satunya session trigger dan matikan Payment Screen. Trigger lain bikin pelanggan bisa mulai tanpa bayar. Lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md).
+:::caution Terima koin, tunai atau kartu di booth?
+Biarkan Payment Screen nyala: pelanggan bayar di situ, apa pun cara bayarnya. Kalau mati, booth gak pernah minta uang. Lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md).
 :::
 
 ## Cek Hasilnya {#check-it-worked}

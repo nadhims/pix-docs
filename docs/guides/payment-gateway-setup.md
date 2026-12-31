@@ -27,7 +27,7 @@ A payment gateway lets customers pay for a photo session by scanning a QR code o
 | **HitPay** | Malaysia, Singapore | DuitNow QR (MYR), PayNow QR (SGD) |
 | **Stripe** | Worldwide | QR code payment on their phone, or a Stripe Terminal card reader |
 
-QRIS is Indonesia's national QR payment standard. In India the booth shows a UPI QR through Razorpay, in Egypt a Kashier QR, in Malaysia a DuitNow QR through HitPay, in Singapore a PayNow QR through HitPay or Xendit, and in the Philippines and Thailand the local QR through Xendit. Everywhere else, Stripe shows a QR code that opens a card payment on the customer's phone. For a DuitNow QR terminal at the booth instead, see [Setup B4](../tutorials/connect-a-coin-or-card-reader.md#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr).
+QRIS is Indonesia's national QR payment standard. In India the booth shows a UPI QR through Razorpay, in Egypt a Kashier QR, in Malaysia a DuitNow QR through HitPay, in Singapore a PayNow QR through HitPay or Xendit, and in the Philippines and Thailand the local QR through Xendit. Everywhere else, Stripe shows a QR code that opens a card payment on the customer's phone. For a DuitNow QR terminal at the booth instead, see [Setup B3](../tutorials/connect-a-coin-or-card-reader.md#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr).
 
 ### Gateways only, not banks directly
 

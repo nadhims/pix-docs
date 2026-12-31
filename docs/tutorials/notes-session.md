@@ -83,11 +83,11 @@ On the booth, the guest decorates in three tabs. **Draw** has the pens, 15 pen c
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-1. Go to **Pix Design > UI Editor** and click **New Project**. Give it a **Project Name**.
+1. Go to **Pix Design > UI Editor** and click **New Project**. Give it a **Name** and pick **Classic** under **Look**.
 2. Tick **Decor** under **Modes**. Keep **Photo** (or **Studio**) ticked as well if you want customers to choose, or if you want the note to come after the photos.
 3. Click **Create Project**.
 
-![New UI Project with Project Name, the Decor tile and Create Project marked](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
+![New UI Project window with Name, the Decor tile and Create Project marked](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
 
 For a design you already use, open it in the UI Editor and, on the **Start** page, click **Edit modes** under **Modes**.
 

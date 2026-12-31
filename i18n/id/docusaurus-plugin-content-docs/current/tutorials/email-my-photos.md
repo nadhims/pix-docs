@@ -35,15 +35,15 @@ Tempat tombolnya muncul:
 - **Di sesi video:** di layar yang nampilin QR code video-nya.
 - **Di booth dengan desain layar sendiri:** di baris **Share buttons** di halaman Sharing.
 
-Halaman Sharing yang cuma pakai blok **QR Code**, tanpa baris **Share buttons**, gak punya tempat untuk tombol ini. Untuk nambahin barisnya:
+Halaman Sharing yang cuma pakai blok **QR Code**, tanpa baris **Share buttons**, gak punya tempat untuk tombol ini. Desain Light yang baru sudah punya baris ini. Untuk mengecek atau menambahkannya:
 
 1. Buka **Pix Design > UI Editor** dan buka UI project booth tersebut.
 2. Buka halaman **Sharing**.
-3. Dari bar blok di bawah kanvas, tambahkan **Share buttons (QR, AirDrop, Print)**.
-4. Di setelan bloknya, biarkan **Scan QR** tercentang. Centang **Show the QR code** kalau kamu mau QR-nya langsung tampil di layar, tanpa perlu tap dulu.
+3. Buka **Layers** di kiri bawah dan klik **Share buttons (QR, AirDrop, Print)**. Kalau gak ada, tambahkan dari bar blok di bawah kanvas.
+4. Di kanan, buka **Block settings** dan biarkan **Email** nyala. Kalau barisnya juga punya **Scan QR**, biarkan nyala juga, dan nyalakan **Show the QR code** kalau kamu mau QR-nya langsung tampil di layar, tanpa perlu tap dulu.
 5. Klik **Save**. Booth yang pakai project ini ngambil desain barunya di sela-sela sesi.
 
-![Tab Sharing di UI Editor dengan blok Share buttons yang ditambahkan dari bilah blok serta pengaturan Scan QR dan Show the QR code ditandai](/img/docs/steps/tutorials-email-my-photos--ui-editor-share-buttons.webp)
+![Halaman Sharing di UI Editor dengan blok Share buttons dipilih di Layers dan switch Email ditandai](/img/docs/steps/tutorials-email-my-photos--ui-editor-share-buttons.webp)
 
 Lihat [Atur Layar Booth](./customise-kiosk-screens.md) untuk cara kerja di UI Editor.
 

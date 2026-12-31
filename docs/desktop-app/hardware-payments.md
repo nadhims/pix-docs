@@ -12,7 +12,7 @@ Besides QR payments through your gateway, the booth can take money from hardware
 ## Before You Start
 
 - The hardware is wired to the booth PC and configured on its own side (coin values, price, pulse settings).
-- The booth's Payment screen has a **Coin** or **Card** sub-screen designed in the UI Editor if you want customers to see a running total, or the Payment screen is off if the cash system is the gate. See [Payment](./session-flow/payment.md).
+- The booth's Payment screen has a **Coin** or **Card** sub-screen designed in the UI Editor if you want customers to see a running total. See [Payment](./session-flow/payment.md).
 - A step-by-step setup, including the Nayax portal values and cash at the counter, is in [Take Card, Coin and Cash Payments](../tutorials/connect-a-coin-or-card-reader.md).
 
 ## Keyboard Coin Input
@@ -27,23 +27,24 @@ Many acceptors act as a USB keyboard and send one keystroke per coin, note or cr
 
 Nayax and EDC readers with a pulse-per-credit output work the same way: map the key and the value per pulse. Fractional currencies settle correctly. No bridge box is needed.
 
-A DuitNow QR terminal from Transpire QR (Malaysia) also sends pulses after a customer pays by QR, so it is set up the same way. See [Setup B4](../tutorials/connect-a-coin-or-card-reader.md#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr).
+A DuitNow QR terminal from Transpire QR (Malaysia) also sends pulses after a customer pays by QR, so it is set up the same way. See [Setup B3](../tutorials/connect-a-coin-or-card-reader.md#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr).
 
 ## CASH-Interface2 Systems
 
-CASH-Interface2 keystroke software sends a hotkey to whichever window title matches its receiver name. The booth publishes a screen-aware title, so two setups work:
+CASH-Interface2 keystroke software sends a hotkey to whichever window title matches its receiver name. The booth's title carries the amount due, so the cash system knows what to collect.
 
-**Setup 1: the cash system is the gate (Payment screen off).** The customer pays first, then the system presses **F13**, which starts the session.
+The customer always pays on the booth's Payment screen, in one of two ways:
 
-1. In the CASH-Interface2 software set the receiver name to **Pix - START** and the hotkey to F13, with the costs set to your session price.
-2. In the UI Editor, turn the Payment screen off and make F13 the only session trigger on the Start Screen.
-3. On the booth, under **Menu > Hardware API**, turn on **Treat F13 as the cash system's paid signal**, so those sessions are recorded as paid at the booth's session price.
-
-**Setup 2: pay on the Payment screen (keystroke per pulse).** The system sends one keystroke per pulse and the booth counts them as keyboard coin input, so the customer watches the total climb on the Coin screen. Or, with **Treat F13 as the cash system's paid signal** on, an F13 while the Payment screen is waiting confirms the amount on screen: set the receiver name to **Pix - PAYMENT**, and the booth's window title carries the amount due so the system's variable price follows the package the customer chose.
+- **F13 when the money is in (recommended).** Set the receiver name to **Pix - PAYMENT** and the hotkey to F13, and turn on **Treat F13 as the cash system's paid signal** on the booth. An F13 while the Payment screen is waiting confirms the amount on screen, and the system's variable price follows the package the customer chose.
+- **One keystroke per pulse.** The booth counts them as keyboard coin input, so the customer watches the total climb on the Coin screen.
 
 For the F13 way, also turn on **Enable local API** on that page: the built-in **Card** and **Cash** buttons stay hidden without it.
 
-The Hardware API page shows setup tables for both receiver names. On a Nayax reader, "Cash only" means its inhibit is active, either in the Nayax portal without the wire or because the CASH-Interface2 software is not active; check that before the booth.
+:::caution Keep the Payment screen on
+The booth can also start a session on F13 with the Payment screen off (receiver **Pix - START**). We no longer recommend it: with the Payment screen off, anyone who taps **Touch to start** on a Light or Dark design gets a free session.
+:::
+
+The Hardware API page shows the setup tables. On a Nayax reader, "Cash only" means its inhibit is active, either in the Nayax portal without the wire or because the CASH-Interface2 software is not active; check that before the booth.
 
 ## The Local Hardware API
 
@@ -68,8 +69,8 @@ The page lists the endpoints:
 |---|---|
 | Coin or note acceptor with a keyboard mode | Keyboard coin input |
 | Nayax or EDC reader with pulse-per-credit output | Keyboard coin input with the reader's value per pulse |
-| Transpire QR DuitNow terminal (Malaysia) | Keyboard coin input with its value per pulse, or F13 as a start-gate |
-| CASH-Interface2 cash system | F13 with the Pix - START or Pix - PAYMENT receiver |
+| Transpire QR DuitNow terminal (Malaysia) | Keyboard coin input with its value per pulse, or F13 with the Pix - PAYMENT receiver |
+| CASH-Interface2 cash system | F13 with the Pix - PAYMENT receiver |
 | A bridge, PLC or terminal that can call a URL | The local Hardware API |
 
 :::caution What the reader charges is up to the reader

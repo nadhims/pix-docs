@@ -35,10 +35,10 @@ Di sesi Studio, Retake jalan agak beda: pelanggan simpan atau buang tiap foto, l
 
 1. Di **Pix Design > UI Editor**, buka project booth-nya dan klik **Review** (di bawah **Capture**) di daftar halaman.
 2. Di panel kanan, di **Review Settings**, biarkan **Auto-advance after review** nyala dan atur **Duration**-nya (3 sampai 60 detik, default 15). Tombol Next menghitung mundur, contohnya "Next (8s)", dan booth nyimpan fotonya begitu sampai nol. Kalau dimatikan, pelanggan harus tap **Next** atau **Retake**.
-3. Matikan **Retake button** untuk menghilangkan Retake dari review (Next pindah ke tengah). Matikan **Photo counter** untuk menyembunyikan baris "Photo 2 of 4".
+3. Untuk menghilangkan Retake atau jumlah foto: di desain Light atau Dark, klik tombol **Retake** atau penghitungnya di kanvas lalu tekan Delete. Di desain dengan **Advanced mode** mati, matikan **Retake button** atau **Photo counter**.
 4. Klik **Save**.
 
-![Review Settings di UI Editor dengan Auto-advance after review, Duration, Retake button, Photo counter dan Save ditandai](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
+![Review Settings di UI Editor dengan Auto-advance after review, Duration dan Save ditandai](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
 
 Kalau **Session Time** di halaman Capture habis, Retake hilang sendiri, jadi pelanggan gak bisa nahan booth selamanya.
 

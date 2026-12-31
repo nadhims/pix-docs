@@ -32,7 +32,7 @@ Bukan untuk event yang tamunya pakai booth gratis: komputer event gak pernah iku
 - **Taruh TV di tempat orang menunggu,** bukan di dalam area booth. Pelanggan ngelirik dari meja kafe atau toko sebelah; nomornya harus kebaca dari sekitar 5 meter.
 - **Tempel poster di sebelah tiap booth dan di pintu masuk.** QR-nya membuka halaman tempat pelanggan pilih booth dan ambil nomor.
 - **Rencanakan huruf booth.** Tiap booth dapat satu huruf, A sampai Z tanpa I dan O (di TV mirip 1 dan 0). Tempel huruf yang sama di booth-nya, biar pelanggan gampang nemu "Booth B".
-- **Booth dengan coin atau note acceptor yang memulai sesi** (**F13 paid signal** di halaman **Hardware API** booth) dilewati antrean, soalnya uangnya sudah masuk sebelum booth sempat minta nomor. Pakai antrean di booth yang terima bayar di layar atau pakai kode.
+- **Booth dengan F13 paid signal nyala** (di halaman **Hardware API**-nya, untuk sistem tunai) dilewati antrean. Pakai antrean di booth yang terima bayar dengan cara lain.
 
 ## Langkah 1: Nyalakan Antrean {#step-1-turn-the-line-on}
 

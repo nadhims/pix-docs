@@ -50,11 +50,11 @@ A Newspaper template only ever shows on Newspaper booths, and a Newspaper booth 
 
 ## Step 2: Create a Newspaper UI project
 
-1. Go to **Pix Design > UI Editor**, click **New Project** and type a **Project Name**.
-2. Under **Modes**, tick **Newspaper** ("Guests see themselves in the newspaper, pay, then shoot."). It cannot be combined with other modes, and it sets the **Orientation** to **Portrait**.
+1. Go to **Pix Design > UI Editor**, click **New Project** and type a **Name**.
+2. Under **Modes**, tick **Newspaper**. It cannot be combined with other modes, and it sets the **Screen** to **Portrait** and the **Look** to **Classic**.
 3. Click **Create Project**.
 
-![New UI Project modal with Project Name, the Portrait orientation, the Newspaper tile and Create Project marked](/img/docs/steps/tutorials-newspaper-session--new-project.webp)
+![New UI Project window with Name, the Portrait screen, the Newspaper tile and Create Project marked](/img/docs/steps/tutorials-newspaper-session--new-project.webp)
 
 The booth draws the Start and Capture screens itself, with your newspapers in the middle and the logo from **Pix Design > Brand** in the band at the top. The editor shows a preview of them. You design the Payment, Filter, Adjust and Sharing screens as in any project. Click **Save**.
 
@@ -63,7 +63,7 @@ The booth draws the Start and Capture screens itself, with your newspapers in th
 1. Open **Booths**, open the booth, then the **UI Project** tab.
 2. Pick your project under **Newspaper mode** and click **Save**. The tab reads "Booth mode: Newspaper".
 
-![Booth UI Project tab with a Newspaper project picked, Save and the "Booth mode: Newspaper" line marked](/img/docs/steps/tutorials-newspaper-session--booth-ui-project.webp)
+![Booth UI Project tab with a Newspaper project picked and the "Booth mode: Newspaper" line under it](/img/docs/steps/tutorials-newspaper-session--booth-ui-project.webp)
 
 If the tab says "No Newspaper templates yet", go back to Step 1: the booth needs at least one template with **Media Type** set to **Newspaper**. If it says "Update this booth to app 1.2.19 or newer to run Newspaper mode", update the booth app.
 
@@ -88,7 +88,6 @@ If the tab says "No Newspaper templates yet", go back to Step 1: the booth needs
 
 - **Put the booth where people walk past.** The live front page works like a mirror; customers decide to stop within a few steps.
 - **Change the headline for each event or season** by uploading a new PNG with **Re-upload** in the template editor, then check the slots still sit on the photo holes.
-- **A cash or coin booth** that starts on F13 only: a tap then only swipes between newspapers, and the Start button is hidden. Customers pay first, then the session starts.
 
 ## Troubleshooting
 

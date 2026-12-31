@@ -83,11 +83,11 @@ Di booth, tamu mendekorasi lewat tiga tab. **Draw** punya pena, 15 warna pena pl
 <Tabs groupId="where">
 <TabItem value="kiosk" label="Kiosk">
 
-1. Buka **Pix Design > UI Editor** dan klik **New Project**. Isi **Project Name**.
+1. Buka **Pix Design > UI Editor** dan klik **New Project**. Isi **Name** dan pilih **Classic** di **Look**.
 2. Centang **Decor** di **Modes**. Biarkan **Photo** (atau **Studio**) tetap tercentang kalau kamu mau pelanggan memilih, atau kalau pesannya mau muncul setelah foto.
 3. Klik **Create Project**.
 
-![New UI Project dengan Project Name, tile Decor dan Create Project ditandai](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
+![Jendela New UI Project dengan Name, tile Decor dan Create Project ditandai](/img/docs/steps/tutorials-notes-session--new-ui-project-notes.webp)
 
 Buat desain yang sudah kamu pakai, buka di UI Editor, terus di halaman **Start** klik **Edit modes** di bawah **Modes**.
 

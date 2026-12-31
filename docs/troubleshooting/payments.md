@@ -106,8 +106,9 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 **Fix:**
 1. No **Card** or **Cash** button: in the UI Editor's Payment page, turn on **Debit/Credit Card** or **Coin Acceptor**. Then on the Hardware API page turn on **Enable keyboard coin input** (Cash only) or **Enable local API** (Card and Cash).
 2. Coins not counted: turn on **Enable keyboard coin input** and set **Coin key** to what the acceptor sends.
-3. A cash system's sessions record as free: turn on **Treat F13 as the cash system's paid signal**.
-4. Nayax "Cash only": the reader's inhibit is active. Check the Nayax portal and that the CASH-Interface2 software is running.
+3. The cash system presses F13 but the booth keeps waiting: turn on **Treat F13 as the cash system's paid signal**, and set the receiver name to `Pix - PAYMENT`.
+4. Sessions start free: keep the **Payment** page on in the UI Editor, so every session asks for payment.
+5. Nayax "Cash only": the reader's inhibit is active. Check the Nayax portal and that the CASH-Interface2 software is running.
 
 **Still stuck:** See [Hardware Payments](../desktop-app/hardware-payments.md), then send support the device model.
 

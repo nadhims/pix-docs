@@ -24,7 +24,7 @@ Customers who pay with a phone app already work with the QR code from your gatew
 
 - **Pix Pro on the booth computer.** On Pix Starter the booth skips the Payment screen, so nothing can be charged.
 - **Pixture Photobooth 1.1.87 or newer**, so that hardware payments are recorded as revenue.
-- **The booth's prices set:** **Payment on this booth** on and a **Single** price on **Products** (see [Booth Prices and Payment](../dashboard/booth-pricing.md)). A cash system that starts the session records it at this price.
+- **The booth's prices set:** **Payment on this booth** on and a **Single** price on **Products** (see [Booth Prices and Payment](../dashboard/booth-pricing.md)). A session paid with cash or a card reader is recorded at the price on screen.
 - **The hardware wired to the booth computer and configured on its own side:** coin values, the price, pulse or keystroke output. The CASH-Interface2 board needs its own 12 V supply; always unplug it before you connect an acceptor.
 - **A Stripe gateway** if you use a Stripe Terminal reader; see [Create a Payment Gateway](./create-a-payment-gateway.md).
 
@@ -50,10 +50,9 @@ You can send your supplier this: "Does it accept my currency's coins and notes, 
 | You have | Setup | What the customer does |
 |---|---|---|
 | A Stripe account and a Stripe Terminal reader | **A: Stripe Terminal** | Taps or inserts a card on the reader at the booth |
-| A coin or note acceptor, or a Nayax, Ingenico or ePort reader, on a CASH-Interface2 board, at one fixed price | **B1: Start-gate** (recommended) | Pays on the reader first; the booth starts by itself and never shows a price |
-| The same hardware, but you sell packages and want the amount on screen | **B2: Pay on the Payment screen** | Picks a package on the booth, then pays on the reader; the reader confirms |
-| A coin box with a USB keyboard adapter, or a CASH-Interface2 typing one key per coin | **B3: Coins by keystroke** | Feeds coins while the booth counts them on screen |
-| A booth in Malaysia that should take DuitNow QR at the booth | **B4: DuitNow QR terminal** (Transpire QR), then B1 or B3 | Scans a QR on the terminal with any Malaysian bank or e-wallet app |
+| A coin or note acceptor, or a Nayax, Ingenico or ePort reader, on a CASH-Interface2 board | **B1: Pay on the Payment screen** (recommended) | Taps Cash or Card on the booth's Payment screen, then pays on the reader or coin box |
+| A coin box with a USB keyboard adapter, or a CASH-Interface2 typing one key per coin | **B2: Coins by keystroke** | Feeds coins while the booth counts them on screen |
+| A booth in Malaysia that should take DuitNow QR at the booth | **B3: DuitNow QR terminal** (Transpire QR), with B1 or B2 | Scans a QR on the terminal with any Malaysian bank or e-wallet app |
 | A PLC, bridge box or terminal that can call a URL | **C: Local Hardware API** | Whatever your bridge does |
 | A person at the counter taking cash | **D: Voucher codes** | Pays the cashier, gets a code, types it into the Voucher box |
 
@@ -61,12 +60,12 @@ Which one fits your business is covered in [Payment Setups by Use Case](./paymen
 
 ## Step 2: Turn On the Payment Methods
 
-Every setup except the start-gate goes through the booth's Payment screen, and what that screen offers is set in the UI Editor.
+Customers always pay on the booth's Payment screen, and what that screen offers is set in the UI Editor. The one exception is add-ons, such as extra prints: customers buy and pay for those on the Sharing screen, after the session.
 
 1. Open **Pix Design > UI Editor**, open the booth's project and click **Payment** in the page list.
 2. Under **Payment Methods**, turn on the methods the booth takes: **QR Pay** (the gateway, and a Stripe Terminal reader), **Debit/Credit Card** (a Nayax or another card reader from Setup B or C: it shows a tap-to-pay popup until the reader confirms), **Coin Acceptor** (it shows an insert-coins popup until enough is in) and **Voucher**. The last method on cannot be turned off.
 3. **Advanced mode** turns those popups into full screens you design yourself, with a **Payment Success** page. Leave it off to keep the built-in popups.
-4. **Enabled in session flow** is the switch the start-gate setup turns off. Click **Save**.
+4. Keep **Enabled in session flow** on: with it off, the booth never asks for payment. Click **Save**.
 
 ![UI Editor on the Payment Screen with Advanced mode, the QR Pay, Debit/Credit Card, Coin Acceptor and Voucher switches, and Enabled in session flow](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-payment.webp)
 
@@ -112,44 +111,11 @@ The software cannot call URLs. It presses a hotkey into the window whose title m
 
 <!-- SHOT-NEEDED: hardware: a CASH-Interface2 board wired to a coin acceptor and a Nayax reader on its PULSE input, with the 12 V supply unplugged -->
 
-All three CI2 setups use the booth's **Hardware API** page: open the operator menu (tap the top-right corner twice within 3 seconds and enter the PIN if one is set), then **Hardware API**. Its **CASH-Interface2 keystroke edition** section shows the same setup tables as below, so you can copy values while you stand at the booth.
+The CI2 setups use the booth's **Hardware API** page: open the operator menu (tap the top-right corner twice within 3 seconds and enter the PIN if one is set), then **Hardware API**. Its **CASH-Interface2 keystroke edition** section shows the same values, so you can copy them while you stand at the booth: its section 2 is Setup B1 here, and its section 3 is Setup B2.
 
-#### Setup B1: Start-gate (recommended)
+#### Setup B1: Pay on the Payment screen (recommended)
 
-The customer pays the cash system first. When the credit reaches the price, the system presses **F13** and the session starts. The booth never shows a price, and the session is recorded as paid at the booth's session price.
-
-| Where | Setting | Value |
-|---|---|---|
-| CI2 software | Receiver name | `Pix - START` |
-| | Hotkey | `F13` |
-| | Costs | Your session price |
-| Nayax portal | Interface | PULSE |
-| | Credit per pulse | Same as the session price |
-| | Pulses per vend | 1 |
-| CI2 board | Channel value | Same as credit per pulse |
-| Pix Design | Payment screen | **Off** |
-| | Session trigger | **F13 only** |
-| Hardware API page | Treat F13 as the cash system's paid signal | **On** |
-
-1. In the CI2 software, set the receiver name to `Pix - START`, the hotkey to **F13**, and the costs to your session price. For coins and notes, that is all; the board's channel values already carry each coin's worth.
-2. For a Nayax reader, log in to the Nayax portal, open **Operations > Machines**, pick the reader and set the **Pulse/ccTalk** attributes: **Credit per Pulse** to your session price, **Number of Pulses per Vend** to 1, **Pulse Inhibit** to "03 - Inhibit Enabled and Active on logic 1", and the **Pulse Line Welcome Message** and **Pulse Title** to what the reader should display (the price and "1 Photo", for example). Save, send **Update Queue** from Actions, then reboot the reader so the settings take effect. Set the CI2 board's channel value to the same credit per pulse.
-3. In the UI Editor, open the booth's project. On the **Payment** page, turn **Enabled in session flow** off. On the **Start** page, under **Session Trigger**, tick **F13** only and untick **Touch Screen**, the keys and **Start Button**, so nobody starts a session without paying. **Save**.
-
-![UI Editor on the Start Screen with the Session Trigger checkboxes, including F13](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
-
-4. On the booth, open **Hardware API** and turn on **Treat F13 as the cash system's paid signal**. The page then lists **Checks for this booth**: a green dot when F13 is a session trigger, and a yellow warning while Touch Screen or the navigation keys are still on.
-
-![The booth's Hardware API page with the Treat F13 as the cash system's paid signal switch marked](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--hardware-f13.webp)
-
-5. Tap **Start Booth** and feed the acceptor. The session starts by itself once the price is reached, and **Transactions** shows it with the session price.
-
-:::caution Never add a second trigger to a paid start
-F13 must stay the only session trigger. A Start Button or Touch Screen trigger next to it lets customers start for free, and the Hardware API page warns you while one is on.
-:::
-
-#### Setup B2: Pay on the Payment screen
-
-The customer picks a package on the booth's Payment screen and pays on the reader or coin box from the Card or Coin popup. The booth puts the amount due in its window title, the cash system counts the money and presses **F13** once the amount is covered, and the booth records the session as paid at the amount on screen. This is the setup for packages and for a running total on screen.
+The customer taps start, picks a package if you sell them, and pays on the reader or coin box from the Card or Coin popup. The booth puts the amount due in its window title, the cash system counts the money and presses **F13** once the amount is covered, and the booth records the session as paid at the amount on screen. It works with every design, Light, Dark or Classic, and with one price or packages.
 
 | Where | Setting | Value |
 |---|---|---|
@@ -158,15 +124,22 @@ The customer picks a package on the booth's Payment screen and pays on the reade
 | | Variable price | On, so it reads the `#amount#` from the title |
 | | Hotkey | `F13` |
 | Nayax portal | Interface | PULSE, single price or a menu the customer picks |
+| | Credit per pulse | One price: the same as your **Single** price |
+| | Pulses per vend | One price: 1 |
+| CI2 board | Channel value | Same as credit per pulse |
 | Pix Design | Payment screen | **On** |
 | | Payment methods | **Debit/Credit Card** and/or **Coin Acceptor** on |
 | Hardware API page | Treat F13 as the cash system's paid signal | **On** |
 | | Enable local API | **On**, so the Card and Cash buttons appear |
 
 1. In the CI2 software, set the receiver name to `Pix - PAYMENT`, turn **Detect partial** and **Use variable price** on, and set the hotkey to **F13**. While the booth waits for a hardware payment its title reads `Pix - PAYMENT #<amount>#` in the currency's smallest unit, so the variable price follows whatever the customer picked.
-2. In the UI Editor, keep the Payment Screen enabled and turn on **Debit/Credit Card** and/or **Coin Acceptor**. **Save**.
-3. On the booth, turn on **Treat F13 as the cash system's paid signal** on the Hardware API page. With the Payment screen on, the page shows the receiver as `Pix - PAYMENT` and reminds you to enable the Card or Coin method. Turn on **Enable local API** on the same page too, or the built-in **Card** and **Cash** buttons stay hidden, then tap **Save & Apply**.
-4. Test: start a session, pick a package, tap the card or coin method and pay. The popup closes on the F13 and the booth continues to the templates.
+2. For a Nayax reader with one price, log in to the Nayax portal, open **Operations > Machines**, pick the reader and set the **Pulse/ccTalk** attributes: **Credit per Pulse** to your **Single** price, **Number of Pulses per Vend** to 1, **Pulse Inhibit** to "03 - Inhibit Enabled and Active on logic 1", and the **Pulse Line Welcome Message** and **Pulse Title** to what the reader should display (the price and "1 Photo", for example). Save, send **Update Queue** from Actions, then reboot the reader so the settings take effect. Set the CI2 board's channel value to the same credit per pulse. For coins and notes, skip this: the board's channel values already carry each coin's worth.
+3. In the UI Editor, keep the Payment Screen enabled and turn on **Debit/Credit Card** and/or **Coin Acceptor**. **Save**.
+4. On the booth, turn on **Treat F13 as the cash system's paid signal** on the Hardware API page. With the Payment screen on, the page shows the receiver as `Pix - PAYMENT` and reminds you to enable the Card or Coin method. Turn on **Enable local API** on the same page too, or the built-in **Card** and **Cash** buttons stay hidden, then tap **Save & Apply**.
+
+   ![The booth's Hardware API page with the Treat F13 as the cash system's paid signal switch marked](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--hardware-f13.webp)
+
+5. Test: start a session, tap the card or coin method and pay. The popup closes on the F13 and the booth continues to the templates.
 
 :::caution Packages need a reader that charges a variable amount
 Pulse and keystroke setups are often one fixed price. The booth trusts the amount it showed, so a fixed-price reader plus a package reports more revenue than it collected. Confirm variable pricing on your own reader first; with a fixed price, keep packages off and sell the Single price only. The **Packages** card on Products says the same.
@@ -174,7 +147,11 @@ Pulse and keystroke setups are often one fixed price. The booth trusts the amoun
 
 ![Products page with a booth picked: Packages with Single, Double, Group and Extra session, and the card reader note under them](/img/docs/products-booth.webp)
 
-#### Setup B3: Coins by keystroke (no F13)
+:::caution Is your cash system starting the session itself?
+Some older setups turn the Payment screen off, set the receiver to `Pix - START` and let F13 start the session after the customer pays. Switch those to Setup B1. With the Payment screen off, nothing asks for money, so anyone who taps **Touch to start** on a Light or Dark design gets a free session.
+:::
+
+#### Setup B2: Coins by keystroke (no F13)
 
 For a coin or note box with a USB keyboard adapter, or a CI2 set to type one key per coin or pulse. The booth counts the keystrokes itself while its **Insert Coins** or **Tap to Pay** popup is open, and the customer watches the total climb.
 
@@ -190,7 +167,7 @@ For a coin or note box with a USB keyboard adapter, or a CI2 set to type one key
 
 4. Start a session, open the Coin popup, and feed the acceptor until the total is reached.
 
-Keyboard coin input and the F13 paid signal do not mix: turning one on greys the other out, because in the start-gate the cash system does the counting.
+Keyboard coin input and the F13 paid signal do not mix: turning one on greys the other out, because with F13 the cash system does the counting.
 
 :::caution Every price must be a whole number of pulses
 The booth counts keystrokes, not money, and settles on the first one that covers the price. With **Value per keystroke** at Rp10.000 and a Rp25.000 package, the customer pays Rp30.000 (three pulses) and the booth records Rp25.000. The same goes for a Nayax reader's **Credit per Pulse** and a coin box's smallest coin. Pick a value that divides every price you sell, for example Rp5.000 for Rp25.000 and Rp30.000.
@@ -200,9 +177,9 @@ The booth counts keystrokes, not money, and settles on the first one that covers
 Note validators work like coin validators; the CI2 board has a separate BILL plug and channel values for each note. Change is the cash system's job: the CI2 can pay change from up to two hoppers, and the booth never knows about it. Extra prints bought on the Sharing screen are always paid by QR code through the gateway; a reader or coin box does not cover them.
 :::
 
-#### Setup B4: A DuitNow QR Terminal in Malaysia (Transpire QR)
+#### Setup B3: A DuitNow QR Terminal in Malaysia (Transpire QR) {#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr}
 
-DuitNow QR is Malaysia's national QR standard, so almost every Malaysian bank and e-wallet app can pay it. Your payment gateway in Pixture cannot show a DuitNow QR yet (Stripe in Malaysia takes cards, not DuitNow). A **Transpire QR** terminal fills that gap: a small screen next to the booth shows a dynamic DuitNow QR, the customer scans and pays with their own app, and the terminal then sends coin-style pulses, the same signal a Nayax reader sends. On a CASH-Interface2 board those pulses drive setup B1 or B3 above, so nothing new is needed in Pixture.
+DuitNow QR is Malaysia's national QR standard, so almost every Malaysian bank and e-wallet app can pay it. Your payment gateway in Pixture cannot show a DuitNow QR yet (Stripe in Malaysia takes cards, not DuitNow). A **Transpire QR** terminal fills that gap: a small screen next to the booth shows a dynamic DuitNow QR, the customer scans and pays with their own app, and the terminal then sends coin-style pulses, the same signal a Nayax reader sends. On a CASH-Interface2 board those pulses drive setup B1 or B2 above, so nothing new is needed in Pixture.
 
 Transpire QR (transpire.com.my) is a Malaysian company that builds these terminals for laundromats and vending machines. It is not part of Pixture: you buy the terminal and open the merchant account with Transpire, and the money settles to you through them. Pixture records the amount the booth counted, so **Transactions** shows the session as paid at that amount.
 
@@ -210,7 +187,7 @@ Transpire QR (transpire.com.my) is a Malaysian company that builds these termina
 
 | Question | Why it matters |
 |---|---|
-| Can the terminal charge more than one amount (a menu, or any amount), or one fixed price? | Fixed price: use B1 with one session price and packages off. More than one amount: B3 can follow packages |
+| Can the terminal charge more than one amount (a menu, or any amount), or one fixed price? | Fixed price: use B1 with only the **Single** price and packages off. More than one amount: B2 can follow packages |
 | What is one pulse worth, and can it be changed? | It becomes the **Credit per pulse** below. Every price you sell must be a whole number of pulses |
 | Which model fits a machine that only needs a pulse output? | Transpire sells a TQR-DNQR panel and an MDB series for vending machines; a photo booth needs the pulse output |
 | Terminal price, fees and payout time | Transpire does not publish them |
@@ -218,23 +195,23 @@ Transpire QR (transpire.com.my) is a Malaysian company that builds these termina
 
 **Wiring.** Transpire's terminal has an optically isolated pulse output with a configurable format, made to replace a coin acceptor's signal. Connect it to the CASH-Interface2 board's PULSE input (through a PULSE adapter if the board needs one), the way a Nayax reader is connected. Unplug the board's 12 V supply before you connect anything.
 
-| Where | Setting | B1 start-gate (one price) | B3 counting (any amount) |
+| Where | Setting | B1 (one price) | B2 counting (any amount) |
 |---|---|---|---|
 | Transpire terminal | Price | Your session price, in RM | The amounts customers may pay |
 | | Credit per pulse | The whole session price (one pulse per session) | A small unit that divides every price, for example RM1 |
 | CI2 board | Channel value | Same as credit per pulse | Same as credit per pulse |
-| CI2 software | Receiver name | `Pix - START` | One keystroke per pulse, no receiver needed |
+| CI2 software | Receiver name | `Pix - PAYMENT`, with **Detect partial** and **Variable price** on | One keystroke per pulse, no receiver needed |
 | | Hotkey | `F13` | The key it types per pulse (F1, for example) |
-| Pix Design | Payment screen | **Off** | **On**, with **Debit/Credit Card** on |
-| | Session trigger | **F13 only** | Your usual trigger |
+| Pix Design | Payment screen | **On**, with **Debit/Credit Card** on | **On**, with **Debit/Credit Card** on |
 | Hardware API page | Treat F13 as the cash system's paid signal | **On** | Off |
+| | Enable local API | **On**, so the Card button appears | Not needed |
 | | Keyboard coin input | Off | **On**, **Value per keystroke** = credit per pulse |
 
 1. Set the booth's currency to **MYR** and its **Single** price on **Products** (see [Booth Prices and Payment](../dashboard/booth-pricing.md)).
 2. Have Transpire set the terminal's price and pulse value to match the table. The terminal's pulse settings are on Transpire's side, not in Pixture.
-3. Follow **B1** above for a single price: receiver `Pix - START`, **F13** as the only session trigger, and **Treat F13 as the cash system's paid signal** on.
-4. Or follow **B3** to let the booth count: set the CI2 board to type one key per pulse, turn on **Debit/Credit Card** in the UI Editor, and on the Hardware API page turn on **Enable keyboard coin input** with **Value per keystroke** equal to one pulse. The Tap to Pay popup shows the amount received so far against the price, and continues once the price is covered.
-5. Pay a real, small amount with a Malaysian bank app. Check that the session starts, that **Transactions** in the Pixture dashboard shows it at the price, and that the same payment appears in Transpire's own sales report.
+3. Follow **B1** above for a single price: receiver `Pix - PAYMENT`, **Debit/Credit Card** on in the UI Editor, and **Treat F13 as the cash system's paid signal** and **Enable local API** on.
+4. Or follow **B2** to let the booth count: set the CI2 board to type one key per pulse, turn on **Debit/Credit Card** in the UI Editor, and on the Hardware API page turn on **Enable keyboard coin input** with **Value per keystroke** equal to one pulse. The Tap to Pay popup shows the amount received so far against the price, and continues once the price is covered.
+5. Pay a real, small amount with a Malaysian bank app. Check that the booth continues to the templates, that **Transactions** in the Pixture dashboard shows it at the price, and that the same payment appears in Transpire's own sales report.
 
 :::caution Keep every price a whole number of pulses
 The booth counts pulses, not ringgit. With RM10 per pulse and a RM15 package, the customer has to pay RM20 and the booth records RM15. Pick a pulse value that divides every price you sell, or sell one price with B1.
@@ -259,9 +236,9 @@ Every request must carry the token. The page lists the endpoints:
 | `GET /api/v1/start` | Start a session, with the same guards as a customer tap. Refused (409) when the booth is not on the Start screen, or with `not_ready` when the camera is not ready, the computer is blocked or only checked-in guests can start |
 | `GET /api/v1/payment-complete` | Mark the amount on the Payment screen as paid. Accepted only while the booth is waiting for a hardware payment; otherwise 409 |
 
-A typical bridge polls `/api/v1/status`, waits until the booth is on the Payment screen, charges the amount it reads there, and calls `/api/v1/payment-complete` once the reader confirms. A start-gate bridge charges a fixed price first and calls `/api/v1/start`. Take money only while `canStart` is `true`, and give it back if `/api/v1/start` answers anything other than 202.
+A typical bridge polls `/api/v1/status`, waits until the booth is on the Payment screen, charges the amount it reads there, and calls `/api/v1/payment-complete` once the reader confirms. Do not take money before the booth is on the Payment screen: `/api/v1/start` only starts a session, it does not pay for one.
 
-CASH-Interface2 gets the same protection without any setup: the window title is **Pix - START** only while a session can start, so the reader and the coin box stay closed when the camera is away.
+CASH-Interface2 gets the same protection without any setup: the window title is **Pix - PAYMENT** only on the Payment screen, so the reader and the coin box stay closed the rest of the time.
 
 If a customer puts in part of the price and leaves, the booth writes the amount to its log as money to give back.
 
@@ -300,21 +277,18 @@ Keep **QR Pay** on as well, so customers who would rather pay on their phone sti
 - **Keep QR Pay on next to the hardware.** A jammed coin slot or an offline reader should not stop a customer who can pay by phone.
 - **Label the booth with what it takes:** "Coins Rp1.000 and Rp500, notes up to Rp50.000" saves customers feeding a note the acceptor rejects.
 - **Empty the cash box on a schedule** and compare it with **Transactions** for the same days; a gap shows a hardware fault early.
-- **An F13 start-gate booth shows no price.** Put the price on a sticker or on the Start screen design.
 
 ## Troubleshooting
 
 | Problem | Why | Fix |
 |---|---|---|
-| Coins go in but nothing happens on the Start screen (B1) | The receiver name does not match the window title, or F13 is not ticked as a trigger | Use `Pix - START` exactly; tick **F13** on the Start Screen |
-| Sessions start without payment (B1) | **Touch Screen** or **Start Button** is still ticked | Leave **F13** as the only session trigger |
-| The Card or Cash button is missing on the Payment screen | The method is off in the UI Editor, or the booth's hardware switch is off | Turn on **Coin Acceptor** or **Debit/Credit Card** in the UI Editor. On the Hardware API page, turn on **Enable keyboard coin input** (B3, Cash only) or **Enable local API** (B2 and C) |
-| The Payment screen popup never closes (B2) | The receiver name is not `Pix - PAYMENT`, or Detect partial is off so the amount in the title is not read | Set the receiver name and turn Detect partial and Use variable price on |
+| The Card or Cash button is missing on the Payment screen | The method is off in the UI Editor, or the booth's hardware switch is off | Turn on **Coin Acceptor** or **Debit/Credit Card** in the UI Editor. On the Hardware API page, turn on **Enable keyboard coin input** (B2, Cash only) or **Enable local API** (B1 and C) |
+| The Payment screen popup never closes (B1) | The receiver name is not `Pix - PAYMENT`, or Detect partial is off so the amount in the title is not read | Set the receiver name and turn Detect partial and Use variable price on |
 | Paid sessions show as free in Transactions | **Treat F13 as the cash system's paid signal** is off, or the app is older than 1.1.87 | Turn the toggle on; update the app from the operator menu |
-| The total on the Coin popup climbs by the wrong amount (B3) | **Value per keystroke** does not match the acceptor's unit | Correct one of them |
+| The total on the Coin popup climbs by the wrong amount (B2) | **Value per keystroke** does not match the acceptor's unit | Correct one of them |
 | The F13 toggle is greyed out on the Hardware API page | **Enable keyboard coin input** is on | Turn keyboard coin input off; the two setups do not mix |
 | A Nayax reader shows "Cash only" | Its inhibit is active: the portal inhibit is on without the wire, or the CI2 software is not active (the board's yellow LED is off) | Fix it on the Nayax side first; for a test, disable the inhibit in the Nayax portal and restart the reader |
-| A customer paid on the DuitNow terminal but the booth did not react (B4) | The terminal's pulse output is not reaching the CI2 board, or its pulse value does not match the channel value | Check the wiring to the PULSE input, then compare Transpire's credit per pulse with the CI2 channel value and **Value per keystroke** |
+| A customer paid on the DuitNow terminal but the booth did not react (B3) | The terminal's pulse output is not reaching the CI2 board, or its pulse value does not match the channel value | Check the wiring to the PULSE input, then compare Transpire's credit per pulse with the CI2 channel value and **Value per keystroke** |
 | The booth says "Card reader payment could not be started" (A) | The booth's currency is not your Stripe account's currency, or the reader is offline | Set the booth's currency to the account's currency; check the reader is online under **Terminal** in Stripe |
 | A customer was charged on the reader but no session was recorded (A) | The booth closed or lost power after the tap, before it saw the payment | Find the payment under **Payments** in Stripe, then refund it or give the customer a voucher code |
 | The Stripe reader is not in the dropdown | It is not registered on this Stripe account, or is offline | Register it under Terminal in Stripe and connect it to Wi-Fi |

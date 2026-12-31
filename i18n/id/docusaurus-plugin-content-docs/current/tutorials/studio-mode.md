@@ -35,21 +35,21 @@ Kurang cocok untuk booth pesta yang ramai dan antre: foto bebas makan waktu lebi
 
 ## Langkah 1: Bikin UI project Studio {#step-1-create-a-studio-ui-project}
 
-1. Buka **Pix Design > UI Editor**, klik **New Project** dan ketik **Project Name**.
-2. Pilih **Orientation**: **Landscape** (1920×1080) atau **Portrait** (1080×1920), sesuai layar booth.
-3. Di **Modes**, centang **Studio** ("Free shots, then pick the best for the layout."). Hapus centang **Photo** untuk booth khusus Studio, atau biarkan supaya pelanggan bisa milih Photo atau Studio di layar Start (ini butuh Pixture Photobooth 1.2.4 atau lebih baru).
+1. Buka **Pix Design > UI Editor**, klik **New Project** dan ketik **Name**.
+2. Di **Screen**, pilih **Landscape** (1920×1080) atau **Portrait** (1080×1920), sesuai layar booth.
+3. Di **Modes**, centang **Studio**. **Photo** dan **Decor** sudah tercentang. Hapus centang **Photo** untuk booth khusus Studio, atau biarkan supaya pelanggan bisa milih Photo atau Studio di layar Start (ini butuh Pixture Photobooth 1.2.4 atau lebih baru).
 4. Klik **Create Project**. Editor terbuka dengan halaman **Assign photos** setelah **Capture** di daftar halaman.
 
-![Modal New UI Project dengan Project Name, Orientation, tile Studio dan Create Project ditandai](/img/docs/steps/tutorials-studio-mode--new-project.webp)
+![Jendela New UI Project dengan Name, Screen, tile Studio dan Create Project ditandai](/img/docs/steps/tutorials-studio-mode--new-project.webp)
 
 ## Langkah 2: Atur waktu dan batas foto {#step-2-set-the-time-and-the-photo-limit}
 
 1. Buka halaman **Capture**.
 2. Di panel kanan, di bagian **Studio session**, isi **Session length** dalam detik. 0 artinya tanpa batas waktu.
 3. Isi **Max photos**. 0 artinya tanpa batas, dan 40 adalah jumlah paling banyak yang bisa ditampung satu sesi.
-4. Di **Camera trigger**, pilih **Trigger**: **Tap to start** (pelanggan tap live view), **Shutter button** (tombol di layar) atau **Camera shutter** (tombol shutter kamera sendiri yang ngambil foto, tanpa hitung mundur; ini butuh kamera Canon).
+4. Di **Camera trigger**, pilih **Starts with**: **Tap to start** (pelanggan tap live view), **Shutter button** (tombol di layar) atau **Camera shutter** (tombol shutter kamera sendiri yang ngambil foto, tanpa hitung mundur; ini butuh kamera Canon).
 
-![Tab Capture di UI Editor dengan Session length, Max photos dan Trigger kamera ditandai](/img/docs/steps/tutorials-studio-mode--ui-editor-studio-session.webp)
+![Halaman Capture di UI Editor dengan Session length, Max photos dan Starts with ditandai](/img/docs/steps/tutorials-studio-mode--ui-editor-studio-session.webp)
 
 Waktunya mulai jalan begitu layar Capture terbuka. Pelanggan gak pernah bisa selesai dengan foto lebih sedikit dari jumlah slot template: **Max photos** yang lebih kecil dinaikkan ke jumlah slot di booth, dan kalau waktunya habis sebelum itu, booth tetap lanjut foto sampai semua slot bisa terisi.
 
@@ -61,7 +61,7 @@ Sekalian atur blok-blok di halaman Capture. Halaman Capture Studio pakai kartu *
 2. Klik salah satu blok untuk ngatur warna dan badge nomornya di panel kanan.
 3. Klik **Save**.
 
-![UI Editor di tab Assign photos dengan tab, blok Template Slots di Layers dan Save ditandai](/img/docs/steps/tutorials-studio-mode--assign-photos.webp)
+![UI Editor di halaman Assign photos dengan halamannya, blok Template Slots di Layers dan Save ditandai](/img/docs/steps/tutorials-studio-mode--assign-photos.webp)
 
 ## Langkah 4: Pasang desainnya di booth {#step-4-put-the-design-on-the-booth}
 

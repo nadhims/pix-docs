@@ -35,10 +35,10 @@ Retake does not apply to Studio sessions in the same way: there customers keep o
 
 1. In **Pix Design > UI Editor**, open the booth's project and click **Review** (under **Capture**) in the page list.
 2. In the right rail, under **Review Settings**, leave **Auto-advance after review** on and set its **Duration** (3 to 60 seconds, 15 by default). The Next button counts down, for example "Next (8s)", and the booth keeps the photo when it reaches zero. With it off, customers must tap **Next** or **Retake**.
-3. Turn **Retake button** off to remove Retake from the review (Next moves to the centre). Turn **Photo counter** off to hide the "Photo 2 of 4" line.
+3. To remove Retake or the photo count: on a Light or Dark design, click the **Retake** button or the counter on the canvas and press Delete. On a design with **Advanced mode** off, turn **Retake button** or **Photo counter** off instead.
 4. Click **Save**.
 
-![UI Editor on the Review page with Auto-advance after review, Duration, Retake button, Photo counter and Save marked](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
+![UI Editor on the Review page with Auto-advance after review, Duration and Save marked](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
 
 When the Capture page's **Session Time** runs out, Retake disappears by itself, so a customer cannot keep the booth forever.
 

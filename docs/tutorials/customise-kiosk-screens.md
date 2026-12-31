@@ -42,9 +42,9 @@ Just want your colours and logo everywhere without designing each screen? Set up
 
 ![UI Projects list with project cards, Manage UI Project and New Project](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-projects.webp)
 
-3. Type a **Project Name**, pick the **Screen** (**Computer** Landscape 1920×1080 or Portrait 1080×1920, an **iPhone**, **iPad** or **Android** model, or a **Custom** size), pick the **Language** guests read, tick one or more **Modes**. See [One design in another language](./country-currency-language.md#project-language).
+3. Type a **Name**, pick the **Screen** (**Computer** Landscape 1920×1080 or Portrait 1080×1920, an **iPhone**, **iPad** or **Android** model, or a **Custom** size), pick the **Language** guests read, keep the **Look** on **Light** (or pick **Dark** or **Classic**), tick one or more **Modes**. See [One design in another language](./country-currency-language.md#project-language).
 
-![New UI Project modal with Project Name, Orientation and the mode tiles](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
+![New UI Project window with Name, Screen, Language, Look and Modes](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-new-ui-project-modal.webp)
 
 Each mode sets the flow its sessions follow:
 
@@ -80,7 +80,7 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 ## Step 3: Design the Start Screen
 
 1. On the **Start** page, set **PAGE BACKGROUND > Type** to **Image** and upload your artwork, or **Video** for a looping clip. **Solid Color** and **Gradient** work too.
-2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (adds a button block you can style), **F13** (for a cash system or a remote button) and **Space, S, Page Up, Page Down Keys**.
+2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (Classic designs only, adds a button block you can style; Light and Dark always have **Touch to start**), **F13** (for a remote button) and **Space, S, Page Up, Page Down Keys**.
 3. In the **Start** page settings, keep **Enabled in session flow** on and set the **Idle Timeout**, the number of seconds before the booth returns to the start.
 
 ![UI Editor on the Start page with the page list, the canvas with a Start button, and Page Background, Idle Timeout and Session Trigger marked](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
@@ -91,9 +91,9 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 
 1. Open the **Payment** page. On a Light project its pages sit under it in the page list: **Choose your print**, **How many?**, **Pay with** and **QR Pay**. **Advanced** adds **Voucher**, **Coin**, **Card** and **Payment Success**. Besides the main screen with the QR payment, it has sub-screens for **voucher**, **coins**, **card** and **success**. Design the ones your customers will meet; a sub-screen with only a background counts as designed.
 2. Add the blocks the screen needs: **Payment QR** shows the gateway's QR code; **Voucher Input** has an editable title, subtitle and button colours (an empty title hides the line), or use the plain **Voucher Field** code box for your own artwork; **Payment Status** shows where the payment stands.
-3. Under **Timeout**, keep or adjust the defaults: the screen returns to the start after 120 seconds idle (0 = never), a voucher, coin or card step returns to the methods after 60 seconds, and the success screen stays 3 seconds (0 = wait for a tap).
+3. Under **Inactivity** and **Timeout**, keep or adjust the defaults: the screen returns to the start after 120 seconds idle (0 = never), a voucher, coin or card step returns to the methods after 60 seconds, and the success screen stays 3 seconds (0 = wait for a tap).
 
-![UI Editor on the Payment Screen](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-payment.webp)
+![UI Editor on the Payment page of a Light design, with Inactivity and Timeout marked](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-payment.webp)
 
 On Light, running out of time on **Pay with** goes back to Start and nothing is charged. Templates continues with the highlighted frame, Filter with the current filter, and Choose your photos fills the empty slots. No timer runs while a payment is in progress.
 
@@ -136,12 +136,12 @@ On a Light project, guests can also tap a photo in the strip to retake just that
 1. Click **Preview** to walk through the screens as a customer would, then **Save**.
 2. Assign the design: on **UI Projects**, open the card's menu and choose **Assign to booths**; or open the booth's **UI Project** tab, pick the project from the dropdown and click **Save**.
 
-![Booth UI Project tab with the grouped project dropdown open on Several modes, Photobooth mode, Studio mode and Decor, and the Save button](/img/docs/steps/tutorials-customise-kiosk-screens--booth-ui-project-tab.webp)
+![Booth UI Project tab with the grouped project dropdown open on Several modes, Photobooth mode and Newspaper mode, and the Save button](/img/docs/steps/tutorials-customise-kiosk-screens--booth-ui-project-tab.webp)
 
 The card menu also offers **Duplicate** (start a variant for another client), **Rename**, **Add frame template to this project** and **Delete**.
 
-:::caution A cash system needs F13 alone
-If a coin acceptor or card reader starts sessions by pressing F13, tick **F13** as the only session trigger and turn the Payment Screen off. Any other trigger lets customers start without paying. See [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md).
+:::caution Taking coins, cash or cards at the booth?
+Keep the Payment Screen on: customers pay there, whatever they pay with. With it off, the booth never asks for money. See [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md).
 :::
 
 ## Check It Worked

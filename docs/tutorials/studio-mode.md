@@ -35,12 +35,12 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 
 ## Step 1: Create a Studio UI project
 
-1. Go to **Pix Design > UI Editor**, click **New Project** and type a **Project Name**.
-2. Choose the **Orientation**: **Landscape** (1920×1080) or **Portrait** (1080×1920), to match the booth's screen.
-3. Under **Modes**, tick **Studio** ("Free shots, then pick the best for the layout."). Untick **Photo** for a Studio-only booth, or keep it so customers choose between Photo and Studio on the Start screen (this needs Pixture Photobooth 1.2.4 or newer).
+1. Go to **Pix Design > UI Editor**, click **New Project** and type a **Name**.
+2. Under **Screen**, choose **Landscape** (1920×1080) or **Portrait** (1080×1920), to match the booth's screen.
+3. Under **Modes**, tick **Studio**. **Photo** and **Decor** are already ticked. Untick **Photo** for a Studio-only booth, or keep it so customers choose between Photo and Studio on the Start screen (this needs Pixture Photobooth 1.2.4 or newer).
 4. Click **Create Project**. The editor opens with an **Assign photos** page after **Capture** in the page list.
 
-![New UI Project modal with Project Name, Orientation, the Studio tile and Create Project marked](/img/docs/steps/tutorials-studio-mode--new-project.webp)
+![New UI Project window with Name, Screen, the Studio tile and Create Project marked](/img/docs/steps/tutorials-studio-mode--new-project.webp)
 
 ## Step 2: Set the time and the photo limit
 
@@ -49,7 +49,7 @@ Not the right fit for a busy party booth with a queue: free shooting takes longe
 3. Set **Max photos**. 0 means no limit, and 40 is the most a session can hold.
 4. Under **Camera trigger**, pick what each shot **Starts with**: **Tap to start** (customers tap the live view), **Shutter button** (an on-screen button) or **Camera shutter** (the camera's own shutter button takes the photo, with no countdown; this needs a Canon camera).
 
-![UI Editor Capture tab with Session length, Max photos and the camera Trigger marked](/img/docs/steps/tutorials-studio-mode--ui-editor-studio-session.webp)
+![UI Editor Capture page with Session length, Max photos and Starts with marked](/img/docs/steps/tutorials-studio-mode--ui-editor-studio-session.webp)
 
 The time starts when the Capture screen opens. Customers can never end with fewer photos than the template has slots: a lower **Max photos** is raised to the slot count on the booth, and when the time runs out before that, the booth keeps shooting until the slots can be filled.
 
@@ -61,7 +61,7 @@ Arrange the Capture blocks while you are here. A Studio Capture page uses the **
 2. Click either block to set its colours and the number badges in the right rail.
 3. Click **Save**.
 
-![UI Editor on the Assign photos tab with the tab, the Template Slots block in Layers and Save marked](/img/docs/steps/tutorials-studio-mode--assign-photos.webp)
+![UI Editor on the Assign photos page with the page, the Template Slots block in Layers and Save marked](/img/docs/steps/tutorials-studio-mode--assign-photos.webp)
 
 ## Step 4: Put the design on the booth
 
