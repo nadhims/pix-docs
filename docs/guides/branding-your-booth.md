@@ -28,13 +28,13 @@ Your brand becomes the default look of your events, share pages and UI projects,
 ## Step 2: Design the booth screens
 
 1. Open **Pix Design > UI Editor** and open a UI project, or tap **New Project** (name, **Orientation** and one or more **Modes**: **Photo**, **Studio**, **Decor** or **Simple**).
-2. Pick a page tab: **Start Screen**, **Payment Screen**, **Templates**, **Capture**, **Review**, **Adjust**, **Filter** or **Sharing**.
+2. Pick a page in the list on the left: **Start**, **Payment**, **Templates**, **Capture**, **Review**, **Adjust**, **Filter** or **Sharing**.
 3. Set the **Page Background** to a **Solid Color**, **Image**, **Gradient** or, on the start screen, a **Video**.
 4. Add blocks such as **Text**, **Image**, **Start Button** and **Template Cards**, and set their fonts and colours.
 5. Tap **Save**.
 6. Assign the project on each booth's **UI Project** tab and tap **Save**.
 
-![UI Editor on the Start Screen tab with the page tabs, Page Background and Save](/img/docs/steps/guides-branding-your-booth--pix-design-ui-editor-start.webp)
+![UI Editor on the Start page with the page list, Page Background and Save marked](/img/docs/steps/guides-branding-your-booth--pix-design-ui-editor-start.webp)
 
 Keep one project for all booths that should look the same; make a copy with **Duplicate** when a venue needs its own look.
 

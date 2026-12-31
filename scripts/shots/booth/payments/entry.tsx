@@ -1,6 +1,11 @@
 // Payments tutorials: mounts one booth page, picked by location.hash: #hardware (the operator menu's Hardware API page).
 import '../fake-api'
 import '@renderer/global.css'
+// The same style files the booth's main.tsx loads: without them the operator pages render as white on white.
+import '@renderer/styles/consumer-theme.css'
+import '@renderer/styles/popup-tokens.css'
+import '@renderer/styles/ink-button.css'
+import '@renderer/operator/operator.css'
 import { createRoot } from 'react-dom/client'
 import { useSettingsStore } from '@renderer/store/settings-store'
 import { useAuthStore } from '@renderer/store/auth-store'

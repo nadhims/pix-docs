@@ -38,8 +38,6 @@ Di sesi Studio, Retake jalan agak beda: pelanggan simpan atau buang tiap foto, l
 3. Matikan **Retake button** untuk menghilangkan Retake dari review (Next pindah ke tengah). Matikan **Photo counter** untuk menyembunyikan baris "Photo 2 of 4".
 4. Klik **Save**.
 
-![Tab bar UI Editor dengan tab Review ditandai](/img/docs/steps/tutorials-review-and-retake--review-tab.webp)
-
 ![Review Settings di UI Editor dengan Auto-advance after review, Duration, Retake button, Photo counter dan Save ditandai](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
 
 Kalau **Session Time** di halaman Capture habis, Retake hilang sendiri, jadi pelanggan gak bisa nahan booth selamanya.
@@ -59,7 +57,7 @@ Booth punya layout review bawaan. Untuk naruh semuanya sendiri:
 2. Nyalakan **Enabled in session flow**. Di project baru ini sudah nyala. Project yang sudah dipakai booth tetap mati sampai kamu nyalakan, supaya sesi mereka gak berubah tanpa sepengetahuan kamu.
 3. Klik **Save**.
 
-![Tab bar UI Editor dengan tab Adjust ditandai](/img/docs/steps/tutorials-review-and-retake--adjust-tab.webp)
+![UI Editor dengan halaman Adjust terbuka, Enabled in session flow dan Save ditandai](/img/docs/steps/tutorials-review-and-retake--adjust-tab.webp)
 
 Setelah foto terakhir di sesi Photo atau Decor, pelanggan lihat cetakan dengan semua fotonya. Mereka geser foto untuk mindahin, cubit untuk zoom, seret satu foto ke foto lain untuk menukarnya, dan tap **Mirror** untuk membalik semua foto. **Next** lanjut, begitu juga timer halamannya (60 detik di project baru). Sesi Studio melewati layar ini.
 
@@ -106,7 +104,7 @@ Photo review muncul di event dengan Photo, Decor atau Mingle. Di event, Adjust y
 |---|---|---|
 | Retake gak ada | **Retake button** mati di Review Settings, Retake mati di **Steps** event, atau waktu sesi sudah habis | Nyalakan lagi, atau kasih waktu sesi lebih panjang |
 | Booth gak pernah lanjut dari review | **Auto-advance after review** mati | Nyalakan dan atur **Duration** |
-| Adjust your photos gak pernah muncul | **Enabled in session flow** mati di tab Adjust, aplikasi booth lebih lama dari 1.2.6, atau sesinya Studio | Nyalakan dan simpan, update booth |
+| Adjust your photos gak pernah muncul | **Enabled in session flow** mati di halaman Adjust, aplikasi booth lebih lama dari 1.2.6, atau sesinya Studio | Nyalakan dan simpan, update booth |
 | Waktu review event gak kepakai | Perubahannya belum disimpan, atau sesinya bukan Photo, Decor atau Mingle | Klik **Save** di Edit appearance; mode lain gak punya photo review |
 | Setelah Advanced mode, pelanggan gak bisa foto ulang | Gak ada elemen di halaman Review dengan action Retake | Tambah tombol Retake atau ubah click area jadi Retake |
 

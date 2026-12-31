@@ -26,13 +26,6 @@ def studio():
     draw_markers(png, out(p, "assign-photos"), [{"n": 2, "box": [2283, 1543, 597, 76]}])
 
 
-def review():
-    p = "review-and-retake"
-    crop = [288, 103, 1975, 514]
-    dashboard(p, "review-tab", "pix-design-ui-editor-capture.webp", [[1467, 276, 132, 60, "below"]], crop=crop)
-    dashboard(p, "adjust-tab", "pix-design-ui-editor-capture.webp", [[1607, 276, 121, 60, "below"]], crop=crop)
-
-
 def newspaper():
     p = "newspaper-session"
     dashboard(p, "create-template", "pix-design-create-template-modal.webp",
@@ -53,7 +46,7 @@ def studio_booth():
         {"n": 3, "box": grow(boxes["Next"]), "side": "left"}])
 
 
-JOBS = {"studio-booth": studio_booth, "studio": studio, "review": review, "newspaper": newspaper}
+JOBS = {"studio-booth": studio_booth, "studio": studio, "newspaper": newspaper}
 
 if __name__ == "__main__":
     STEPS.mkdir(parents=True, exist_ok=True)

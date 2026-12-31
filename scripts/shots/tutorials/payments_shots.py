@@ -41,14 +41,6 @@ def prices():
                [2070, 1164, 156, 48, "left"]], crop=PRICING_TOP)
 
 
-# pix-design-ui-editor-payment.webp is 2880 x 1800.
-UI_PAYMENT = [[903, 279, 237, 51, "below"], [2304, 756, 552, 294, "left"], [2304, 1200, 552, 54, "left"], [2697, 144, 153, 60, "below"]]
-
-
-def accept():
-    dashboard("accept-payments", "ui-editor-payment", "pix-design-ui-editor-payment.webp", UI_PAYMENT)
-
-
 def vouchers():
     p = "vouchers"
     dashboard(p, "create-menu", "vouchers-create-menu.webp",
@@ -72,7 +64,7 @@ def hardware():
                                                 ("Regenerate", "right")])
 
 
-JOBS = {"prices": prices, "accept": accept, "vouchers": vouchers, "hardware": hardware}
+JOBS = {"prices": prices, "vouchers": vouchers, "hardware": hardware}
 
 if __name__ == "__main__":
     for name in sys.argv[1:] or JOBS:

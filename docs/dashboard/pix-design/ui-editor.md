@@ -116,7 +116,7 @@ Light needs booth app 1.2.63 or newer for the new look. Older booths keep the pr
 
 ## Editor Anatomy
 
-![UI Editor on the Start Screen of a Photo and Decor project: page tabs, the canvas with the Mode buttons, Page Background, Modes with Edit modes, Session Trigger checkboxes and Home Page Settings](/img/docs/pix-design-ui-editor-start.webp)
+![UI Editor on the Start page: the page list on the left, the canvas with the Start button, and Page Background, the Start settings, Modes with Edit modes and Session Trigger on the right](/img/docs/pix-design-ui-editor-start.webp)
 
 The editor fills the whole window, in dark grey, so the design stands out.
 
@@ -127,7 +127,7 @@ The editor fills the whole window, in dark grey, so the design stands out.
 - **Canvas.** The screen at booth resolution. Drag a block to move it, drag its corners to resize it.
 - **Block palette.** A floating bar at the bottom of the canvas adds blocks to the current page.
 - **Right rail.** **Page Background** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start page only), then the page's own settings, then the selected block's properties.
-- **Layers.** The stacking order of the page's blocks, at the bottom of the rail.
+- **Layers.** The stacking order of the page's blocks, under the page list at the bottom left.
 
 The editor shows each block exactly as the booth draws it, with sample templates and photos, and your prices.
 

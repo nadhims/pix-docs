@@ -28,6 +28,16 @@ Customers who pay with a phone app already work with the QR code from your gatew
 - **The hardware wired to the booth computer and configured on its own side:** coin values, the price, pulse or keystroke output. The CASH-Interface2 board needs its own 12 V supply; always unplug it before you connect an acceptor.
 - **A Stripe gateway** if you use a Stripe Terminal reader; see [Create a Payment Gateway](./create-a-payment-gateway.md).
 
+## What to Ask Your Supplier For
+
+Pixture has no list of approved cash machines. What matters is how the machine reports the money. A coin acceptor or note validator (some suppliers say "money counter" or "bill acceptor") works when it connects in one of these ways:
+
+- **Through a CASH-Interface2 board.** The acceptor sends pulses to the board, and the board passes the money on to the booth. This is the usual choice for coins and notes together, and it can pay change.
+- **As a USB keyboard.** The acceptor, or an adapter on it, types one key per coin, note or pulse.
+- **Through a bridge that calls a URL.** For suppliers with their own controller; see [Setup C](#setup-c-your-own-bridge-on-the-local-hardware-api).
+
+You can send your supplier this: "Does it accept my currency's coins and notes, and does it give a pulse output, or type a key as a USB keyboard, for each coin or note?" A bank-style counter that only counts a stack of notes, with no such output, cannot be used for payment.
+
 ## Prepare
 
 - **Read the hardware maker's manual first.** Coin values, note channels, pulse length and the price are set on the hardware or its own software, never in Pixture.
@@ -56,9 +66,13 @@ Every setup except the start-gate goes through the booth's Payment screen, and w
 1. Open **Pix Design > UI Editor**, open the booth's project and click **Payment** in the page list.
 2. Under **Payment Methods**, turn on the methods the booth takes: **QR Pay** (the gateway, and a Stripe Terminal reader), **Debit/Credit Card** (a Nayax or another card reader from Setup B or C: it shows a tap-to-pay popup until the reader confirms), **Coin Acceptor** (it shows an insert-coins popup until enough is in) and **Voucher**. The last method on cannot be turned off.
 3. **Advanced mode** turns those popups into full screens you design yourself, with a **Payment Success** page. Leave it off to keep the built-in popups.
-4. **Enabled in session flow** under Payment Page Settings is the switch the start-gate setup turns off. Click **Save**.
+4. **Enabled in session flow** is the switch the start-gate setup turns off. Click **Save**.
 
 ![UI Editor on the Payment Screen with Advanced mode, the QR Pay, Debit/Credit Card, Coin Acceptor and Voucher switches, and Enabled in session flow](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-payment.webp)
+
+:::info The Card and Cash buttons appear once the booth has the hardware switched on
+The built-in payment buttons only show what the booth can take. After **Coin Acceptor** and **Debit/Credit Card** are on here, the booth's **Hardware API** page decides the rest: **Enable keyboard coin input** brings up **Cash**, and **Enable local API** brings up **Cash** and **Card**. That is why the editor's preview can show only the QR and voucher buttons.
+:::
 
 ## Step 3: Connect the Hardware
 
@@ -147,10 +161,11 @@ The customer picks a package on the booth's Payment screen and pays on the reade
 | Pix Design | Payment screen | **On** |
 | | Payment methods | **Debit/Credit Card** and/or **Coin Acceptor** on |
 | Hardware API page | Treat F13 as the cash system's paid signal | **On** |
+| | Enable local API | **On**, so the Card and Cash buttons appear |
 
 1. In the CI2 software, set the receiver name to `Pix - PAYMENT`, turn **Detect partial** and **Use variable price** on, and set the hotkey to **F13**. While the booth waits for a hardware payment its title reads `Pix - PAYMENT #<amount>#` in the currency's smallest unit, so the variable price follows whatever the customer picked.
 2. In the UI Editor, keep the Payment Screen enabled and turn on **Debit/Credit Card** and/or **Coin Acceptor**. **Save**.
-3. On the booth, turn on **Treat F13 as the cash system's paid signal** on the Hardware API page. With the Payment screen on, the page shows the receiver as `Pix - PAYMENT` and reminds you to enable the Card or Coin method.
+3. On the booth, turn on **Treat F13 as the cash system's paid signal** on the Hardware API page. With the Payment screen on, the page shows the receiver as `Pix - PAYMENT` and reminds you to enable the Card or Coin method. Turn on **Enable local API** on the same page too, or the built-in **Card** and **Cash** buttons stay hidden, then tap **Save & Apply**.
 4. Test: start a session, pick a package, tap the card or coin method and pay. The popup closes on the F13 and the booth continues to the templates.
 
 :::caution Packages need a reader that charges a variable amount
@@ -293,6 +308,7 @@ Keep **QR Pay** on as well, so customers who would rather pay on their phone sti
 |---|---|---|
 | Coins go in but nothing happens on the Start screen (B1) | The receiver name does not match the window title, or F13 is not ticked as a trigger | Use `Pix - START` exactly; tick **F13** on the Start Screen |
 | Sessions start without payment (B1) | **Touch Screen** or **Start Button** is still ticked | Leave **F13** as the only session trigger |
+| The Card or Cash button is missing on the Payment screen | The method is off in the UI Editor, or the booth's hardware switch is off | Turn on **Coin Acceptor** or **Debit/Credit Card** in the UI Editor. On the Hardware API page, turn on **Enable keyboard coin input** (B3, Cash only) or **Enable local API** (B2 and C) |
 | The Payment screen popup never closes (B2) | The receiver name is not `Pix - PAYMENT`, or Detect partial is off so the amount in the title is not read | Set the receiver name and turn Detect partial and Use variable price on |
 | Paid sessions show as free in Transactions | **Treat F13 as the cash system's paid signal** is off, or the app is older than 1.1.87 | Turn the toggle on; update the app from the operator menu |
 | The total on the Coin popup climbs by the wrong amount (B3) | **Value per keystroke** does not match the acceptor's unit | Correct one of them |

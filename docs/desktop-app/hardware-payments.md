@@ -41,6 +41,8 @@ CASH-Interface2 keystroke software sends a hotkey to whichever window title matc
 
 **Setup 2: pay on the Payment screen (keystroke per pulse).** The system sends one keystroke per pulse and the booth counts them as keyboard coin input, so the customer watches the total climb on the Coin screen. Or, with **Treat F13 as the cash system's paid signal** on, an F13 while the Payment screen is waiting confirms the amount on screen: set the receiver name to **Pix - PAYMENT**, and the booth's window title carries the amount due so the system's variable price follows the package the customer chose.
 
+For the F13 way, also turn on **Enable local API** on that page: the built-in **Card** and **Cash** buttons stay hidden without it.
+
 The Hardware API page shows setup tables for both receiver names. On a Nayax reader, "Cash only" means its inhibit is active, either in the Nayax portal without the wire or because the CASH-Interface2 software is not active; check that before the booth.
 
 ## The Local Hardware API

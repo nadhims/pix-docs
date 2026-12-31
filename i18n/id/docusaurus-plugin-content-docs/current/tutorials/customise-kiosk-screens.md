@@ -72,7 +72,7 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 - **Kanvas** di tengah. Di kanan atasnya ada **Snap** untuk perataan, **Popup** untuk nampilin popup booth di atas halaman, dan **Print** untuk contoh cetakan. Di kanan bawahnya ada **Fit**, zoom dan **1:1**.
 - **Palet mengambang** di bawah kanvas untuk menambah blok: Text, Image, Start Button, Next Button, Live View, Template Cards, Preview Cards, QR Code, Session Timer, Filter Strip dan lainnya.
 - **Panel kanan**: **PAGE BACKGROUND** paling atas (Type: **Solid Color**, **Image**, **Gradient**, atau **Video** di halaman Start), terus setelan halaman itu, terus setelan blok yang dipilih.
-- **LAYERS** di bawah panel mencantumkan blok-blok di halaman.
+- **Layers** di bawah daftar halaman, di kiri bawah, mencantumkan blok-blok di halaman.
 - Bilah atas nampilin nama project dan di mana project dipakai (**Unused** atau **N booths**). Logo Pixture di kirinya balik ke dashboard. Di kanannya: undo dan redo, **Preview**, yang nampilin desainnya seperti di booth, dan **Save**, yang menyimpannya. Bilah atas bertuliskan **Saved** kalau gak ada yang tertunda.
 
 ## Langkah 3: Desain Start Screen {#step-3-design-the-start-screen}
