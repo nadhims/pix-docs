@@ -28,6 +28,16 @@ Pelanggan yang bayar pakai aplikasi di HP sudah bisa pakai QR code dari gateway 
 - **Hardware tersambung ke komputer booth dan diatur di sisinya sendiri:** nilai koin, harga, output pulsa atau keystroke. Board CASH-Interface2 butuh catu daya 12 V sendiri; selalu cabut dulu sebelum menyambungkan acceptor.
 - **Gateway Stripe** kalau kamu pakai reader Stripe Terminal; lihat [Bikin Payment Gateway](./create-a-payment-gateway.md).
 
+## Yang Perlu Ditanyakan ke Supplier {#what-to-ask-your-supplier-for}
+
+Pixture gak punya daftar mesin tunai yang disetujui. Yang penting adalah cara mesinnya melaporkan uang yang masuk. Coin acceptor atau note validator (ada supplier yang menyebutnya "money counter" atau "bill acceptor") bisa dipakai kalau tersambung dengan salah satu cara ini:
+
+- **Lewat board CASH-Interface2.** Acceptor mengirim pulsa ke board, lalu board meneruskannya ke booth. Ini pilihan yang umum untuk koin sekaligus uang kertas, dan bisa ngasih kembalian.
+- **Sebagai keyboard USB.** Acceptor, atau adaptornya, mengetik satu tombol per koin, lembar uang atau pulsa.
+- **Lewat bridge yang memanggil URL.** Untuk supplier yang punya controller sendiri; lihat [Setup C](#setup-c-your-own-bridge-on-the-local-hardware-api).
+
+Kamu bisa kirim ini ke supplier: "Apakah mesinnya menerima koin dan uang kertas mata uang saya, dan apakah ada output pulsa, atau mengetik satu tombol sebagai keyboard USB, untuk setiap koin atau lembar uang?" Mesin hitung uang seperti di bank, yang cuma menghitung tumpukan uang tanpa output seperti itu, gak bisa dipakai untuk pembayaran.
+
 ## Persiapan {#prepare}
 
 - **Baca manual pembuat hardware dulu.** Nilai koin, channel uang kertas, panjang pulsa dan harga diatur di hardware atau software-nya sendiri, gak pernah di Pixture.
@@ -56,9 +66,13 @@ Semua setup kecuali start-gate lewat layar Payment booth, dan apa yang ditawarka
 1. Buka **Pix Design > UI Editor**, buka project booth dan klik **Payment** di daftar halaman.
 2. Di **Payment Methods**, nyalakan metode yang diterima booth: **QR Pay** (gateway, dan reader Stripe Terminal), **Debit/Credit Card** (Nayax atau card reader lain dari Setup B atau C: nampilin popup tap-to-pay sampai reader konfirmasi), **Coin Acceptor** (nampilin popup masukkan koin sampai cukup) dan **Voucher**. Metode terakhir yang nyala gak bisa dimatikan.
 3. **Advanced mode** mengubah popup itu jadi layar penuh yang kamu desain sendiri, dengan halaman **Payment Success**. Biarkan mati untuk pakai popup bawaan.
-4. **Enabled in session flow** di Payment Page Settings adalah switch yang dimatikan setup start-gate. Klik **Save**.
+4. **Enabled in session flow** adalah switch yang dimatikan setup start-gate. Klik **Save**.
 
 ![UI Editor di Payment Screen dengan Advanced mode, switch QR Pay, Debit/Credit Card, Coin Acceptor dan Voucher, serta Enabled in session flow](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-payment.webp)
+
+:::info Tombol Kartu dan Tunai muncul setelah hardware-nya dinyalakan di booth
+Tombol pembayaran bawaan cuma nampilin yang bisa diterima booth. Setelah **Coin Acceptor** dan **Debit/Credit Card** nyala di sini, sisanya ditentukan halaman **Hardware API** di booth: **Enable keyboard coin input** memunculkan **Tunai**, dan **Enable local API** memunculkan **Tunai** dan **Kartu**. Karena itu preview di editor bisa cuma nampilin tombol QR dan voucher.
+:::
 
 ## Langkah 3: Sambungkan Hardware {#step-3-connect-the-hardware}
 
@@ -147,10 +161,11 @@ Pelanggan pilih paket di layar Payment booth dan bayar di reader atau kotak koin
 | Pix Design | Payment screen | **On** |
 | | Payment methods | **Debit/Credit Card** dan/atau **Coin Acceptor** nyala |
 | Halaman Hardware API | Treat F13 as the cash system's paid signal | **On** |
+| | Enable local API | **On**, supaya tombol Kartu dan Tunai muncul |
 
 1. Di software CI2, atur receiver name ke `Pix - PAYMENT`, nyalakan **Detect partial** dan **Use variable price**, dan atur hotkey ke **F13**. Selama booth nunggu pembayaran hardware, judulnya bertuliskan `Pix - PAYMENT #<amount>#` dalam satuan terkecil mata uang, jadi harga variabel ngikutin pilihan pelanggan.
 2. Di UI Editor, biarkan Payment Screen nyala dan nyalakan **Debit/Credit Card** dan/atau **Coin Acceptor**. **Save**.
-3. Di booth, nyalakan **Treat F13 as the cash system's paid signal** di halaman Hardware API. Dengan layar Payment nyala, halaman itu nampilin receiver sebagai `Pix - PAYMENT` dan ngingetin kamu untuk nyalakan metode Card atau Coin.
+3. Di booth, nyalakan **Treat F13 as the cash system's paid signal** di halaman Hardware API. Dengan layar Payment nyala, halaman itu nampilin receiver sebagai `Pix - PAYMENT` dan ngingetin kamu untuk nyalakan metode Card atau Coin. Nyalakan juga **Enable local API** di halaman yang sama, karena tanpa itu tombol **Kartu** dan **Tunai** bawaan tetap tersembunyi, lalu tap **Save & Apply**.
 4. Tes: mulai sesi, pilih paket, tap metode kartu atau koin lalu bayar. Popup tertutup saat F13 masuk dan booth lanjut ke template.
 
 :::caution Paket butuh reader yang bisa narik nominal berubah-ubah
@@ -293,6 +308,7 @@ Biarkan **QR Pay** juga nyala, supaya pelanggan yang lebih suka bayar pakai HP t
 |---|---|---|
 | Koin masuk tapi gak ada yang terjadi di layar Start (B1) | Receiver name gak cocok dengan judul jendela, atau F13 gak dicentang sebagai trigger | Pakai `Pix - START` persis; centang **F13** di Start Screen |
 | Sesi mulai tanpa bayar (B1) | **Touch Screen** atau **Start Button** masih dicentang | Biarkan **F13** jadi satu-satunya session trigger |
+| Tombol Kartu atau Tunai gak ada di layar Payment | Metodenya mati di UI Editor, atau switch hardware di booth mati | Nyalakan **Coin Acceptor** atau **Debit/Credit Card** di UI Editor. Di halaman Hardware API, nyalakan **Enable keyboard coin input** (B3, Tunai saja) atau **Enable local API** (B2 dan C) |
 | Popup layar Payment gak pernah tertutup (B2) | Receiver name bukan `Pix - PAYMENT`, atau Detect partial mati jadi nominal di judul gak terbaca | Atur receiver name dan nyalakan Detect partial dan Use variable price |
 | Sesi berbayar tampil gratis di Transactions | **Treat F13 as the cash system's paid signal** mati, atau aplikasinya lebih lama dari 1.1.87 | Nyalakan toggle-nya; update aplikasi dari menu operator |
 | Total di popup Coin naik dengan nominal yang salah (B3) | **Value per keystroke** gak cocok dengan satuan acceptor | Benarkan salah satunya |

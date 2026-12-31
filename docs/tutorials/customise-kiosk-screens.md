@@ -74,7 +74,7 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 - **Canvas** in the middle. At its top right, **Snap** for alignment, **Popup** to show a booth popup over the page, and **Print** for the sample print. At its bottom right, **Fit**, zoom and **1:1**.
 - **Floating palette** at the bottom of the canvas adds blocks: Text, Image, Start Button, Next Button, Live View, Template Cards, Preview Cards, QR Code, Session Timer, Filter Strip and more.
 - **Right rail**: **PAGE BACKGROUND** first (Type: **Solid Color**, **Image**, **Gradient**, or **Video** on the Start page), then the page's own settings, then the settings of the selected block.
-- **LAYERS** at the bottom of the rail lists the blocks on the page.
+- **Layers** under the page list, at the bottom left, lists the blocks on the page.
 - The top bar shows the project name and where it is used (**Unused** or **N booths**). The Pixture logo at its left goes back to the dashboard. At its right: undo and redo, **Preview**, which shows the design as the booth will, and **Save**, which stores it. The top bar reads **Saved** when nothing is pending.
 
 ## Step 3: Design the Start Screen
@@ -83,7 +83,7 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (adds a button block you can style), **F13** (for a cash system or a remote button) and **Space, S, Page Up, Page Down Keys**.
 3. In the **Start** page settings, keep **Enabled in session flow** on and set the **Idle Timeout**, the number of seconds before the booth returns to the start.
 
-![UI Editor on the Start Screen with the page tabs, the canvas with a Start button, Page Background, Modes, Session Trigger checkboxes and Home Page Settings](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
+![UI Editor on the Start page with the page list, the canvas with a Start button, and Page Background, Idle Timeout and Session Trigger marked](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
 
 **CAPTURE SETTINGS > Show live view** puts the camera feed on the Start Screen, so passers-by see themselves. Every page has **Enabled in session flow**; when it is off, the booth skips that screen.
 

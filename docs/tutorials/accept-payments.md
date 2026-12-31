@@ -80,7 +80,7 @@ What the customer can tap on the Payment screen comes from the booth's screen de
 3. Leave **Enabled in session flow** on. When it is off, the booth skips the Payment screen.
 4. Click **Save**.
 
-![UI Editor on the Payment Screen tab with Payment Screen, the Payment Methods switches, Enabled in session flow and Save marked](/img/docs/steps/tutorials-accept-payments--ui-editor-payment.webp)
+![UI Editor with the Payment page open, the Payment Methods switches, Enabled in session flow and Save marked](/img/docs/steps/tutorials-accept-payments--ui-editor-payment.webp)
 
 :::caution One design, many booths
 A screen design can be used by several booths. **Enabled in session flow** off makes every booth on that design skip the Payment screen, and a booth with a price then gives sessions away. If one booth must run free, switch **Payment on this booth** off on that booth's **Payment** tab instead, or give it its own copy of the design.

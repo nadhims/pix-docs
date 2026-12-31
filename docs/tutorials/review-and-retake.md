@@ -38,9 +38,7 @@ Retake does not apply to Studio sessions in the same way: there customers keep o
 3. Turn **Retake button** off to remove Retake from the review (Next moves to the centre). Turn **Photo counter** off to hide the "Photo 2 of 4" line.
 4. Click **Save**.
 
-![UI Editor tab bar with the Review tab marked](/img/docs/steps/tutorials-review-and-retake--review-tab.webp)
-
-![Review Settings in the UI Editor with Auto-advance after review, Duration, Retake button, Photo counter and Save marked](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
+![UI Editor on the Review page with Auto-advance after review, Duration, Retake button, Photo counter and Save marked](/img/docs/steps/tutorials-review-and-retake--ui-editor-review-settings.webp)
 
 When the Capture page's **Session Time** runs out, Retake disappears by itself, so a customer cannot keep the booth forever.
 
@@ -59,7 +57,7 @@ The booth draws a built-in review layout. To place everything yourself:
 2. Turn on **Enabled in session flow**. It is on by default in new projects; a project your booths already run keeps it off until you turn it on, so their sessions do not change without you.
 3. Click **Save**.
 
-![UI Editor tab bar with the Adjust tab marked](/img/docs/steps/tutorials-review-and-retake--adjust-tab.webp)
+![UI Editor with the Adjust page open, Enabled in session flow and Save marked](/img/docs/steps/tutorials-review-and-retake--adjust-tab.webp)
 
 After the last shot of a Photo or Decor session, customers see the print with all their photos. They drag a photo to move it, pinch to zoom, drag one photo onto another to swap them and tap **Mirror** to flip every photo. **Next** moves on, and so does the page timer (60 seconds in a new project). Studio sessions skip this screen.
 

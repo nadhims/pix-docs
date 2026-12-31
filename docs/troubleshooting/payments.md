@@ -104,9 +104,10 @@ Start here when customers cannot pay, pay but the booth does not react, or the b
 **Check first:** Operator menu, **Hardware API**.
 
 **Fix:**
-1. Coins not counted: turn on **Enable keyboard coin input** and set **Coin key** to what the acceptor sends.
-2. A cash system's sessions record as free: turn on **Treat F13 as the cash system's paid signal**.
-3. Nayax "Cash only": the reader's inhibit is active. Check the Nayax portal and that the CASH-Interface2 software is running.
+1. No **Card** or **Cash** button: in the UI Editor's Payment page, turn on **Debit/Credit Card** or **Coin Acceptor**. Then on the Hardware API page turn on **Enable keyboard coin input** (Cash only) or **Enable local API** (Card and Cash).
+2. Coins not counted: turn on **Enable keyboard coin input** and set **Coin key** to what the acceptor sends.
+3. A cash system's sessions record as free: turn on **Treat F13 as the cash system's paid signal**.
+4. Nayax "Cash only": the reader's inhibit is active. Check the Nayax portal and that the CASH-Interface2 software is running.
 
 **Still stuck:** See [Hardware Payments](../desktop-app/hardware-payments.md), then send support the device model.
 
