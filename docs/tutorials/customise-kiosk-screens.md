@@ -80,7 +80,7 @@ With two or more modes, a Light project shows **Touch to start** on Start. Tappi
 ## Step 3: Design the Start Screen
 
 1. On the **Start** page, set **PAGE BACKGROUND > Type** to **Image** and upload your artwork, or **Video** for a looping clip. **Solid Color** and **Gradient** work too.
-2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (Classic designs only, adds a button block you can style; Light and Dark always have **Touch to start**), **F13** (for a cash system or a remote button) and **Space, S, Page Up, Page Down Keys**.
+2. Under **SESSION TRIGGER**, tick how a session starts: **Touch Screen** (tap anywhere), **Start Button** (Classic designs only, adds a button block you can style; Light and Dark always have **Touch to start**), **F13** (for a remote button) and **Space, S, Page Up, Page Down Keys**.
 3. In the **Start** page settings, keep **Enabled in session flow** on and set the **Idle Timeout**, the number of seconds before the booth returns to the start.
 
 ![UI Editor on the Start page with the page list, the canvas with a Start button, and Page Background, Idle Timeout and Session Trigger marked](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
@@ -140,8 +140,8 @@ On a Light project, guests can also tap a photo in the strip to retake just that
 
 The card menu also offers **Duplicate** (start a variant for another client), **Rename**, **Add frame template to this project** and **Delete**.
 
-:::caution A cash system needs F13 alone
-If a coin acceptor or card reader starts sessions by pressing F13, tick **F13** as the only session trigger and turn the Payment Screen off. Any other trigger lets customers start without paying. See [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md).
+:::caution Taking coins, cash or cards at the booth?
+Keep the Payment Screen on: customers pay there, whatever they pay with. With it off, the booth never asks for money. See [Connect a Coin Acceptor or Card Reader](./connect-a-coin-or-card-reader.md).
 :::
 
 ## Check It Worked

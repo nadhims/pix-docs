@@ -231,7 +231,7 @@ A label on a booth (booth **Settings > Booth > Region**) used to filter the Boot
 
 ### Session trigger
 
-What starts a photo session on the Start screen: a tap on the screen, a Start button, a key (F13, Space and others) or a coin or card system. Set on the Start page of the UI Editor.
+What starts a photo session on the Start screen: a tap on the screen, a Start button, or a key (F13, Space and others). Set on the Start page of the UI Editor.
 
 ### Share page
 

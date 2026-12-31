@@ -78,7 +78,7 @@ Dengan dua mode atau lebih, project Light menampilkan **Touch to start** di Star
 ## Langkah 3: Desain Start Screen {#step-3-design-the-start-screen}
 
 1. Di halaman **Start**, atur **PAGE BACKGROUND > Type** ke **Image** dan upload artwork kamu, atau **Video** untuk klip looping. **Solid Color** dan **Gradient** juga bisa.
-2. Di **SESSION TRIGGER**, centang cara sesi dimulai: **Touch Screen** (tap di mana saja), **Start Button** (cuma di desain Classic, nambah blok tombol yang bisa kamu atur gayanya; Light dan Dark selalu punya **Touch to start**), **F13** (untuk sistem kas atau tombol remote) dan **Space, S, Page Up, Page Down Keys**.
+2. Di **SESSION TRIGGER**, centang cara sesi dimulai: **Touch Screen** (tap di mana saja), **Start Button** (cuma di desain Classic, nambah blok tombol yang bisa kamu atur gayanya; Light dan Dark selalu punya **Touch to start**), **F13** (untuk tombol remote) dan **Space, S, Page Up, Page Down Keys**.
 3. Di setelan halaman **Start**, biarkan **Enabled in session flow** nyala dan atur **Idle Timeout**, jumlah detik sebelum booth balik ke awal.
 
 ![UI Editor di Start Screen dengan Page Background, Session Trigger dan Idle Timeout ditandai](/img/docs/steps/tutorials-customise-kiosk-screens--pix-design-ui-editor-start.webp)
@@ -138,8 +138,8 @@ Di project Light, tamu juga bisa tap satu foto di strip untuk foto ulang foto it
 
 Menu kartu juga punya **Duplicate** (mulai varian untuk klien lain), **Rename**, **Add frame template to this project** dan **Delete**.
 
-:::caution Sistem kas butuh F13 saja
-Kalau coin acceptor atau card reader memulai sesi dengan menekan F13, centang **F13** sebagai satu-satunya session trigger dan matikan Payment Screen. Trigger lain bikin pelanggan bisa mulai tanpa bayar. Lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md).
+:::caution Terima koin, tunai atau kartu di booth?
+Biarkan Payment Screen nyala: pelanggan bayar di situ, apa pun cara bayarnya. Kalau mati, booth gak pernah minta uang. Lihat [Sambungkan Coin Acceptor atau Card Reader](./connect-a-coin-or-card-reader.md).
 :::
 
 ## Cek Hasilnya {#check-it-worked}

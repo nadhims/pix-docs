@@ -88,7 +88,6 @@ If the tab says "No Newspaper templates yet", go back to Step 1: the booth needs
 
 - **Put the booth where people walk past.** The live front page works like a mirror; customers decide to stop within a few steps.
 - **Change the headline for each event or season** by uploading a new PNG with **Re-upload** in the template editor, then check the slots still sit on the photo holes.
-- **A cash or coin booth** that starts on F13 only: a tap then only swipes between newspapers, and the Start button is hidden. Customers pay first, then the session starts.
 
 ## Troubleshooting
 

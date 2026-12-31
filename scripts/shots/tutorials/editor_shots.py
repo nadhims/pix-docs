@@ -3,8 +3,8 @@
 Run the API locally on a copy of the dev database, with the photo storage pointed at a dead address, then:
   DASH_URL=http://localhost:5391 DASH_USER=... DASH_PASSWORD_FILE=<file> DASH_UI=/dashboard/<slug>/pix-design/ui \
     python3 scripts/shots/tutorials/editor_shots.py [shot ...]
-The account needs three projects: Sunny Side Booth (New Project's own choices: Light, Photo + Decor), Sunny Side Studio
-(the same with Studio ticked) and Sunny Side Cash (Look: Classic, with F13 as the only session trigger).
+The account needs two projects: Sunny Side Booth (New Project's own choices: Light, Photo + Decor) and Sunny Side Studio
+(the same with Studio ticked).
 The booth shots also need DASH_BOOTH and DASH_GROUP (ids of a booth on Sunny Side Booth and of a Multi-Booth group) and a
 project named Sunny Side Newspaper.
 Makes the plain pictures (static/img/docs/pix-design-*.webp) and the numbered ones the guides use.
@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE))
 from pr0_shots import DOCS, STEPS, TMP  # noqa: E402
 from markers import draw_markers  # noqa: E402
 
-BOOTH, STUDIO, CASH = "Sunny Side Booth", "Sunny Side Studio", "Sunny Side Cash"
+BOOTH, STUDIO = "Sunny Side Booth", "Sunny Side Studio"
 COIN = "tutorials-connect-a-coin-or-card-reader--pix-design"
 LOOK = "tutorials-customise-kiosk-screens--pix-design"
 SAVE = "row:Save"
@@ -33,7 +33,6 @@ SHOTS = {
         f"{LOOK}-ui-editor-start": [(1, "row:Page Background", "left"), (2, "row:Session Trigger", "left"), (3, "row:Idle Timeout", "left")],
         "guides-branding-your-booth--pix-design-ui-editor-start": [(2, "page:Start", "right"), (3, "row:Type", "left"), (5, SAVE, "below")],
     }, True),
-    "start-cash": (CASH, "Start", 1300, {f"{COIN}-ui-editor-start": [(3, "row:F13", "left")]}, False),
     "payment": (BOOTH, "Payment", 1000, {
         f"{COIN}-ui-editor-payment": [(1, "page:Payment", "right"), (2, "rows:QR Pay..Voucher", "left"), (3, "row:Advanced mode", "left"), (4, "row:Enabled in session flow", "left")],
         "tutorials-accept-payments--ui-editor-payment": [(1, "page:Payment", "right"), (2, "rows:QR Pay..Voucher", "left"), (3, "row:Enabled in session flow", "left"), (4, SAVE, "below")],
@@ -131,7 +130,7 @@ def main():
         if pg.get_by_role("button", name="Decline").is_visible():
             pg.get_by_role("button", name="Decline").click()
         ids = {n: re.search(r"[0-9a-f-]{36}", pg.locator(f'a[href*="/pix-design/ui/"]:has-text("{n}")').first.get_attribute("href"))[0]
-               for n in (BOOTH, STUDIO, CASH)}
+               for n in (BOOTH, STUDIO)}
 
         def box(what):
             kind, label = what.split(":", 1)

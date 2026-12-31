@@ -32,7 +32,7 @@ Not for an event where guests use the booth for free: event computers never foll
 - **Place the TV where people wait,** not inside the booth area. Customers glance at it from a café table or a shop next door; the number must be readable from about 5 metres.
 - **Put the poster next to every booth and at the entrance.** Its QR code opens the page where customers pick a booth and get a number.
 - **Plan the booth letters.** Each booth gets one letter, A to Z without I and O (they look like 1 and 0 on a TV). Stick the same letter on the booth itself so customers find "Booth B" easily.
-- **A booth with a coin or note acceptor that starts sessions** (the **F13 paid signal** on the booth's **Hardware API** page) skips the line, because the money is already in before the booth can ask for a number. Use the line on booths that take payment on screen or by code.
+- **A booth with the F13 paid signal on** (on its **Hardware API** page, for a cash system) skips the line. Use the line on booths that take payment another way.
 
 ## Step 1: Turn the Line On
 

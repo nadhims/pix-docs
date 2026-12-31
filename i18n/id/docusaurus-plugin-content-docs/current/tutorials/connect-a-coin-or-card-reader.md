@@ -50,10 +50,9 @@ Kamu bisa kirim ini ke supplier: "Apakah mesinnya menerima koin dan uang kertas 
 | Kamu punya | Setup | Yang dilakukan pelanggan |
 |---|---|---|
 | Akun Stripe dan reader Stripe Terminal | **A: Stripe Terminal** | Tap atau masukkan kartu di reader booth |
-| Coin atau bill acceptor, atau reader Nayax, Ingenico atau ePort, di board CASH-Interface2, dengan satu harga tetap | **B1: Start-gate** (disarankan) | Bayar di reader dulu; booth mulai sendiri dan gak pernah nampilin harga |
-| Hardware yang sama, tapi kamu jual paket dan mau nominalnya tampil di layar | **B2: Bayar di layar Payment** | Pilih paket di booth, lalu bayar di reader; reader yang konfirmasi |
-| Kotak koin dengan adaptor keyboard USB, atau CASH-Interface2 yang ngetik satu tombol per koin | **B3: Koin lewat keystroke** | Masukkan koin sambil booth ngitung di layar |
-| Booth di Malaysia yang harus nerima QR DuitNow di booth | **B4: Terminal QR DuitNow** (Transpire QR), lalu B1 atau B3 | Scan QR di terminal pakai aplikasi bank atau e-wallet Malaysia |
+| Coin atau bill acceptor, atau reader Nayax, Ingenico atau ePort, di board CASH-Interface2 | **B1: Bayar di layar Payment** (disarankan) | Tap Tunai atau Kartu di layar Payment booth, lalu bayar di reader atau kotak koin |
+| Kotak koin dengan adaptor keyboard USB, atau CASH-Interface2 yang ngetik satu tombol per koin | **B2: Koin lewat keystroke** | Masukkan koin sambil booth ngitung di layar |
+| Booth di Malaysia yang harus nerima QR DuitNow di booth | **B3: Terminal QR DuitNow** (Transpire QR), dengan B1 atau B2 | Scan QR di terminal pakai aplikasi bank atau e-wallet Malaysia |
 | PLC, bridge box atau terminal yang bisa memanggil URL | **C: Hardware API lokal** | Tergantung bridge kamu |
 | Orang di kasir yang terima tunai | **D: Kode voucher** | Bayar ke kasir, dapat kode, ketik di kotak Voucher |
 
@@ -61,12 +60,12 @@ Setup mana yang cocok untuk bisnis kamu dibahas di [Setup Pembayaran per Model B
 
 ## Langkah 2: Nyalakan Metode Pembayaran {#step-2-turn-on-the-payment-methods}
 
-Semua setup kecuali start-gate lewat layar Payment booth, dan apa yang ditawarkan layar itu diatur di UI Editor.
+Pelanggan selalu bayar di layar Payment booth, dan apa yang ditawarkan layar itu diatur di UI Editor. Satu-satunya pengecualian adalah add-on, misalnya cetak tambahan: itu dibeli dan dibayar di layar Sharing, setelah sesi.
 
 1. Buka **Pix Design > UI Editor**, buka project booth dan klik **Payment** di daftar halaman.
 2. Di **Payment Methods**, nyalakan metode yang diterima booth: **QR Pay** (gateway, dan reader Stripe Terminal), **Debit/Credit Card** (Nayax atau card reader lain dari Setup B atau C: nampilin popup tap-to-pay sampai reader konfirmasi), **Coin Acceptor** (nampilin popup masukkan koin sampai cukup) dan **Voucher**. Metode terakhir yang nyala gak bisa dimatikan.
 3. **Advanced mode** mengubah popup itu jadi layar penuh yang kamu desain sendiri, dengan halaman **Payment Success**. Biarkan mati untuk pakai popup bawaan.
-4. **Enabled in session flow** adalah switch yang dimatikan setup start-gate. Klik **Save**.
+4. Biarkan **Enabled in session flow** nyala: kalau mati, booth gak pernah minta bayar. Klik **Save**.
 
 ![UI Editor di Payment Screen dengan Advanced mode, switch QR Pay, Debit/Credit Card, Coin Acceptor dan Voucher, serta Enabled in session flow](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-payment.webp)
 
@@ -112,44 +111,11 @@ Software-nya gak bisa memanggil URL. Dia menekan hotkey ke jendela yang judulnya
 
 <!-- SHOT-NEEDED: hardware: a CASH-Interface2 board wired to a coin acceptor and a Nayax reader on its PULSE input, with the 12 V supply unplugged -->
 
-Ketiga setup CI2 pakai halaman **Hardware API** di booth: buka menu operator (tap sudut kanan atas dua kali dalam 3 detik dan masukkan PIN kalau ada), lalu **Hardware API**. Bagian **CASH-Interface2 keystroke edition** di sana nampilin tabel setup yang sama dengan di bawah, jadi kamu bisa salin nilainya sambil berdiri di booth.
+Setup CI2 pakai halaman **Hardware API** di booth: buka menu operator (tap sudut kanan atas dua kali dalam 3 detik dan masukkan PIN kalau ada), lalu **Hardware API**. Bagian **CASH-Interface2 keystroke edition** di sana nampilin nilai yang sama, jadi kamu bisa salin sambil berdiri di booth: bagian 2 di sana adalah Setup B1 di sini, dan bagian 3 adalah Setup B2.
 
-#### Setup B1: Start-gate (disarankan)
+#### Setup B1: Bayar di layar Payment (disarankan)
 
-Pelanggan bayar ke sistem tunai dulu. Begitu kredit mencapai harga, sistem menekan **F13** dan sesi mulai. Booth gak pernah nampilin harga, dan sesi tercatat dibayar sesuai harga sesi booth.
-
-| Di mana | Setelan | Nilai |
-|---|---|---|
-| Software CI2 | Receiver name | `Pix - START` |
-| | Hotkey | `F13` |
-| | Costs | Harga sesi kamu |
-| Portal Nayax | Interface | PULSE |
-| | Credit per pulse | Sama dengan harga sesi |
-| | Pulses per vend | 1 |
-| Board CI2 | Channel value | Sama dengan credit per pulse |
-| Pix Design | Payment screen | **Off** |
-| | Session trigger | **F13 only** |
-| Halaman Hardware API | Treat F13 as the cash system's paid signal | **On** |
-
-1. Di software CI2, atur receiver name ke `Pix - START`, hotkey ke **F13**, dan costs ke harga sesi kamu. Untuk koin dan uang kertas, cuma itu; channel value di board sudah membawa nilai tiap koin.
-2. Untuk reader Nayax, login ke portal Nayax, buka **Operations > Machines**, pilih reader-nya dan atur atribut **Pulse/ccTalk**: **Credit per Pulse** ke harga sesi kamu, **Number of Pulses per Vend** ke 1, **Pulse Inhibit** ke "03 - Inhibit Enabled and Active on logic 1", serta **Pulse Line Welcome Message** dan **Pulse Title** ke tulisan yang mau ditampilkan reader (misalnya harga dan "1 Photo"). Simpan, kirim **Update Queue** dari Actions, lalu reboot reader supaya setelannya berlaku. Atur channel value board CI2 ke credit per pulse yang sama.
-3. Di UI Editor, buka project booth. Untuk setup ini desainnya harus **Classic** (**New Project > Look > Classic**): di desain Light dan Dark, tombol **Touch to start** tetap ada di layar Start, dan kalau di-tap sesinya mulai tanpa bayar. Di halaman **Payment**, matikan **Enabled in session flow**. Di halaman **Start**, di **Session Trigger**, centang **F13** saja dan hapus centang **Touch Screen**, tombol-tombol dan **Start Button**, supaya gak ada yang bisa mulai sesi tanpa bayar. **Save**.
-
-![UI Editor di halaman Start desain Classic, dengan hanya F13 yang dicentang di Session Trigger](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
-
-4. Di booth, buka **Hardware API** dan nyalakan **Treat F13 as the cash system's paid signal**. Halaman itu lalu nampilin **Checks for this booth**: titik hijau kalau F13 sudah jadi session trigger, dan peringatan kuning selama Touch Screen atau tombol navigasi masih nyala.
-
-![Halaman Hardware API booth dengan switch Treat F13 as the cash system's paid signal ditandai](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--hardware-f13.webp)
-
-5. Tap **Start Booth** dan masukkan uang ke acceptor. Sesi mulai sendiri begitu harga tercapai, dan **Transactions** nampilin sesinya dengan harga sesi.
-
-:::caution Jangan pernah tambah trigger kedua di start berbayar
-F13 harus tetap jadi satu-satunya session trigger. Start Button atau Touch Screen di sebelahnya bikin pelanggan bisa mulai gratis, dan halaman Hardware API ngasih peringatan selama salah satunya nyala.
-:::
-
-#### Setup B2: Bayar di layar Payment
-
-Pelanggan pilih paket di layar Payment booth dan bayar di reader atau kotak koin dari popup Card atau Coin. Booth menaruh nominal yang harus dibayar di judul jendelanya, sistem tunai ngitung uangnya dan menekan **F13** begitu nominal terpenuhi, lalu booth mencatat sesi sebagai dibayar sesuai nominal di layar. Ini setup untuk paket dan total berjalan di layar.
+Pelanggan tap mulai, pilih paket kalau kamu jual paket, lalu bayar di reader atau kotak koin dari popup Card atau Coin. Booth menaruh nominal yang harus dibayar di judul jendelanya, sistem tunai ngitung uangnya dan menekan **F13** begitu nominal terpenuhi, lalu booth mencatat sesi sebagai dibayar sesuai nominal di layar. Ini jalan di semua desain, Light, Dark atau Classic, dan untuk satu harga maupun paket.
 
 | Di mana | Setelan | Nilai |
 |---|---|---|
@@ -158,15 +124,22 @@ Pelanggan pilih paket di layar Payment booth dan bayar di reader atau kotak koin
 | | Variable price | On, supaya membaca `#amount#` dari judul |
 | | Hotkey | `F13` |
 | Portal Nayax | Interface | PULSE, satu harga atau menu yang dipilih pelanggan |
+| | Credit per pulse | Satu harga: sama dengan harga **Single** kamu |
+| | Pulses per vend | Satu harga: 1 |
+| Board CI2 | Channel value | Sama dengan credit per pulse |
 | Pix Design | Payment screen | **On** |
 | | Payment methods | **Debit/Credit Card** dan/atau **Coin Acceptor** nyala |
 | Halaman Hardware API | Treat F13 as the cash system's paid signal | **On** |
 | | Enable local API | **On**, supaya tombol Kartu dan Tunai muncul |
 
 1. Di software CI2, atur receiver name ke `Pix - PAYMENT`, nyalakan **Detect partial** dan **Use variable price**, dan atur hotkey ke **F13**. Selama booth nunggu pembayaran hardware, judulnya bertuliskan `Pix - PAYMENT #<amount>#` dalam satuan terkecil mata uang, jadi harga variabel ngikutin pilihan pelanggan.
-2. Di UI Editor, biarkan Payment Screen nyala dan nyalakan **Debit/Credit Card** dan/atau **Coin Acceptor**. **Save**.
-3. Di booth, nyalakan **Treat F13 as the cash system's paid signal** di halaman Hardware API. Dengan layar Payment nyala, halaman itu nampilin receiver sebagai `Pix - PAYMENT` dan ngingetin kamu untuk nyalakan metode Card atau Coin. Nyalakan juga **Enable local API** di halaman yang sama, karena tanpa itu tombol **Kartu** dan **Tunai** bawaan tetap tersembunyi, lalu tap **Save & Apply**.
-4. Tes: mulai sesi, pilih paket, tap metode kartu atau koin lalu bayar. Popup tertutup saat F13 masuk dan booth lanjut ke template.
+2. Untuk reader Nayax dengan satu harga, login ke portal Nayax, buka **Operations > Machines**, pilih reader-nya dan atur atribut **Pulse/ccTalk**: **Credit per Pulse** ke harga **Single** kamu, **Number of Pulses per Vend** ke 1, **Pulse Inhibit** ke "03 - Inhibit Enabled and Active on logic 1", serta **Pulse Line Welcome Message** dan **Pulse Title** ke tulisan yang mau ditampilkan reader (misalnya harga dan "1 Photo"). Simpan, kirim **Update Queue** dari Actions, lalu reboot reader supaya setelannya berlaku. Atur channel value board CI2 ke credit per pulse yang sama. Untuk koin dan uang kertas, lewati langkah ini: channel value di board sudah membawa nilai tiap koin.
+3. Di UI Editor, biarkan Payment Screen nyala dan nyalakan **Debit/Credit Card** dan/atau **Coin Acceptor**. **Save**.
+4. Di booth, nyalakan **Treat F13 as the cash system's paid signal** di halaman Hardware API. Dengan layar Payment nyala, halaman itu nampilin receiver sebagai `Pix - PAYMENT` dan ngingetin kamu untuk nyalakan metode Card atau Coin. Nyalakan juga **Enable local API** di halaman yang sama, karena tanpa itu tombol **Kartu** dan **Tunai** bawaan tetap tersembunyi, lalu tap **Save & Apply**.
+
+   ![Halaman Hardware API booth dengan switch Treat F13 as the cash system's paid signal ditandai](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--hardware-f13.webp)
+
+5. Tes: mulai sesi, tap metode kartu atau koin lalu bayar. Popup tertutup saat F13 masuk dan booth lanjut ke template.
 
 :::caution Paket butuh reader yang bisa narik nominal berubah-ubah
 Setup pulsa dan keystroke sering cuma satu harga tetap. Booth percaya nominal yang dia tampilkan, jadi reader harga tetap plus paket bakal mencatat pendapatan lebih besar dari yang terkumpul. Pastikan dulu reader kamu bisa harga variabel; kalau harganya tetap, matikan paket dan jual harga Single saja. Kartu **Packages** di Products juga bilang begitu.
@@ -174,7 +147,11 @@ Setup pulsa dan keystroke sering cuma satu harga tetap. Booth percaya nominal ya
 
 ![Halaman Products dengan satu booth dipilih: Packages dengan Single, Double, Group dan Extra session, dan catatan card reader di bawahnya](/img/docs/products-booth.webp)
 
-#### Setup B3: Koin lewat keystroke (tanpa F13)
+:::caution Sistem tunai kamu memulai sesinya sendiri?
+Beberapa setup lama mematikan layar Payment, memakai receiver `Pix - START` dan membiarkan F13 memulai sesi setelah pelanggan bayar. Pindahkan ke Setup B1. Dengan layar Payment mati, gak ada yang minta uang, jadi siapa pun yang tap **Touch to start** di desain Light atau Dark dapat sesi gratis.
+:::
+
+#### Setup B2: Koin lewat keystroke (tanpa F13)
 
 Untuk kotak koin atau uang kertas dengan adaptor keyboard USB, atau CI2 yang diatur ngetik satu tombol per koin atau pulsa. Booth ngitung keystroke-nya sendiri selama popup **Insert Coins** atau **Tap to Pay** terbuka, dan pelanggan lihat totalnya naik.
 
@@ -190,7 +167,7 @@ Untuk kotak koin atau uang kertas dengan adaptor keyboard USB, atau CI2 yang dia
 
 4. Mulai sesi, buka popup Coin, dan masukkan uang sampai totalnya tercapai.
 
-Keyboard coin input dan sinyal bayar F13 gak bisa dicampur: menyalakan satu bikin yang lain jadi abu-abu, karena di start-gate sistem tunai yang ngitung.
+Keyboard coin input dan sinyal bayar F13 gak bisa dicampur: menyalakan satu bikin yang lain jadi abu-abu, karena dengan F13 sistem tunai yang ngitung.
 
 :::caution Setiap harga harus kelipatan pulsa
 Booth ngitung keystroke, bukan uang, dan selesai di keystroke pertama yang menutup harga. Dengan **Value per keystroke** Rp10.000 dan paket Rp25.000, pelanggan bayar Rp30.000 (tiga pulsa) dan booth mencatat Rp25.000. Sama juga untuk **Credit per Pulse** reader Nayax dan koin terkecil kotak koin. Pilih nilai yang membagi habis setiap harga yang kamu jual, misalnya Rp5.000 untuk Rp25.000 dan Rp30.000.
@@ -200,9 +177,9 @@ Booth ngitung keystroke, bukan uang, dan selesai di keystroke pertama yang menut
 Note validator kerjanya seperti coin validator; board CI2 punya colokan BILL sendiri dan channel value untuk tiap pecahan. Kembalian urusan sistem tunai: CI2 bisa ngasih kembalian dari maksimal dua hopper, dan booth gak tahu soal itu. Cetak tambahan yang dibeli di layar Sharing selalu dibayar pakai QR lewat gateway; reader atau kotak koin gak bisa dipakai untuk itu.
 :::
 
-#### Setup B4: Terminal QR DuitNow di Malaysia (Transpire QR) {#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr}
+#### Setup B3: Terminal QR DuitNow di Malaysia (Transpire QR) {#setup-b4-a-duitnow-qr-terminal-in-malaysia-transpire-qr}
 
-DuitNow QR adalah standar QR nasional Malaysia, jadi hampir semua aplikasi bank dan e-wallet Malaysia bisa bayar. Payment gateway kamu di Pixture belum bisa nampilin QR DuitNow (Stripe di Malaysia nerima kartu, bukan DuitNow). Terminal **Transpire QR** mengisi celah itu: layar kecil di sebelah booth nampilin QR DuitNow dinamis, pelanggan scan dan bayar pakai aplikasinya sendiri, lalu terminal ngirim pulsa seperti koin, sinyal yang sama dengan reader Nayax. Di board CASH-Interface2, pulsa itu menjalankan setup B1 atau B3 di atas, jadi gak ada yang baru di Pixture.
+DuitNow QR adalah standar QR nasional Malaysia, jadi hampir semua aplikasi bank dan e-wallet Malaysia bisa bayar. Payment gateway kamu di Pixture belum bisa nampilin QR DuitNow (Stripe di Malaysia nerima kartu, bukan DuitNow). Terminal **Transpire QR** mengisi celah itu: layar kecil di sebelah booth nampilin QR DuitNow dinamis, pelanggan scan dan bayar pakai aplikasinya sendiri, lalu terminal ngirim pulsa seperti koin, sinyal yang sama dengan reader Nayax. Di board CASH-Interface2, pulsa itu menjalankan setup B1 atau B2 di atas, jadi gak ada yang baru di Pixture.
 
 Transpire QR (transpire.com.my) adalah perusahaan Malaysia yang bikin terminal ini untuk laundromat dan vending machine. Mereka bukan bagian dari Pixture: kamu beli terminal dan buka akun merchant di Transpire, dan uangnya cair ke kamu lewat mereka. Pixture mencatat nominal yang dihitung booth, jadi **Transactions** nampilin sesi sebagai dibayar sesuai nominal itu.
 
@@ -210,7 +187,7 @@ Transpire QR (transpire.com.my) adalah perusahaan Malaysia yang bikin terminal i
 
 | Pertanyaan | Kenapa penting |
 |---|---|
-| Bisakah terminal narik lebih dari satu nominal (menu, atau nominal bebas), atau cuma satu harga tetap? | Harga tetap: pakai B1 dengan satu harga sesi dan paket mati. Lebih dari satu nominal: B3 bisa ngikutin paket |
+| Bisakah terminal narik lebih dari satu nominal (menu, atau nominal bebas), atau cuma satu harga tetap? | Harga tetap: pakai B1 dengan harga **Single** saja dan paket mati. Lebih dari satu nominal: B2 bisa ngikutin paket |
 | Satu pulsa nilainya berapa, dan bisa diubah? | Jadi **Credit per pulse** di bawah. Setiap harga yang kamu jual harus kelipatan pulsa |
 | Model mana yang cocok untuk mesin yang cuma butuh output pulsa? | Transpire jual panel TQR-DNQR dan seri MDB untuk vending machine; photobooth butuh output pulsa |
 | Harga terminal, biaya dan waktu pencairan | Transpire gak mempublikasikannya |
@@ -218,23 +195,23 @@ Transpire QR (transpire.com.my) adalah perusahaan Malaysia yang bikin terminal i
 
 **Kabel.** Terminal Transpire punya output pulsa yang terisolasi optik dengan format yang bisa diatur, dibuat untuk menggantikan sinyal coin acceptor. Sambungkan ke input PULSE board CASH-Interface2 (lewat adaptor PULSE kalau board-nya butuh), seperti menyambung reader Nayax. Cabut catu daya 12 V board sebelum menyambung apa pun.
 
-| Di mana | Setelan | B1 start-gate (satu harga) | B3 menghitung (nominal bebas) |
+| Di mana | Setelan | B1 (satu harga) | B2 menghitung (nominal bebas) |
 |---|---|---|---|
 | Terminal Transpire | Harga | Harga sesi kamu, dalam RM | Nominal yang boleh dibayar pelanggan |
 | | Credit per pulse | Seluruh harga sesi (satu pulsa per sesi) | Satuan kecil yang membagi habis setiap harga, misalnya RM1 |
 | Board CI2 | Channel value | Sama dengan credit per pulse | Sama dengan credit per pulse |
-| Software CI2 | Receiver name | `Pix - START` | Satu keystroke per pulsa, gak butuh receiver |
+| Software CI2 | Receiver name | `Pix - PAYMENT`, dengan **Detect partial** dan **Variable price** nyala | Satu keystroke per pulsa, gak butuh receiver |
 | | Hotkey | `F13` | Tombol yang diketik per pulsa (misalnya F1) |
-| Pix Design | Payment screen | **Off** | **On**, dengan **Debit/Credit Card** nyala |
-| | Session trigger | **F13 only** | Trigger biasa kamu |
+| Pix Design | Payment screen | **On**, dengan **Debit/Credit Card** nyala | **On**, dengan **Debit/Credit Card** nyala |
 | Halaman Hardware API | Treat F13 as the cash system's paid signal | **On** | Off |
+| | Enable local API | **On**, supaya tombol Kartu muncul | Gak perlu |
 | | Keyboard coin input | Off | **On**, **Value per keystroke** = credit per pulse |
 
 1. Atur mata uang booth ke **MYR** dan harga **Single**-nya di **Products** (lihat [Booth Prices and Payment](../dashboard/booth-pricing.md)).
 2. Minta Transpire mengatur harga dan nilai pulsa terminal sesuai tabel. Setelan pulsa terminal ada di sisi Transpire, bukan di Pixture.
-3. Ikuti **B1** di atas untuk satu harga: receiver `Pix - START`, **F13** sebagai satu-satunya session trigger, dan **Treat F13 as the cash system's paid signal** nyala.
-4. Atau ikuti **B3** supaya booth yang ngitung: atur board CI2 ngetik satu tombol per pulsa, nyalakan **Debit/Credit Card** di UI Editor, dan di halaman Hardware API nyalakan **Enable keyboard coin input** dengan **Value per keystroke** sama dengan satu pulsa. Popup Tap to Pay nampilin nominal yang sudah masuk dibanding harga, dan lanjut begitu harga terpenuhi.
-5. Bayar nominal kecil beneran pakai aplikasi bank Malaysia. Cek sesi mulai, **Transactions** di dashboard Pixture nampilin sesi dengan harganya, dan pembayaran yang sama muncul di laporan penjualan Transpire.
+3. Ikuti **B1** di atas untuk satu harga: receiver `Pix - PAYMENT`, **Debit/Credit Card** nyala di UI Editor, serta **Treat F13 as the cash system's paid signal** dan **Enable local API** nyala.
+4. Atau ikuti **B2** supaya booth yang ngitung: atur board CI2 ngetik satu tombol per pulsa, nyalakan **Debit/Credit Card** di UI Editor, dan di halaman Hardware API nyalakan **Enable keyboard coin input** dengan **Value per keystroke** sama dengan satu pulsa. Popup Tap to Pay nampilin nominal yang sudah masuk dibanding harga, dan lanjut begitu harga terpenuhi.
+5. Bayar nominal kecil beneran pakai aplikasi bank Malaysia. Cek booth lanjut ke template, **Transactions** di dashboard Pixture nampilin sesi dengan harganya, dan pembayaran yang sama muncul di laporan penjualan Transpire.
 
 :::caution Setiap harga harus kelipatan pulsa
 Booth ngitung pulsa, bukan ringgit. Dengan RM10 per pulsa dan paket RM15, pelanggan harus bayar RM20 dan booth mencatat RM15. Pilih nilai pulsa yang membagi habis setiap harga yang kamu jual, atau jual satu harga dengan B1.
@@ -259,9 +236,9 @@ Setiap request harus membawa token. Halamannya nampilin endpoint-nya:
 | `GET /api/v1/start` | Memulai sesi, dengan pengaman yang sama seperti tap pelanggan. Ditolak (409) kalau booth gak di layar Start, atau dengan `not_ready` kalau kamera belum siap, komputernya diblokir, atau cuma tamu yang sudah check-in yang bisa mulai |
 | `GET /api/v1/payment-complete` | Menandai nominal di layar Payment sebagai dibayar. Cuma diterima selama booth nunggu pembayaran hardware; selain itu 409 |
 
-Bridge yang umum polling `/api/v1/status`, nunggu sampai booth ada di layar Payment, menagih nominal yang terbaca di sana, lalu memanggil `/api/v1/payment-complete` begitu reader konfirmasi. Bridge start-gate menagih harga tetap dulu lalu memanggil `/api/v1/start`. Terima uang cuma selama `canStart` bernilai `true`, dan kembalikan uangnya kalau `/api/v1/start` menjawab selain 202.
+Bridge yang umum polling `/api/v1/status`, nunggu sampai booth ada di layar Payment, menagih nominal yang terbaca di sana, lalu memanggil `/api/v1/payment-complete` begitu reader konfirmasi. Jangan terima uang sebelum booth ada di layar Payment: `/api/v1/start` cuma memulai sesi, bukan membayarnya.
 
-CASH-Interface2 dapat perlindungan yang sama tanpa pengaturan apa pun: judul jendelanya **Pix - START** cuma selama sesi bisa dimulai, jadi reader dan mesin koin tetap tertutup waktu kamera gak tersambung.
+CASH-Interface2 dapat perlindungan yang sama tanpa pengaturan apa pun: judul jendelanya **Pix - PAYMENT** cuma di layar Payment, jadi reader dan mesin koin tetap tertutup di luar itu.
 
 Kalau pelanggan memasukkan sebagian uang lalu pergi, booth mencatat jumlahnya di log sebagai uang yang harus dikembalikan.
 
@@ -300,21 +277,18 @@ Biarkan **QR Pay** juga nyala, supaya pelanggan yang lebih suka bayar pakai HP t
 - **Biarkan QR Pay nyala di sebelah hardware.** Slot koin yang macet atau reader yang offline jangan sampai menghentikan pelanggan yang bisa bayar pakai HP.
 - **Tempel label di booth soal apa yang diterima:** "Koin Rp1.000 dan Rp500, uang kertas sampai Rp50.000" mencegah pelanggan masukin uang yang ditolak acceptor.
 - **Kosongkan kotak uang secara rutin** dan bandingkan dengan **Transactions** di hari yang sama; selisih nunjukin kerusakan hardware lebih awal.
-- **Booth start-gate F13 gak nampilin harga.** Taruh harganya di stiker atau di desain layar Start.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Koin masuk tapi gak ada yang terjadi di layar Start (B1) | Receiver name gak cocok dengan judul jendela, atau F13 gak dicentang sebagai trigger | Pakai `Pix - START` persis; centang **F13** di Start Screen |
-| Sesi mulai tanpa bayar (B1) | **Touch Screen** atau **Start Button** masih dicentang, atau desainnya Light atau Dark dan masih menampilkan **Touch to start** | Biarkan **F13** jadi satu-satunya session trigger, di desain **Classic** |
-| Tombol Kartu atau Tunai gak ada di layar Payment | Metodenya mati di UI Editor, atau switch hardware di booth mati | Nyalakan **Coin Acceptor** atau **Debit/Credit Card** di UI Editor. Di halaman Hardware API, nyalakan **Enable keyboard coin input** (B3, Tunai saja) atau **Enable local API** (B2 dan C) |
-| Popup layar Payment gak pernah tertutup (B2) | Receiver name bukan `Pix - PAYMENT`, atau Detect partial mati jadi nominal di judul gak terbaca | Atur receiver name dan nyalakan Detect partial dan Use variable price |
+| Tombol Kartu atau Tunai gak ada di layar Payment | Metodenya mati di UI Editor, atau switch hardware di booth mati | Nyalakan **Coin Acceptor** atau **Debit/Credit Card** di UI Editor. Di halaman Hardware API, nyalakan **Enable keyboard coin input** (B2, Tunai saja) atau **Enable local API** (B1 dan C) |
+| Popup layar Payment gak pernah tertutup (B1) | Receiver name bukan `Pix - PAYMENT`, atau Detect partial mati jadi nominal di judul gak terbaca | Atur receiver name dan nyalakan Detect partial dan Use variable price |
 | Sesi berbayar tampil gratis di Transactions | **Treat F13 as the cash system's paid signal** mati, atau aplikasinya lebih lama dari 1.1.87 | Nyalakan toggle-nya; update aplikasi dari menu operator |
-| Total di popup Coin naik dengan nominal yang salah (B3) | **Value per keystroke** gak cocok dengan satuan acceptor | Benarkan salah satunya |
+| Total di popup Coin naik dengan nominal yang salah (B2) | **Value per keystroke** gak cocok dengan satuan acceptor | Benarkan salah satunya |
 | Toggle F13 abu-abu di halaman Hardware API | **Enable keyboard coin input** nyala | Matikan keyboard coin input; dua setup ini gak bisa dicampur |
 | Reader Nayax nampilin "Cash only" | Inhibit-nya aktif: inhibit portal nyala tanpa kabel, atau software CI2 gak aktif (LED kuning board mati) | Benerin dulu di sisi Nayax; untuk tes, matikan inhibit di portal Nayax dan restart reader |
-| Pelanggan sudah bayar di terminal DuitNow tapi booth gak bereaksi (B4) | Output pulsa terminal gak sampai ke board CI2, atau nilai pulsanya gak cocok dengan channel value | Cek kabel ke input PULSE, lalu bandingkan credit per pulse Transpire dengan channel value CI2 dan **Value per keystroke** |
+| Pelanggan sudah bayar di terminal DuitNow tapi booth gak bereaksi (B3) | Output pulsa terminal gak sampai ke board CI2, atau nilai pulsanya gak cocok dengan channel value | Cek kabel ke input PULSE, lalu bandingkan credit per pulse Transpire dengan channel value CI2 dan **Value per keystroke** |
 | Booth bilang "Card reader payment could not be started" (A) | Mata uang booth beda dengan mata uang akun Stripe kamu, atau reader offline | Samakan mata uang booth dengan akun; cek reader online di **Terminal** di Stripe |
 | Pelanggan sudah ditagih di reader tapi gak ada sesi tercatat (A) | Booth ditutup atau mati listrik setelah tap, sebelum dia lihat pembayarannya | Cari pembayarannya di **Payments** di Stripe, lalu refund atau kasih pelanggan kode voucher |
 | Reader Stripe gak ada di dropdown | Belum terdaftar di akun Stripe ini, atau offline | Daftarkan di Terminal di Stripe dan sambungkan ke Wi-Fi |

@@ -138,7 +138,7 @@ Pages have an **Enabled in session flow** checkbox in their settings: "When off,
 The idle screen customers walk up to. Its settings:
 
 - **Show live view** under Capture Settings puts the camera feed on the idle screen.
-- **Session Trigger** checkboxes decide what starts a session: **Touch Screen**, **F13** (a coin or card system's paid signal), **Space, S, Page Up, Page Down Keys** (a clicker or foot switch) and **Start Button** (the on-screen button block, Classic designs only: Light and Dark designs always have **Touch to start**).
+- **Session Trigger** checkboxes decide what starts a session: **Touch Screen**, **F13** (a remote button), **Space, S, Page Up, Page Down Keys** (a clicker or foot switch) and **Start Button** (the on-screen button block, Classic designs only: Light and Dark designs always have **Touch to start**).
 - **Enabled in session flow**, and **Idle Timeout**: the seconds before the booth returns to this screen.
 - **Lock button** settings: the corner of the hidden admin padlock and its opacity. **Padlock colour** (**Light** or **Dark**) sits next to them. Use **Dark** on light pages so staff can see the faint padlock.
 - **Popups** with **Edit** opens the [Popups panel](#popups).
@@ -151,7 +151,7 @@ With several modes the **Mode buttons** block starts the session instead of a si
 - **Buttons**: the round mode buttons on Start.
 - **Popup after Touch to start**: Start shows **Touch to start**, and tapping it opens a **Pick a mode** popup. It needs a **Touch to start** button on the Start page.
 
-A Light project with more than one mode uses the popup. Booths older than 1.2.56 show the round mode buttons instead. A paid start from a cash or coin device (F13) must pick a mode: the popup can't be cancelled.
+A Light project with more than one mode uses the popup. Booths older than 1.2.56 show the round mode buttons instead.
 
 #### Popups
 

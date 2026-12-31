@@ -88,7 +88,6 @@ Kalau tab-nya bilang "No Newspaper templates yet", balik ke Langkah 1: booth but
 
 - **Taruh booth di jalur orang lewat.** Halaman depan yang live kerjanya kayak cermin: orang mutusin berhenti dalam beberapa langkah.
 - **Ganti headline tiap event atau musim** dengan upload PNG baru lewat **Re-upload** di template editor, lalu cek slotnya masih pas di lubang foto.
-- **Booth koin atau uang tunai** yang mulai cuma dari F13: tap cuma buat geser koran, dan tombol Start disembunyikan. Pelanggan bayar dulu, baru sesinya mulai.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
