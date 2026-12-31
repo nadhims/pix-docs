@@ -83,7 +83,7 @@ Komputer yang sudah ter-pairing terbuka di daftar event, dengan event ini sudah 
 
 1. Klik **Launch event**. Kalau akun kamu punya PIN menu, ketik dulu PIN-nya, jadi tamu gak bisa memulai atau mengganti event. Tombolnya abu-abu? Event-nya belum punya template (Langkah 6).
 2. Menu operator terbuka dan mengecek kamera, printer dan lainnya. Bereskan yang berwarna merah sebelum tamu datang.
-3. Tap **Start Booth**. Kalau ada Event Pass yang belum terpakai, popup "Start with an Event Pass?" nampilin sampai jam berapa pass jalan, 24 jam dari sekarang, dan berapa pass yang kamu punya. Tap **Start Booth** di popup itu cuma kalau kamu sudah siap: hitungan 24 jam mulai sekarang. **Not yet** menutup popup-nya.
+3. Tap **Start Booth**. Kalau ada Event Pass yang belum terpakai, popup "Start with an Event Pass?" nampilin sampai jam berapa pass jalan, 24 jam dari sekarang, dan berapa pass yang kamu punya. Tap **Start Booth** di popup itu cuma kalau kamu sudah siap: hitungan 24 jam mulai sekarang. **Not yet** menutup popup-nya. Kalau pass bakal habis sebelum event kamu mulai, booth ngasih peringatan dulu.
 
 Komputer yang sudah punya Pix Pro gak nampilin popup ini. Pix Pro cadangan di akun kamu masuk ke komputer dengan sendirinya. Kalau gak ada yang bisa dipakai, booth nampilin "Scan to get an Event Pass" dengan QR: scan pakai HP, beli satu, dan booth lanjut sendiri. Selengkapnya di [Event Mode](../desktop-app/event-mode.md#start-booth).
 
@@ -142,7 +142,7 @@ Kartu **Money** di atas tab **Report** nampilin hasil event-nya.
 
 Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Total revenue**, dikurangi **Total costs**, dan nampilin **Net profit**. Fee dihitung di Finance pada bulan tanggal event; event tanpa tanggal nampilin "Add the event date to count this fee". Lihat [Booking Fees](../dashboard/finance.md#booking-fees).
 
-**Edit** di atas halaman event ngubah tanggal, harga atau gateway kapan saja sampai event selesai, bahkan saat sedang live. **Delete Event** di toolbar menghapusnya. Jam 06:00 pagi setelah tanggal terakhir, event selesai sendiri. Komputer lama yang di-pairing sebelum ada Event mode dilepas saat itu; komputer Event mode tetap pegang event sampai kamu arsipkan.
+**Edit** di atas halaman event ngubah tanggal, harga atau gateway kapan saja sampai event kamu arsipkan. Kalau klien mindahin tanggal setelah event selesai, isi tanggal barunya dan event kebuka lagi. **Delete Event** di toolbar menghapusnya. Jam 06:00 pagi setelah tanggal terakhir, event selesai sendiri. Komputer lama yang di-pairing sebelum ada Event mode dilepas saat itu; komputer Event mode tetap pegang event sampai kamu arsipkan.
 
 ## Cek Hasilnya {#check-it-worked}
 
@@ -157,7 +157,8 @@ Kartu ini menjumlahkan **Guest sales** dari sesi berbayar dengan fee jadi **Tota
 - **Event dua hari di satu komputer:** pakai satu pass di hari pertama, lalu **Extend 24h** menjelang habis, atau biarkan booth memulai pass cadangan sendiri di sesi berikutnya.
 - **Pasang PIN menu sebelum hari H** (**Settings > Security**). Jadi cuma crew kamu yang bisa ngabisin pass atau buka menu. Lihat [Kunci Booth dan Pakai Menu Operator](./operator-menu.md).
 - **Kirim link album sebelum event**, biar klien bisa taruh di undangan atau layar, dan tamu nemu fotonya malam itu juga.
-- **Lakukan satu sesi tes setelah pairing** dan hapus foto tesnya dari tab **Album**, biar album klien mulai bersih.
+- **Tes sebelum hari H pakai Mode tes.** Di menu operator, tap **Mulai tes** (**Start test**) di kartu kuning. Booth jalanin satu sesi penuh dengan watermark, gak makai Event Pass, dan gak pernah masuk tab **Album** atau laporan kamu. Link-nya aktif 1 jam. Lihat [Test Mode](../desktop-app/licence-on-the-booth.md#test-mode).
+- **Komputer rusak, atau mau pakai komputer lain?** Pairing komputer barunya, lalu pindahkan Event Pass di popup **Batas komputer tercapai** (**Computer limit reached**). Jam habisnya tetap sama.
 
 ## Kalau Ada Masalah {#troubleshooting}
 

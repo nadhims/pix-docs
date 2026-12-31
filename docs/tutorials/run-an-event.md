@@ -83,7 +83,7 @@ A paired computer opens on its list of events, with this event selected.
 
 1. Click **Launch event**. If your account has a menu PIN, type it first, so a guest can never start or change an event. Greyed out? The event has no template yet (Step 6).
 2. The operator menu opens and checks the camera, the printer and the rest. Fix anything red before guests arrive.
-3. Tap **Start Booth**. With an unused Event Pass, "Start with an Event Pass?" shows the time it runs until, 24 hours from now, and how many passes you have. Tap **Start Booth** in the popup only when you're ready: the 24 hours start now. **Not yet** closes it.
+3. Tap **Start Booth**. With an unused Event Pass, "Start with an Event Pass?" shows the time it runs until, 24 hours from now, and how many passes you have. Tap **Start Booth** in the popup only when you're ready: the 24 hours start now. **Not yet** closes it. If the pass would end before your event starts, the booth warns you first.
 
 A computer that already has Pix Pro skips the popup. A spare Pix Pro in your account goes on the computer by itself. With nothing to use, the booth shows "Scan to get an Event Pass" with a QR code: scan it with your phone, buy one, and the booth moves on by itself. More in [Event Mode](../desktop-app/event-mode.md#start-booth).
 
@@ -142,7 +142,7 @@ The **Money** card at the top of the **Report** tab shows what the event earned.
 
 The card adds the **Guest sales** from paid sessions to the fee for **Total revenue**, takes away **Total costs**, and shows the **Net profit**. The fee counts on Finance in the month of the event date; an event with no date shows "Add the event date to count this fee". See [Booking Fees](../dashboard/finance.md#booking-fees).
 
-**Edit** at the top of the event page changes the dates, prices or gateway at any time until the event ends, even while it is live. **Delete Event** in the toolbar removes it. At 06:00 the morning after the last date the event ends by itself. Older computers paired before Event mode are released then; Event mode computers keep the event until you archive it.
+**Edit** at the top of the event page changes the dates, prices or gateway at any time until you archive the event. If the client moves the date after it ended, set the new date and the event opens again. **Delete Event** in the toolbar removes it. At 06:00 the morning after the last date the event ends by itself. Older computers paired before Event mode are released then; Event mode computers keep the event until you archive it.
 
 ## Check It Worked
 
@@ -157,7 +157,8 @@ The card adds the **Guest sales** from paid sessions to the fee for **Total reve
 - **A two-day event on one computer:** use one pass on day one, then **Extend 24h** when it nears its end, or let the booth start the next spare pass by itself at the next session.
 - **Set a menu PIN before the day** (**Settings > Security**). Then only your staff can spend a pass or open the menu. See [Lock the Booth and Use the Operator Menu](./operator-menu.md).
 - **Send the album link before the event**, so the client can put it on the invitation or a screen and guests find their photos the same night.
-- **Do a test session after pairing** and delete the test photo from the **Album** tab, so the client's album starts clean.
+- **Test before the day with Test mode.** In the operator menu, tap **Start test** on the yellow card. It runs one full session with a watermark, uses no Event Pass, and never shows in the **Album** tab or your reports. The link works for 1 hour. See [Test Mode](../desktop-app/licence-on-the-booth.md#test-mode).
+- **A computer broke, or you want to use another one?** Pair the new computer and tap to move the Event Pass on **Computer limit reached**. The end time stays the same.
 
 ## Troubleshooting
 

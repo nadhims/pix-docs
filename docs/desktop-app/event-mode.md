@@ -111,13 +111,18 @@ The top bar has **Back to events** and **Start Booth**. The settings list is the
 1. An Event Pass or Pix Pro already running here: straight to the start screen.
 2. No internet: "Connect to the internet to start the booth" shows under the strip. Nothing is used.
 3. A Pix Pro in your account that is on no computer: it goes on this computer, no question asked, and the booth starts.
-4. An unused Event Pass: "Start with an Event Pass?" shows when it would end and how many passes you have. Its **Start Booth** starts the pass; **Not yet** closes the popup. If a pass was set aside when another Event computer signed out, that one continues first, with its own end time.
+4. An unused Event Pass: "Start with an Event Pass?" shows when it would end and how many passes you have. Its **Start Booth** starts the pass; **Not yet** closes the popup. If the pass would end before your event starts, the booth says so first and offers **Use Test mode**, **Start the pass anyway** or **Not yet**. If a pass was set aside when another Event computer signed out, that one continues first, with its own end time.
 5. Your free trial, still unused (booth 1.2.60 or newer): "Try Pix Pro free for 3 days" shows when it would end. "Once per account." **Start free trial** starts it on this computer; **Not yet** closes the popup.
-6. Nothing: "Scan to get an Event Pass", with a QR code and a link to `pixture.io/licenses`. Leave it open: the booth checks every few seconds and moves on by itself once your purchase lands.
+6. Everything you have runs on another computer: **Computer limit reached**. [Move it here](./licence-on-the-booth.md#move-it-to-this-computer) or buy another.
+7. Nothing: "Scan to get an Event Pass", with a QR code and a link to `pixture.io/licenses`. Leave it open: the booth checks every few seconds and moves on by itself once your purchase lands.
 
 When a license has just started, the booth says so, for example "Event Pass activated", and then opens the start screen by itself.
 
 A computer started this way comes back to the start screen after a restart or power cut, never to the menu.
+
+### Test Mode
+
+To try the event before the day, tap **Start test** on the yellow card in the operator menu. It runs one watermarked session and uses no Event Pass. See [Test Mode](./licence-on-the-booth.md#test-mode).
 
 ### Back to Events
 
