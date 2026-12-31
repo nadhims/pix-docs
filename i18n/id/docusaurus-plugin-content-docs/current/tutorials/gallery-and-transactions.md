@@ -89,7 +89,7 @@ Baris dari event punya label event, jadi pemasukan satu klien gampang dicari.
 
 ![Transactions dengan kolom Actions, Sync with payment gateway dan Export Excel ditandai](/img/docs/steps/tutorials-gallery-and-transactions--tx-tools.webp)
 
-Pixture gak punya tombol refund: refund lewat dashboard payment gateway kamu sendiri.
+Pixture gak punya tombol refund: refund lewat dashboard payment gateway kamu sendiri. Langkahnya ada di [Refund Uang Pelanggan](./refund-a-customer.md).
 
 ## Cek Hasilnya {#check-it-worked}
 

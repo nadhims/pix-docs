@@ -89,7 +89,7 @@ Rows from an event carry an event chip, so a client's takings are easy to pick o
 
 ![Transactions with the Actions column, Sync with payment gateway and Export Excel marked](/img/docs/steps/tutorials-gallery-and-transactions--tx-tools.webp)
 
-Pixture has no refund button: refund in your payment gateway's own dashboard.
+Pixture has no refund button: refund in your payment gateway's own dashboard. The steps are in [Refund a Customer](./refund-a-customer.md).
 
 ## Check It Worked
 
