@@ -36,7 +36,7 @@ CASH-Interface2 keystroke software sends a hotkey to whichever window title matc
 **Setup 1: the cash system is the gate (Payment screen off).** The customer pays first, then the system presses **F13**, which starts the session.
 
 1. In the CASH-Interface2 software set the receiver name to **Pix - START** and the hotkey to F13, with the costs set to your session price.
-2. In the UI Editor, turn the Payment screen off and make F13 the only session trigger on the Start Screen.
+2. In the UI Editor, use a **Classic** design, turn the Payment screen off and make F13 the only session trigger on the Start page. Light and Dark designs keep a **Touch to start** button that starts a session with no payment.
 3. On the booth, under **Menu > Hardware API**, turn on **Treat F13 as the cash system's paid signal**, so those sessions are recorded as paid at the booth's session price.
 
 **Setup 2: pay on the Payment screen (keystroke per pulse).** The system sends one keystroke per pulse and the booth counts them as keyboard coin input, so the customer watches the total climb on the Coin screen. Or, with **Treat F13 as the cash system's paid signal** on, an F13 while the Payment screen is waiting confirms the amount on screen: set the receiver name to **Pix - PAYMENT**, and the booth's window title carries the amount due so the system's variable price follows the package the customer chose.

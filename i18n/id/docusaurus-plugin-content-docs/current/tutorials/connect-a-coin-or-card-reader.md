@@ -133,9 +133,9 @@ Pelanggan bayar ke sistem tunai dulu. Begitu kredit mencapai harga, sistem menek
 
 1. Di software CI2, atur receiver name ke `Pix - START`, hotkey ke **F13**, dan costs ke harga sesi kamu. Untuk koin dan uang kertas, cuma itu; channel value di board sudah membawa nilai tiap koin.
 2. Untuk reader Nayax, login ke portal Nayax, buka **Operations > Machines**, pilih reader-nya dan atur atribut **Pulse/ccTalk**: **Credit per Pulse** ke harga sesi kamu, **Number of Pulses per Vend** ke 1, **Pulse Inhibit** ke "03 - Inhibit Enabled and Active on logic 1", serta **Pulse Line Welcome Message** dan **Pulse Title** ke tulisan yang mau ditampilkan reader (misalnya harga dan "1 Photo"). Simpan, kirim **Update Queue** dari Actions, lalu reboot reader supaya setelannya berlaku. Atur channel value board CI2 ke credit per pulse yang sama.
-3. Di UI Editor, buka project booth. Di halaman **Payment**, matikan **Enabled in session flow**. Di halaman **Start**, di **Session Trigger**, centang **F13** saja dan hapus centang **Touch Screen**, tombol-tombol dan **Start Button**, supaya gak ada yang bisa mulai sesi tanpa bayar. **Save**.
+3. Di UI Editor, buka project booth. Untuk setup ini desainnya harus **Classic** (**New Project > Look > Classic**): di desain Light dan Dark, tombol **Touch to start** tetap ada di layar Start, dan kalau di-tap sesinya mulai tanpa bayar. Di halaman **Payment**, matikan **Enabled in session flow**. Di halaman **Start**, di **Session Trigger**, centang **F13** saja dan hapus centang **Touch Screen**, tombol-tombol dan **Start Button**, supaya gak ada yang bisa mulai sesi tanpa bayar. **Save**.
 
-![UI Editor di Start Screen dengan checkbox Session Trigger, termasuk F13](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
+![UI Editor di halaman Start desain Classic, dengan hanya F13 yang dicentang di Session Trigger](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
 
 4. Di booth, buka **Hardware API** dan nyalakan **Treat F13 as the cash system's paid signal**. Halaman itu lalu nampilin **Checks for this booth**: titik hijau kalau F13 sudah jadi session trigger, dan peringatan kuning selama Touch Screen atau tombol navigasi masih nyala.
 
@@ -307,7 +307,7 @@ Biarkan **QR Pay** juga nyala, supaya pelanggan yang lebih suka bayar pakai HP t
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
 | Koin masuk tapi gak ada yang terjadi di layar Start (B1) | Receiver name gak cocok dengan judul jendela, atau F13 gak dicentang sebagai trigger | Pakai `Pix - START` persis; centang **F13** di Start Screen |
-| Sesi mulai tanpa bayar (B1) | **Touch Screen** atau **Start Button** masih dicentang | Biarkan **F13** jadi satu-satunya session trigger |
+| Sesi mulai tanpa bayar (B1) | **Touch Screen** atau **Start Button** masih dicentang, atau desainnya Light atau Dark dan masih menampilkan **Touch to start** | Biarkan **F13** jadi satu-satunya session trigger, di desain **Classic** |
 | Tombol Kartu atau Tunai gak ada di layar Payment | Metodenya mati di UI Editor, atau switch hardware di booth mati | Nyalakan **Coin Acceptor** atau **Debit/Credit Card** di UI Editor. Di halaman Hardware API, nyalakan **Enable keyboard coin input** (B3, Tunai saja) atau **Enable local API** (B2 dan C) |
 | Popup layar Payment gak pernah tertutup (B2) | Receiver name bukan `Pix - PAYMENT`, atau Detect partial mati jadi nominal di judul gak terbaca | Atur receiver name dan nyalakan Detect partial dan Use variable price |
 | Sesi berbayar tampil gratis di Transactions | **Treat F13 as the cash system's paid signal** mati, atau aplikasinya lebih lama dari 1.1.87 | Nyalakan toggle-nya; update aplikasi dari menu operator |

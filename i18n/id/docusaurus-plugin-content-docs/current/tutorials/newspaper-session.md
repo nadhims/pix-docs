@@ -50,11 +50,11 @@ Template Newspaper cuma tampil di booth Newspaper, dan booth Newspaper cuma nawa
 
 ## Langkah 2: Bikin UI project Newspaper {#step-2-create-a-newspaper-ui-project}
 
-1. Buka **Pix Design > UI Editor**, klik **New Project** dan ketik **Project Name**.
-2. Di **Modes**, centang **Newspaper** ("Guests see themselves in the newspaper, pay, then shoot."). Mode ini gak bisa digabung dengan mode lain, dan otomatis ngubah **Orientation** jadi **Portrait**.
+1. Buka **Pix Design > UI Editor**, klik **New Project** dan ketik **Name**.
+2. Di **Modes**, centang **Newspaper**. Mode ini gak bisa digabung dengan mode lain, dan otomatis ngubah **Screen** jadi **Portrait** dan **Look** jadi **Classic**.
 3. Klik **Create Project**.
 
-![Modal New UI Project dengan Project Name, tile Newspaper dan Create Project ditandai](/img/docs/steps/tutorials-newspaper-session--new-project.webp)
+![Jendela New UI Project dengan Name, tile Newspaper dan Create Project ditandai](/img/docs/steps/tutorials-newspaper-session--new-project.webp)
 
 Booth menggambar layar Start dan Capture sendiri, dengan koran kamu di tengah dan logo dari **Pix Design > Brand** di band atas. Editor nampilin preview-nya. Layar Payment, Filter, Adjust dan Sharing kamu desain seperti project biasa. Klik **Save**.
 
@@ -63,7 +63,7 @@ Booth menggambar layar Start dan Capture sendiri, dengan koran kamu di tengah da
 1. Buka **Booths**, buka booth-nya, lalu tab **UI Project**.
 2. Pilih project kamu di bawah **Newspaper mode** dan klik **Save**. Tab-nya bertuliskan "Booth mode: Newspaper".
 
-![Tab UI Project booth dengan project Newspaper dipilih, Save dan baris "Booth mode: Newspaper" ditandai](/img/docs/steps/tutorials-newspaper-session--booth-ui-project.webp)
+![Tab UI Project di booth dengan project Newspaper dipilih dan tulisan "Booth mode: Newspaper" di bawahnya](/img/docs/steps/tutorials-newspaper-session--booth-ui-project.webp)
 
 Kalau tab-nya bilang "No Newspaper templates yet", balik ke Langkah 1: booth butuh minimal satu template dengan **Media Type** **Newspaper**. Kalau bilang "Update this booth to app 1.2.19 or newer to run Newspaper mode", update aplikasi booth.
 

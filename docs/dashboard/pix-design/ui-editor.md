@@ -13,7 +13,7 @@ The **UI Editor** is where you design what customers see on the booth. A design 
 
 **Pix Design > UI Editor** opens the UI Projects list. Every account starts with one project, Default Layout.
 
-![UI Projects list showing a Client projects folder with three project cards, Manage UI Project and New Project](/img/docs/pix-design-ui-projects.webp)
+![UI Projects list with project cards, Manage UI Project and New Project](/img/docs/pix-design-ui-projects.webp)
 
 - **New Project** creates a project (on Pix Starter, which holds one screen design, the button reads **Upgrade to Create**).
 - **Manage UI Project** lists booths and jumps to a booth's UI Project tab.
@@ -26,9 +26,9 @@ On Pix Starter you can edit and save your screen design.
 
 1. Click **New Project**.
 
-   ![New UI Project modal with Project Name, Orientation and the mode tiles](/img/docs/pix-design-new-ui-project-modal.webp)
+   ![New UI Project window with Name, Screen, Language, Look and Modes](/img/docs/pix-design-new-ui-project-modal.webp)
 
-2. Enter a **Project Name**.
+2. Enter a **Name**.
 3. Choose the **Screen** the project runs on:
 
    - **Computer**: **Landscape** (1920 x 1080) or **Portrait** (1080 x 1920), as before.
@@ -57,8 +57,6 @@ On Pix Starter you can edit and save your screen design.
    - **Classic**: "Today's look."
 
    If you pick only Newspaper, the Look switches to Classic and Light and Dark are switched off with the line "Light and Dark aren't ready for this mode yet". Light works for landscape and portrait, and for Photo, Studio, Simple and several modes together. Decor on Light runs after Photo or Studio.
-
-   <!-- SHOT-NEEDED: dashboard: New UI Project modal with the Screen row and the Look choice, Light, Dark and Classic -->
 
 6. Pick the **Language** guests read on this design. It starts as your account's **Booth language**. To change it later, open the **Start** page settings. Words you type yourself never change. Needs Pixture Photobooth 1.2.90 or newer. See [One design in another language](../../tutorials/country-currency-language.md#project-language).
 7. Click **Create Project**. It opens in the editor.
@@ -140,7 +138,7 @@ Pages have an **Enabled in session flow** checkbox in their settings: "When off,
 The idle screen customers walk up to. Its settings:
 
 - **Show live view** under Capture Settings puts the camera feed on the idle screen.
-- **Session Trigger** checkboxes decide what starts a session: **Touch Screen**, **F13** (a coin or card system's paid signal), **Space, S, Page Up, Page Down Keys** (a clicker or foot switch) and **Start Button** (the on-screen button block).
+- **Session Trigger** checkboxes decide what starts a session: **Touch Screen**, **F13** (a coin or card system's paid signal), **Space, S, Page Up, Page Down Keys** (a clicker or foot switch) and **Start Button** (the on-screen button block, Classic designs only: Light and Dark designs always have **Touch to start**).
 - **Enabled in session flow**, and **Idle Timeout**: the seconds before the booth returns to this screen.
 - **Lock button** settings: the corner of the hidden admin padlock and its opacity. **Padlock colour** (**Light** or **Dark**) sits next to them. Use **Dark** on light pages so staff can see the faint padlock.
 - **Popups** with **Edit** opens the [Popups panel](#popups).
@@ -338,7 +336,7 @@ Three places:
 1. **Assign to booths** on the project's card menu: tick booths or **All booths**, then **Apply**.
 2. **Booths > booth > UI Project** tab: the dropdown groups projects under **Several modes** (each with its modes after the name), **Photobooth mode**, **Studio mode**, **Simple mode**, **Newspaper mode** and **Decor**. Pick one and click **Save**. The tab warns when the booth's app is too old: Studio needs 1.1.98 or newer, and "A choice of modes on the start screen needs Pixture Photobooth 1.2.4 or newer."
 
-   ![Booth UI Project tab with the grouped project dropdown open on Several modes, Photobooth mode, Studio mode and Decor, and Save](/img/docs/booth-ui-project-tab.webp)
+   ![Booth UI Project tab with the grouped project dropdown open on Several modes, Photobooth mode and Newspaper mode, and Save](/img/docs/booth-ui-project-tab.webp)
 
 3. **Events > event > Setup > Appearance > Change**: pin a UI project to the event. The list shows only projects made for the event's booth mode. While the event runs, its choice wins.
 

@@ -133,9 +133,9 @@ The customer pays the cash system first. When the credit reaches the price, the 
 
 1. In the CI2 software, set the receiver name to `Pix - START`, the hotkey to **F13**, and the costs to your session price. For coins and notes, that is all; the board's channel values already carry each coin's worth.
 2. For a Nayax reader, log in to the Nayax portal, open **Operations > Machines**, pick the reader and set the **Pulse/ccTalk** attributes: **Credit per Pulse** to your session price, **Number of Pulses per Vend** to 1, **Pulse Inhibit** to "03 - Inhibit Enabled and Active on logic 1", and the **Pulse Line Welcome Message** and **Pulse Title** to what the reader should display (the price and "1 Photo", for example). Save, send **Update Queue** from Actions, then reboot the reader so the settings take effect. Set the CI2 board's channel value to the same credit per pulse.
-3. In the UI Editor, open the booth's project. On the **Payment** page, turn **Enabled in session flow** off. On the **Start** page, under **Session Trigger**, tick **F13** only and untick **Touch Screen**, the keys and **Start Button**, so nobody starts a session without paying. **Save**.
+3. In the UI Editor, open the booth's project. For this setup it must be a **Classic** design (**New Project > Look > Classic**): on Light and Dark designs the **Touch to start** button stays on the Start screen, and a tap on it starts a session with no payment. On the **Payment** page, turn **Enabled in session flow** off. On the **Start** page, under **Session Trigger**, tick **F13** only and untick **Touch Screen**, the keys and **Start Button**, so nobody starts a session without paying. **Save**.
 
-![UI Editor on the Start Screen with the Session Trigger checkboxes, including F13](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
+![UI Editor on the Start page of a Classic design, with only F13 ticked under Session Trigger](/img/docs/steps/tutorials-connect-a-coin-or-card-reader--pix-design-ui-editor-start.webp)
 
 4. On the booth, open **Hardware API** and turn on **Treat F13 as the cash system's paid signal**. The page then lists **Checks for this booth**: a green dot when F13 is a session trigger, and a yellow warning while Touch Screen or the navigation keys are still on.
 
@@ -307,7 +307,7 @@ Keep **QR Pay** on as well, so customers who would rather pay on their phone sti
 | Problem | Why | Fix |
 |---|---|---|
 | Coins go in but nothing happens on the Start screen (B1) | The receiver name does not match the window title, or F13 is not ticked as a trigger | Use `Pix - START` exactly; tick **F13** on the Start Screen |
-| Sessions start without payment (B1) | **Touch Screen** or **Start Button** is still ticked | Leave **F13** as the only session trigger |
+| Sessions start without payment (B1) | **Touch Screen** or **Start Button** is still ticked, or the design is Light or Dark and still shows **Touch to start** | Leave **F13** as the only session trigger, on a **Classic** design |
 | The Card or Cash button is missing on the Payment screen | The method is off in the UI Editor, or the booth's hardware switch is off | Turn on **Coin Acceptor** or **Debit/Credit Card** in the UI Editor. On the Hardware API page, turn on **Enable keyboard coin input** (B3, Cash only) or **Enable local API** (B2 and C) |
 | The Payment screen popup never closes (B2) | The receiver name is not `Pix - PAYMENT`, or Detect partial is off so the amount in the title is not read | Set the receiver name and turn Detect partial and Use variable price on |
 | Paid sessions show as free in Transactions | **Treat F13 as the cash system's paid signal** is off, or the app is older than 1.1.87 | Turn the toggle on; update the app from the operator menu |
