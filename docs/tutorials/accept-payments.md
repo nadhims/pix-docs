@@ -34,7 +34,7 @@ Payments go straight from the customer to your own gateway account. Pixture neve
 No merchant account yet, or unsure where each key lives on the provider's dashboard? [Create a Payment Gateway](./create-a-payment-gateway.md) walks through that first; come back here once the gateway card shows on your Settings page.
 
 1. Go to **Settings > Payment Gateway** and click **Add Payment Gateway**.
-2. Choose your provider: **DOKU**, **Midtrans** or **Xendit** for QRIS in Indonesia, **Razorpay** in India, **Kashier** in Egypt, **HitPay** in Malaysia and Singapore, **Stripe** for card payments everywhere else.
+2. Choose your provider: **DOKU**, **Midtrans** or **Xendit** for QRIS in Indonesia, **Razorpay** in India, **Kashier** in Egypt, **HitPay** in Malaysia, Singapore and the Philippines, **Stripe** for card payments everywhere else.
 
    ![Add Payment Gateway modal, step 1, Choose your payment provider: Midtrans, Xendit, DOKU, Stripe, Razorpay (India), Kashier (Egypt), HitPay (Malaysia, Singapore)](/img/docs/steps/tutorials-accept-payments--settings-gateway-providers.webp)
 
