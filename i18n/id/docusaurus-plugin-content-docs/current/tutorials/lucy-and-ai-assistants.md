@@ -160,6 +160,7 @@ Konektor nyuruh asisten nanya ke kamu dulu sebelum ngubah apa pun (voucher, pasa
 |---|---|---|
 | Asisten bilang tool-nya "requires Pix Pro or an Event Pass" | Akunnya masih Pix Starter | Tambahkan Pix Pro atau Event Pass di **Perangkat**. Tool-nya jalan dalam beberapa menit, gak perlu nyambung ulang |
 | Asisten bilang role kamu gak punya izin tertentu | Role kamu gak ngizinin | Minta owner nambahin izinnya di **Settings > Members** |
+| Asisten bilang sambungannya disetujui sebelum dia bisa pakai Finance | Kamu nyambungin sebelum halaman persetujuan nyebut Finance | Klik **Disconnect** di **Connected AI apps**, sambungkan lagi, terus klik **Approve** |
 | ChatGPT bisa baca tapi gak mau bikin voucher | ChatGPT Pro cuma boleh baca dari server custom | Pakai Claude, atau workspace ChatGPT Business, Enterprise atau Edu |
 | Asisten yang sudah diputus masih sempat jawab | Pemutusan butuh sampai satu menit | Tunggu satu menit dan coba lagi: sekarang dia gak dapat jawaban |
 | Lucy bilang "Today's chat quota is used up" | Akun sudah pakai 100 pesan hari ini | Coba lagi besok, atau pakai konektor atau WhatsApp |
