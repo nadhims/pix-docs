@@ -106,30 +106,58 @@ Each month, **Paper and consumables** is the sheets each kiosk printed times tha
 
 A partner is anyone who gets part of the money: a **Venue**, an **Investor**, **Staff** or **Other**. A partner's deal is one or more **terms**.
 
-![Finance, Partners tab: a venue on a revenue share, an investor on a profit share with a capital repayment, staff on a profit share, and the owner's remainder](/img/docs/finance-partners.webp)
+Each row shows the partner's **Deal**, how much of their capital is back (**Capital payback**) and what they get for the month.
+
+![Finance, Partners tab: a venue on a revenue share, three investors with different capital paybacks, staff on a profit share, and the owner's retained profit](/img/docs/finance-partners.webp)
 
 | Term | What the partner gets | Where it shows |
 |---|---|---|
 | **Revenue share** | A percentage of revenue, whatever the profit | Variable costs |
 | **Profit share** | A percentage of net profit. Nothing in a month with a loss | Profit distribution |
 | **Fixed monthly amount** | The same amount every month, such as rent or a retainer | Fixed costs |
-| **Capital repayment** | Money they put in, paid back in equal monthly instalments | Below the profit distribution. It is not a cost |
+| **Capital repayment** | Money they put in, paid back every month or at the end of the contract | Below the profit distribution. It is not a cost |
 | **Minimum guarantee** | At least this much a month from their percentage terms. The page tops them up when their share falls short | Next to their share |
 
 Each term has a **Scope**: the **Whole business** or chosen kiosks. A share on chosen kiosks is a share of those kiosks together. Revenue shares on one kiosk, or on the whole business, cannot add up to more than 100%. The same goes for profit shares.
 
-![Edit partner dialog: an investor with a 40% profit share on the whole business and a capital repayment of Rp 60.000.000 over 24 months, paid from the owner's share](/img/docs/finance-partner-dialog.webp)
+![Edit partner dialog: an investor with a 40% profit share on the whole business and Rp 60.000.000 of capital paid back at the end of the contract, saved at Rp 2.500.000 a month from the owner's share](/img/docs/finance-partner-dialog.webp)
 
 A partner's **Email** is where their statement goes when you [email statements](#statements-by-email). **Email statement**, next to it, turns that on or off for the partner. It needs an email.
 
 ### Capital Repayment
 
-Enter the capital, the number of months and the first month. The instalment is the capital divided by the months, and the last one takes any rounding. **Paid from** decides where it comes from:
+**Paid to the investor** decides when they get their money back:
 
-- **Owner's share** (the default). Profit is shared first, then the instalment comes out of what you keep. Partners' profit shares are not reduced.
-- **Kiosk profit, before split.** The instalment comes off the profit first, and every profit share on the same kiosks is a share of what is left.
+- **Every month.** Each month's amount is part of what you pay them that month.
+- **End of contract.** The money is saved each month and paid when the contract ends. Until you record a payment it counts as saved, not paid. **Saved in** is the account you keep it in, for your own reference.
 
-An instalment is due every month of the schedule, also in a month with a loss.
+Then choose how much goes in each month:
+
+- **Fixed amount.** The capital divided by the months. The last month takes what is left.
+- **From profit.** A percentage of net profit until the capital is back, and nothing in a month with a loss. With **Every month**, **After that** is their share of net profit once it is repaid.
+
+**Already repaid** or **Already saved** is for a deal that started before you used Finance.
+
+With a fixed amount, **Paid from** decides where it comes from:
+
+- **Owner's share** (the default). Profit is shared first, then the amount comes out of what you keep. Partners' profit shares are not reduced.
+- **Kiosk profit, before split.** The amount comes off the profit first, and every profit share on the same kiosks is a share of what is left.
+
+A fixed amount is due every month, also in a month with a loss. Money saved for the end of the contract comes off in the month you save it, not in the month you pay it.
+
+### Follow the Payback
+
+Click the bar in **Capital payback** to see every month.
+
+![Capital payback box: Rp 11.000.000 saved, Rp 49.000.000 left to save, due July 2028, and the amount added each month with November corrected](/img/docs/finance-capital-payback.webp)
+
+- **Saved a different amount?** Click the pencil on that month, type the amount and press Enter. Leave it empty to go back to the deal.
+- **Save each month to be ready** is what is left, split over the months until the contract ends. If you save less than the deal, this number goes up.
+- **Record a payment** when you pay an investor whose capital is due at the end of the contract. You can record several payments.
+
+:::caution
+Whatever is still missing in the last month of the contract is taken that month. If you saved too little, your share can go below zero.
+:::
 
 ### When a Change Applies
 

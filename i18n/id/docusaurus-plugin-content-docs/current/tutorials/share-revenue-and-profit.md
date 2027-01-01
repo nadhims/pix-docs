@@ -1,13 +1,13 @@
 ---
 sidebar_position: 5
 title: Bagi Omzet dan Profit dengan Partner
-description: Atur venue dengan bagi omzet, investor dengan bagi profit plus cicilan modal, dan crew dengan bagi profit, baca bagian masing-masing, dan kirim laporan tiap partner, sebagai PDF atau lewat email tiap bulan.
+description: Atur venue dengan bagi omzet, investor dengan bagi profit plus pengembalian modal, dan crew dengan bagi profit, baca bagian masing-masing, dan kirim laporan tiap partner, sebagai PDF atau lewat email tiap bulan.
 tags: [tutorials, finance, partners, venue, investor]
 ---
 
 # Bagi Omzet dan Profit dengan Partner
 
-"Bulan ini venue dapat berapa, investor dapat berapa, saya sisa berapa?" Di tutorial ini kamu nambah tiga partner: venue yang dapat bagian dari omzet satu kiosk, investor yang dapat bagian dari profit dan modalnya dicicil balik, dan crew yang dapat bagian dari profit. Di akhir kamu baca bagian masing-masing untuk satu bulan, download laporan untuk tiap partner, dan biarkan Finance mengirim laporannya lewat email tiap bulan. Siapkan waktu sekitar 15 menit, setelah biaya kamu sudah masuk.
+"Bulan ini venue dapat berapa, investor dapat berapa, saya sisa berapa?" Di tutorial ini kamu nambah tiga partner: venue yang dapat bagian dari omzet satu kiosk, investor yang dapat bagian dari profit dan modalnya balik bertahap, dan crew yang dapat bagian dari profit. Di akhir kamu baca bagian masing-masing untuk satu bulan, download laporan untuk tiap partner, dan biarkan Finance mengirim laporannya lewat email tiap bulan. Siapkan waktu sekitar 15 menit, setelah biaya kamu sudah masuk.
 
 ## Kapan Dipakai {#when-to-use-it}
 
@@ -23,7 +23,7 @@ Pakai biaya, bukan partner, kalau jumlahnya gak tergantung penjualan atau profit
 - Partner butuh Pix Pro berbayar, bulanan atau tahunan. Event Pass atau free trial gak membukanya; tab **Partners** lalu bertuliskan "Partners are part of Pix Pro".
 - Role kamu butuh **Manage finance**. Owner dan admin punya.
 - Biaya, kertas dan pajak sudah dimasukkan duluan, biar profit yang dibagi itu profit beneran. Lihat [Pantau Laba Rugi](./profit-and-loss.md).
-- Isi perjanjiannya: persentase, kiosk mana yang kena, besar modal, dan berapa bulan cicilannya.
+- Isi perjanjiannya: persentase, kiosk mana yang kena, besar modal, dan berapa bulan sampai balik.
 
 ## Persiapan {#prepare}
 
@@ -43,7 +43,7 @@ Pilih term yang pas untuk tiap janji:
 | **Revenue share** | Persentase dari omzet, berapa pun profitnya | Venue: gampang dicek ke penjualan, tetap dibayar walau bulan rugi |
 | **Profit share** | Persentase dari net profit; nol di bulan rugi | Investor atau partner yang ikut nanggung risiko |
 | **Fixed monthly amount** | Jumlah yang sama tiap bulan | Sewa atau retainer |
-| **Capital repayment** | Modalnya balik dalam cicilan bulanan yang sama | Investor yang beliin alat |
+| **Capital repayment** | Modalnya balik, tiap bulan atau di akhir kontrak | Investor yang beliin alat |
 | **Minimum guarantee** | Paling sedikit segini per bulan dari term persentasenya | Crew yang butuh jaminan minimum |
 
 Tulis perjanjiannya bareng partner sebelum dimasukkan: persentase, cakupannya (satu kiosk, beberapa, atau seluruh bisnis) dan mulai bulan apa berlaku.
@@ -63,16 +63,18 @@ Bagian venue sekarang muncul di **Variable costs** di Profit & Loss, bertanda **
 
 1. Klik **Add partner**, ketik nama investor dan pilih **Role** **Investor**.
 2. Klik **+ Profit share**.
-3. Ketik **Rate (%)**, misalnya 40, dan biarkan **Scope** di **Whole business**. **Basis** bertuliskan **Net profit**.
-4. Klik **+ Capital repayment** dan ketik **Capital** (Rp 60.000.000).
-5. Ketik **Months** (24).
-6. Pilih **First month**. **Instalment** muncul di bawahnya: Rp 2.500.000 per bulan.
-7. Biarkan **Paid from** di **Owner's share** kalau cicilannya diambil dari bagian kamu. Pilih **Kiosk profit, before split** kalau cicilannya dipotong dari profit sebelum dibagi ke siapa pun.
+3. Ketik **Rate (%)**, misalnya 40, dan biarkan **Scope** di **Whole business**.
+4. Klik **+ Capital repayment**. Di **Paid to the investor**, pilih **Every month**, atau **End of contract** kalau uangnya kamu tabung dulu dan dibayar di akhir.
+5. Ketik **Capital** (Rp 60.000.000) dan pilih **First month**.
+6. Ketik **Months** (24), atau pilih kapan kontraknya berakhir di **Contract ends**. **Amount** nampilin Rp 2.500.000 per bulan.
+7. Biarkan **Paid from** di **Owner's share** kalau uangnya diambil dari bagian kamu. Pilih **Kiosk profit, before split** kalau dipotong dari profit sebelum dibagi ke siapa pun.
 8. Klik **Save partner**.
 
-![Dialog Edit partner dengan Role, + Profit share, Rate, Capital, Months, First month, Paid from dan Save partner ditandai](/img/docs/steps/tutorials-share-revenue-and-profit--investor-dialog.webp)
+![Dialog Add partner dengan Role, + Profit share, Rate, Paid to the investor, Capital dan First month, Months, Paid from dan Save partner ditandai](/img/docs/steps/tutorials-share-revenue-and-profit--investor-dialog.webp)
 
-Cicilannya adalah modal dibagi jumlah bulan; cicilan terakhir nampung sisa pembulatan. Cicilan wajib dibayar tiap bulan sesuai jadwal, termasuk di bulan rugi.
+Jumlahnya adalah modal dibagi jumlah bulan; bulan terakhir nampung sisanya. Jumlah ini dihitung tiap bulan, termasuk di bulan rugi. Kalau mau balikin modal pakai persentase profit, pilih **From profit**.
+
+Klik bar di kolom **Capital payback** buat ngoreksi satu bulan atau nyatat pembayaran. Lihat [Follow the Payback](../dashboard/finance.md#follow-the-payback).
 
 ## Langkah 3: Tambah crew {#step-3-add-staff}
 
@@ -85,12 +87,12 @@ Cicilannya adalah modal dibagi jumlah bulan; cicilan terakhir nampung sisa pembu
 
 1. Pilih bulan di atas Finance dan buka tab **Partners**.
 2. Baris venue nampilin bagi omzetnya bulan itu.
-3. Baris investor menjumlahkan bagi profit dan cicilannya.
-4. Baris **Owner** nampilin yang kamu pegang: sisa profit, dikurangi cicilan modal.
+3. Baris investor menjumlahkan bagi profit dan modal yang dibayar bulan itu. Uang yang ditabung buat akhir kontrak gak masuk di sini.
+4. Baris **Owner** nampilin yang kamu pegang: sisa profit, dikurangi modal yang dibayar atau ditabung.
 
-![Tab Partners untuk Oktober 2026 dengan tab Partners dan jumlah untuk venue, investor dan owner ditandai](/img/docs/steps/tutorials-share-revenue-and-profit--partners-month.webp)
+![Tab Partners untuk Desember 2026 dengan tab Partners dan jumlah untuk venue, investor dan owner ditandai](/img/docs/steps/tutorials-share-revenue-and-profit--partners-month.webp)
 
-Di **Profit & Loss**, **Profit distribution** nampilin pembagian yang sama dengan **Retained by owner**, cicilan modal dan **Owner's net**. Lihat [Pantau Laba Rugi](./profit-and-loss.md).
+Di **Profit & Loss**, **Profit distribution** nampilin pembagian yang sama dengan **Retained by owner**, pengembalian modal dan **Owner's net**. Lihat [Pantau Laba Rugi](./profit-and-loss.md).
 
 ## Langkah 5: Download laporannya {#step-5-download-their-statement}
 
@@ -118,7 +120,7 @@ Di tanggal kirim, tiap partner dapat laporannya sendiri dengan PDF terlampir, da
 ## Cek Hasilnya {#check-it-worked}
 
 - Tab **Partners** nampilin tiap partner dengan term-nya sebagai chip, dan jumlah untuk bulan itu.
-- Baris **Owner** adalah sisanya, dikurangi cicilan modal dari bagian kamu.
+- Baris **Owner** adalah sisanya, dikurangi modal yang dibayar atau ditabung dari bagian kamu.
 - Di **Profit & Loss**, bagian venue ada di **Variable costs**, dan **Profit distribution** nampilin investor dan crew.
 - PDF laporan terbuka dengan nama partner dan cuma angka miliknya.
 - Di **Statements**, **Next delivery** nampilin tanggal kirim dan jumlah penerima, dan email test-nya ada di inbox kamu.

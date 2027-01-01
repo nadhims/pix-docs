@@ -7,7 +7,7 @@ tags: [tutorials, finance, partners, venue, investor]
 
 # Share Revenue and Profit with Partners
 
-In this tutorial you will add three partners: a venue that takes a share of one kiosk's revenue, an investor who takes a share of profit and gets their money back in instalments, and a staff member on a share of profit. At the end you will read what each one gets for a month, download a statement for each of them, and have Finance email the statements every month. Allow about 15 minutes, once your costs are in.
+In this tutorial you will add three partners: a venue that takes a share of one kiosk's revenue, an investor who takes a share of profit and gets their money back over time, and a staff member on a share of profit. At the end you will read what each one gets for a month, download a statement for each of them, and have Finance email the statements every month. Allow about 15 minutes, once your costs are in.
 
 ## When to Use It
 
@@ -43,7 +43,7 @@ Pick the right term for each promise:
 | **Revenue share** | A percentage of revenue, whatever the profit | A venue: easy to check against sales, paid even in a loss month |
 | **Profit share** | A percentage of net profit; nothing in a month with a loss | An investor or a partner who shares the risk |
 | **Fixed monthly amount** | The same amount every month | Rent or a retainer |
-| **Capital repayment** | Their money back in equal monthly instalments | An investor who paid for equipment |
+| **Capital repayment** | Their money back, every month or at the end of the contract | An investor who paid for equipment |
 | **Minimum guarantee** | At least this much a month from their percentage terms | Staff who need a floor |
 
 Write the deal down with the partner before you enter it: the percentage, the scope (one kiosk, several, or the whole business) and from which month it applies.
@@ -63,16 +63,18 @@ The venue's share now appears under **Variable costs** on the Profit & Loss, mar
 
 1. Click **Add partner**, type the investor's name and choose the **Role** **Investor**.
 2. Click **+ Profit share**.
-3. Type the **Rate (%)**, for example 40, and keep **Scope** on **Whole business**. The **Basis** reads **Net profit**.
-4. Click **+ Capital repayment** and type the **Capital** (Rp 60.000.000).
-5. Type the **Months** (24).
-6. Choose the **First month**. The **Instalment** shows below: Rp 2.500.000 per month.
-7. Leave **Paid from** on **Owner's share** if the instalments come out of what you keep. Choose **Kiosk profit, before split** if they come off the profit before anyone's share.
+3. Type the **Rate (%)**, for example 40, and keep **Scope** on **Whole business**.
+4. Click **+ Capital repayment**. Under **Paid to the investor**, choose **Every month**, or **End of contract** if you save the money and pay it at the end.
+5. Type the **Capital** (Rp 60.000.000) and choose the **First month**.
+6. Type the **Months** (24), or choose when the **Contract ends**. **Amount** shows Rp 2.500.000 per month.
+7. Leave **Paid from** on **Owner's share** if the money comes out of what you keep. Choose **Kiosk profit, before split** if it comes off the profit before anyone's share.
 8. Click **Save partner**.
 
-![Edit partner dialog with Role, + Profit share, Rate, Capital, Months, First month, Paid from and Save partner marked](/img/docs/steps/tutorials-share-revenue-and-profit--investor-dialog.webp)
+![Add partner dialog with Role, + Profit share, Rate, Paid to the investor, Capital and First month, Months, Paid from and Save partner marked](/img/docs/steps/tutorials-share-revenue-and-profit--investor-dialog.webp)
 
-The instalment is the capital divided by the months; the last one takes any rounding. It is due every month of the schedule, also in a month with a loss.
+The amount is the capital divided by the months; the last month takes what is left. It is due every month, also in a month with a loss. To pay back a percentage of profit instead, choose **From profit**.
+
+Click the bar in **Capital payback** to correct a month or record a payment. See [Follow the Payback](../dashboard/finance.md#follow-the-payback).
 
 ## Step 3: Add staff
 
@@ -85,10 +87,10 @@ The instalment is the capital divided by the months; the last one takes any roun
 
 1. Pick the month at the top of Finance and open the **Partners** tab.
 2. The venue's row shows its revenue share for the month.
-3. The investor's row adds their profit share and the instalment.
-4. The **Owner** row shows what you keep: the remainder of the profit, less the capital repayment.
+3. The investor's row adds their profit share and any capital paid that month. Money saved for the end of the contract is not in it.
+4. The **Owner** row shows what you keep: the rest of the profit, less the capital paid or saved.
 
-![Partners tab for October 2026 with the Partners tab and the amounts for the venue, the investor and the owner marked](/img/docs/steps/tutorials-share-revenue-and-profit--partners-month.webp)
+![Partners tab for December 2026 with the Partners tab and the amounts for the venue, the investor and the owner marked](/img/docs/steps/tutorials-share-revenue-and-profit--partners-month.webp)
 
 On **Profit & Loss**, **Profit distribution** shows the same split with **Retained by owner**, the capital repayment and **Owner's net**. See [Track Profit and Loss](./profit-and-loss.md#step-5-read-the-month).
 
@@ -118,7 +120,7 @@ On the send date, each partner gets their own statement with the PDF attached, a
 ## Check It Worked
 
 - The **Partners** tab lists each partner with their terms as chips, and an amount for the month.
-- The **Owner** row is the remainder, less any capital repayment from your share.
+- The **Owner** row is the rest of the profit, less any capital paid or saved from your share.
 - On **Profit & Loss**, the venue's share is under **Variable costs**, and **Profit distribution** lists the investor and staff.
 - The statement PDF opens with the partner's name and only their figures.
 - On **Statements**, **Next delivery** shows the send date and the number of recipients, and the test email is in your inbox.

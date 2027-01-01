@@ -29,14 +29,8 @@ def computers():
 
 
 def partners():
-    # ponytail: the Partners shots predate the Statement link (Finance stage 3), so the actions column is cropped off.
-    p = "share-revenue-and-profit"
-    dashboard(p, "partners-month", "finance-partners.webp",
-              [[902, 160, 170, 74, "right"], [2172, 446, 194, 48, "left"], [2172, 622, 194, 48, "left"], [2172, 940, 194, 48, "left"]],
-              crop=[480, 120, 1980, 930])
-    dashboard(p, "investor-dialog", "finance-partner-dialog.webp",
-              [[712, 198, 624, 66, "above"], [253, 1473, 212, 57, "above"], [90, 674, 387, 67, "above"], [90, 978, 387, 67, "above"],
-               [502, 978, 387, 67, "above"], [914, 978, 387, 67, "above"], [90, 1182, 524, 60, "right"], [936, 1622, 400, 58, "above"]])
+    # partners-month and investor-dialog were shot and marked from the live page (January 2027), not from a stored shot here.
+    pass
 
 
 def profit_and_loss():
