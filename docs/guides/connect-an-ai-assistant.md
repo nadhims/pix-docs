@@ -7,7 +7,7 @@ tags: [guides, ai, mcp, setup]
 
 # Connect an AI Assistant
 
-Pixture has a connector for AI assistants. Once connected, Claude, ChatGPT or Claude Code can read your business (booths, revenue, sessions, templates) and do a few safe things for you after asking: finish your setup, create a pairing code, assign templates, create vouchers. It only ever sees the business you signed in with, and it acts with your role's permissions.
+Pixture has a connector for AI assistants. Once connected, Claude, ChatGPT or Claude Code can read your business (booths, revenue, sessions, templates, finance) and do a few safe things for you after asking: finish your setup, create a pairing code, assign templates, create vouchers, add costs. It only ever sees the business you signed in with, and it acts with your role's permissions.
 
 You do not need this to use Pixture. It is a second way to get set up and to ask about your numbers, for people who already talk to an assistant every day.
 
