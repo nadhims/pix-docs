@@ -27,6 +27,7 @@ The statement below follows the usual order of a profit and loss report:
 | Fixed costs | Costs that repeat every month: salaries, internet, rent, the Pix Pro subscription, depreciation |
 | Profit before tax | Contribution margin minus fixed costs |
 | Tax | Each tax you set on the Costs tab |
+| Costs from profit | Costs set as a percentage of gross profit, profit before tax or profit after tax. The section shows only when you have one |
 | Net profit | What the business made, before it is shared |
 
 **Profit distribution**, on the right, shows how the net profit is shared: each partner's share, then **Retained by owner**. A capital repayment appears below it as its own line.
@@ -64,7 +65,24 @@ On Finance, booking fees have their own revenue line, **Booking fees**, and coun
 | **Monthly** | Every month from its first month until you set a last month. Rent, salaries, internet |
 | **Depreciation** | A purchase spread evenly over its useful life. A Rp 18.000.000 camera over 36 months counts Rp 500.000 a month |
 
-**Allocate to** puts the cost on the **Whole business**, one kiosk or one event. A cost on a kiosk counts in that kiosk's own numbers. A cost on the whole business counts only in the business total.
+**Allocate to** puts the cost on the **Whole business**, one or more kiosks (**Selected kiosks**), or one event. A cost on a kiosk counts in that kiosk's own numbers. A cost on the whole business counts only in the business total.
+
+With several kiosks selected, **Each kiosk** puts the full amount on every one of them, and **Split evenly** shares one amount between them. The table shows such a cost as one line, for example "4 kiosks". Open the line to see each kiosk. Editing changes one kiosk at a time.
+
+### A cost as a percentage
+
+A one-time or monthly cost can be a percentage instead of a fixed amount, for example a manager's bonus or a royalty. Switch the amount to **%**, type the percentage, and choose what it is a **Percentage of**:
+
+| Percentage of | Where it shows |
+|---|---|
+| **Revenue** | Variable costs |
+| **Gross profit**, revenue minus variable costs | Costs from profit |
+| **Profit before tax** | Costs from profit |
+| **Profit after tax** | Costs from profit |
+
+- A month without profit counts 0.
+- Costs from profit do not lower your tax. They come off just before **Net profit**, so partners share what is left.
+- On a kiosk or event, the percentage uses that kiosk's or event's own numbers. With several kiosks, each one gets the same percentage.
 
 The add-cost dialog has a **Pix Pro subscription** shortcut: it fills in the name and makes it monthly. Type the amount you pay.
 

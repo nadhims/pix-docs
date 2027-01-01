@@ -63,9 +63,9 @@ Buying a Rp 18.000.000 camera as a one-time cost makes that one month look like 
 In the **Add cost** dialog:
 
 1. Type a **Description**, for example "Mall Kota rent".
-2. Type the **Amount**.
+2. Type the **Amount**. If the cost is a share of your sales or profit, switch to **%** and choose what it is a **Percentage of**.
 3. Choose the **Cost type**. **Monthly** asks for its first month and, optionally, a **Last month**. **Depreciation** asks for the **Useful life (months)** and shows the **Monthly charge**.
-4. Under **Allocate to**, keep **Whole business** or choose one kiosk or one event.
+4. Under **Allocate to**, keep **Whole business**, or choose **Selected kiosks** or one event. With several kiosks, **Each kiosk** puts the full amount on every one and **Split evenly** shares one amount between them.
 5. Click **Save cost**.
 
 ![Add cost dialog with Description, Amount, Cost type, Allocate to and Save cost marked](/img/docs/steps/tutorials-profit-and-loss--add-cost.webp)

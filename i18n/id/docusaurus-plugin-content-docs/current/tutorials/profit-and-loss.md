@@ -63,9 +63,9 @@ Kamera Rp 18.000.000 yang dicatat sebagai one-time bikin bulan itu kelihatan rug
 Di dialog **Add cost**:
 
 1. Ketik **Description**, misalnya "Sewa Mall Kota".
-2. Ketik **Amount**.
+2. Ketik **Amount**. Kalau biayanya bagian dari omzet atau untung, ganti ke **%** dan pilih persentasenya dihitung dari apa di **Percentage of**.
 3. Pilih **Cost type**. **Monthly** nanya bulan pertamanya dan, kalau perlu, **Last month**. **Depreciation** nanya **Useful life (months)** dan nampilin **Monthly charge**.
-4. Di **Allocate to**, biarkan **Whole business** atau pilih satu kiosk atau satu event.
+4. Di **Allocate to**, biarkan **Whole business**, atau pilih **Selected kiosks** atau satu event. Kalau kiosk-nya lebih dari satu, **Each kiosk** menaruh jumlah penuh di tiap kiosk, sedangkan **Split evenly** membagi satu jumlah ke semuanya.
 5. Klik **Save cost**.
 
 ![Dialog Add cost dengan Description, Amount, Cost type, Allocate to dan Save cost ditandai](/img/docs/steps/tutorials-profit-and-loss--add-cost.webp)
