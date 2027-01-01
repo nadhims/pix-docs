@@ -88,7 +88,8 @@ What an assistant can do depends on your plan:
 | How Pixture works (payments, filters, vouchers and more) | Yes | Yes |
 | Revenue, sessions, transactions, best booths, template ranking, computers and their Pix Pro | No | Yes |
 | Business review, why one booth is behind, notes it remembers | No | Yes |
-| Assign templates, create vouchers and promotions, import old transactions | No | Yes |
+| Finance: profit and loss, costs, what you owe each partner, investor payback | No | Yes |
+| Assign templates, create vouchers and promotions, import old transactions, add costs | No | Yes |
 
 On Pix Starter the other tools answer with one sentence: they need Pix Pro or an Event Pass. Add one on the **Devices** page and they start working within a few minutes, without connecting again.
 
@@ -150,6 +151,8 @@ The connector tells the assistant to check with you before any change (vouchers,
 - **Lucy has a daily quota.** 100 messages per account per day and 10 a minute. For long analysis, use the connector.
 - **Disconnect when you stop using it.** Click **Disconnect** next to the assistant under **Connected AI apps**. It loses access within a minute.
 - **Bring old numbers in.** On Pix Pro an assistant can import past sales from a CSV for one booth: it shows a preview first and imports only after you confirm.
+- **Move your costs over from a spreadsheet.** Give the assistant your Google Sheet or Excel file and ask it to move the costs to Pixture Finance. It shows a table of every cost, with the rows that have a problem and the ones already saved, and saves only after you say yes. To change or delete a cost afterwards, open **Finance > Costs**.
+- **Ask about your profit.** "Did I make a profit last month, and what do I owe my venue?" uses the same figures as the **Finance** page. Reading needs the **View finance** permission and adding costs needs **Manage finance**. Staff who only cover some booths see those booths only, without partners or investor payback.
 
 ## Troubleshooting
 

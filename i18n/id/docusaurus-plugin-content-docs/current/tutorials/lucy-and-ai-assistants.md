@@ -88,7 +88,8 @@ Apa yang bisa dilakukan asisten tergantung paket kamu:
 | Cara kerja Pixture (pembayaran, filter, voucher dan lainnya) | Ya | Ya |
 | Omzet, sesi, transaksi, booth terlaris, peringkat template, komputer dan Pix Pro-nya | Gak | Ya |
 | Business review, kenapa satu booth ketinggalan, catatan yang dia ingat | Gak | Ya |
-| Pasang template, bikin voucher dan promo, impor transaksi lama | Gak | Ya |
+| Finance: laba rugi, biaya, bagian yang harus dibayar ke tiap partner, balik modal investor | Gak | Ya |
+| Pasang template, bikin voucher dan promo, impor transaksi lama, nambah biaya | Gak | Ya |
 
 Di Pix Starter, tool lainnya cuma jawab satu kalimat: butuh Pix Pro atau Event Pass. Tambahkan salah satunya di halaman **Perangkat** dan tool-nya jalan dalam beberapa menit, tanpa perlu nyambung ulang.
 
@@ -150,6 +151,8 @@ Konektor nyuruh asisten nanya ke kamu dulu sebelum ngubah apa pun (voucher, pasa
 - **Lucy punya kuota harian.** 100 pesan per akun per hari dan 10 per menit. Untuk analisis panjang, pakai konektor.
 - **Putuskan kalau sudah gak dipakai.** Klik **Disconnect** di sebelah asistennya di **Connected AI apps**. Aksesnya hilang dalam satu menit.
 - **Masukkan angka lama.** Di Pix Pro, asisten bisa impor penjualan lama dari file CSV untuk satu booth: dia nampilin pratinjau dulu dan baru impor setelah kamu konfirmasi.
+- **Pindahin biaya dari spreadsheet.** Kasih file Google Sheet atau Excel kamu ke asisten dan minta dia mindahin biayanya ke Finance di Pixture. Dia nampilin tabel semua biaya, termasuk baris yang bermasalah dan yang sudah tersimpan, dan baru nyimpen setelah kamu bilang ya. Kalau mau ubah atau hapus biaya setelahnya, buka **Finance > Costs**.
+- **Tanya soal laba.** "Bulan lalu aku untung gak, dan berapa yang harus aku bayar ke venue?" pakai angka yang sama dengan halaman **Finance**. Untuk lihat butuh izin **View finance**, untuk nambah biaya butuh **Manage finance**. Crew yang cuma pegang beberapa booth cuma lihat booth itu, tanpa partner dan balik modal investor.
 
 ## Kalau Ada Masalah {#troubleshooting}
 
