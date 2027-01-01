@@ -160,6 +160,7 @@ The connector tells the assistant to check with you before any change (vouchers,
 |---|---|---|
 | The assistant says a tool "requires Pix Pro or an Event Pass" | The account is on Pix Starter | Add Pix Pro or an Event Pass on **Devices**. The tools work within a few minutes, no need to connect again |
 | The assistant says your role does not include a permission | Your role does not allow it | Ask the owner to add the permission under **Settings > Members** |
+| The assistant says the connection was approved before it could use Finance | You connected before the approval page listed Finance | Click **Disconnect** under **Connected AI apps**, connect again and click **Approve** |
 | ChatGPT reads but will not create vouchers | ChatGPT Pro only allows reading from custom servers | Use Claude, or a ChatGPT Business, Enterprise or Edu workspace |
 | A disconnected assistant still answered | Disconnecting takes up to a minute | Wait a minute and try again: it now gets no answer |
 | Lucy says "Today's chat quota is used up" | The account used its 100 messages for today | Try again tomorrow, or use the connector or WhatsApp |
