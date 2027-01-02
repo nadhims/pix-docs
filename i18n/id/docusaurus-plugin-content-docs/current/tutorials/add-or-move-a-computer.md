@@ -59,11 +59,15 @@ Dari Indonesia, checkout yang sama nampilin harga rupiah, prabayar: **Monthly** 
 
 ![Tab Computer booth sebelum pairing: No computer yet dan Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
-Beli dulu, baru pairing: kalau semua tempat sudah terpakai dan gak ada Event Pass yang belum dipakai, kode pairing ditolak dengan "All N computers are in use".
+Kalau semua tempat sudah terpakai, popup-nya bilang **Batas komputer tercapai** (**Computer limit reached**). Pindahkan Pix Pro dari komputer lain (Langkah 3) atau tambah komputer lagi.
 
 ## Langkah 3: Pindahkan Pix Pro ke komputer lain {#step-3-move-pix-pro-to-another-computer}
 
 Kamu mau pensiunin PC booth lama dan mindahin Pix Pro-nya ke pengganti. Gak ada yang dibeli; tempatnya yang pindah.
+
+**Cara cepat, dari komputer baru:** di halaman booth klik **Pair a computer**, lalu **Move it to another computer**, dan masukkan kodenya di komputer baru. Kalau sudah ter-pairing, tap **Start Booth** atau strip paket di menu operator. Booth nanya dulu sebelum ada yang pindah. Tap **Yes, move it**: komputer lama nyelesaiin sesinya lalu berhenti, dan komputer baru mulai jalan. Event Pass yang sedang jalan juga bisa pindah begini antar komputer event, dan jam habisnya tetap sama.
+
+**Dari halaman Perangkat,** kalau komputer barunya gak ada di dekat kamu:
 
 1. Di **Perangkat**, cari komputer lama di tabel, buka menu **Manage** dan klik **Unlink**.
 2. Popup-nya bilang "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." Klik **Unlink**, atau **Cancel** kalau batal.
@@ -129,7 +133,7 @@ Pix Starter gak punya langganan. Kartu **Computers** bertuliskan "No computers y
 
 | Masalah | Kenapa | Solusinya |
 |---|---|---|
-| Pairing nampilin "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Unlink satu komputer, tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
+| Pairing nampilin **Batas komputer tercapai**, "All N computers are in use" atau "Pix Starter runs on one computer" | Semua tempat terpakai dan gak ada Event Pass yang belum dipakai, atau ini komputer kedua di Pix Starter | Pindahkan dari komputer lain (Langkah 3), tambah komputer atau beli Event Pass. Pix Starter cuma jalan di satu komputer |
 | Komputer baru sudah ter-pairing tapi Blocked, atau bertuliskan **Needs a pass** | Gak ada tempat kosong, atau kamu punya Event Pass tapi belum ada yang dipakai di situ | Unlink komputer lain atau tambah komputer; atau pakai Event Pass di komputer ini (Langkah 5) |
 | Unlink sudah ngosongin tempat tapi komputer baru masih Blocked | Komputernya belum check-in, atau komputer lain yang ngambil tempatnya | Pastikan aplikasi Pixture Photobooth jalan dan online; cek tabel di halaman **Perangkat** |
 | Event Pass hilang setelah Unlink | Event Pass yang sedang jalan disimpan, nunggu komputer event berikutnya | Mulai booth di komputer event: Event Pass-nya lanjut dengan jam habis yang sama. Komputer mode Kiosk gak bisa ngambil |

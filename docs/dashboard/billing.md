@@ -53,7 +53,7 @@ Search by computer or booth name at the top of the page. The table lists every c
 | **Plan** | **Pix Pro**, **Event Pass**, **Trial**, "Pix Pro, payment failed", **Needs a pass**, **Blocked**, **Watermarked** or **Not in use** |
 | **Manage** (last column) | A button opening **Rename**, **Copy computer ID**, the renewal or end date ("Renews …" or "Ends …"), **Manage billing**, **Unlink**, and **Remove** for an event computer. Rename, Unlink and Remove need the **manage booths** permission |
 
-A computer does not need activating by hand. When your subscription has a place to spare, the next computer that checks in takes it. An Event Pass is used at the booth, on the computer that needs it: on the event start screen or from the operator menu.
+A computer does not need activating by hand. When your subscription has a place to spare, the next computer that checks in takes it. An Event Pass is used at the booth, on the computer that needs it: on the event start screen or from the operator menu. When all of yours are running on other computers, the booth and the pairing popup say **Computer limit reached** and can [move one](../desktop-app/licence-on-the-booth.md#move-it-to-this-computer) without an unlink.
 
 ## Unlink
 

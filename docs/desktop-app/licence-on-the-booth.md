@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Pix Pro on the Booth
-description: What the Pix Pro badge in the operator menu means, what watermarked and blocked look like on the booth, how an event computer gets its Event Pass or Pix Pro, pairing with a code, the warnings before it ends, and what signing out does to Pix Pro.
+description: What the Pix Pro badge in the operator menu means, what watermarked and blocked look like on the booth, moving an Event Pass or Pix Pro to this computer, Test mode, how an event computer gets its Event Pass or Pix Pro, pairing with a code, the warnings before it ends, and what signing out does to Pix Pro.
 tags: [desktop-app, pix-pro, event-pass]
 ---
 
@@ -38,7 +38,34 @@ On a Pix Pro account, a computer without Pix Pro is blocked rather than watermar
 
 You can also do this from the booth with your phone. In the operator menu the plan strip says "This booth can't start". Tap **Fix this**, or **Start Booth**, then **Unlink a computer** or **Add another computer**, and scan the code. The booth notices the change by itself and says "Pix Pro activated".
 
-Only the dashboard moves Pix Pro between computers. The booth only shows you the code to scan.
+## Move It to This Computer {#move-it-to-this-computer}
+
+When every Event Pass or Pix Pro you have is running on another computer, **Start Booth** and the plan strip show **Computer limit reached**, with the computer it runs on.
+
+1. Tap the button to move it to this computer. If more than one computer could give theirs, pick which one.
+2. Check the confirmation: the other computer will stop, and the end time stays the same. Tap **Yes, move it**, or keep it where it is.
+3. The booth says **Active now, no watermark**. Tap **Start Booth**.
+
+You can move as often as you like. Moving never adds hours. The other computer finishes the session it is in and then stops taking new ones.
+
+To run both computers at the same time, buy another Event Pass or add another computer instead. The same popup has the button.
+
+An Event Pass running at an event cannot move to a computer in Kiosk mode. It can move to another event computer.
+
+## Test Mode {#test-mode}
+
+Test mode runs one full session, camera to print, without an Event Pass or Pix Pro. Use it to try your setup before the event day.
+
+1. Open the operator menu and tap **Start test** on the yellow **Test mode** card. The card shows on a computer with no Event Pass, Pix Pro or free trial running.
+2. Go through the session as a guest would. A thin yellow **Test mode** strip stays at the top. **Exit** on it ends the test.
+3. The booth goes back to the operator menu. Start another test whenever you need one.
+
+- The print and the photos carry the watermark.
+- The guest's link works for 1 hour.
+- No payment is taken, and the test is not counted in your sales, reports, Gallery or album.
+- It never uses an Event Pass.
+
+Test mode needs the latest Pixture Photobooth app: operator menu > **Updates**.
 
 ## Start a Trial, an Event Pass or Pix Pro at the Booth {#use-an-event-pass-on-this-computer}
 
@@ -70,7 +97,7 @@ Event Passes are bought on the Devices page: **Add computer**, then **Event Pass
 
 A computer paired to an [event](../dashboard/events.md) never runs watermarked: it needs an Event Pass or Pix Pro before it can start sessions. Until it has one, the booth shows a start screen instead of Home:
 
-- **"Use an Event Pass for today?"** when you have unused Event Passes ("You have 1 Event Pass."). Tap **Use Event Pass** to start one on this computer; its 24 hours start now.
+- **"Use an Event Pass for today?"** when you have unused Event Passes ("You have 1 Event Pass."). Tap **Use Event Pass** to start one on this computer; its 24 hours start now. If those hours would end before your event starts, the booth warns you first and offers **Use Test mode**.
 - **Use Pix Pro** when a Pix Pro in your account is on no computer ("Use Pix Pro for this event?"). The computer runs on it for as long as it is paired.
 - **"Start your free trial?"** with **Start free 3-day trial** when your free trial is unused and no Event Pass or Pix Pro is waiting (booth 1.2.60 or newer).
 - **"No Event Passes left"** when there is nothing to use. Scan the QR code to **Buy Event Passes on your phone**, then tap **Recheck**.

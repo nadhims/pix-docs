@@ -21,8 +21,9 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 1. **Where the code is:** **Booths**, pick the booth, **Configure**, the **Computer** tab, **Pair a computer**. The 6-digit code goes into the pairing screen on the booth computer.
 2. **The booth already has a computer:** one booth holds one computer. On the same tab, click **⋯** > **Pair a different computer**; the old computer is unlinked when the new one enters the code. Replacing a booth's computer this way always works, even on Pix Starter.
 3. **"Pix Starter runs on one computer":** another booth already has your one Pix Starter computer. Unlink it from that booth, or add Pix Pro or an Event Pass on the **Devices** page. A second booth on Pix Starter does not offer the free trial.
-4. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Devices**, open **Manage** on one you no longer use and click **Unlink**, or add a computer to your subscription.
-5. **On an event, "Get Pix Pro or an Event Pass first":** each event computer needs an Event Pass or Pix Pro. Buy one, then pair from the event's **+ Pair a computer**. Is your free trial running on a booth computer? For an event that runs today, the popup gives a code and names that computer ("Enter it on Studio PC. Its free trial runs this event."): enter it there. See [Events](../dashboard/events.md).
+4. **"Computer limit reached":** what you have runs on another computer. Click **Move it to another computer** and enter the code on the new one, or buy another. See [Move It to This Computer](../desktop-app/licence-on-the-booth.md#move-it-to-this-computer).
+5. **"All N computers are in use":** every Pix Pro place on your subscription is on a computer. On **Devices**, open **Manage** on one you no longer use and click **Unlink**, or add a computer to your subscription.
+6. **On an event, "Get Pix Pro or an Event Pass first":** each event computer needs an Event Pass or Pix Pro. Buy one, then pair from the event's **+ Pair a computer**. Is your free trial running on a booth computer? For an event that runs today, the popup gives a code and names that computer ("Enter it on Studio PC. Its free trial runs this event."): enter it there. See [Events](../dashboard/events.md).
 
 **Still stuck:** Send support the booth name and a screenshot of the Computer tab or the popup.
 
@@ -91,10 +92,9 @@ Start here when a computer will not pair to a booth, or pairs but runs watermark
 **Check first:** The **Devices** page: how many places your Pix Pro subscription has and which computers hold them.
 
 **Fix:**
-1. **Unlink** a computer you no longer use on **Devices** (its **Manage** menu), or add a computer to your subscription.
-2. The blocked computer picks up Pix Pro on its next check-in, within a few minutes.
-3. Standing at the booth? In the operator menu, tap **Fix this** and scan the code with your phone.
-4. For one day, an Event Pass also unblocks it: tap **Fix this**, then **Use an Event Pass (N left)**.
+1. Standing at the booth? Tap **Fix this** in the operator menu. **Computer limit reached** can [move Pix Pro or a running Event Pass here](../desktop-app/licence-on-the-booth.md#move-it-to-this-computer) from another computer.
+2. From the dashboard: **Unlink** a computer you no longer use on **Devices** (its **Manage** menu), or add a computer to your subscription. The blocked computer picks up Pix Pro on its next check-in, within a few minutes.
+3. For one day, an Event Pass also unblocks it: tap **Fix this**, then **Use an Event Pass (N left)**.
 
 **Still stuck:** Send support the booth name and a screenshot of the Devices page.
 

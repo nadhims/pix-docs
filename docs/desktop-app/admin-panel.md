@@ -28,7 +28,9 @@ This page describes Pixture Photobooth 1.2.89 on a computer. An older version ha
 
 **Start Booth** is in the corner: it goes back to the customer screens. On a computer in Event mode, **Back to events** is next to it. See [Event Mode](./event-mode.md).
 
-If the computer is blocked, **Start Booth** opens "All N computers in use" instead. See [Pix Pro on the Booth](./licence-on-the-booth.md#blocked).
+If the computer is blocked, **Start Booth** opens **Computer limit reached** or "All N computers in use" instead. See [Pix Pro on the Booth](./licence-on-the-booth.md#blocked).
+
+The yellow **Test mode** card shows while no Event Pass, Pix Pro or free trial runs on this computer. **Start test** runs one watermarked session. See [Test Mode](./licence-on-the-booth.md#test-mode).
 
 ### Your booth, its plan and its checks {#the-ready-card}
 

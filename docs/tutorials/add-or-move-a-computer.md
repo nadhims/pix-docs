@@ -61,11 +61,15 @@ From Indonesia the same checkout shows rupiah prices, prepaid: **Monthly** Rp 85
 
 ![A booth Computer tab before pairing: No computer yet and Pair a computer](/img/docs/booth-computer-card-unpaired.webp)
 
-Buy first, then pair: when every place is taken and there are no unused Event Passes, the pairing code is refused with "All N computers are in use".
+When every place is taken, the popup says **Computer limit reached**. Move Pix Pro from another computer (Step 3) or add another computer.
 
 ## Step 3: Move Pix Pro to another computer
 
 You are retiring a booth PC and want its Pix Pro on the replacement. Nothing is bought; the place moves.
+
+**The quick way, from the new computer:** on the booth page click **Pair a computer**, then **Move it to another computer**, and enter the code on the new computer. If it is already paired, tap **Start Booth** or the plan strip instead. The booth asks before anything moves. Tap **Yes, move it**: the old computer finishes its session and stops, and the new one starts. A running Event Pass moves the same way between event computers and keeps its end time.
+
+**From the Devices page,** when the new computer isn't at hand:
 
 1. On **Devices**, find the old computer in the table, open its **Manage** menu and click **Unlink**.
 2. The popup says "It signs out at its next idle moment. Pix Pro goes back to your account for the next computer you pair." Click **Unlink**, or **Cancel** to back out.
@@ -131,7 +135,7 @@ Pix Starter has no subscription. The **Computers** card reads "No computers yet"
 
 | Problem | Why | Fix |
 |---|---|---|
-| Pairing shows "All N computers are in use" or "Pix Starter runs on one computer" | Every place is taken and there is no unused Event Pass, or this is a second computer on Pix Starter | Unlink a computer, add a computer or buy an Event Pass. Pix Starter runs one computer |
+| Pairing shows **Computer limit reached**, "All N computers are in use" or "Pix Starter runs on one computer" | Every place is taken and there is no unused Event Pass, or this is a second computer on Pix Starter | Move it from another computer (Step 3), add a computer or buy an Event Pass. Pix Starter runs one computer |
 | The new computer is paired but Blocked, or reads **Needs a pass** | No free place, or you hold unused Event Passes and none is used on it yet | Unlink another computer or add a computer; or use an Event Pass on this computer (Step 5) |
 | Unlink freed a place but the new computer is still Blocked | It has not checked in yet, or another computer took the place | Make sure the Pixture Photobooth app is running and online; check the table on the **Devices** page |
 | An Event Pass disappeared after Unlink | The running Event Pass was set aside, waiting for the next event computer | Start the booth on an event computer: it continues the Event Pass with the same end time. A Kiosk-mode computer cannot pick it up |
